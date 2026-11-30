@@ -27,6 +27,8 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## Done
 
+- 2026-11-30: Hindi self-study course (his request: learn without the chat). `papers/hindi-study-guide/`: an 11-lesson guide (paper pattern, the six plays, how to write summaries / annotations / character notes, four essays, translation) plus the full model answers for the six play summaries and four essays; single column 11 pages, two columns 7. Eleven videos (slides + Hinglish voice, Sarvam bulbul:v3) in `papers/hindi-study-guide/videos/`. Source and rebuild steps in `tools/hindi-course/`. His new Sarvam key is saved as the environment network secret (never in the repo).
+
 - 2026-11-27: Solved HRD Q.P. 50374 (November / December 2026), first choices in each section. Saved the original upload, upright paper, English transcription and both answer layouts.
 
 - 2026-11-27: Removed the semester schedule dates from the current question sheets, generated PDFs, notes and session transcripts on the cleanup branch. Git history cleanup and GitHub publication are pending.
