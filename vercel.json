@@ -38,7 +38,7 @@
       ]
     },
     {
-      "source": "/(.*)\\.(pdf|png|jpg|jpeg|webp)",
+      "source": "/(.*)\\.(pdf|png|jpg|jpeg|webp|mp4)",
       "headers": [
         {
           "key": "Cache-Control",

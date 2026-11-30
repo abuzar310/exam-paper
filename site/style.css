@@ -467,3 +467,35 @@ p { margin: 0; text-wrap: pretty; }
 .is-offline .fab, .is-offline #bell { display: none; }
 .needs-net { opacity: 0.55; }
 
+
+/* Exam preparation courses: a warm card that stands apart from the blue subject cards. */
+:root {
+  --warm: oklch(0.6 0.15 60);
+  --warm-ink: oklch(0.42 0.11 55);
+  --warm-soft: oklch(0.97 0.03 80);
+  --warm-line: oklch(0.86 0.08 75);
+}
+.courses { display: grid; gap: 12px; margin: 4px 0 28px; }
+.courses h2 { font-size: 1.05rem; font-weight: 700; color: var(--ink-2); }
+.course { background: var(--warm-soft); border-color: var(--warm-line); grid-template-rows: auto auto 1fr auto; }
+.course:hover { background: oklch(0.955 0.04 80); border-color: var(--warm); box-shadow: 0 6px 20px -14px oklch(0.5 0.12 60 / 0.5); }
+.course .arrow { color: var(--warm-ink); }
+.course__kind { display: inline-flex; align-items: center; gap: 6px; color: var(--warm-ink); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.02em; text-transform: uppercase; margin: 0; }
+.count--course { background: var(--warm); color: #fff; }
+
+.lessons { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.lesson { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); }
+.lesson[open] { border-color: var(--warm-line); background: var(--warm-soft); }
+.lesson summary {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px;
+  padding: 12px 14px; cursor: pointer; list-style: none; min-height: 52px;
+}
+.lesson summary::-webkit-details-marker { display: none; }
+.lesson__n {
+  display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--warm); color: #fff; font-weight: 800; font-size: 0.95rem;
+}
+.lesson__title { font-weight: 700; line-height: 1.35; }
+.lesson__mins { color: var(--ink-2); font-size: 0.875rem; white-space: nowrap; }
+.lesson__body { display: grid; gap: 10px; padding: 0 14px 14px; justify-items: start; }
+.lesson video { width: 100%; max-width: 760px; aspect-ratio: 16 / 9; border-radius: 8px; background: #000; }

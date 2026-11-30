@@ -151,7 +151,10 @@ def build():
     groups = cfg["subjects"] + cfg["earlier"]
     catalogue = {g["id"]: {**{k: g[k] for k in g if k != "prefixes"}, "solved": [], "questions": []} for g in groups}
 
+    course_dirs = {ROOT / c for c in cfg.get("courses", [])}
     for folder in sorted(p for p in (ROOT / "papers").iterdir() if p.is_dir()):
+        if folder in course_dirs:  # a course has its own card, not a place in the subject's paper list
+            continue
         pdf = folder / "output" / f"{folder.name}.pdf"
         if not pdf.exists():  # some papers keep only the single-column copy (his choice)
             pdf = folder / "output" / f"{folder.name}-single.pdf"
@@ -188,10 +191,25 @@ def build():
         catalogue[q["subject"]]["questions"].append(
             {"title": q["title"], "pdf": rel(src), "pdf_pages": pdf_pages(src), "pdf_size": size_label(src)})
 
+    courses = []
+    for c in cfg.get("courses", []):
+        folder = ROOT / c
+        meta = json.loads((folder / "course.json").read_text(encoding="utf-8"))
+        videos = [{"title": l["title"], "src": ver(folder / l["file"]), "size": size_label(folder / l["file"]),
+                   "minutes": l["minutes"]} for l in meta["lessons"] if (folder / l["file"]).exists()]
+        guide = []
+        for name, label in ((folder.name, "Two columns, for printing"), (f"{folder.name}-single", "Single column, for reading")):
+            vpdf = folder / "output" / f"{name}.pdf"
+            if vpdf.exists():
+                guide.append({"label": label, "pdf": ver(vpdf), "pdf_pages": pdf_pages(vpdf),
+                              "pdf_size": size_label(vpdf), "images": thumbs_for(folder, name)})
+        courses.append({k: meta[k] for k in ("id", "name", "kind", "about")} | {"videos": videos, "guide": guide})
+
     ist = datetime.now(timezone(timedelta(hours=5, minutes=30)))
     data = {"built": ist.strftime("%d %B %Y, %I:%M %p IST"),
             "subjects": [catalogue[s["id"]] for s in cfg["subjects"]],
-            "earlier": [catalogue[s["id"]] for s in cfg["earlier"]]}
+            "earlier": [catalogue[s["id"]] for s in cfg["earlier"]],
+            "courses": courses}
     (SITE / "catalog.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
     solved = sum(len(s["solved"]) for s in data["subjects"] + data["earlier"])
     qs = sum(len(s["questions"]) for s in data["subjects"] + data["earlier"])

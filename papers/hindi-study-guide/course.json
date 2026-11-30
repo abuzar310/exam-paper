@@ -1,0 +1,63 @@
+{
+ "id": "hindi-preparation",
+ "name": "Hindi Preparation",
+ "kind": "Video course",
+ "about": "Learn the whole Hindi paper from zero: 11 short video lessons with a Hindi voice, explained in simple Hinglish, and a study guide with the full exam answers. Watch the lessons in order, then read the guide.",
+ "lessons": [
+  {
+   "title": "What is in the Hindi paper — what to study, what to skip",
+   "file": "videos/hindi-01-paper-overview.mp4",
+   "minutes": 1.8
+  },
+  {
+   "title": "दो कलाकार (Two Artists) — भगवतीचरण वर्मा",
+   "file": "videos/hindi-02-do-kalakar.mp4",
+   "minutes": 2.8
+  },
+  {
+   "title": "राजरानी सीता (Queen Sita) — डॉ. रामकुमार वर्मा",
+   "file": "videos/hindi-03-rajrani-sita.mp4",
+   "minutes": 2.7
+  },
+  {
+   "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
+   "file": "videos/hindi-04-shivaji.mp4",
+   "minutes": 2.0
+  },
+  {
+   "title": "सूखी डाली (The Dry Branch) — उपेन्द्रनाथ ‘अश्क’",
+   "file": "videos/hindi-05-sukhi-dali.mp4",
+   "minutes": 2.0
+  },
+  {
+   "title": "एक दिन (One Day) — लक्ष्मीनारायण मिश्र",
+   "file": "videos/hindi-06-ek-din.mp4",
+   "minutes": 1.9
+  },
+  {
+   "title": "माँ (Mother) — विष्णु प्रभाकर",
+   "file": "videos/hindi-07-maa.mp4",
+   "minutes": 1.6
+  },
+  {
+   "title": "How to write: summary, सप्रसंग व्याख्या, टिप्पणी",
+   "file": "videos/hindi-08-how-to-write.mp4",
+   "minutes": 2.1
+  },
+  {
+   "title": "Essays 1: कर (Tax) and बीमा (Insurance)",
+   "file": "videos/hindi-09-essays-kar-bima.mp4",
+   "minutes": 1.9
+  },
+  {
+   "title": "Essays 2: बैंक and कुटीर तथा लघु उद्योग",
+   "file": "videos/hindi-10-essays-bank-kutir.mp4",
+   "minutes": 1.7
+  },
+  {
+   "title": "अनुवाद (Translation), revision and exam tips",
+   "file": "videos/hindi-11-anuvad-revision.mp4",
+   "minutes": 2.0
+  }
+ ]
+}

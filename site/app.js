@@ -26,6 +26,7 @@
     eye: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M2.5 12c1-1.6 4.5-6 9.5-6s8.5 4.4 9.5 6c-1 1.6-4.5 6-9.5 6s-8.5-4.4-9.5-6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>',
     paper: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7zM14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     check: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7zM14 3v4h4M9 14l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    play: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M10 8.6v6.8l5.6-3.4z" fill="currentColor"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
   };
 
@@ -52,6 +53,16 @@
     </a></li>`;
   }
 
+  function courseTile(c, i) {
+    const mins = Math.round(c.videos.reduce((n, v) => n + v.minutes, 0));
+    return `<li style="--i:${i}"><a class="subject course" href="#/${esc(c.id)}">
+      <span class="course__kind">${icon.play}${esc(c.kind)}</span>
+      <span class="subject__name">${esc(c.name)}</span>
+      <span class="subject__codes">${plural(c.videos.length, "video lesson")} · about ${mins} min · study guide</span>
+      <span class="subject__foot"><span class="counts"><span class="count count--course">Start learning</span></span>${icon.arrow}</span>
+    </a></li>`;
+  }
+
   function renderHome() {
     document.title = "Exam Paper · III B.Com solved papers";
     const solved = data.subjects.reduce((n, s) => n + seen(s).solved.length, 0);
@@ -62,6 +73,7 @@
         <p class="tip">${icon.print}<span>Printing nine pages to a sheet? Print the <strong>PDF</strong>, not the page images. The PDF stays sharp; the images go blurry when shrunk.</span></p>
       </section>
       <section class="landed" id="landed" aria-labelledby="h-landed" hidden></section>
+      ${(data.courses || []).length ? `<section class="courses" aria-labelledby="h-courses"><h2 id="h-courses">Exam preparation</h2><ul class="shelf">${data.courses.map((c, i) => courseTile(c, i)).join("")}</ul></section>` : ""}
       <div class="find">
         <label for="q">Find a subject</label>
         ${icon.search}
@@ -208,6 +220,41 @@
     markSaved();
   }
 
+  function renderCourse(c) {
+    document.title = `${c.name} · Exam Paper`;
+    const mins = Math.round(c.videos.reduce((n, v) => n + v.minutes, 0));
+    view.innerHTML = `
+      <a class="crumb" href="#/">${icon.back}All subjects</a>
+      <header class="page-head">
+        <p class="course__kind">${icon.play}${esc(c.kind)}</p>
+        <h1 tabindex="-1">${esc(c.name)}</h1>
+        <p>${esc(c.about)}</p>
+      </header>
+      <section class="section" aria-labelledby="h-videos">
+        <h2 id="h-videos">Video lessons</h2>
+        <p class="section__hint">${plural(c.videos.length, "lesson")}, about ${mins} minutes. Tap a lesson to play it. A lesson you have played once also plays without internet.</p>
+        <ol class="lessons">${c.videos.map((v, i) => `
+          <li><details class="lesson">
+            <summary><span class="lesson__n">${i + 1}</span><span class="lesson__title">${esc(v.title)}</span><span class="lesson__mins">${v.minutes} min</span></summary>
+            <div class="lesson__body">
+              <video controls playsinline preload="none" src="${esc(v.src)}"></video>
+              <a class="btn btn--small" href="${esc(v.src)}" download="${esc(fileName(v.src))}">${icon.download}Download video (${esc(v.size)})</a>
+            </div>
+          </details></li>`).join("")}</ol>
+      </section>
+      <section class="section" aria-labelledby="h-guide">
+        <h2 id="h-guide">Study guide</h2>
+        <p class="section__hint">Everything in the videos, plus the full exam answers for the six play summaries and four essays.</p>
+        ${c.guide.map((g) => versionBlock(g, `${c.name} study guide`)).join("")}
+      </section>`;
+    view.querySelectorAll("details.lesson").forEach((d) => d.addEventListener("toggle", () => {
+      const v = d.querySelector("video");
+      if (!d.open) v.pause();
+    }));
+    view.querySelector("h1").focus({ preventScroll: true });
+    markSaved();
+  }
+
   // ---- Offline: which PDFs are saved on this phone (opened at least once)
   function markSaved() {
     if (!("caches" in window)) return;
@@ -245,8 +292,9 @@
     if (!data) return;
     const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const s = [...data.subjects, ...data.earlier].find((x) => x.id === id);
+    const c = (data.courses || []).find((x) => x.id === id);
     const draw = () => {
-      id === "admin" ? renderAdmin() : s ? renderSubject(s) : renderHome();
+      id === "admin" ? renderAdmin() : s ? renderSubject(s) : c ? renderCourse(c) : renderHome();
       view.classList.remove("view-enter");
       void view.offsetWidth;
       view.classList.add("view-enter");
@@ -712,6 +760,10 @@
     [...d.subjects, ...d.earlier].forEach((s) => {
       s.solved.forEach((p) => p.versions.forEach((v) => { urls.push(v.pdf); v.images.forEach((i) => urls.push(i.full, i.thumb)); }));
       s.questions.forEach((q) => { if (q.pdf) urls.push(q.pdf); (q.photos || []).forEach((f) => { if (typeof f === "string") urls.push(f); else urls.push(f.full, f.thumb, f.view); }); });
+    });
+    (d.courses || []).forEach((c) => {
+      c.videos.forEach((v) => urls.push(v.src));
+      c.guide.forEach((v) => { urls.push(v.pdf); v.images.forEach((i) => urls.push(i.full, i.thumb)); });
     });
     return urls.filter(Boolean);
   }
