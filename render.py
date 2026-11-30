@@ -41,16 +41,27 @@ KEEP_TABLE = 300  # pt; tables up to this tall never split across columns
 SCALE, COLUMNS = 1, 2
 
 
-def linux_hindi_fonts():
-    """Without Windows' Nirmala UI: Noto Sans Devanagari merged with Noto Sans (it has no Latin
-    letters of its own), built once into ~/.cache/exam-paper-fonts. Needs fonts-noto-core and
-    fonttools; returns the regular font's path, or None."""
+# Indic scripts need a special font (Arial/Liberation carry no Indic letters) and HarfBuzz
+# shaping. Windows' Nirmala UI covers them all; on Linux each is built from its Noto font.
+# name -> (Unicode range to detect, Noto family to merge with Noto Sans for Latin).
+INDIC = {
+    "hindi":   ("[\u0900-\u097f]", "NotoSansDevanagari"),
+    "kannada": ("[\u0c80-\u0cff]", "NotoSansKannada"),
+}
+
+
+def linux_indic_font(noto_family):
+    """Without Windows' Nirmala UI: the script's Noto font merged with Noto Sans (which carries
+    the Latin letters the Indic font lacks), built once into ~/.cache/exam-paper-fonts. Needs the
+    Noto TTFs in /usr/share/fonts/truetype/noto and fonttools; returns the regular font's path,
+    or None."""
     noto, cache = Path("/usr/share/fonts/truetype/noto"), Path.home() / ".cache" / "exam-paper-fonts"
+    stem = noto_family.replace("NotoSans", "") + "Latin"  # DevanagariLatin / KannadaLatin
     for weight in ("Regular", "Bold"):
-        out = cache / f"HindiLatin-{weight}.ttf"
+        out = cache / f"{stem}-{weight}.ttf"
         if out.exists():
             continue
-        srcs = [noto / f"NotoSansDevanagari-{weight}.ttf", noto / f"NotoSans-{weight}.ttf"]
+        srcs = [noto / f"{noto_family}-{weight}.ttf", noto / f"NotoSans-{weight}.ttf"]
         if not all(s.exists() for s in srcs):
             return None
         try:
@@ -59,22 +70,23 @@ def linux_hindi_fonts():
             return None
         cache.mkdir(parents=True, exist_ok=True)
         Merger().merge([str(s) for s in srcs]).save(str(out))
-    return cache / "HindiLatin-Regular.ttf"
+    return cache / f"{stem}-Regular.ttf"
 
 
-def register_fonts(hindi=False):
-    """Arial from Windows, or Nirmala UI when the paper has Hindi (Arial has no Devanagari);
-    without Windows fonts, the built-in Helvetica (same widths as Arial)."""
+def register_fonts(script=None):
+    """Arial from Windows, or Nirmala UI when the paper has an Indic script (Arial has no Indic
+    letters); without Windows fonts, the built-in Helvetica (same widths as Arial), or on Linux
+    the merged Noto Indic+Latin font. `script` is a key of INDIC, or None for Latin only."""
     win = Path("C:/Windows/Fonts")
-    files = (("Nirmala.ttf", "NirmalaB.ttf", "Nirmala.ttf", "NirmalaB.ttf") if hindi
+    files = (("Nirmala.ttf", "NirmalaB.ttf", "Nirmala.ttf", "NirmalaB.ttf") if script
              else ("arial.ttf", "arialbd.ttf", "ariali.ttf", "arialbi.ttf"))
     faces = dict(zip(("Body", "Body-Bold", "Body-Italic", "Body-BoldItalic"), files))
-    if hindi and not all((win / f).exists() for f in faces.values()):
-        linux = linux_hindi_fonts()  # Linux (cloud) machines have no Nirmala UI
+    if script and not all((win / f).exists() for f in faces.values()):
+        linux = linux_indic_font(INDIC[script][1])  # Linux (cloud) machines have no Nirmala UI
         if linux:
             win = linux.parent
-            faces = dict(zip(faces, ("HindiLatin-Regular.ttf", "HindiLatin-Bold.ttf") * 2))
-    if not hindi and not all((win / f).exists() for f in faces.values()):
+            faces = dict(zip(faces, (linux.name, linux.name.replace("-Regular", "-Bold")) * 2))
+    if not script and not all((win / f).exists() for f in faces.values()):
         # Linux (cloud) has no Arial; Liberation Sans is metric-compatible with Arial and,
         # unlike the built-in Helvetica, covers Σ, √, the combining macron (x̄, ȳ) etc.
         lib = Path("/usr/share/fonts/truetype/liberation")
@@ -285,10 +297,10 @@ def render(md, paper="a4", dpi=300, out_dir=None, scale=SCALE, columns=COLUMNS, 
     small = io.BytesIO()
     doc = BaseDocTemplate(small, pagesize=(w, h), pageTemplates=[PageTemplate(frames=frames)])
     text = md.read_text(encoding="utf-8")
-    hindi = bool(re.search("[ऀ-ॿ]", text))
-    st = make_styles(*register_fonts(hindi))
+    script = next((name for name, (rng, _) in INDIC.items() if re.search(rng, text)), None)
+    st = make_styles(*register_fonts(script))
     for style in st.values():
-        style.shaping = int(hindi)  # HarfBuzz puts Hindi vowel signs and joined letters in place
+        style.shaping = int(bool(script))  # HarfBuzz places Indic vowel signs and joined letters
     frame_h = h - mt - mb - 8
     doc.build(build(parse(text), st, col_w, md.parent, frame_h))
 
