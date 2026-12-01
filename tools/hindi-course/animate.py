@@ -27,6 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 os.environ.setdefault("HC_PACE", "1.0")
 from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
+from brand import FILTER as BRAND  # noqa: E402
 
 W, H, FPS, SR = 1280, 720, 25, 24000
 INTRO, GAP, TAIL = 0.5, 0.35, 0.9
@@ -467,8 +468,10 @@ def build_lesson(lesson, out):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((a * 32767).astype(np.int16).tobytes())
     outp = os.path.join(out, f"{lesson['file']}.mp4")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "64k", "-ar", "48000", "-shortest", "-movflags", "+faststart", outp], check=True)
+    # "Made by Abuzar" in the corner of every frame (same filter as brand.py, which stamps older videos)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5", "-vf", BRAND,
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "64k", "-ar", "48000", "-shortest", "-movflags", "+faststart", outp], check=True)
     return outp
 
 
