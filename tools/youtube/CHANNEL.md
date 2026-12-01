@@ -1,6 +1,8 @@
 # Channel: from "Tech & Ai" to a B.Com study channel
 
-## Name options (each 30 characters or fewer, plain, searchable, honest)
+**Chosen (2026-12-02): Easy B.Com Classes, handle `@EasyBComClasses`** (fallbacks if taken: `@EasyBComClass`, `@EasyBCom.Classes`, `@EasyBComClassesDVG`). He wanted a "___ Classes" study brand without his name.
+
+## Name options (first round, not chosen) (each 30 characters or fewer, plain, searchable, honest)
 
 | # | Channel name | Chars | Handle idea | Why |
 |---|---|---|---|---|
@@ -62,7 +64,7 @@ changes only these fields.
 
 ## By hand in YouTube Studio
 
-1. **Customization > Basic info:** set the **Name** (option 1, 2 or 3) and the **Handle**. Under **Links**, put `https://bcom3.vercel.app/` first,
+1. **Customization > Basic info:** set the **Name** to *Easy B.Com Classes* and the **Handle** to `@EasyBComClasses`. Under **Links**, put `https://bcom3.vercel.app/` first,
    because the first link shows next to the Subscribe button. Name and handle can each change only twice in 14 days.
 2. **Customization > Profile:** profile picture and banner (your own art, e.g. the "Made by Abuzar" card style; no university logo).
 3. **Customization > Layout:** trailer, featured video and the sections above.
