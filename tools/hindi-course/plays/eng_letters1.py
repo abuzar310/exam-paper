@@ -6,7 +6,7 @@ BLUE, GREEN, RED, GOLD, PURPLE = "#2c5d9e", "#1f7a5a", "#c0392b", "#b9772e", "#7
 
 # the layout page: (id, label, text, x, y, w, size, label_x)
 PARTS = [
-    ("lh", "Letter Head", "CHETAN BOOKS · P.B. Road, Near Bus Stand · DAVANAGERE – 577 002", 560, 64, 700, 21, 1085),
+    ("lh", "Letter Head", "CHETAN BOOKS · P.B. Road, DAVANAGERE – 577 002", 560, 64, 640, 21, 1060),
     ("ref", "Reference", "Ref. No: CBD/218/2025", 240, 116, 300, 20, 560),
     ("date", "Date", "12 July 2025", 240, 158, 300, 20, 560),
     ("to", "To Address", "SUBHASH PUBLICATIONS, No. 234, Avenue Road, BENGALURU – 560 002", 270, 210, 360, 19, 590),
@@ -45,8 +45,10 @@ for pid, lab, text, x, y, w, size, lx in PARTS:
     layout_els.append(dict(id=pid, kind="text", t=text, x=x, y=y, w=w, size=size, color="#1d2433"))
     layout_els.append(dict(id="L" + pid, kind="chip", t=lab, x=lx, y=y, size=17, color=BLUE))
     say, en = SAY[pid]
-    layout_beats.append(dict(do=[("in", pid, "left"), ("in", "L" + pid, "pop"), ("arrow", "L" + pid, pid, None, GOLD),
-                                 ("cam", (x + lx) / 2, y, 1.45)], say=say, en=en))
+    lo, hi = x - w / 2 - 20, lx + 100  # frame the part and its label together
+    zoom = round(min(1.4, 1200 / (hi - lo)), 2)
+    layout_beats.append(dict(do=[("clear",), ("in", pid, "left"), ("in", "L" + pid, "pop"), ("arrow", "L" + pid, pid, None, GOLD),
+                                 ("cam", (lo + hi) / 2, y, zoom)], say=say, en=en))
 layout_beats.append(dict(do=[("cam", 640, 282, 1), ("clear",), ("key", "10 parts")],
                          say="अब पूरा पेज देखो। लेटर हेड, रेफ़रेंस, तारीख़, टू एड्रेस, सैल्यूटेशन, सब्जेक्ट, बॉडी, क्लोज़, सिग्नेचर, और एन्क्लोज़र। यही ढाँचा हर बिज़नेस लेटर का है, चाहे वह एन्क्वायरी हो या क्वोटेशन।",
                          en="The full page: the same frame for every business letter."))
