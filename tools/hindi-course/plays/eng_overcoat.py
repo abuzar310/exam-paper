@@ -92,6 +92,20 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("rain", "❄️", 14), ("shake", "ak")], say="रोज़ ऑफ़िस जाते समय ठंडी हवा उसे चीर देती है। अब उसे कुछ करना ही पड़ेगा।",
         en="Every day the icy wind cuts through. He must do something."),
   ]),
+ dict(kind="scene", title="Gogol's Russia — the rank ladder", theme="sky", els=[
+   dict(id="r1", kind="card", title="Important Person", body="top rank · power · pride", color="#c0392b", x=640, y=80, w=360),
+   dict(id="r2", kind="card", title="Senior officials", body="comfort and respect", color="#b9772e", x=640, y=190, w=360),
+   dict(id="r3", kind="card", title="Clerks", body="small pay · little respect", color="#2c5d9e", x=640, y=300, w=360),
+   dict(id="r4", kind="card", title="Akaki — copyist", body="bottom · no voice", color="#6b7a8f", x=640, y=410, w=360),
+   dict(id="side", kind="text", t="People judged by rank, not character", x=1060, y=250, size=28, w=340, color="#c0392b"),
+  ], beats=[
+   dict(do=[("in", "r4", "up"), ("in", "r3", "up")], say="गोगोल के ज़माने का रूस समझो। समाज एक सीढ़ी जैसा था। सबसे नीचे अकाकी जैसे छोटे क्लर्क, जिनकी कोई आवाज़ नहीं।",
+        en="Gogol's Russia was a ladder. Clerks like Akaki at the bottom."),
+   dict(do=[("in", "r2", "up"), ("in", "r1", "drop"), ("key", "rank")], say="ऊपर बड़े अफ़सर, आराम और इज़्ज़त के साथ। और सबसे ऊपर, इम्पॉर्टेंट पर्सन जैसे लोग, ताक़त और घमंड के साथ।",
+        en="Above them senior officials, and at the top, men like the Important Person."),
+   dict(do=[("arrow", "r1", "r4", "looks down on", "#c0392b"), ("in", "side", "right")], say="यहाँ इंसान को उसकी रैंक से तौला जाता था, उसके चरित्र से नहीं। यही बात कहानी में बार-बार दिखती है।",
+        en="People were judged by rank, not character. The story shows this again and again."),
+  ]),
  dict(kind="stage", title="Scene 2 — At Petrovich the tailor", bg="home", cast=["akaki", "petrovich"], beats=[
    dict(do=[("prop", "akaki", OLD), ("bubble", "akaki", "Could you just mend it with a few patches?")],
         say="अकाकी अपना पुराना कोट लेकर दर्ज़ी पेत्रोविच के पास जाता है, कि बस थोड़े पैबंद लगा दो।",
@@ -162,6 +176,18 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("exit", "thieves"), ("bubble", "akaki", "Help! Help!"), ("enter", "police")], say="अकाकी मदद के लिए चिल्लाता है। एक पुलिसवाला आता है, पर बहुत देर से। चोर पकड़े नहीं जाते।",
         en="He cries for help. A policeman comes, but too late."),
   ]),
+ dict(kind="scene", title="The irony of one single day", theme="sky", els=[
+   dict(id="m", t="🌅", x=220, y=170, size=100), dict(id="ml", kind="text", t="Morning: new coat, praised 😊", x=220, y=280, size=24, w=330),
+   dict(id="e", t="🥳", x=640, y=170, size=100), dict(id="el", kind="text", t="Evening: party in his honour", x=640, y=280, size=24, w=330),
+   dict(id="n", t="🌙", x=1060, y=170, size=100), dict(id="nl", kind="text", t="Night: coat stolen 😱", x=1060, y=280, size=24, w=330),
+   dict(id="ir", kind="head", t="Greatest joy → greatest sorrow", x=640, y=420, size=44, color="#c0392b"),
+  ], beats=[
+   dict(do=[("in", "m", "pop"), ("in", "ml", "up")], say="अब ज़रा सोचो, यह सब कितनी जल्दी हुआ। सुबह, नया कोट, ऑफ़िस में तारीफ़।", en="Morning: the new coat, praise at the office."),
+   dict(do=[("in", "e", "pop"), ("in", "el", "up"), ("arrow", "m", "e")], say="शाम, उसके सम्मान में पार्टी।", en="Evening: a party in his honour."),
+   dict(do=[("in", "n", "pop"), ("in", "nl", "up"), ("arrow", "e", "n", None, "#c0392b"), ("shake", "n")], say="और उसी रात, कोट चोरी। एक ही दिन में।", en="And that same night, the coat is stolen."),
+   dict(do=[("in", "ir", "zoom"), ("key", "irony")], say="इसे कहते हैं आयरनी, यानी विडंबना। जिस चीज़ ने सबसे बड़ी ख़ुशी दी, वही सबसे बड़े दुख की वजह बनी। नैरेटिव टेक्नीक वाले आंसर में यह पॉइंट ज़रूर लिखना।",
+        en="That is irony: greatest joy becomes greatest sorrow. Use it in answers."),
+  ]),
  dict(kind="stage", title="Scene 7 — No one helps", bg="room", cast=["akaki", "police"], beats=[
    dict(do=[("mood", "akaki", "😢"), ("bubble", "akaki", "Please, find my overcoat!")], say="अगले दिन अकाकी पुलिस के पास रिपोर्ट लिखाने जाता है।", en="Next day he reports the theft to the police."),
    dict(do=[("mood", "police", "😒"), ("note", "Police show little interest")], say="पर पुलिस को कोई ख़ास दिलचस्पी नहीं। कोई ढूँढने की कोशिश नहीं करता।", en="The police show little interest."),
@@ -228,6 +254,21 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("in", "d", "pop"), ("key", "dignity")], say="चौथी, इंसानी इज़्ज़त। लोग आदमी को नहीं, उसके कोट को इज़्ज़त देते हैं।", en="4. Human dignity: people respect the coat, not the man."),
    dict(do=[("in", "e", "pop"), ("key", "supernatural")], say="और पाँचवीं, सुपरनैचुरल। भूत के ज़रिए इंसाफ़ मिलता है।", en="5. The supernatural: the ghost brings justice."),
   ]),
+ dict(kind="scene", title="Character sketch — Akaki Akakievich", theme="gold", els=[
+   dict(id="k1", kind="card", title="Humble & patient", body="never argues, even when insulted", color="#2c5d9e", x=220, y=150, w=330),
+   dict(id="k2", kind="card", title="Honest & hardworking", body="copies with great care, loves his work", color="#1f7a5a", x=640, y=150, w=330),
+   dict(id="k3", kind="card", title="Lonely", body="no friends, no family, no social life", color="#7b4bb3", x=1060, y=150, w=330),
+   dict(id="k4", kind="card", title="Poor but determined", body="saves every coin for months", color="#b9772e", x=420, y=380, w=330),
+   dict(id="k5", kind="card", title="A symbol", body="of the suffering of the poor", color="#c0392b", x=860, y=380, w=330),
+  ], beats=[
+   dict(do=[("in", "k1", "pop"), ("cam", 300, 200, 1.4)], say="अब अकाकी का कैरेक्टर स्केच, जो लॉन्ग आंसर में बहुत काम आता है। पहला गुण, विनम्र और धैर्यवान। बेइज़्ज़ती होने पर भी कभी बहस नहीं करता।",
+        en="Character sketch. 1: humble and patient; he never argues back."),
+   dict(do=[("in", "k2", "pop"), ("cam", 640, 200, 1.4)], say="दूसरा, ईमानदार और मेहनती। अपना काम बड़े ध्यान से करता है, और उसे अपने काम से प्यार है।", en="2: honest and hardworking; he loves his work."),
+   dict(do=[("in", "k3", "pop"), ("cam", 980, 200, 1.4)], say="तीसरा, अकेला। न दोस्त, न परिवार, न कोई सामाजिक ज़िंदगी।", en="3: lonely; no friends, no family."),
+   dict(do=[("cam", 640, 282, 1), ("in", "k4", "pop"), ("key", "determination")], say="चौथा, गरीब पर पक्के इरादे वाला। कोट के लिए महीनों तक एक-एक सिक्का बचाता है।", en="4: poor but determined; he saves for months."),
+   dict(do=[("in", "k5", "pop"), ("pulse", "k5"), ("key", "symbol of the poor")], say="और पाँचवाँ, वह गरीब लोगों के दुख का प्रतीक है। गोगोल दिखाते हैं कि एक मासूम, बेक़सूर आदमी को अनदेखी और अन्याय कैसे ख़त्म कर देते हैं।",
+        en="5: a symbol of the poor, destroyed by neglect and injustice."),
+  ]),
  dict(kind="scene", title="Quick test!", theme="night", els=[
    dict(id="q", kind="quiz", t="Who scolds Akaki when he asks for help?", ans="The Important Person (Person of Consequence)", x=640, y=250),
   ], beats=[
@@ -257,6 +298,15 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("in", "p", "up"), ("mark", "p", 2.4), ("key", "class struggle")],
         say="पॉइंट्स, समाज रैंक और चीज़ों से आँकता है। कोट मिला तो इज़्ज़त मिली। अफ़सर ने मदद की जगह बेइज़्ज़ती की। और भूत का अफ़सर का कोट छीनना, ताक़त का उलटना है।",
         en="Rank decides respect; the ghost finally reverses the power."),
+  ]),
+ dict(kind="scene", title="Long answer: Justify the title", theme="paper", els=[
+   dict(id="p", kind="paper", t="**Justify the title 'The Overcoat'.** The overcoat is the centre of the story. The torn old coat starts Akaki's struggle; the new coat brings him hope and respect; its theft leads to his insult, illness and death; even his ghost steals overcoats. The coat is a symbol of human dignity, so the title is fully justified.",
+        x=640, y=230, w=1020),
+  ], beats=[
+   dict(do=[("in", "p", "up")], say="एक और लॉन्ग आंसर, टाइटल को जस्टिफ़ाई करो। जवाब का दिल यह है कि कहानी की हर घटना कोट के चारों ओर घूमती है।",
+        en="Long answer: justify the title. Every event turns on the coat."),
+   dict(do=[("mark", "p", 3), ("key", "title justified")], say="पुराना फटा कोट संघर्ष शुरू करता है। नया कोट उम्मीद और इज़्ज़त लाता है। उसकी चोरी से बेइज़्ज़ती, बीमारी और मौत। और भूत भी कोट ही छीनता है। इसलिए कोट इंसानी इज़्ज़त का प्रतीक है, और टाइटल बिल्कुल सही है।",
+        en="Old coat, new coat, theft, ghost: the coat is dignity, so the title fits."),
   ]),
  dict(kind="points", title="Short notes — outlines (5 marks each)", lines=[
   "• **Akaki's office** ⭐2025: copies documents with care · colleagues mock him · he never argues · respected only after the new coat · rank over character",
