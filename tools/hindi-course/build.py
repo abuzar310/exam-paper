@@ -2,9 +2,11 @@
 
 python3 build.py OUTDIR [lesson_id ...]
 """
-import json, os, re, subprocess, sys, time, html
+import importlib, json, os, re, subprocess, sys, time, html
 sys.path.insert(0, os.path.dirname(__file__))
-from lessons import LESSONS
+# HC_LESSONS=lessons_detailed for the long play lessons; HC_PACE=0.8 is the slower voice he asked for.
+LESSONS = importlib.import_module(os.environ.get("HC_LESSONS", "lessons")).LESSONS
+PACE = float(os.environ.get("HC_PACE", "1.08"))
 
 OUT = os.path.abspath(sys.argv[1])
 ONLY = set(sys.argv[2:])
@@ -38,6 +40,8 @@ def slide_html(lesson, i, sl):
         else:
             flush()
             cls = "hook" if v.startswith("🔑") else ("li" if v.startswith("• ") else "p")
+            if v.startswith("> "):
+                cls, v = "q", v[2:]
             body.append(f'<div class="{cls}">{esc(v)}</div>')
     flush()
     big = " big" if sl.get("big") else ""
@@ -48,6 +52,7 @@ body{{margin:0;width:{W}px;height:{H}px;font-family:'Noto Sans Devanagari','Noto
 .main{{padding:24px 56px 0;font-size:29px;line-height:1.5}}
 .big .main{{font-size:36px}}
 .p{{margin:6px 0}} .li{{margin:5px 0 5px 10px}}
+.q{{margin:4px 0 4px 30px;padding-left:16px;border-left:5px solid #1f3b63;font-style:italic;color:#24406b}}
 .hook{{margin-top:14px;background:#fff1c9;border-left:8px solid #e0a400;padding:10px 18px;font-size:28px;border-radius:6px}}
 table{{border-collapse:collapse;margin:8px 0;font-size:25px}} td{{border:1px solid #c8cfdb;padding:6px 14px}}
 tr:first-child td{{background:#e6ecf5;font-weight:700}}
@@ -69,7 +74,7 @@ def tts(text, path):
         parts.append(cur)
     wavs = []
     for k, chunk in enumerate(parts):
-        body = json.dumps({"inputs": [chunk], "target_language_code": "hi-IN", "model": "bulbul:v3", "pace": 1.08}).encode()
+        body = json.dumps({"inputs": [chunk], "target_language_code": "hi-IN", "model": "bulbul:v3", "pace": PACE}).encode()
         for attempt in range(5):
             try:
                 req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=body, headers={
@@ -153,7 +158,8 @@ def guide_md():
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    open(os.path.join(OUT, "guide.md"), "w").write(guide_md())
+    if "HC_LESSONS" not in os.environ:
+        open(os.path.join(OUT, "guide.md"), "w").write(guide_md())
     for L in LESSONS:
         if ONLY and L["id"] not in ONLY:
             continue
