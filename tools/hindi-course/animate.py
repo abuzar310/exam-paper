@@ -139,7 +139,7 @@ def stage_slide(sl, starts, chars):
         for a in b.get("do", []):
             if a[0] == "enter" and a[1] not in order:
                 order.append(a[1])
-    xs = dict(zip(order, SLOTS[len(order)]))
+    xs = dict(zip(order, SLOTS.get(len(order), [])))
     wall, f1, f2, door = BGS[sl.get("bg", "room")]
     body = [f'<div class="stage" style="background:linear-gradient({wall} 0,{wall} 78%,{f1} 78%,{f2} 100%)">']
     if door:
@@ -199,10 +199,14 @@ def stage_slide(sl, starts, chars):
                 js.append(f'tl.fromTo("#{nid}", {{opacity: 0, scale: .6}}, {{opacity: 1, scale: 1, duration: .45, ease: "back.out(2)"}}, {t + .1:.3f});')
                 last_note = nid
             elif k == "clear":
-                for el in (last_bubble, last_note):
-                    if el:
-                        js.append(f'tl.to("#{el}", {{opacity: 0, duration: .25}}, {t:.3f});')
-                last_bubble = last_note = None
+                # clears what earlier beats showed; a bubble or note from this same beat stays
+                mine = (f"b{bi}_", f"n{bi}_")
+                if last_bubble and not last_bubble.startswith(mine):
+                    js.append(f'tl.to("#{last_bubble}", {{opacity: 0, duration: .25}}, {t:.3f});')
+                    last_bubble = None
+                if last_note and not last_note.startswith(mine):
+                    js.append(f'tl.to("#{last_note}", {{opacity: 0, duration: .25}}, {t:.3f});')
+                    last_note = None
             elif k == "prop":
                 js.append(f'tl.fromTo("#p{bi}_{ai}", {{opacity: 0, scale: .4}}, {{opacity: 1, scale: 1, duration: .4, ease: "back.out(2.5)"}}, {t + .1:.3f});')
             elif k == "drop":
