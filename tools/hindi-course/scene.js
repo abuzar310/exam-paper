@@ -1,0 +1,184 @@
+// Scene runtime for animate.py "scene" slides: builds the elements and one GSAP timeline from window.SCENE.
+// Every tween uses immediateRender:false and every element starts from an explicit gsap.set, so seeking
+// forward (frames.js) shows each state only from its own time on.
+window.buildScene = async function (tl) {
+  const S = window.SCENE;
+  await document.fonts.ready;
+  const W = 1280, H = 564;
+  const stage = document.querySelector('.sc-stage'), world = stage.querySelector('.world');
+  const svg = world.querySelector('svg.arrows'), shelf = stage.querySelector('.shelf');
+  const NS = 'http://www.w3.org/2000/svg';
+  const E = {}, P = {}, vis = {}, drawn = [];
+  const IR = { immediateRender: false };
+  let seed = 7;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const fmt = (v) => Math.round(v).toLocaleString('en-IN');
+
+  // ambient: slow drifting colour blobs over the whole slide
+  stage.querySelectorAll('.blob').forEach((b, i) => {
+    tl.to(b, { x: (i % 2 ? -1 : 1) * (120 + 40 * i), y: (i % 3 ? 1 : -1) * 60, duration: S.total, ease: 'sine.inOut', ...IR }, 0);
+  });
+
+  const make = (e) => {
+    const d = document.createElement('div');
+    d.className = 'el ' + (e.kind === 'chip' ? 'pill' : e.kind || 'icon');
+    d.id = 'e_' + e.id;
+    const inn = document.createElement('div');
+    inn.className = 'in';
+    if (e.kind === 'card') inn.innerHTML = (e.title ? `<div class="ct">${e.title}</div>` : '') + (e.body ? `<div class="cb">${e.body}</div>` : '');
+    else inn.innerHTML = e.t || '';
+    if (e.size) inn.style.fontSize = e.size + 'px';
+    if (e.color) inn.style.setProperty('--c', e.color);
+    if (e.w) inn.style.width = e.w + 'px';
+    d.appendChild(inn);
+    world.appendChild(d);
+    E[e.id] = d;
+    P[e.id] = { x: e.x ?? 640, y: e.y ?? 280 };
+    vis[e.id] = !!e.show;
+    gsap.set(d, { left: P[e.id].x, top: P[e.id].y, xPercent: -50, yPercent: -50, opacity: e.show ? 1 : 0 });
+    if (e.idle) tl.to(inn, { y: -8, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil(S.total / 1.6) + 1, ...IR }, (e.id.length % 5) * 0.2);
+    if (e.kind === 'count') inn.textContent = (e.pre || '') + fmt(e.from || 0) + (e.suf || '');
+  };
+  S.els.forEach(make);
+
+  const size = (id) => ({ w: E[id].offsetWidth, h: E[id].offsetHeight });
+  const shown = (id, t) => { vis[id] = true; };
+
+  const IN = {
+    pop: (d, t) => tl.fromTo(d, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(2.2)', ...IR }, t),
+    up: (d, t) => tl.fromTo(d, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.55, ease: 'power3.out', ...IR }, t),
+    left: (d, t) => tl.fromTo(d, { opacity: 0, x: -260 }, { opacity: 1, x: 0, duration: 0.6, ease: 'power3.out', ...IR }, t),
+    right: (d, t) => tl.fromTo(d, { opacity: 0, x: 260 }, { opacity: 1, x: 0, duration: 0.6, ease: 'power3.out', ...IR }, t),
+    drop: (d, t) => tl.fromTo(d, { opacity: 1, y: -420 }, { y: 0, duration: 0.95, ease: 'bounce.out', ...IR }, t),
+    zoom: (d, t) => tl.fromTo(d, { opacity: 0, scale: 2.6 }, { opacity: 1, scale: 1, duration: 0.6, ease: 'power3.out', ...IR }, t),
+    wipe: (d, t) => tl.fromTo(d, { opacity: 1, clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: 0.9, ease: 'none', ...IR }, t),
+    fade: (d, t) => tl.fromTo(d, { opacity: 0 }, { opacity: 1, duration: 0.5, ...IR }, t),
+    spin: (d, t) => tl.fromTo(d, { opacity: 0, rotation: -200, scale: 0.2 }, { opacity: 1, rotation: 0, scale: 1, duration: 0.7, ease: 'back.out(1.6)', ...IR }, t),
+  };
+
+  const center = (id) => ({ ...P[id] });
+  const arrow = (a, b, label, t, color) => {
+    const A = center(a), B = center(b), sa = size(a), sb = size(b);
+    const dx = B.x - A.x, dy = B.y - A.y, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+    const ra = Math.min(sa.w, sa.h) / 2 + 10, rb = Math.min(sb.w, sb.h) / 2 + 14;
+    const x1 = A.x + ux * ra, y1 = A.y + uy * ra, x2 = B.x - ux * rb, y2 = B.y - uy * rb;
+    const mx = (x1 + x2) / 2 - uy * L * 0.12, my = (y1 + y2) / 2 + ux * L * 0.12;
+    const p = document.createElementNS(NS, 'path');
+    p.setAttribute('d', `M${x1},${y1} Q${mx},${my} ${x2},${y2}`);
+    p.setAttribute('class', 'ar');
+    if (color) p.style.stroke = color;
+    p.setAttribute('marker-end', 'url(#head)');
+    svg.appendChild(p);
+    const len = p.getTotalLength();
+    gsap.set(p, { strokeDasharray: len, strokeDashoffset: len, opacity: 0 });
+    tl.set(p, { opacity: 1 }, t);
+    tl.to(p, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.out', ...IR }, t);
+    drawn.push(p);
+    if (label) {
+      const l = document.createElement('div');
+      l.className = 'el lab';
+      l.innerHTML = `<div class="in">${label}</div>`;
+      world.appendChild(l);
+      gsap.set(l, { left: (x1 + 2 * mx + x2) / 4, top: (y1 + 2 * my + y2) / 4, xPercent: -50, yPercent: -50, opacity: 0 });
+      tl.to(l, { opacity: 1, duration: 0.4, ...IR }, t + 0.5);
+      drawn.push(l);
+    }
+  };
+
+  const keyChips = [...shelf.querySelectorAll('.k')];
+  let keyN = 0;
+  const flyk = stage.querySelector('.flyk');
+
+  for (const beat of S.beats) {
+    const t0 = beat.t;
+    beat.do.forEach((a, ai) => {
+      const t = t0 + (a[0] === 'in' || a[0] === 'emit' ? 0 : 0) + ai * 0.12;
+      const k = a[0], d = E[a[1]];
+      if (k === 'in') { (IN[a[2] || 'pop'] || IN.pop)(d, t); vis[a[1]] = true; }
+      else if (k === 'out') { tl.to(d, { opacity: 0, scale: 0.6, duration: 0.35, ...IR }, t); vis[a[1]] = false; }
+      else if (k === 'move') { P[a[1]] = { x: a[2], y: a[3] }; tl.to(d, { left: a[2], top: a[3], duration: a[4] || 0.9, ease: 'power2.inOut', ...IR }, t); }
+      else if (k === 'pulse') tl.to(d, { scale: 1.18, duration: 0.22, yoyo: true, repeat: 1, ...IR }, t);
+      else if (k === 'shake') { tl.to(d, { rotation: 9, duration: 0.07, yoyo: true, repeat: 7, ...IR }, t); tl.set(d, { rotation: 0 }, t + 0.6); }
+      else if (k === 'hl') tl.to(d.firstChild, { boxShadow: '0 0 0 6px #e0a400, 0 0 34px 6px rgba(255,200,60,.85)', duration: 0.35, ...IR }, t);
+      else if (k === 'unhl') tl.to(d.firstChild, { boxShadow: '0 0 0 0 rgba(0,0,0,0)', duration: 0.3, ...IR }, t);
+      else if (k === 'arrow') arrow(a[1], a[2], a[3], t, a[4]);
+      else if (k === 'clear') { drawn.splice(0).forEach((x) => tl.to(x, { opacity: 0, duration: 0.3, ...IR }, t)); }
+      else if (k === 'count') {
+        const o = { v: a[2] }, inn = d.firstChild, e = S.els.find((x) => x.id === a[1]);
+        tl.to(o, { v: a[3], duration: a[4] || 1.6, ease: 'power1.out', ...IR,
+          onUpdate: () => { inn.textContent = (e.pre || '') + fmt(o.v) + (e.suf || ''); } }, t);
+      }
+      else if (k === 'cam') tl.to(world, { x: W / 2 - a[1] * a[3], y: H / 2 - a[2] * a[3], scale: a[3], duration: a[4] || 1.3, ease: 'power2.inOut', ...IR }, t);
+      else if (k === 'flow') {
+        const A = center(a[1]), B = center(a[2]), n = a[4] || 5;
+        for (let i = 0; i < n; i++) {
+          const f = document.createElement('div');
+          f.className = 'tok';
+          f.textContent = a[3];
+          world.appendChild(f);
+          gsap.set(f, { left: A.x, top: A.y, xPercent: -50, yPercent: -50, opacity: 0 });
+          const s = t + i * 0.28;
+          tl.set(f, { opacity: 1 }, s);
+          tl.to(f, { keyframes: [{ left: (A.x + B.x) / 2, top: Math.min(A.y, B.y) - 70, duration: 0.45, ease: 'power1.out' },
+            { left: B.x, top: B.y, duration: 0.45, ease: 'power1.in' }], ...IR }, s);
+          tl.to(f, { opacity: 0, duration: 0.15, ...IR }, s + 0.9);
+        }
+      }
+      else if (k === 'rain') {
+        const n = a[2] || 14;
+        for (let i = 0; i < n; i++) {
+          const f = document.createElement('div');
+          f.className = 'tok';
+          f.textContent = a[1];
+          world.appendChild(f);
+          const x = 60 + rnd() * (W - 120);
+          gsap.set(f, { left: x, top: -60, opacity: 0 });
+          const s = t + i * 0.09;
+          tl.set(f, { opacity: 1 }, s);
+          tl.to(f, { top: H + 60, rotation: (rnd() - 0.5) * 300, duration: 1.6 + rnd() * 0.6, ease: 'power1.in', ...IR }, s);
+        }
+      }
+      else if (k === 'key') {
+        const chip = keyChips[keyN++];
+        if (!chip) return;
+        const sr = stage.getBoundingClientRect(), cr = chip.getBoundingClientRect();
+        tl.set(flyk, { innerHTML: chip.innerHTML, left: 640, top: 230, xPercent: -50, yPercent: -50, x: 0, y: 0, scale: 0.4, opacity: 0 }, t);
+        tl.to(flyk, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2)', ...IR }, t);
+        tl.to(flyk, { left: cr.left - sr.left + cr.width / 2, top: cr.top - sr.top + cr.height / 2, scale: 0.3, duration: 0.6, ease: 'power2.in', ...IR }, t + 0.9);
+        tl.to(flyk, { opacity: 0, duration: 0.1, ...IR }, t + 1.5);
+        tl.to(chip, { opacity: 1, duration: 0.2, ...IR }, t + 1.45);
+        tl.fromTo(chip, { scale: 1.4 }, { scale: 1, duration: 0.3, ease: 'back.out(3)', ...IR }, t + 1.45);
+      }
+      else if (k === 'row') {
+        const ids = a[1], y = a[2], gap = a[3] || 18;
+        const ws = ids.map((id) => E[id].offsetWidth), tot = ws.reduce((s, w) => s + w, 0) + gap * (ids.length - 1);
+        let x = 640 - tot / 2;
+        ids.forEach((id, i) => {
+          const cx = x + ws[i] / 2;
+          x += ws[i] + gap;
+          P[id] = { x: cx, y };
+          if (vis[id]) tl.to(E[id], { left: cx, top: y, duration: 0.9, ease: 'power2.inOut', ...IR }, t);
+          else tl.set(E[id], { left: cx, top: y }, t);
+        });
+      }
+      else if (k === 'emit') {
+        const src = P[a[1]], dst = P[a[2]], e2 = E[a[2]];
+        tl.set(e2, { left: src.x, top: src.y, opacity: 1, scale: 0.5 }, t);
+        tl.to(e2, { left: dst.x, top: dst.y, scale: 1, duration: 0.85, ease: 'power2.out', ...IR }, t + 0.03);
+        vis[a[2]] = true;
+      }
+      else if (k === 'swap') {
+        tl.to(d.firstChild, { opacity: 0, duration: 0.2, ...IR }, t);
+        tl.set(d.firstChild, { innerHTML: a[2] }, t + 0.2);
+        tl.to(d.firstChild, { opacity: 1, duration: 0.25, ...IR }, t + 0.21);
+      }
+      else if (k === 'strike') {
+        const line = document.createElement('div');
+        line.className = 'strike';
+        d.appendChild(line);
+        gsap.set(line, { scaleX: 0 });
+        tl.to(line, { scaleX: 1, duration: 0.4, ease: 'power2.out', ...IR }, t);
+      }
+    });
+  }
+};

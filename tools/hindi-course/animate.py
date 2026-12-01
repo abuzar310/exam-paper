@@ -8,6 +8,16 @@ Slides (in MODULE.LESSONS[*]["slides"]):
   kind="stage":  title, cast=[ids on stage at the start], beats=[dict(say, en, do=[actions])]
 Actions: ("enter", id) ("exit", id) ("bubble", id, text) ("prop", id, text) ("drop", id, text)
          ("give", from, to, text) ("mood", id, emoji) ("note", text) ("clear",)
+  kind="scene":  title, theme (sky|paper|night|green|gold), els=[dict(id, kind=icon|text|head|card|chip|count,
+                 t|title+body, x, y (centre, stage 1280x564), size, color, w, show, idle, pre/suf/from for count)],
+                 beats=[dict(say, en, do=[actions])]  -- runtime in scene.js
+Scene actions: ("in", id, pop|up|left|right|drop|zoom|wipe|fade|spin) ("out", id) ("move", id, x, y)
+         ("pulse", id) ("shake", id) ("hl", id) ("unhl", id) ("arrow", a, b, label?, colour?) ("clear",)
+         ("count", id, from, to, secs?) ("cam", x, y, zoom) ("flow", a, b, emoji, n) ("rain", emoji, n)
+         ("key", text) -> keyword flies into the shelf at the bottom ("row", [ids], y, gap?) lays chips in a
+         centred row (animates visible ones = reorder) ("emit", src, id) id flies out of src to its row place
+         ("swap", id, text) ("strike", id)
+Lesson keys: map=[essay sections] + slide section="..." shows the outline bar with the current part lit.
 Each beat's voice is made separately, so every reveal lands exactly when it is spoken.
 """
 import html, importlib, json, os, re, subprocess, sys, wave
@@ -79,23 +89,70 @@ b{{color:#9b2c1d}}
 .bubble.r:after{{left:auto;right:var(--tailr)}}
 .bubble:after{{content:'';position:absolute;bottom:-18px;left:var(--tail);border:12px solid transparent;border-top:16px solid #1f3b63}}
 .bubble .who{{font-size:16px;font-weight:700;color:#1f3b63;display:block;line-height:1.2}}
+.sc-stage{{position:absolute;left:0;right:0;top:86px;bottom:70px;overflow:hidden}}
+.th-sky{{background:linear-gradient(#e6f1ff,#f9fbff)}} .th-paper{{background:#fbf7ee}} .th-green{{background:linear-gradient(#e6f4e1,#f8fcf6)}}
+.th-gold{{background:linear-gradient(#fff3d6,#fffaf0)}} .th-night{{background:linear-gradient(#14213d,#22406b)}}
+.blob{{position:absolute;width:440px;height:440px;border-radius:50%;filter:blur(70px);opacity:.5}}
+.world{{position:absolute;left:0;top:0;width:1280px;height:564px;transform-origin:0 0}}
+svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:visible}}
+.ar{{fill:none;stroke:#1f3b63;stroke-width:5;stroke-linecap:round}}
+.th-night .ar{{stroke:#ffd76a}} .th-night b{{color:#ffb199}}
+.el{{position:absolute;white-space:nowrap}}
+.el .in{{display:inline-block;border-radius:16px}}
+.icon .in{{font-size:96px;line-height:1.1}}
+.text .in{{font-size:36px;font-weight:700;color:var(--c,#1d2433);text-align:center;white-space:normal;line-height:1.3}}
+.th-night .text .in{{color:var(--c,#fff)}}
+.head .in{{font-size:62px;font-weight:800;color:var(--c,#1f3b63);line-height:1.2}}
+.th-night .head .in{{color:var(--c,#ffd76a)}}
+.card .in{{background:#fff;border-top:7px solid var(--c,#1f3b63);box-shadow:0 6px 18px rgba(0,0,0,.13);padding:10px 18px;
+ width:260px;white-space:normal;text-align:center;box-sizing:border-box}}
+.card .ct{{font-size:27px;font-weight:800;color:var(--c,#1f3b63);line-height:1.25}}
+.card .cb{{font-size:20px;line-height:1.35;margin-top:4px;color:#33405a}}
+.pill .in{{background:var(--c,#1f3b63);color:#fff;border-radius:999px;padding:5px 20px;font-size:32px;font-weight:700}}
+.count .in{{font-size:56px;font-weight:800;color:var(--c,#1f7a5a)}}
+.lab .in{{background:#fff;border:2px solid #9aa6b8;border-radius:12px;padding:0 10px;font-size:19px;color:#1d2433}}
+.tok{{position:absolute;font-size:42px}}
+.strike{{position:absolute;left:-4%;right:-4%;top:50%;height:6px;background:#c0392b;transform-origin:left center;border-radius:3px}}
+.shelf{{position:absolute;left:16px;right:16px;bottom:8px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;z-index:5}}
+.shelf .k{{background:#1f3b63;color:#fff;border-radius:14px;padding:2px 12px;font-size:18px;opacity:0}}
+.th-night .shelf .k{{background:#ffd76a;color:#14213d}}
+.flyk{{position:absolute;font-size:58px;font-weight:800;color:#1f3b63;background:#fff1c9;border:4px solid #e0a400;border-radius:18px;
+ padding:4px 24px;opacity:0;white-space:nowrap;z-index:9}}
+.map{{position:absolute;left:0;right:0;top:86px;height:34px;display:flex;justify-content:center;gap:4px;align-items:center;
+ background:#e9eef6;z-index:6;font-size:16px}}
+.map span{{padding:1px 11px;border-radius:10px;color:#8a93a3}} .map span.done{{color:#1f3b63}}
+.map span.cur{{background:#1f3b63;color:#fff;font-weight:700}}
+.hasmap .main{{top:120px}}
 .note{{position:absolute;left:50%;top:150px;transform:translateX(-50%);background:#fff1c9;border:3px solid #e0a400;border-radius:12px;
  padding:8px 22px;font-size:30px;font-weight:700;opacity:0;white-space:nowrap}}
 """
 
 
+def outline(lesson, sl):
+    secs, cur = lesson.get("map"), sl.get("section")
+    if not secs or cur not in secs:
+        return ""
+    i = secs.index(cur)
+    return '<div class="map">' + "".join(
+        f'<span class="{"cur" if j == i else "done" if j < i else ""}">{esc(x)}</span>' for j, x in enumerate(secs)) + "</div>"
+
+
 def slide_doc(lesson, k, sl, n, body, script):
-    big = ("big " if sl.get("big") else "") + ("fb" if sl.get("flashback") else "")
+    bar = outline(lesson, sl)
+    big = ("big " if sl.get("big") else "") + ("fb " if sl.get("flashback") else "") + ("hasmap" if bar else "")
+    scene = sl["kind"] == "scene"
+    ready = "window.__ready = buildScene(tl).then(() => { window.__tl = tl; });" if scene else "window.__tl = tl;"
+    extra = f'<script src="file://{HERE}/scene.js"></script>' if scene else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style>
-<script src="file://{HERE}/assets/gsap.min.js"></script></head><body class="{big}"><div id="root">
-{body}
+<script src="file://{HERE}/assets/gsap.min.js"></script>{extra}</head><body class="{big}"><div id="root">
+{body}{bar}
 <div class="top"><div class="t">{esc(sl['title'])}</div><div class="s">{esc(lesson['title'])}</div></div>
 <div class="foot">Lesson {lesson['n']} · {k + 1}/{n}</div>
 <div class="en">{''.join(f'<span id="en{i}">{html.escape(b.get("en", ""))}</span>' for i, b in enumerate(sl["beats"]))}</div>
 </div><script>
 const tl = gsap.timeline({{paused: true}});
 {script}
-window.__tl = tl;
+{ready}
 </script></body></html>"""
 
 
@@ -247,6 +304,44 @@ def stage_slide(sl, starts, chars):
     return "".join(body), "\n".join(js), lens
 
 
+BLOBS = dict(sky=("#9cc9ff", "#ffd1a8", "#b8f0d8"), paper=("#ffe0a3", "#c9e4ff", "#f7c6d9"),
+             green=("#b8eaa6", "#fff0a8", "#a8dcff"), gold=("#ffd27a", "#ffb4a2", "#fff3b0"),
+             night=("#3a6ea5", "#7b4bb3", "#1f7a5a"))
+
+
+def scene_slide(sl, starts, total):
+    theme = sl.get("theme", "sky")
+    els = []
+    for e in sl["els"]:
+        e = dict(e)
+        for f in ("t", "title", "body"):
+            if f in e:
+                e[f] = esc(e[f])
+        els.append(e)
+    beats, keys = [], []
+    for b, t in zip(sl["beats"], starts):
+        acts = []
+        for a in b.get("do", []):
+            a = list(a)
+            if a[0] == "key":
+                keys.append(esc(a[1])); a[1] = esc(a[1])
+            elif a[0] == "arrow" and len(a) > 3 and a[3]:
+                a[3] = esc(a[3])
+            elif a[0] == "swap":
+                a[2] = esc(a[2])
+            acts.append(a)
+        beats.append({"t": round(t, 3), "do": acts})
+    spec = json.dumps({"els": els, "beats": beats, "total": round(total, 3)}, ensure_ascii=False).replace("</", "<\\/")
+    c = BLOBS.get(theme, BLOBS["sky"])
+    blobs = "".join(f'<div class="blob" style="background:{c[i]};left:{x}px;top:{y}px"></div>'
+                    for i, (x, y) in enumerate(((-120, -140), (820, 160), (300, 330))))
+    body = (f'<div class="sc-stage th-{theme}">{blobs}<div class="world">'
+            '<svg class="arrows"><defs><marker id="head" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto">'
+            '<path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs></svg></div>'
+            f'<div class="shelf">{"".join(f"<span class=k>{k}</span>" for k in keys)}</div><div class="flyk"></div></div>')
+    return body, f"window.SCENE = {spec};"
+
+
 def pcm(path):
     raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"])
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
@@ -257,6 +352,7 @@ def build_lesson(lesson, out):
     os.makedirs(d, exist_ok=True)
     chars = lesson.get("chars", {})
     pop, whoosh = pcm(os.path.join(HERE, "sfx/pop.wav")), pcm(os.path.join(HERE, "sfx/whoosh.wav"))
+    chime = pcm(os.path.join(HERE, "sfx/chime.wav"))
     n = len(lesson["slides"])
     audio, shots, offset = [], [], 0.0
     for k, sl in enumerate(lesson["slides"]):
@@ -274,6 +370,9 @@ def build_lesson(lesson, out):
         total = t - GAP + TAIL
         if sl["kind"] == "points":
             body, js, lens = points_slide(sl, starts)
+        elif sl["kind"] == "scene":
+            body, js = scene_slide(sl, starts, total)
+            lens = []
         else:
             body, js, lens = stage_slide(sl, starts, chars)
         for bi, b in enumerate(sl["beats"]):
@@ -287,6 +386,8 @@ def build_lesson(lesson, out):
         times = {round(i / FPS, 3) for i in range(int(INTRO * FPS) + 1)}
         for s, ln in zip(starts, lens):
             times |= {round(s + i / FPS, 3) for i in range(int(ln * FPS) + 2)}
+        if sl["kind"] == "scene":  # things float and drift the whole time: every frame
+            times = {round(i / FPS, 3) for i in range(int(total * FPS) + 1)}
         times = sorted(x for x in times if x < total)
         shots.append({"html": hp, "times": times, "dir": os.path.join(d, f"f{k:02d}"), "offset": offset, "total": total})
         # sound: voices, a whoosh at each slide start, a soft pop at each reveal
@@ -295,7 +396,13 @@ def build_lesson(lesson, out):
         for s, v, b in zip(starts, voices, sl["beats"]):
             i = int(s * SR)
             track[i: i + len(v)] += v[: len(track) - i]
-            if b.get("show") is not None or b.get("do"):
+            kinds = {a[0] for a in b.get("do", [])}
+            if "cam" in kinds:
+                track[i: i + len(whoosh)] += whoosh[: len(track) - i] * 0.12
+            if "key" in kinds:
+                j = i + int(0.35 * SR)
+                track[j: j + len(chime)] += chime[: max(0, len(track) - j)] * 0.09
+            if b.get("show") is not None or kinds - {"cam", "key"}:
                 track[i: i + len(pop)] += pop[: len(track) - i] * 0.07
         audio.append(track)
         offset += total
