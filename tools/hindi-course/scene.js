@@ -26,6 +26,10 @@ window.buildScene = async function (tl) {
     const inn = document.createElement('div');
     inn.className = 'in';
     if (e.kind === 'card') inn.innerHTML = (e.title ? `<div class="ct">${e.title}</div>` : '') + (e.body ? `<div class="cb">${e.body}</div>` : '');
+    else if (e.kind === 'paper') inn.innerHTML = `<span class="mk">${e.t}</span>`;
+    else if (e.kind === 'quiz') inn.innerHTML = `<div class="qh">⏸ रुको और सोचो!</div><div class="qq">${e.t}</div>`
+      + `<div class="qr"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="rbg"/><circle cx="50" cy="50" r="44" class="rfg"/></svg><span class="qn"></span></div>`
+      + `<div class="qa">✅ ${e.ans || ''}</div>`;
     else inn.innerHTML = e.t || '';
     if (e.size) inn.style.fontSize = e.size + 'px';
     if (e.color) inn.style.setProperty('--c', e.color);
@@ -40,6 +44,22 @@ window.buildScene = async function (tl) {
     if (e.kind === 'count') inn.textContent = (e.pre || '') + fmt(e.from || 0) + (e.suf || '');
   };
   S.els.forEach(make);
+  const deep = S.els.filter((e) => e.depth && e.depth !== 1);
+
+  // the buddy: a round teacher who blinks and talks while the voice plays
+  const buddy = stage.querySelector('.buddy');
+  if (buddy) {
+    const eyes = buddy.querySelector('.eyes'), mouth = buddy.querySelector('.mouth');
+    gsap.set([eyes, mouth], { transformOrigin: '50% 50%' });
+    gsap.set(mouth, { scaleY: 0.3 });
+    tl.to(buddy, { y: -6, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil(S.total / 1.4) + 1, ...IR }, 0);
+    for (let b = 1.3; b < S.total; b += 3.1) tl.to(eyes, { scaleY: 0.1, duration: 0.07, yoyo: true, repeat: 1, ...IR }, b);
+    for (const beat of S.beats) {
+      const n = Math.max(1, Math.floor((beat.end - beat.t) / 0.24));
+      tl.to(mouth, { scaleY: 1, duration: 0.12, ease: 'sine.inOut', yoyo: true, repeat: 2 * n - 1, ...IR }, beat.t);
+      tl.set(mouth, { scaleY: 0.3 }, beat.t + n * 0.24 + 0.01);
+    }
+  }
 
   const size = (id) => ({ w: E[id].offsetWidth, h: E[id].offsetHeight });
   const shown = (id, t) => { vis[id] = true; };
@@ -108,7 +128,31 @@ window.buildScene = async function (tl) {
         tl.to(o, { v: a[3], duration: a[4] || 1.6, ease: 'power1.out', ...IR,
           onUpdate: () => { inn.textContent = (e.pre || '') + fmt(o.v) + (e.suf || ''); } }, t);
       }
-      else if (k === 'cam') tl.to(world, { x: W / 2 - a[1] * a[3], y: H / 2 - a[2] * a[3], scale: a[3], duration: a[4] || 1.3, ease: 'power2.inOut', ...IR }, t);
+      else if (k === 'cam') {
+        const wx = W / 2 - a[1] * a[3], wy = H / 2 - a[2] * a[3], dur = a[4] || 1.3;
+        tl.to(world, { x: wx, y: wy, scale: a[3], duration: dur, ease: 'power2.inOut', ...IR }, t);
+        // depth layers: nearer things (depth > 1) slide further than the camera, far things less
+        deep.forEach((e) => tl.to(E[e.id], { x: (wx + (a[3] - 1) * a[1] * 0) * (e.depth - 1), y: wy * (e.depth - 1) * 0.5, duration: dur, ease: 'power2.inOut', ...IR }, t));
+      }
+      else if (k === 'mark') tl.fromTo(d.querySelector('.mk'), { backgroundSize: '0% 72%' }, { backgroundSize: '100% 72%', duration: a[2] || 1.4, ease: 'power1.inOut', ...IR }, t + 0.2);
+      else if (k === 'quiz') {
+        IN.pop(d, t); vis[a[1]] = true;
+        const secs = a[2] || 5, ring = d.querySelector('.rfg'), num = d.querySelector('.qn'), end = beat.end;
+        gsap.set(ring, { strokeDasharray: 276.5, strokeDashoffset: 0 });
+        tl.set(num, { textContent: secs }, t);
+        tl.to(ring, { strokeDashoffset: 276.5, duration: secs, ease: 'none', ...IR }, end);
+        for (let i = 1; i <= secs; i++) tl.set(num, { textContent: secs - i || '⏰' }, end + i);
+      }
+      else if (k === 'reveal') {
+        const qa = d.querySelector('.qa');
+        tl.fromTo(qa, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(2.5)', ...IR }, t);
+        tl.to(d.querySelector('.qr'), { opacity: 0, duration: 0.2, ...IR }, t);
+      }
+      else if (k === 'dive') {
+        const c = P[a[1]], z = 9;
+        tl.to(world, { x: W / 2 - c.x * z, y: H / 2 - c.y * z, scale: z, duration: 1.0, ease: 'power3.in', ...IR }, t);
+        tl.to(stage.querySelector('.flash'), { opacity: 1, duration: 0.35, ...IR }, t + 0.7);
+      }
       else if (k === 'flow') {
         const A = center(a[1]), B = center(a[2]), n = a[4] || 5;
         for (let i = 0; i < n; i++) {

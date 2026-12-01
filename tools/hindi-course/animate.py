@@ -118,6 +118,19 @@ svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:vi
 .th-night .shelf .k{{background:#ffd76a;color:#14213d}}
 .flyk{{position:absolute;font-size:58px;font-weight:800;color:#1f3b63;background:#fff1c9;border:4px solid #e0a400;border-radius:18px;
  padding:4px 24px;opacity:0;white-space:nowrap;z-index:9}}
+.paper .in{{background:repeating-linear-gradient(#fffdf6 0 33px,#dfe6f2 33px 34px);border-left:5px solid #e8a0a0;padding:14px 26px;
+ width:var(--w,900px);white-space:normal;font-size:30px;line-height:34px;color:#1d2433;box-shadow:0 10px 30px rgba(0,0,0,.18);
+ transform:rotate(-1.2deg);border-radius:4px;box-sizing:border-box}}
+.mk{{background:linear-gradient(#ffe36e,#ffe36e) no-repeat 0 70%/0% 72%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}}
+.quiz .in{{background:#fff;border:5px solid #7b4bb3;border-radius:22px;padding:14px 26px;width:760px;white-space:normal;text-align:center;
+ box-shadow:0 12px 32px rgba(0,0,0,.2);box-sizing:border-box;position:relative}}
+.qh{{font-size:22px;font-weight:800;color:#7b4bb3;letter-spacing:.5px}} .qq{{font-size:32px;font-weight:700;line-height:1.35;margin:6px 0 8px;color:#1d2433}}
+.qr{{position:relative;width:92px;height:92px;margin:0 auto}} .qr svg{{width:92px;height:92px;transform:rotate(-90deg)}}
+.rbg{{fill:none;stroke:#e6dcf3;stroke-width:9}} .rfg{{fill:none;stroke:#7b4bb3;stroke-width:9;stroke-linecap:round}}
+.qn{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;color:#7b4bb3}}
+.qa{{font-size:32px;font-weight:800;color:#1f7a5a;opacity:0;margin-top:4px}}
+.buddy{{position:absolute;left:14px;bottom:2px;width:130px;height:130px;z-index:7}}
+.flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:20;pointer-events:none}}
 .map{{position:absolute;left:0;right:0;top:86px;height:34px;display:flex;justify-content:center;gap:4px;align-items:center;
  background:#e9eef6;z-index:6;font-size:16px}}
 .map span{{padding:1px 11px;border-radius:10px;color:#8a93a3}} .map span.done{{color:#1f3b63}}
@@ -309,17 +322,27 @@ BLOBS = dict(sky=("#9cc9ff", "#ffd1a8", "#b8f0d8"), paper=("#ffe0a3", "#c9e4ff",
              night=("#3a6ea5", "#7b4bb3", "#1f7a5a"))
 
 
-def scene_slide(sl, starts, total):
+BUDDY = ('<svg class="buddy" viewBox="0 0 120 120"><defs><radialGradient id="bgd" cx="40%" cy="35%"><stop offset="0" stop-color="#ffd36e"/>'
+         '<stop offset="1" stop-color="#f5a623"/></radialGradient></defs><ellipse cx="60" cy="114" rx="32" ry="5" fill="rgba(0,0,0,.18)"/>'
+         '<circle cx="60" cy="64" r="44" fill="url(#bgd)" stroke="#c77d12" stroke-width="3"/>'
+         '<g class="eyes"><ellipse cx="44" cy="56" rx="7" ry="9" fill="#1d2433"/><ellipse cx="76" cy="56" rx="7" ry="9" fill="#1d2433"/>'
+         '<circle cx="46" cy="53" r="2.6" fill="#fff"/><circle cx="78" cy="53" r="2.6" fill="#fff"/></g>'
+         '<ellipse cx="33" cy="74" rx="7" ry="4" fill="#ff7a6a" opacity=".55"/><ellipse cx="87" cy="74" rx="7" ry="4" fill="#ff7a6a" opacity=".55"/>'
+         '<ellipse class="mouth" cx="60" cy="82" rx="11" ry="8" fill="#7a2b1d"/>'
+         '<path d="M28 26 L60 11 L92 26 L60 38 Z" fill="#1f3b63"/><path d="M84 29 L84 44" stroke="#e0a400" stroke-width="3"/></svg>')
+
+
+def scene_slide(sl, starts, total, ends, lesson):
     theme = sl.get("theme", "sky")
     els = []
     for e in sl["els"]:
         e = dict(e)
-        for f in ("t", "title", "body"):
+        for f in ("t", "title", "body", "ans"):
             if f in e:
                 e[f] = esc(e[f])
         els.append(e)
     beats, keys = [], []
-    for b, t in zip(sl["beats"], starts):
+    for b, t, e in zip(sl["beats"], starts, ends):
         acts = []
         for a in b.get("do", []):
             a = list(a)
@@ -330,7 +353,7 @@ def scene_slide(sl, starts, total):
             elif a[0] == "swap":
                 a[2] = esc(a[2])
             acts.append(a)
-        beats.append({"t": round(t, 3), "do": acts})
+        beats.append({"t": round(t, 3), "end": round(e, 3), "do": acts})
     spec = json.dumps({"els": els, "beats": beats, "total": round(total, 3)}, ensure_ascii=False).replace("</", "<\\/")
     c = BLOBS.get(theme, BLOBS["sky"])
     blobs = "".join(f'<div class="blob" style="background:{c[i]};left:{x}px;top:{y}px"></div>'
@@ -338,7 +361,8 @@ def scene_slide(sl, starts, total):
     body = (f'<div class="sc-stage th-{theme}">{blobs}<div class="world">'
             '<svg class="arrows"><defs><marker id="head" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto">'
             '<path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs></svg></div>'
-            f'<div class="shelf">{"".join(f"<span class=k>{k}</span>" for k in keys)}</div><div class="flyk"></div></div>')
+            f'<div class="shelf">{"".join(f"<span class=k>{k}</span>" for k in keys)}</div><div class="flyk"></div>'
+            f'{BUDDY if sl.get("buddy", lesson.get("buddy")) else ""}<div class="flash"></div></div>')
     return body, f"window.SCENE = {spec};"
 
 
@@ -353,6 +377,7 @@ def build_lesson(lesson, out):
     chars = lesson.get("chars", {})
     pop, whoosh = pcm(os.path.join(HERE, "sfx/pop.wav")), pcm(os.path.join(HERE, "sfx/whoosh.wav"))
     chime = pcm(os.path.join(HERE, "sfx/chime.wav"))
+    tick = pcm(os.path.join(HERE, "sfx/tick.wav"))
     n = len(lesson["slides"])
     audio, shots, offset = [], [], 0.0
     for k, sl in enumerate(lesson["slides"]):
@@ -363,15 +388,18 @@ def build_lesson(lesson, out):
                 tts(b["say"], wv)
                 open(wv + ".say", "w", encoding="utf-8").write(b["say"])
             voices.append(pcm(wv))
-        starts, t = [], INTRO
-        for v in voices:
+        starts, ends, t = [], [], INTRO
+        for v, b in zip(voices, sl["beats"]):
             starts.append(t)
-            t += len(v) / SR + GAP
+            ends.append(t + len(v) / SR)
+            quiz = [a for a in b.get("do", []) if a[0] == "quiz"]
+            hold = b.get("hold", (quiz[0][2] if len(quiz[0]) > 2 else 5) + 0.6 if quiz else 0)
+            t += len(v) / SR + GAP + hold
         total = t - GAP + TAIL
         if sl["kind"] == "points":
             body, js, lens = points_slide(sl, starts)
         elif sl["kind"] == "scene":
-            body, js = scene_slide(sl, starts, total)
+            body, js = scene_slide(sl, starts, total, ends, lesson)
             lens = []
         else:
             body, js, lens = stage_slide(sl, starts, chars)
@@ -393,7 +421,15 @@ def build_lesson(lesson, out):
         # sound: voices, a whoosh at each slide start, a soft pop at each reveal
         track = np.zeros(int(total * SR) + 1, np.float32)
         track[: len(whoosh)] += whoosh[: len(track)] * 0.10
-        for s, v, b in zip(starts, voices, sl["beats"]):
+        for s, v, b, e in zip(starts, voices, sl["beats"], ends):
+            for a in b.get("do", []):
+                if a[0] == "quiz":
+                    for q in range(a[2] if len(a) > 2 else 5):
+                        j = int((e + q) * SR)
+                        track[j: j + len(tick)] += tick[: max(0, len(track) - j)] * 0.25
+                if a[0] == "reveal":
+                    j = int(s * SR)
+                    track[j: j + len(chime)] += chime[: max(0, len(track) - j)] * 0.12
             i = int(s * SR)
             track[i: i + len(v)] += v[: len(track) - i]
             kinds = {a[0] for a in b.get("do", [])}
