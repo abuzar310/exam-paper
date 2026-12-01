@@ -4,11 +4,35 @@
  "kind": "Video course",
  "about": "All six plays of एकांकी कुंज explained scene by scene, for anyone who missed the classes. The characters walk on a small stage, speak their real lines from the book in speech bubbles, and a simple English line at the bottom says what is happening. Each video ends with the exam part: व्याख्या lines, one-word answers, टिप्पणी and how to write the 10-mark summary. Watch these first, then the short Hindi Preparation lessons.",
  "lessons": [
-  {"title": "दो कलाकार — भगवतीचरण वर्मा", "file": "videos/hindi-play-1-do-kalakar.mp4", "minutes": 13.6},
-  {"title": "राजरानी सीता — डॉ. रामकुमार वर्मा", "file": "videos/hindi-play-2-rajrani-sita.mp4", "minutes": 16.8},
-  {"title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास", "file": "videos/hindi-play-3-shivaji.mp4", "minutes": 14.1},
-  {"title": "सूखी डाली — उपेन्द्रनाथ ‘अश्क’", "file": "videos/hindi-play-4-sukhi-dali.mp4", "minutes": 16.6},
-  {"title": "एक दिन — लक्ष्मीनारायण मिश्र", "file": "videos/hindi-play-5-ek-din.mp4", "minutes": 18.8},
-  {"title": "माँ — विष्णु प्रभाकर", "file": "videos/hindi-play-6-maa.mp4", "minutes": 15.9}
+  {
+   "title": "दो कलाकार — भगवतीचरण वर्मा",
+   "file": "videos/hindi-play-1-do-kalakar.mp4",
+   "minutes": 13.6
+  },
+  {
+   "title": "राजरानी सीता — डॉ. रामकुमार वर्मा",
+   "file": "videos/hindi-play-2-rajrani-sita.mp4",
+   "minutes": 16.8
+  },
+  {
+   "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
+   "file": "videos/hindi-play-3-shivaji.mp4",
+   "minutes": 14.1
+  },
+  {
+   "title": "सूखी डाली — उपेन्द्रनाथ ‘अश्क’",
+   "file": "videos/hindi-play-4-sukhi-dali.mp4",
+   "minutes": 16.6
+  },
+  {
+   "title": "एक दिन — लक्ष्मीनारायण मिश्र",
+   "file": "videos/hindi-play-5-ek-din.mp4",
+   "minutes": 18.8
+  },
+  {
+   "title": "माँ — विष्णु प्रभाकर",
+   "file": "videos/hindi-play-6-maa.mp4",
+   "minutes": 15.9
+  }
  ]
 }
