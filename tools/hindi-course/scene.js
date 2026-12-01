@@ -27,7 +27,7 @@ window.buildScene = async function (tl) {
     inn.className = 'in';
     if (e.kind === 'card') inn.innerHTML = (e.title ? `<div class="ct">${e.title}</div>` : '') + (e.body ? `<div class="cb">${e.body}</div>` : '');
     else if (e.kind === 'paper') inn.innerHTML = `<span class="mk">${e.t}</span>`;
-    else if (e.kind === 'quiz') inn.innerHTML = `<div class="qh">⏸ रुको और सोचो!</div><div class="qq">${e.t}</div>`
+    else if (e.kind === 'quiz') inn.innerHTML = `<div class="qh">${(S.ui && S.ui.quiz) || "⏸ रुको और सोचो!"}</div><div class="qq">${e.t}</div>`
       + `<div class="qr"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="rbg"/><circle cx="50" cy="50" r="44" class="rfg"/></svg><span class="qn"></span></div>`
       + `<div class="qa">✅ ${e.ans || ''}</div>`;
     else inn.innerHTML = e.t || '';
