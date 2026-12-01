@@ -1,74 +1,343 @@
 """Builds manifest.json (what upload.py uploads) from the courses' course.json files.
 
-python3 tools/youtube/make_manifest.py            -> tools/youtube/manifest.json
+python3 tools/youtube/make_manifest.py                     -> tools/youtube/manifest.json
+python3 tools/youtube/make_manifest.py --thumbs DIR        (thumbnails DIR/<video basename>.png; default tools/youtube/thumbs)
 
-One playlist per course, the lessons in course order. Titles stay under YouTube's 100 characters.
+One playlist per course, the lessons in course order. Searchable metadata for Davangere University B.Com/BBA 3rd sem:
+- Title: the main keyword first (lesson name; Hindi lessons in Devanagari + Roman), then "B.Com 3rd Sem <subject>",
+  the SEP scheme and "Davangere University", dropping the tail parts that do not fit YouTube's 100 characters.
+- Description: two keyword lines (what it is, what the viewer gets), the 2025-paper note, chapters (chapters.json,
+  from chapters.py), the playlist line ({playlist} is filled in by upload.py), the site link, "Made by Abuzar", 3 hashtags.
+- Tags: the course's and the lesson's keywords, plus spellings students really use, kept under YouTube's 500 characters.
+English lessons stay pure English (checked below). Nothing claims to be official or promises marks.
 """
-import json, os
+import argparse, json, os, re
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 SITE = "https://bcom3.vercel.app/"
 SIGN = "Made by Abuzar"
+WHO = "For B.Com and BBA 3rd semester students of Davangere University colleges (Davanagere, Chitradurga)."
+TAIL = {  # title endings, best first; the first that keeps the title within 100 characters wins
+    "Hindi": [" | B.Com 3rd Sem Hindi SEP | Davangere University", " | B.Com 3rd Sem Hindi | Davangere University",
+              " | B.Com 3rd Sem Hindi SEP", " | B.Com 3rd Sem Hindi"],
+    "English": [" | B.Com 3rd Sem English SEP | Davangere University", " | B.Com 3rd Sem English | Davangere University",
+                " | B.Com 3rd Sem English SEP", " | B.Com 3rd Sem English"],
+    "Revision": [" | B.Com 3rd Sem Hindi | Davangere University", " | B.Com 3rd Sem Hindi", ""],
+    "Overview": [" | Davangere University SEP", " | Davangere University", ""],
+}
+COMMON = ["Davangere University", "Davangere University B.Com 3rd Sem", "B.Com 3rd Sem SEP syllabus",
+          "Davanagere University", "BBA 3rd sem"]
+PLAY_EXAM = ("Inside: the whole play scene by scene as an animation (Hindi voice, a simple English line on screen), then "
+             "the exam part: सप्रसंग व्याख्या lines, one-word answers, टिप्पणी on the characters and how to write the "
+             "10-mark सारांश.")
+ESSAY_END = "then the full essay exactly as you write it in the exam (headings and a model answer), with quick quizzes."
+DEV = re.compile(r"[ऀ-ॿ]")
 
-# course folder -> playlist title, video language, title suffix, tags, and a searchable English name per lesson
 COURSES = {
     "papers/hindi-plays-animated": dict(
-        playlist="B.Com 3rd Sem Hindi — All 6 Plays (एकांकी कुंज) Explained, Animated", lang="hi",
-        suffix="Full Story Animated | B.Com 3rd Sem Hindi",
-        tags=["B.Com 3rd semester Hindi", "Ekanki Kunj", "एकांकी कुंज", "Hindi ekanki", "Hindi play summary"],
-        names=["Do Kalakar", "Rajrani Sita", "Shivaji ka Saccha Swaroop", "Sukhi Dali", "Ek Din", "Maa"],
-        roman=["Do Kalakar", "Rajrani Sita", "Shivaji", "Sukhi Dali", "Ek Din", "Maa"]),
+        subject="Hindi", lang="hi", page="hindi-plays",
+        old_titles=["B.Com 3rd Sem Hindi — All 6 Plays (एकांकी कुंज) Explained, Animated"],
+        playlist="B.Com 3rd Sem Hindi: Ekanki Kunj (एकांकी कुंज) All 6 Plays Summary | Davangere University SEP",
+        playlist_lines=[
+            "All 6 एकांकी of एकांकी कुंज (Ekanki Kunj) explained in Hindi for B.Com and BBA 3rd semester Hindi, SEP, "
+            "Davangere University: दो कलाकार, राजरानी सीता, शिवाजी का सच्चा स्वरूप, सूखी डाली, एक दिन, माँ.",
+            "Each video: the full story as an animation with a simple English line on screen, then व्याख्या lines, "
+            "one-word answers, टिप्पणी and how to write the 10-mark summary. Chapters in every video."],
+        hashtags="#BCom3rdSem #DavangereUniversity #EkankiKunj",
+        tags=["B.Com 3rd Sem Hindi", "Ekanki Kunj", "एकांकी कुंज", "Hindi ekanki summary", "BCom 3rd semester Hindi"],
+        lessons=[
+            dict(head="दो कलाकार (Do Kalakar) Ekanki Summary & Exam Answers",
+                 lines=["Do Kalakar (दो कलाकार) एकांकी by Bhagwati Charan Verma (भगवतीचरण वर्मा), from एकांकी कुंज: full "
+                        "summary in Hindi for B.Com 3rd Sem Hindi, SEP, Davangere University.", PLAY_EXAM,
+                        "In the 2025 paper it came in all four parts: I, II, III and IV.",
+                        "This is the one-act play from एकांकी कुंज, not the ICSE story 'Do Kalakar' by Mannu Bhandari."],
+                 tags=["Do Kalakar ekanki", "दो कलाकार एकांकी", "Do Kalakar summary", "Bhagwati Charan Verma",
+                       "दो कलाकार सारांश", "Do Kalakar Bhagwaticharan Verma"]),
+            dict(head="राजरानी सीता (Rajrani Sita) Ekanki Summary & Answers",
+                 lines=["Rajrani Sita (राजरानी सीता) एकांकी by Dr Ramkumar Verma (डॉ. रामकुमार वर्मा), from एकांकी कुंज: "
+                        "full summary in Hindi for B.Com 3rd Sem Hindi, SEP, Davangere University.", PLAY_EXAM,
+                        "In the 2025 paper it came in parts I, III and IV (टिप्पणी: मन्दोदरी)."],
+                 tags=["Rajrani Sita ekanki", "राजरानी सीता एकांकी", "Rajrani Sita summary", "Ramkumar Verma",
+                       "Raj Rani Sita", "राजरानी सीता सारांश"]),
+            dict(head="शिवाजी का सच्चा स्वरूप (Shivaji) Summary & Exam Answers",
+                 lines=["Shivaji ka Sachcha Swaroop (शिवाजी का सच्चा स्वरूप) एकांकी by Seth Govind Das (सेठ गोविन्ददास), "
+                        "from एकांकी कुंज: full summary in Hindi for B.Com 3rd Sem Hindi, SEP, Davangere University.",
+                        PLAY_EXAM, "In the 2025 paper it came in parts I, II and III."],
+                 tags=["Shivaji ka Sachcha Swaroop", "शिवाजी का सच्चा स्वरूप", "Shivaji ka Saccha Swaroop",
+                       "Shivaji ka Sacha Swarup", "Seth Govind Das", "Shivaji ekanki summary"]),
+            dict(head="सूखी डाली (Sukhi Dali) Ekanki Summary & Exam Answers",
+                 lines=["Sukhi Dali (सूखी डाली) एकांकी by Upendranath Ashk (उपेन्द्रनाथ ‘अश्क’), from एकांकी कुंज: full "
+                        "summary in Hindi for B.Com 3rd Sem Hindi, SEP, Davangere University.", PLAY_EXAM,
+                        "In the 2025 paper it came in parts I, III and IV (टिप्पणी: बेला)."],
+                 tags=["Sukhi Dali ekanki", "सूखी डाली एकांकी", "Sukhi Dali summary", "Sookhi Daali",
+                       "Upendranath Ashk", "सूखी डाली सारांश"]),
+            dict(head="एक दिन (Ek Din) Ekanki Summary & Exam Answers",
+                 lines=["Ek Din (एक दिन) एकांकी by Lakshminarayan Mishra (लक्ष्मीनारायण मिश्र), from एकांकी कुंज: full "
+                        "summary in Hindi for B.Com 3rd Sem Hindi, SEP, Davangere University.", PLAY_EXAM,
+                        "In the 2025 paper it came in parts I, II and IV."],
+                 tags=["Ek Din ekanki", "एक दिन एकांकी", "Ek Din summary", "Lakshminarayan Mishra", "एक दिन सारांश"]),
+            dict(head="माँ (Maa) Ekanki Summary & Exam Answers",
+                 lines=["Maa (माँ) एकांकी by Vishnu Prabhakar (विष्णु प्रभाकर), from एकांकी कुंज: full summary in Hindi "
+                        "for B.Com 3rd Sem Hindi, SEP, Davangere University.", PLAY_EXAM,
+                        "In the 2025 paper it came in parts I and II."],
+                 tags=["Maa ekanki", "माँ एकांकी", "Maa ekanki Vishnu Prabhakar", "Vishnu Prabhakar", "माँ एकांकी सारांश"]),
+        ]),
     "papers/hindi-essays-animated": dict(
-        playlist="B.Com 3rd Sem Hindi — Essays (निबन्ध) & Translation (अनुवाद), Animated", lang="hi",
-        suffix="Animated | B.Com 3rd Sem Hindi",
-        tags=["B.Com 3rd semester Hindi", "Hindi nibandh", "निबन्ध", "Hindi essay", "anuvad"],
-        names=["Bank essay in Hindi", "Kar (Tax) essay in Hindi", "Bima (Insurance) essay in Hindi",
-               "Kutir tatha Laghu Udyog essay", "Nai Shiksha Niti 2020 essay", "Anuvad (Translation)"],
-        roman=["Bank Essay", None, None, "Cottage & Small Industries", "New Education Policy", None]),
+        subject="Hindi", lang="hi", page="hindi-essays",
+        old_titles=["B.Com 3rd Sem Hindi — Essays (निबन्ध) & Translation (अनुवाद), Animated"],
+        playlist="B.Com 3rd Sem Hindi Nibandh & Anuvad: Bank, Kar, Bima, Kutir Udyog, NEP | Davangere University SEP",
+        playlist_lines=[
+            "The five syllabus essays (निबंध) and अनुवाद (translation) for B.Com and BBA 3rd semester Hindi, SEP, "
+            "Davangere University: बैंक, कर (Tax), बीमा (Insurance), कुटीर तथा लघु उद्योग, नई शिक्षा नीति 2020.",
+            "Each essay: meaning, points and the full model essay as you write it in the exam. The अनुवाद lesson "
+            "solves both 2025 passages sentence by sentence."],
+        hashtags="#BCom3rdSem #DavangereUniversity #HindiNibandh",
+        tags=["B.Com 3rd Sem Hindi", "Hindi nibandh", "हिंदी निबंध", "निबन्ध", "BCom 3rd semester Hindi essay"],
+        lessons=[
+            dict(head="बैंक पर निबंध (Bank Essay in Hindi): अर्थ, कार्य, प्रकार",
+                 lines=["बैंक पर निबंध (Bank essay in Hindi) for B.Com 3rd Sem Hindi, SEP, Davangere University, "
+                        "explained in Hindi with moving diagrams.",
+                        "Inside: प्रस्तावना, बैंक का अर्थ, कार्य, बैंकों के प्रकार, महत्व और उपसंहार, " + ESSAY_END,
+                        "Asked in the 2025 paper (निबंध: बैंक)."],
+                 tags=["Bank essay in Hindi", "बैंक पर निबंध", "bank par nibandh", "बैंक के कार्य", "बैंकों के प्रकार"]),
+            dict(head="कर पर निबंध (Tax Essay in Hindi): प्रत्यक्ष और अप्रत्यक्ष कर",
+                 lines=["कर पर निबंध (Kar / Tax essay in Hindi) for B.Com 3rd Sem Hindi, SEP, Davangere University, "
+                        "explained in Hindi with moving diagrams.",
+                        "Inside: कर का अर्थ और उद्देश्य, प्रत्यक्ष कर, अप्रत्यक्ष कर, दोनों में अंतर और उपसंहार, " + ESSAY_END,
+                        "Asked in the 2025 paper (निबंध: कर)."],
+                 tags=["Kar essay in Hindi", "कर पर निबंध", "tax essay in Hindi", "प्रत्यक्ष कर अप्रत्यक्ष कर",
+                       "kar par nibandh"]),
+            dict(head="बीमा पर निबंध (Insurance Essay in Hindi): अर्थ, प्रकार, सिद्धांत",
+                 lines=["बीमा पर निबंध (Bima / Insurance essay in Hindi) for B.Com 3rd Sem Hindi, SEP, Davangere "
+                        "University, explained in Hindi with moving diagrams.",
+                        "Inside: बीमा का अर्थ, प्रकार, बीमा के छः सिद्धांत, महत्व और उपसंहार, " + ESSAY_END,
+                        "Asked in the 2025 paper (निबंध: बीमा)."],
+                 tags=["Bima essay in Hindi", "बीमा पर निबंध", "insurance essay in Hindi", "बीमा के सिद्धांत",
+                       "bima par nibandh", "Beema nibandh"]),
+            dict(head="कुटीर तथा लघु उद्योग निबंध (Cottage & Small Industries Essay)",
+                 lines=["कुटीर तथा लघु उद्योग पर निबंध (Kutir tatha Laghu Udyog, cottage and small industries essay in "
+                        "Hindi) for B.Com 3rd Sem Hindi, SEP, Davangere University, explained with moving diagrams.",
+                        "Inside: अर्थ, कुटीर और लघु उद्योग में अंतर, महत्व, समस्याएँ, सरकार के प्रयास और उपसंहार, " + ESSAY_END,
+                        "Asked in the 2025 paper (निबंध: कुटीर तथा लघु उद्योग)."],
+                 tags=["Kutir tatha Laghu Udyog", "कुटीर तथा लघु उद्योग निबंध", "cottage industries essay in Hindi",
+                       "laghu udyog nibandh", "कुटीर उद्योग"]),
+            dict(head="नई शिक्षा नीति 2020 निबंध (NEP 2020 Essay in Hindi)",
+                 lines=["नई शिक्षा नीति 2020 पर निबंध (Nai Shiksha Niti, NEP 2020 essay in Hindi) for B.Com 3rd Sem "
+                        "Hindi, SEP, Davangere University, explained with moving diagrams.",
+                        "Inside: आवश्यकता, 10+2 से 5+3+3+4, कौशल-आधारित और बहुविषयक शिक्षा, मूल्यांकन में सुधार, "
+                        "Multiple Entry-Exit और उपसंहार, " + ESSAY_END,
+                        "One of the five essays on the SEP 2024-25 syllabus (Unit III)."],
+                 tags=["Nai Shiksha Niti essay", "नई शिक्षा नीति 2020 निबंध", "NEP 2020 essay in Hindi",
+                       "nai shiksha niti nibandh", "New Education Policy essay Hindi"]),
+            dict(head="अनुवाद (Anuvad): Hindi-English Translation, 2025 Paper Solved",
+                 lines=["अनुवाद (Anuvad, translation) for B.Com 3rd Sem Hindi, SEP, Davangere University: the rules and "
+                        "both 2025 passages solved sentence by sentence.",
+                        "Inside: rules (भाव, कर्ता-कर्म-क्रिया, काल, लिंग, में-को-से), useful words, the 2025 VI अ "
+                        "(English to Hindi) and VI आ (Hindi to English) answers, common mistakes and exam tips."],
+                 tags=["Anuvad Hindi", "अनुवाद", "Hindi to English translation", "English to Hindi translation",
+                       "Hindi anuvad B.Com"]),
+        ]),
     "papers/english-animated": dict(
-        playlist="B.Com 3rd Sem English — Stories, Business Letters & Commercial Terms, Animated", lang="en",
-        suffix="Explained | B.Com 3rd Sem English",
-        tags=["B.Com 3rd semester English", "business English", "business letters", "commercial terms"],
-        names=["The Overcoat summary", "Kirubunkal summary", "On the Way to Goregaon summary",
-               "enquiry and quotation letters", "order, complaint and circular letters", "commercial terms"]),
+        subject="English", lang="en", page="english-lessons",
+        old_titles=["B.Com 3rd Sem English — Stories, Business Letters & Commercial Terms, Animated"],
+        playlist="B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University",
+        playlist_lines=[
+            "The whole B.Com and BBA 3rd semester English paper (SEP, Davangere University) in simple English: "
+            "The Overcoat, Kirubunkal and On the Way to Goregaon with short notes and long answers, business letters "
+            "with the 2025 questions solved, and all 39 commercial terms.",
+            "Animated lessons with chapters and quick quizzes in every video."],
+        hashtags="#BCom3rdSem #DavangereUniversity #BComEnglish",
+        tags=["B.Com 3rd Sem English", "BCom 3rd semester English", "B.Com English SEP"],
+        lessons=[
+            dict(head="The Overcoat by Nikolai Gogol: Summary & Exam Answers",
+                 lines=["The Overcoat by Nikolai Gogol: full summary in simple English for B.Com 3rd Sem English, SEP, "
+                        "Davangere University.",
+                        "Inside: the story scene by scene as an animation, characters, themes, the symbol of the coat, a "
+                        "character sketch of Akaki Akakievich, long answers (Akaki's poverty and class struggle, both "
+                        "asked in 2025; justify the title) and short-note outlines."],
+                 tags=["The Overcoat summary", "The Overcoat Nikolai Gogol", "Akaki Akakievich", "The Overcoat short story",
+                       "The Overcoat character sketch"]),
+            dict(head="Kirubunkal by Ravikumar Neha: Summary & Exam Answers",
+                 lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: full summary in simple English for B.Com "
+                        "3rd Sem English, SEP, Davangere University.",
+                        "Inside: the story as an animation, the village tales, themes, the long answer on the two "
+                        "traditions (2025) and short notes: Eeri's life after Mudli's death (2025), the Indian tradition "
+                        "of telling tales (2025), the attack on Mudli, Seena's obsession, Sahukar Chandranna."],
+                 tags=["Kirubunkal summary", "Kirubunkal", "Kirubankal", "Kirabunkal", "Ravikumar Neha",
+                       "Kirubunkal short notes"]),
+            dict(head="On the Way to Goregaon by Ambedkar: Summary & Answers",
+                 lines=["On the Way to Goregaon (also spelt Koregaon) by Dr B. R. Ambedkar: full summary in simple "
+                        "English for B.Com 3rd Sem English, SEP, Davangere University.",
+                        "Inside: the journey from Satara to Masur and Goregaon as an animation, the theme of "
+                        "untouchability, short notes (the station master at Masur, Ambedkar's father, water, the cart "
+                        "driver, the aunt) and long answers (caste discrimination at Masur, the bullock-cart journey, "
+                        "circumstances leading to the journey)."],
+                 tags=["On the Way to Goregaon summary", "On the Way to Goregaon", "On the Way to Koregaon",
+                       "Ambedkar Goregaon", "Waiting for a Visa"]),
+            dict(head="Business Letters: Layout, Enquiry & Quotation (2025 Paper Solved)",
+                 lines=["How to write business letters for B.Com 3rd Sem English, SEP, Davangere University: the layout, "
+                        "the letter of enquiry and the quotation letter.",
+                        "Inside: the 5 principles of a good business letter, the full layout built step by step, and the "
+                        "2025 paper's Q3(1) enquiry for cosmetics and Q3(2) quotation for books written out as model "
+                        "letters. From the Harvest II workbook."],
+                 tags=["business letters B.Com", "letter of enquiry", "quotation letter", "business letter layout",
+                       "enquiry letter format"]),
+            dict(head="Order, Complaint & Circular Letters (2025 Paper Solved)",
+                 lines=["Order letter, complaint letter, reply to a complaint and circular letter for B.Com 3rd Sem "
+                        "English, SEP, Davangere University.",
+                        "Inside: what each letter must contain, and the 2025 paper's Q3.3 (order), Q3.4 (complaint) and "
+                        "Q3.5 (circular) written out as model letters, plus exam tips. From the Harvest II workbook."],
+                 tags=["order letter", "complaint letter", "circular letter", "adjustment letter",
+                       "business letters B.Com"]),
+            dict(head="All 39 Commercial Terms with Meanings & Memory Tricks",
+                 lines=["All 39 commercial terms with meanings for B.Com 3rd Sem English, SEP, Davangere University, "
+                        "from the Harvest II workbook, as animated flashcards with memory tricks.",
+                        "Terms: catalogue, quotation, firm offer, invoice, dispatch note, COD, agenda, status enquiry, "
+                        "dunning letters, warranty, bill of lading, FOB, FOR, demurrage, tariff, bill of exchange, hundi, "
+                        "bullion, liquid assets, repo rate, credit score, CIBIL score, crypto currency, blockchain, demat "
+                        "account, bull, bear, stag, Sensex, blue chips, dividend, scrip, slump, arbitrage, bucket shop, "
+                        "futures, hedging, hammering, wash sales.",
+                        "Asked in the 2025 paper: catalogue, invoice, agenda, warranty, tariff, demat account, bull, Sensex."],
+                 tags=["commercial terms", "commercial terms B.Com", "commercial terms meaning", "business terms",
+                       "Harvest II workbook"]),
+        ]),
     "papers/hindi-study-guide": dict(
-        playlist="B.Com 3rd Sem Hindi — Quick Revision (short lessons)", lang="hi",
-        suffix="Hindi Quick Revision | B.Com 3rd Sem",
-        tags=["B.Com 3rd semester Hindi", "Hindi revision", "Hindi exam tips"], names=None),
+        subject="Revision", lang="hi", page="hindi-preparation",
+        old_titles=["B.Com 3rd Sem Hindi — Quick Revision (short lessons)"],
+        playlist="B.Com 3rd Sem Hindi Quick Revision: 11 Short Lessons | Davangere University SEP",
+        playlist_lines=[
+            "The whole B.Com and BBA 3rd semester Hindi paper (SEP, Davangere University) in 11 short lessons of 2 to "
+            "3 minutes, explained in simple Hinglish: what to study, the six एकांकी, how to write व्याख्या and "
+            "टिप्पणी, the essays and अनुवाद.",
+            "For the full story and every exam answer, watch the animated Ekanki Kunj and Nibandh playlists."],
+        hashtags="#BCom3rdSem #DavangereUniversity #HindiRevision",
+        tags=["B.Com 3rd Sem Hindi", "Hindi quick revision", "BCom 3rd semester Hindi", "Ekanki Kunj"],
+        lessons=[
+            dict(head="B.Com 3rd Sem Hindi Paper: What to Study, What to Skip", tail="Overview",
+                 lines=["What is in the B.Com 3rd Sem Hindi paper (SEP, Davangere University): the sections, the marks "
+                        "and what to study first, in {minutes} minutes of simple Hinglish."],
+                 tags=["B.Com 3rd Sem Hindi paper pattern", "Hindi question paper pattern", "Hindi syllabus SEP"]),
+            dict(head="दो कलाकार (Do Kalakar) in {minutes} Minutes: Quick Revision",
+                 lines=["Do Kalakar (दो कलाकार) एकांकी by Bhagwati Charan Verma, revised in {minutes} minutes for B.Com "
+                        "3rd Sem Hindi (SEP, Davangere University)."], full="hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4",
+                 tags=["Do Kalakar ekanki", "दो कलाकार एकांकी", "Do Kalakar summary"]),
+            dict(head="राजरानी सीता (Rajrani Sita) in {minutes} Minutes: Quick Revision",
+                 lines=["Rajrani Sita (राजरानी सीता) एकांकी by Dr Ramkumar Verma, revised in {minutes} minutes for B.Com "
+                        "3rd Sem Hindi (SEP, Davangere University)."], full="hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4",
+                 tags=["Rajrani Sita ekanki", "राजरानी सीता", "Rajrani Sita summary"]),
+            dict(head="शिवाजी का सच्चा स्वरूप (Shivaji) in {minutes} Minutes: Quick Revision",
+                 lines=["Shivaji ka Sachcha Swaroop (शिवाजी का सच्चा स्वरूप) by Seth Govind Das, revised in {minutes} "
+                        "minutes for B.Com 3rd Sem Hindi (SEP, Davangere University)."],
+                 full="hindi-plays-animated/videos/hindi-play-3-shivaji.mp4",
+                 tags=["Shivaji ka Sachcha Swaroop", "शिवाजी का सच्चा स्वरूप", "Shivaji ka Saccha Swaroop"]),
+            dict(head="सूखी डाली (Sukhi Dali) in {minutes} Minutes: Quick Revision",
+                 lines=["Sukhi Dali (सूखी डाली) by Upendranath Ashk, revised in {minutes} minutes for B.Com 3rd Sem Hindi "
+                        "(SEP, Davangere University)."], full="hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4",
+                 tags=["Sukhi Dali ekanki", "सूखी डाली", "Sookhi Daali"]),
+            dict(head="एक दिन (Ek Din) in {minutes} Minutes: Quick Revision",
+                 lines=["Ek Din (एक दिन) by Lakshminarayan Mishra, revised in {minutes} minutes for B.Com 3rd Sem Hindi "
+                        "(SEP, Davangere University)."], full="hindi-plays-animated/videos/hindi-play-5-ek-din.mp4",
+                 tags=["Ek Din ekanki", "एक दिन एकांकी"]),
+            dict(head="माँ (Maa) Ekanki in {minutes} Minutes: Quick Revision",
+                 lines=["Maa (माँ) by Vishnu Prabhakar, revised in {minutes} minutes for B.Com 3rd Sem Hindi (SEP, "
+                        "Davangere University)."], full="hindi-plays-animated/videos/hindi-play-6-maa.mp4",
+                 tags=["Maa ekanki", "माँ एकांकी", "Vishnu Prabhakar"]),
+            dict(head="How to Write व्याख्या, टिप्पणी & the 10-Mark Summary",
+                 lines=["How to write सप्रसंग व्याख्या (annotation), टिप्पणी (short notes) and the 10-mark एकांकी summary "
+                        "in the B.Com 3rd Sem Hindi exam (SEP, Davangere University), in {minutes} minutes."],
+                 tags=["saprasang vyakhya", "सप्रसंग व्याख्या", "Hindi tippani", "how to write annotation Hindi"]),
+            dict(head="कर और बीमा निबंध (Tax & Insurance Essay): Quick Revision",
+                 lines=["कर (Tax) and बीमा (Insurance) essays revised in {minutes} minutes for B.Com 3rd Sem Hindi (SEP, "
+                        "Davangere University)."], full="hindi-essays-animated/videos/hindi-essay-2-kar.mp4",
+                 tags=["Kar essay in Hindi", "Bima essay in Hindi", "कर पर निबंध", "बीमा पर निबंध"]),
+            dict(head="बैंक और कुटीर उद्योग निबंध (Bank & Cottage Industry): Quick Revision",
+                 lines=["बैंक (Bank) and कुटीर तथा लघु उद्योग essays revised in {minutes} minutes for B.Com 3rd Sem Hindi "
+                        "(SEP, Davangere University)."], full="hindi-essays-animated/videos/hindi-essay-1-bank.mp4",
+                 tags=["Bank essay in Hindi", "बैंक पर निबंध", "Kutir tatha Laghu Udyog"]),
+            dict(head="अनुवाद (Anuvad) and Last-Minute Hindi Exam Tips",
+                 lines=["अनुवाद (translation) and last-minute revision tips for the B.Com 3rd Sem Hindi exam (SEP, "
+                        "Davangere University), in {minutes} minutes."],
+                 full="hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4",
+                 tags=["Anuvad Hindi", "अनुवाद", "Hindi exam tips"]),
+        ]),
 }
 
 
-def title_for(lesson, cfg, i):
-    base = lesson["title"]
-    roman = (cfg.get("roman") or [None] * 99)[i]
-    if roman:                                   # "दो कलाकार — वर्मा" -> "दो कलाकार (Do Kalakar) — वर्मा"
-        head, _, rest = base.partition(" — ")
-        base = f"{head} ({roman})" + (f" — {rest}" if rest else "")
-    for t in (f"{base} | {cfg['suffix']}", f"{base} | B.Com 3rd Sem", base):
+def tag_chars(tags):
+    """YouTube's 500-character tag limit: each tag counts, plus 2 quotes if it has a space, plus a separator."""
+    return sum(len(t) + (2 if " " in t else 0) + 1 for t in tags)
+
+
+def fit_tags(*groups, limit=480):
+    out, seen = [], set()
+    for t in (t for g in groups for t in g):
+        if t.lower() not in seen and tag_chars(out + [t]) <= limit:
+            out.append(t); seen.add(t.lower())
+    return out
+
+
+def title_for(head, tails):
+    for t in (head + x for x in tails):
         if len(t) <= 100:
             return t
-    return base[:99] + "…"
+    raise SystemExit(f"title too long even without its tail ({len(head)}): {head}")
+
+
+def stamp(s):
+    return f"{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60}:{s % 60:02d}"
+
+
+def check(text, english, what):
+    assert "<" not in text and ">" not in text, f"YouTube refuses < and > in {what}"
+    assert not (english and DEV.search(text)), f"Devanagari in an English lesson's {what}: {text[:80]}"
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--thumbs", default=os.path.join(HERE, "thumbs"), help="folder with <video basename>.png thumbnails")
+    a = ap.parse_args()
+    chp = os.path.join(HERE, "chapters.json")
+    chapters = json.load(open(chp, encoding="utf-8")) if os.path.exists(chp) else {}
     out = {"playlists": []}
     for folder, cfg in COURSES.items():
         c = json.load(open(os.path.join(ROOT, folder, "course.json"), encoding="utf-8"))
-        n = len(c["lessons"])
-        pl = {"id": c["id"], "title": cfg["playlist"][:150],
-              "description": f"{c['about']}\n\nNotes, solved papers and all video lessons: {SITE}\n\n{SIGN}", "videos": []}
-        for i, l in enumerate(c["lessons"]):
-            tags = list(cfg["tags"]) + ([cfg["names"][i]] if cfg["names"] else [])
-            pl["videos"].append({
-                "file": f"{folder}/{l['file']}",
-                "title": title_for(l, cfg, i),
-                "description": (f"{l['title']}\nLesson {i + 1} of {n} — {c['name']}\n\n{c['about']}\n\n"
-                                f"Notes, solved papers and all video lessons: {SITE}\n\n{SIGN}"),
-                "tags": tags, "lang": cfg["lang"]})
+        n, eng, page = len(c["lessons"]), cfg["lang"] == "en", f"{SITE}#/{cfg['page']}"
+        assert n == len(cfg["lessons"]), f"{folder}: {n} lessons in course.json, {len(cfg['lessons'])} here"
+        links = f"Notes, solved papers and all video lessons: {SITE}\nThis course on the website: {page}"
+        pl = {"id": c["id"], "title": cfg["playlist"][:150], "old_titles": cfg["old_titles"],
+              "description": "\n".join(cfg["playlist_lines"]) + f"\n\n{links}\n\n{SIGN}\n{cfg['hashtags']}", "videos": []}
+        check(pl["title"] + pl["description"], eng, f"{c['id']} playlist")
+        for i, (l, m) in enumerate(zip(c["lessons"], cfg["lessons"])):
+            base = os.path.splitext(os.path.basename(l["file"]))[0]
+            mins = str(max(1, round(l.get("minutes", 2))))
+            head = m["head"].replace("{minutes}", mins)
+            title = title_for(head, TAIL[m.get("tail", cfg["subject"])])
+            ch = chapters.get(base, [])
+            parts = ["\n".join(x.replace("{minutes}", mins) for x in m["lines"]),
+                     f"Lesson {i + 1} of {n} · {WHO}"]
+            if m.get("full"):
+                parts.append(f"Full animated lesson with every exam answer: {{video:{m['full']}}}")
+            if ch:
+                parts.append("Chapters\n" + "\n".join(f"{stamp(t)} {name}" for t, name in ch))
+            parts += [f"All {n} lessons in order (playlist): {{playlist}}", links, f"{SIGN}\n{cfg['hashtags']}"]
+            desc = "\n\n".join(parts)
+            tags = fit_tags(m["tags"], cfg["tags"], COMMON)
+            check(title + desc + " ".join(tags), eng, base)
+            assert len(desc) <= 4800, (base, len(desc))
+            v = {"file": f"{folder}/{l['file']}", "title": title, "description": desc, "tags": tags, "lang": cfg["lang"]}
+            if ch:
+                v["chapters"] = [{"t": t, "title": name} for t, name in ch]
+            thumb = os.path.join(a.thumbs, base + ".png")
+            if os.path.exists(thumb):
+                v["thumbnail"] = os.path.relpath(thumb, ROOT) if thumb.startswith(ROOT + os.sep) else thumb
+            pl["videos"].append(v)
         out["playlists"].append(pl)
-    p = os.path.join(os.path.dirname(__file__), "manifest.json")
+    p = os.path.join(HERE, "manifest.json")
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"wrote {p}: {sum(len(x['videos']) for x in out['playlists'])} videos in {len(out['playlists'])} playlists")
+    vids = [v for x in out["playlists"] for v in x["videos"]]
+    print(f"wrote {p}: {len(vids)} videos in {len(out['playlists'])} playlists, "
+          f"{sum('chapters' in v for v in vids)} with chapters, {sum('thumbnail' in v for v in vids)} with thumbnails")
 
 
 if __name__ == "__main__":
