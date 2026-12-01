@@ -6,3 +6,6 @@ Thumbs.db
 node_modules
 .env*
 sessions/.redact
+
+# temporary file while brand.py re-encodes a lesson video
+*.branding.mp4
