@@ -214,7 +214,9 @@ def stage_slide(sl, starts, chars):
                 for (pid, txt) in props.get(a[1], []):
                     if txt == a[3]:
                         js.append(f'tl.to("#{pid}", {{opacity: 0, duration: .2}}, {t:.3f});')
-                js.append(f'tl.fromTo("#{fid}", {{left: {x1 - 70}, top: 300, opacity: 1, scale: 1.3}}, {{left: {x2 - 70}, top: 300, duration: 1.0, ease: "power1.inOut"}}, {t:.3f});')
+                # set + to, not fromTo: fromTo renders its start (visible) state from time 0
+                js.append(f'tl.set("#{fid}", {{left: {x1 - 70}, top: 300, opacity: 1, scale: 1.3}}, {t:.3f});')
+                js.append(f'tl.to("#{fid}", {{left: {x2 - 70}, duration: 1.0, ease: "power1.inOut"}}, {t + .01:.3f});')
                 js.append(f'tl.to("#{fid}", {{opacity: 0, duration: .2}}, {t + 1.05:.3f});')
                 js.append(f'tl.fromTo("#p{bi}_{ai}", {{opacity: 0, scale: .4}}, {{opacity: 1, scale: 1, duration: .35, ease: "back.out(2.5)"}}, {t + 1.0:.3f});')
                 ln = max(ln, 1.45)
