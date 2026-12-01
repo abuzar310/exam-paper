@@ -1,5 +1,5 @@
 {
- "built": "02 December 2026, 12:21 AM IST",
+ "built": "02 December 2026, 02:40 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -2283,13 +2283,15 @@
      "title": "The Overcoat — Nikolai Gogol",
      "src": "papers/english-animated/videos/english-1-the-overcoat.mp4?v=b20797bd",
      "size": "17.1 MB",
-     "minutes": 15.1
+     "minutes": 15.1,
+     "youtube": "jItjuTLbiDI"
     },
     {
      "title": "Kirubunkal — Ravikumar Neha",
      "src": "papers/english-animated/videos/english-2-kirubunkal.mp4?v=0565d8c5",
      "size": "15.3 MB",
-     "minutes": 15.4
+     "minutes": 15.4,
+     "youtube": "DTkblynnNh4"
     },
     {
      "title": "On the Way to Goregaon — Dr B. R. Ambedkar",
@@ -2330,42 +2332,48 @@
      "src": "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4?v=41bc1730",
      "size": "12.7 MB",
      "minutes": 13.6,
-     "en": "Do Kalakar (Two Artists) · Bhagwaticharan Verma"
+     "en": "Do Kalakar (Two Artists) · Bhagwaticharan Verma",
+     "youtube": "O7vFNItVgXw"
     },
     {
      "title": "राजरानी सीता — डॉ. रामकुमार वर्मा",
      "src": "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4?v=53fbfbde",
      "size": "17.6 MB",
      "minutes": 16.8,
-     "en": "Rajrani Sita (Queen Sita) · Dr Ramkumar Verma"
+     "en": "Rajrani Sita (Queen Sita) · Dr Ramkumar Verma",
+     "youtube": "DL4SGC71EoU"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
      "src": "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4?v=2a1e1046",
      "size": "13.6 MB",
      "minutes": 14.2,
-     "en": "Shivaji ka Saccha Swaroop (The True Shivaji) · Seth Govinddas"
+     "en": "Shivaji ka Saccha Swaroop (The True Shivaji) · Seth Govinddas",
+     "youtube": "qUUF-KUDtGA"
     },
     {
      "title": "सूखी डाली — उपेन्द्रनाथ ‘अश्क’",
      "src": "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4?v=e948ab07",
      "size": "16.7 MB",
      "minutes": 16.7,
-     "en": "Sukhi Dali (The Dry Branch) · Upendranath Ashk"
+     "en": "Sukhi Dali (The Dry Branch) · Upendranath Ashk",
+     "youtube": "7K3_20IuRaU"
     },
     {
      "title": "एक दिन — लक्ष्मीनारायण मिश्र",
      "src": "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4?v=4ad59fdc",
      "size": "17.7 MB",
      "minutes": 18.9,
-     "en": "Ek Din (One Day) · Lakshminarayan Mishra"
+     "en": "Ek Din (One Day) · Lakshminarayan Mishra",
+     "youtube": "o5tnZrNqvKI"
     },
     {
      "title": "माँ — विष्णु प्रभाकर",
      "src": "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4?v=02c137e8",
      "size": "15.4 MB",
      "minutes": 16.0,
-     "en": "Maa (Mother) · Vishnu Prabhakar"
+     "en": "Maa (Mother) · Vishnu Prabhakar",
+     "youtube": "ujCT2HBV5V0"
     }
    ],
    "guide": []
@@ -2433,74 +2441,85 @@
      "title": "What is in the Hindi paper — what to study, what to skip",
      "src": "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4?v=4cf2706b",
      "size": "1.4 MB",
-     "minutes": 1.9
+     "minutes": 1.9,
+     "youtube": "61Ytv7YkZ48"
     },
     {
      "title": "दो कलाकार (Two Artists) — भगवतीचरण वर्मा",
      "src": "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4?v=5ab4e234",
      "size": "2.2 MB",
      "minutes": 2.9,
-     "en": "Do Kalakar (Two Artists)"
+     "en": "Do Kalakar (Two Artists)",
+     "youtube": "YAeLXi37yIo"
     },
     {
      "title": "राजरानी सीता (Queen Sita) — डॉ. रामकुमार वर्मा",
      "src": "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4?v=93ef9a4b",
      "size": "2.1 MB",
      "minutes": 2.7,
-     "en": "Rajrani Sita (Queen Sita)"
+     "en": "Rajrani Sita (Queen Sita)",
+     "youtube": "5MEZ8p4MvpE"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
      "src": "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4?v=79bc0e32",
      "size": "1.7 MB",
      "minutes": 2.1,
-     "en": "Shivaji ka Saccha Swaroop (The True Shivaji)"
+     "en": "Shivaji ka Saccha Swaroop (The True Shivaji)",
+     "youtube": "-iqBrNvG2K4"
     },
     {
      "title": "सूखी डाली (The Dry Branch) — उपेन्द्रनाथ ‘अश्क’",
      "src": "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4?v=1350afc4",
      "size": "1.6 MB",
      "minutes": 2.1,
-     "en": "Sukhi Dali (The Dry Branch)"
+     "en": "Sukhi Dali (The Dry Branch)",
+     "youtube": "vXM1op0hIao"
     },
     {
      "title": "एक दिन (One Day) — लक्ष्मीनारायण मिश्र",
      "src": "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4?v=501fa16f",
      "size": "1.5 MB",
      "minutes": 1.9,
-     "en": "Ek Din (One Day)"
+     "en": "Ek Din (One Day)",
+     "youtube": "pn-kCBTGwDA"
     },
     {
      "title": "माँ (Mother) — विष्णु प्रभाकर",
      "src": "papers/hindi-study-guide/videos/hindi-07-maa.mp4?v=b37277c8",
      "size": "1.2 MB",
      "minutes": 1.6,
-     "en": "Maa (Mother)"
+     "en": "Maa (Mother)",
+     "youtube": "iskrcx_n0Pg"
     },
     {
      "title": "How to write: summary, सप्रसंग व्याख्या, टिप्पणी",
      "src": "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4?v=38e39ac6",
      "size": "1.6 MB",
-     "minutes": 2.1
+     "minutes": 2.1,
+     "youtube": "c_GSktEL4BA"
     },
     {
      "title": "Essays 1: कर (Tax) and बीमा (Insurance)",
      "src": "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4?v=84937ac9",
      "size": "1.5 MB",
-     "minutes": 2.0
+     "minutes": 2.0,
+     "youtube": "3oEpZGJAI6c"
     },
     {
      "title": "Essays 2: बैंक and कुटीर तथा लघु उद्योग",
      "src": "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4?v=5e5afaff",
      "size": "1.4 MB",
-     "minutes": 1.7
+     "minutes": 1.7,
+     "youtube": "2wX1WKRP5Ys"
     },
     {
      "title": "अनुवाद (Translation), revision and exam tips",
      "src": "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4?v=1e793ea5",
      "size": "1.6 MB",
      "minutes": 2.1,
-     "en": "Translation (Anuvad), revision and exam tips"
+     "en": "Translation (Anuvad), revision and exam tips",
+     "youtube": "FUFBg4Iqi_E"
     }
    ],
    "guide": [
