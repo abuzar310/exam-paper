@@ -72,7 +72,7 @@ b{{color:#9b2c1d}}
 .props{{margin-top:4px;display:flex;flex-direction:column;align-items:center;gap:3px}}
 .chip{{display:inline-block;background:#fff;border:2px solid #b9772e;border-radius:16px;padding:1px 12px;font-size:18px;white-space:nowrap}}
 .fly{{position:absolute;opacity:0;font-size:22px;border-width:3px}}
-.bubble{{position:absolute;top:22px;max-width:520px;background:#fff;border:3px solid #1f3b63;border-radius:18px;
+.bubble{{position:absolute;top:22px;max-width:540px;box-sizing:border-box;background:#fff;border:3px solid #1f3b63;border-radius:18px;
  padding:10px 18px;font-size:26px;line-height:1.35;opacity:0;box-shadow:0 4px 12px rgba(0,0,0,.12)}}
 .bubble:after{{content:'';position:absolute;bottom:-18px;left:var(--tail);border:12px solid transparent;border-top:16px solid #1f3b63}}
 .bubble .who{{font-size:16px;font-weight:700;color:#1f3b63;display:block;line-height:1.2}}
@@ -181,7 +181,7 @@ def stage_slide(sl, starts, chars):
             elif k == "bubble":
                 bid = f"b{bi}_{ai}"
                 x = xs[a[1]]
-                left = min(max(x - 110, 30), W - 560)
+                left = min(max(x - 110, 30), W - 590)
                 tail = max(min(x - left - 12, 480), 24)
                 c = chars[a[1]]
                 bubbles.append(f'<div class="bubble" id="{bid}" style="left:{left}px;--tail:{tail}px">'
