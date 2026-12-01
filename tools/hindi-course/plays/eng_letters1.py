@@ -1,4 +1,4 @@
-# English Lesson 4: business letters 1 — principles, layout, letter of enquiry, quotation.
+# English Lesson 4: business letters 1 — principles, layout, letter of enquiry, quotation. Pure English.
 # Sources: notes/english/harvest-ii-workbook.md pp.1-12, notes/english/model-business-letters.md,
 # papers/english-sem3-dec-2025/answers.md Q3(1), Q3(2) (Dec 2025 paper 54302, Part II).
 MAP = ["Basics", "Layout", "Enquiry", "Quotation", "Recap"]
@@ -18,25 +18,35 @@ PARTS = [
     ("encl", "Enclosure", "Encl: Brochure", 240, 494, 300, 18, 560),
 ]
 SAY = {
-    "lh": ("सबसे ऊपर होता है लेटर हेड। इसमें फ़र्म का नाम, पता, ईमेल, वेबसाइट और फ़ोन नंबर होते हैं। ज़्यादातर कंपनियाँ छपा हुआ लेटर हेड इस्तेमाल करती हैं, जिसमें नाम, लोगो और पता होता है।",
+    "lh": ("At the very top is the letter head. It has the name of the firm, its address, email, website and phone number. "
+           "Most companies use a printed letter head with their name, logo and address.",
            "Top: the letter head. Firm's name, address, email, website, phone."),
-    "ref": ("उसके नीचे बाईं तरफ़ रेफ़रेंस नंबर। यह लेटर का नंबर, डिपार्टमेंट और साल बताता है, ताकि बाद में लेटर आसानी से ढूँढा जा सके। जैसे, सी बी डी स्लैश दो सौ अठारह स्लैश दो हज़ार पच्चीस।",
+    "ref": ("Below it, on the left, is the reference number. It shows the letter number, the department and the year. "
+            "It helps the firm find the letter later. For example, C B D slash 218 slash 2025.",
             "Reference number, left side: letter number, department, year."),
-    "date": ("फिर तारीख़। दिन, महीने का पूरा नाम और साल पूरा लिखो, कोई शॉर्ट फ़ॉर्म नहीं। जैसे, बारह जुलाई दो हज़ार पच्चीस।",
+    "date": ("Next comes the date. Write the day, the full name of the month, and the full year. Do not use short forms. "
+             "For example, 12 July 2025.",
              "Date: day, full month name, full year. No short forms."),
-    "to": ("फिर टू एड्रेस, यानी जिसे लेटर भेज रहे हो, उस व्यक्ति या फ़र्म का नाम और पूरा पता। यह भी बाईं तरफ़, तारीख़ के नीचे।",
+    "to": ("Then the to address. This is the name and full address of the person or firm who will receive the letter. "
+           "It is written on the left, below the date.",
            "To address: name and full address of the receiver, on the left."),
-    "sal": ("फिर सैल्यूटेशन, यानी अभिवादन। बिज़नेस लेटर फ़ॉर्मल होता है, इसलिए डिअर सर, या डिअर मिस्टर के बाद सरनेम। फ़र्म को लिख रहे हो तो मेसर्स लगाते हैं, और जेंडर पता न हो तो डिअर कस्टमर।",
+    "sal": ("Next is the salutation, which means the greeting. A business letter is formal, so write Dear Sir, or Dear Mister "
+            "followed by the surname. For a firm, we use Messrs. If you do not know the reader, write Dear Customer.",
             "Salutation: Dear Sir, or Dear Mr plus surname. Formal."),
-    "sub": ("फिर सब्जेक्ट लाइन। एक लाइन में बताती है कि लेटर किस बारे में है। यह सैल्यूटेशन के बाद, और बॉडी से पहले आती है। यह याद रखना, सवाल बन सकता है।",
+    "sub": ("Then the subject line. In one line, it tells the reader what the letter is about. It comes after the salutation "
+            "and before the body. Remember this. It can come as a question.",
             "Subject: one line, after the salutation and before the body."),
-    "body": ("फिर बॉडी, यानी असली बात। मुख्य बात से शुरू करो, उसे डीटेल में समझाओ, और फिर ख़त्म करो। छोटे और साफ़ पैराग्राफ़।",
+    "body": ("Then the body. This is the main message. Introduce the main point, explain it in detail, and then conclude. "
+             "Keep the paragraphs short and clear.",
              "Body: introduce the message, explain it, conclude it."),
-    "close": ("फिर कॉम्प्लिमेंटरी क्लोज़, यानी विनम्र विदाई। बिज़नेस लेटर में स्टैंडर्ड है, यॉर्स फ़ेथफ़ुली। यॉर्स सिंसियरली थोड़ी नज़दीकी दिखाने के लिए।",
+    "close": ("Then the complimentary close. It is a polite way of saying goodbye. The standard close for a business letter is "
+              "Yours faithfully. Yours sincerely is used when the writer knows the reader a little.",
               "Close: 'Yours faithfully' is standard for business letters."),
-    "sign": ("फिर सिग्नेचर, नाम और पद, जैसे प्रोप्राइटर या सेल्स मैनेजर। साइन दिखाता है कि लिखने वाला हर बात की ज़िम्मेदारी लेता है।",
+    "sign": ("Then the signature, with the name and the designation, such as Proprietor or Sales Manager. The signature shows "
+             "that the writer takes responsibility for everything in the letter.",
              "Signature, name and designation, e.g. Proprietor."),
-    "encl": ("और आख़िर में, अगर साथ में कुछ भेजा है, जैसे ब्रोशर या पैम्फ़लेट, तो एन्क्लोज़र में उसका नाम लिखते हैं।",
+    "encl": ("And at the end, if something is sent with the letter, like a brochure or a pamphlet, we write its name after "
+             "the word Enclosure.",
              "Enclosure: list anything sent with the letter, like a brochure."),
 }
 
@@ -50,11 +60,13 @@ for pid, lab, text, x, y, w, size, lx in PARTS:
     layout_beats.append(dict(do=[("clear",), ("in", pid, "left"), ("in", "L" + pid, "pop"), ("arrow", "L" + pid, pid, None, GOLD),
                                  ("cam", (lo + hi) / 2, y, zoom)], say=say, en=en))
 layout_beats.append(dict(do=[("cam", 640, 282, 1), ("clear",), ("key", "10 parts")],
-                         say="अब पूरा पेज देखो। लेटर हेड, रेफ़रेंस, तारीख़, टू एड्रेस, सैल्यूटेशन, सब्जेक्ट, बॉडी, क्लोज़, सिग्नेचर, और एन्क्लोज़र। यही ढाँचा हर बिज़नेस लेटर का है, चाहे वह एन्क्वायरी हो या क्वोटेशन।",
+                         say="Now look at the whole page. Letter head, reference, date, to address, salutation, subject, body, "
+                             "close, signature and enclosure. Every business letter uses this same frame, whether it is an "
+                             "enquiry or a quotation.",
                          en="The full page: the same frame for every business letter."))
 
 LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-quotation",
-                title="Business Letters 1 — Layout, Enquiry, Quotation", map=MAP, slides=[
+                title="Business Letters 1 — Layout, Enquiry, Quotation", map=MAP, lang="en-IN", pace=0.82, slides=[
  # ------------------------------------------------------------------ basics
  dict(kind="scene", title="Business letters: how buying and selling talks", section="Basics", theme="sky", els=[
    dict(id="hd", kind="head", t="Part II · Writing Skills", x=640, y=80, size=44),
@@ -71,16 +83,21 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
    dict(id="c6", kind="chip", t="6 Commercial terms", color="#555", x=640, y=465, size=22),
   ], beats=[
    dict(do=[("in", "hd", "zoom"), ("in", "six", "up")],
-        say="नमस्ते दोस्तों। इंग्लिश पेपर का पार्ट टू है राइटिंग स्किल्स। इसमें छह सवाल आते हैं, हर एक पाँच मार्क्स का, यानी तीस मार्क्स, और कोई चॉइस नहीं। मतलब सब लिखने हैं।",
+        say="Hello friends. Part Two of your English paper is Writing Skills. It has six questions. Each question carries "
+            "five marks, so thirty marks in all. And there is no choice. You must write all six.",
         en="Part II: six questions, five marks each, thirty marks, no choice."),
    dict(do=[("in", "buyer", "left"), ("in", "buyerl", "up"), ("in", "seller", "right"), ("in", "sellerl", "up")],
-        say="जब ख़रीदने वाला और बेचने वाला आमने-सामने नहीं मिल सकते, तो बिज़नेस लेटर्स और ईमेल से बात होती है। यही है बिज़नेस कम्युनिकेशन।",
+        say="When a buyer and a seller cannot meet face to face, they talk through letters and emails. "
+            "This is called business communication.",
         en="When buyer and seller can't meet, they talk through letters and emails."),
    dict(do=[("in", "c1", "pop"), ("flow", "buyer", "seller", "✉️", 2), ("in", "c2", "pop"), ("flow", "seller", "buyer", "✉️", 2), ("in", "c3", "pop")],
-        say="वर्कबुक कहती है, पहले एन्क्वायरी की जाती है, फिर क्वोटेशन आता है, फिर ऑर्डर दिया जाता है, सामान आता है और पेमेंट होता है। यानी हर बिज़नेस एक लेटर से शुरू होता है।",
+        say="Your workbook puts it simply. An enquiry is made, a quotation is received, an order is placed, the goods are "
+            "received, and payment is made. So every business deal begins with a letter.",
         en="An enquiry is made, a quotation comes, an order is placed."),
    dict(do=[("in", "c4", "pop"), ("in", "c5", "pop"), ("in", "c6", "pop"), ("key", "Enquiry"), ("key", "Quotation")],
-        say="पेपर के छह सवाल इसी क्रम में आते हैं। एन्क्वायरी, क्वोटेशन, ऑर्डर, कम्प्लेंट, सर्कुलर, और कमर्शियल टर्म्स। आज के वीडियो में पहले लेटर का ढाँचा, और फिर पहले दो लेटर, एन्क्वायरी और क्वोटेशन।",
+        say="The six questions in your paper follow this order. Enquiry, quotation, order, complaint, circular, and "
+            "commercial terms. In this video, we will learn the layout of a letter first, and then the first two letters, "
+            "the enquiry and the quotation.",
         en="Today: the letter layout, then enquiry and quotation letters."),
   ]),
  dict(kind="points", title="5 principles of a good business letter", section="Basics", lines=[
@@ -91,21 +108,28 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "• **You attitude:** “**You** can avail round-the-clock service”, not “We will be open 24 hours”",
   "🔑 Business letters are more formal than personal letters"],
   beats=[
-   dict(show=0, say="पहले, अच्छे बिज़नेस लेटर के पाँच सिद्धांत, यानी प्रिंसिपल्स। एक, स्ट्रक्चर। लेटर का लेआउट साफ़-सुथरा हो, अच्छा पेपर हो, और मार्जिन ठीक हों।",
+   dict(show=0, say="First, the five principles of a good business letter. One, structure. The layout should be neat, the paper "
+                    "should be good, and the margins should be proper.",
         en="1. Structure: neat layout, good paper, proper margins."),
-   dict(show=1, say="दो, कंटेंट। यह सबसे ज़रूरी है। बात साफ़, छोटी और सीधी हो, ताकि कोई दूसरा मतलब न निकले।",
+   dict(show=1, say="Two, content. This is the most important principle. The message should be clear, brief and to the point, "
+                    "so that it cannot have a second meaning.",
         en="2. Content: clear, brief, to the point."),
-   dict(show=2, say="तीन, क्लैरिटी और ब्रेविटी। पक्के शब्द इस्तेमाल करो। वर्कबुक का उदाहरण, आई रिसीव्ड योर लेटर रीसेंटली मत लिखो, लिखो आई रिसीव्ड योर लेटर येस्टरडे।",
+   dict(show=2, say="Three, clarity and brevity. Use exact words. Your workbook gives an example. Do not write, I received your "
+                    "letter recently. Write, I received your letter yesterday.",
         en="3. Clarity: say 'yesterday', not 'recently'."),
-   dict(show=3, say="चार, फ़ॉर्मल कर्टसी, यानी विनम्रता। प्लीज़, थैंक यू, सॉरी। ग्राहक रूखा लिखे, तब भी जवाब विनम्र होना चाहिए।",
+   dict(show=3, say="Four, formal courtesy, which means politeness. Use please, thank you, and sorry. Even if a customer writes "
+                    "rudely, your reply must be polite.",
         en="4. Courtesy: please, thank you, sorry. Always polite."),
-   dict(show=4, say="पाँच, यू एटिट्यूड। पढ़ने वाले के फ़ायदे की बात करो। वी विल बी ओपन ट्वेंटी फ़ोर आवर्स के बजाय लिखो, यू कैन अवेल राउंड द क्लॉक सर्विस।",
+   dict(show=4, say="Five, the you attitude. Write about the reader's benefit. Instead of, we will be open twenty four hours, "
+                    "write, you can avail round the clock service.",
         en="5. You attitude: write from the reader's side."),
-   dict(show=5, say="और याद रखो, बिज़नेस लेटर पर्सनल लेटर से कहीं ज़्यादा फ़ॉर्मल होता है।", en="Business letters are more formal than personal ones."),
+   dict(show=5, say="And remember, a business letter is much more formal than a personal letter.",
+        en="Business letters are more formal than personal ones."),
   ]),
  # ------------------------------------------------------------------ layout
  dict(kind="scene", title="The layout: a business letter builds itself", section="Layout", theme="paper", els=layout_els, beats=[
-   dict(do=[], say="अब सबसे ज़रूरी चीज़, लेटर का लेआउट। हम चेतन बुक्स, दावणगेरे का असली मॉडल लेटर बनाएँगे, एक-एक हिस्सा, उसकी सही जगह पर।",
+   dict(do=[], say="Now the most important thing, the layout of the letter. We will build a real model letter from Chetan Books, "
+                   "Davangere, one part at a time, each in its correct place.",
         en="Now the layout. We build a real model letter, part by part."),
    *layout_beats]),
  dict(kind="points", title="Small rules that win marks", section="Layout", lines=[
@@ -115,22 +139,28 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "• **Attention line** (optional): Attention: D K Sharma, Sales Manager",
   "• Close on the left: **Yours faithfully,** → signature → (NAME) → designation"],
   beats=[
-   dict(show=0, say="कुछ छोटे नियम जो मार्क्स दिलाते हैं। एक, ओपन पंक्चुएशन। आजकल एड्रेस की लाइनों के आख़िर में कॉमा या फ़ुल स्टॉप नहीं लगाते।",
+   dict(show=0, say="Here are some small rules that win marks. One, open punctuation. Today we do not put commas or full stops "
+                    "at the end of the address lines.",
         en="Open punctuation: no commas at the end of address lines."),
-   dict(show=1, say="दो, फ़र्म को लिख रहे हो तो मेसर्स, किसी व्यक्ति को तो डिअर मिस्टर या मिस के बाद सरनेम, और न पता हो तो डिअर कस्टमर।",
+   dict(show=1, say="Two, when you write to a firm, use Messrs. When you write to a person, use Dear Mister or Dear Miss with "
+                    "the surname. If you do not know the reader, write Dear Customer.",
         en="Messrs for a firm; Dear Mr or Ms plus surname for a person."),
-   dict(show=2, say="तीन, जवाब वाले लेटर में, जैसे क्वोटेशन, एक लाइन में अवर रेफ़ नंबर, योर रेफ़ नंबर, और तारीख़।",
+   dict(show=2, say="Three, in a reply letter, like a quotation, write Our Ref. Number, Your Ref. Number, and the date in one line.",
         en="Replies show Our Ref. No. and Your Ref. No. with the date."),
-   dict(show=3, say="चार, अटेंशन लाइन, जैसे अटेंशन, डी के शर्मा, सेल्स मैनेजर। यह ज़रूरी नहीं, पर जल्दी काम के लिए लिखते हैं।",
+   dict(show=3, say="Four, the attention line. For example, Attention, D K Sharma, Sales Manager. It is optional, but it helps "
+                    "the letter reach the right person quickly.",
         en="Optional attention line, e.g. Attention: Sales Manager."),
-   dict(show=4, say="और पाँच, क्लोज़ अब बाईं तरफ़ लिखते हैं। यॉर्स फ़ेथफ़ुली, फिर साइन, फिर ब्रैकेट में नाम, और नीचे पद।",
+   dict(show=4, say="And five, the close is now written on the left side. Yours faithfully, then the signature, then the name in "
+                    "brackets, and the designation below it.",
         en="Close on the left: Yours faithfully, signature, name, designation."),
   ]),
  dict(kind="scene", title="Quick check: the layout", section="Layout", theme="night", els=[
    dict(id="q1", kind="quiz", t="Where does the subject line go?", ans="After the salutation, before the body", x=640, y=250),
   ], beats=[
-   dict(do=[("quiz", "q1", 5)], say="चलो टेस्ट करें। सब्जेक्ट लाइन कहाँ आती है? पाँच सेकंड में सोचो।", en="Quiz: where does the subject line go? Five seconds."),
-   dict(do=[("reveal", "q1"), ("key", "Sub: after Dear Sir")], say="सही जवाब। सैल्यूटेशन के बाद, और बॉडी से पहले। यानी डिअर सर के ठीक नीचे।",
+   dict(do=[("quiz", "q1", 5)], say="Let us test ourselves. Where does the subject line go? Think for five seconds.",
+        en="Quiz: where does the subject line go? Five seconds."),
+   dict(do=[("reveal", "q1"), ("key", "Sub: after Dear Sir")],
+        say="The answer is: after the salutation and before the body. That means just below Dear Sir.",
         en="Answer: after the salutation, before the body."),
   ]),
  # ------------------------------------------------------------------ enquiry
@@ -148,17 +178,20 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
    dict(id="k6", kind="chip", t="transport · tax", color=GREEN, x=840, y=400, size=21),
    dict(id="k7", kind="chip", t="time for supply", color=RED, x=650, y=460, size=21),
   ], beats=[
-   dict(do=[("in", "hd", "zoom")], say="अब पहला लेटर, लेटर ऑफ़ एन्क्वायरी। वर्कबुक कहती है, सारे बिज़नेस एन्क्वायरी से ही शुरू होते हैं।",
+   dict(do=[("in", "hd", "zoom")], say="Now the first letter, the letter of enquiry. Your workbook says that all business activities "
+                                        "begin with enquiries.",
         en="Letter 1: the enquiry. All business begins with an enquiry."),
    dict(do=[("in", "buyer", "left"), ("in", "buyerl", "up"), ("in", "seller", "right"), ("in", "sellerl", "up"),
             ("flow", "buyer", "seller", "✉️", 3), ("arrow", "buyer", "seller", "Enquiry", BLUE), ("key", "Buyer → Seller")],
-        say="एन्क्वायरी कौन लिखता है? ख़रीदने वाला, यानी बायर, बेचने वाले को, यानी सेलर को। कोई भी ट्रेडर, बिज़नेसमैन, बायर या सेलर किसी दूसरे को एन्क्वायरी लिख सकता है।",
+        say="Who writes an enquiry? The buyer writes it to the seller. In fact, any trader, businessman, buyer or seller "
+            "may write a letter of enquiry to another.",
         en="The buyer writes it to the seller, asking for details."),
    dict(do=[("in", "k1", "pop"), ("in", "k2", "pop"), ("in", "k3", "pop")],
-        say="एन्क्वायरी में क्या पूछते हैं? सामान की कीमत, क्वालिटी और टाइप, और डिस्काउंट।",
+        say="What does an enquiry ask about? The price of the goods, their quality and type, and the discount.",
         en="It asks about price, quality or type, and discount."),
    dict(do=[("in", "k4", "pop"), ("in", "k5", "pop"), ("in", "k6", "pop"), ("in", "k7", "pop")],
-        say="और पेमेंट का तरीक़ा, वारंटी या गारंटी, ट्रांसपोर्ट और टैक्स, और सप्लाई में कितना समय लगेगा। इन्हें नंबर डालकर लिस्ट में लिखते हैं।",
+        say="It also asks about the mode of payment, the warranty or guarantee, transport and tax, and the time needed "
+            "for supply. We write these as a numbered list.",
         en="Also payment, warranty, transport, tax, and time for supply."),
   ]),
  dict(kind="scene", title="The enquiry body: 3 paragraphs", section="Enquiry", theme="paper", els=[
@@ -170,13 +203,16 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
    dict(id="ex3", kind="text", t="“Please reply within a week.”", x=1060, y=400, w=320, size=19, color=RED),
   ], beats=[
    dict(do=[("in", "p1", "up"), ("in", "ex1", "fade")],
-        say="एन्क्वायरी की बॉडी तीन पैराग्राफ़ में लिखो। पहला, आप कौन हो और क्यों लिख रहे हो। जैसे, आई एम द ओनर ऑफ़ अ कॉस्मेटिक्स शॉप इन दावणगेरे।",
+        say="Write the body of an enquiry in three paragraphs. Paragraph one says who you are and why you are writing. "
+            "For example, I am the owner of a cosmetics shop in Davangere.",
         en="Paragraph 1: who you are and why you write."),
    dict(do=[("in", "p2", "up"), ("arrow", "p1", "p2"), ("in", "ex2", "fade")],
-        say="दूसरा, नंबर डालकर उन बातों की लिस्ट, जो आपको जाननी हैं। कीमत, डिस्काउंट, वारंटी, पेमेंट, सप्लाई का समय।",
+        say="Paragraph two is a numbered list of the details you want to know. Price, discount, warranty, payment, "
+            "and the time for supply.",
         en="Paragraph 2: a numbered list of what you want to know."),
    dict(do=[("in", "p3", "up"), ("arrow", "p2", "p3"), ("in", "ex3", "fade"), ("key", "3 paragraphs")],
-        say="तीसरा, कैटलॉग माँगो, जल्दी जवाब माँगो, और थैंक यू लिखो। वर्कबुक के मॉडल में लिखा है, ऑनली आफ़्टर द रिसीट ऑफ़ योर रिप्लाई विल वी डिसाइड, यानी जवाब आने के बाद ही ऑर्डर का फ़ैसला करेंगे।",
+        say="Paragraph three asks for the catalogue and a quick reply, and says thank you. The workbook model says, only "
+            "after the receipt of your reply will we decide whether to place an order.",
         en="Paragraph 3: ask for the catalogue and a quick reply. Thank you."),
   ]),
  dict(kind="points", title="2025 paper Q3(1): Enquiry for cosmetics — the answer", section="Enquiry", lines=[
@@ -187,13 +223,16 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "**Sub: Enquiry for cosmetic items.**",
   "I am the owner of a cosmetics shop in Davangere. I wish to purchase a stock of different cosmetic items for my shop. Please send your latest catalogue and quote for the following."],
   beats=[
-   dict(show=0, say="अब पिछले साल का सवाल। थिंक दैट यू आर द ओनर ऑफ़ अ कॉस्मेटिक्स शॉप, राइट अ लेटर ऑफ़ एन्क्वायरी। जवाब लिखते हैं। सबसे ऊपर हेडिंग, लक्ष्मी कॉस्मेटिक्स, बाज़ार स्ट्रीट, दावणगेरे।",
+   dict(show=0, say="Now last year's question. Think that you are the owner of a cosmetics shop. Write a letter of enquiry. "
+                    "Let us write the answer. At the top, the heading. Lakshmi Cosmetics, Bazaar Street, Davangere.",
         en="2025 question: cosmetics shop owner, write an enquiry. Heading first."),
-   dict(show=1, say="फिर तारीख़, बारह अगस्त दो हज़ार पच्चीस।", en="Date: 12 August 2025."),
-   dict(show=2, say="फिर टू एड्रेस। द सेल्स मैनेजर, कर्नाटक कॉस्मेटिक्स, इंडस्ट्रियल एरिया, हुबली।", en="To: The Sales Manager, Karnataka Cosmetics, Hubli."),
-   dict(show=3, say="डिअर सर।", en="Dear Sir,"),
-   dict(show=4, say="सब्जेक्ट, एन्क्वायरी फ़ॉर कॉस्मेटिक आइटम्स।", en="Subject: Enquiry for cosmetic items."),
-   dict(show=5, say="पहला पैराग्राफ़। आई एम द ओनर ऑफ़ अ कॉस्मेटिक्स शॉप इन दावणगेरे। आई विश टू पर्चेज़ अ स्टॉक ऑफ़ डिफ़रेंट कॉस्मेटिक आइटम्स फ़ॉर माय शॉप। प्लीज़ सेंड योर लेटेस्ट कैटलॉग एंड कोट फ़ॉर द फ़ॉलोइंग।",
+   dict(show=1, say="Then the date. 12 August 2025.", en="Date: 12 August 2025."),
+   dict(show=2, say="Then the to address. The Sales Manager, Karnataka Cosmetics, Industrial Area, Hubli.",
+        en="To: The Sales Manager, Karnataka Cosmetics, Hubli."),
+   dict(show=3, say="Dear Sir.", en="Dear Sir,"),
+   dict(show=4, say="Subject. Enquiry for cosmetic items.", en="Subject: Enquiry for cosmetic items."),
+   dict(show=5, say="Paragraph one. I am the owner of a cosmetics shop in Davangere. I wish to purchase a stock of different "
+                    "cosmetic items for my shop. Please send your latest catalogue and quote for the following.",
         en="Paragraph 1: who I am, what I want, send your catalogue."),
   ]),
  dict(kind="points", title="2025 Q3(1): Enquiry — the rest of the letter", section="Enquiry", lines=[
@@ -204,20 +243,24 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "I will place an order only after I receive your catalogue and quotation. Please reply within a week.",
   "Thank you.   **Yours faithfully,**   Proprietor"],
   beats=[
-   dict(show=0, say="दूसरा पैराग्राफ़, नंबर वाली लिस्ट। एक, फ़ेस क्रीम, शैम्पू, टॉयलेट सोप, टैल्कम पाउडर और लिपस्टिक, उनकी वैरायटी और पैक साइज़।",
+   dict(show=0, say="Paragraph two is the numbered list. One. Face cream, shampoo, toilet soap, talcum powder and lipstick, "
+                    "with the varieties and pack sizes.",
         en="Point 1: the items, varieties and pack sizes."),
-   dict(show=1, say="दो, हर आइटम की कीमत और ट्रेड डिस्काउंट।", en="Point 2: price of each item, trade discount."),
-   dict(show=2, say="तीन, क्वालिटी और वारंटी या गारंटी।", en="Point 3: quality and warranty."),
-   dict(show=3, say="चार, पेमेंट का तरीक़ा, सप्लाई का समय, और ट्रांसपोर्ट चार्ज।", en="Point 4: payment, supply time, transport charges."),
-   dict(show=4, say="तीसरा पैराग्राफ़। आई विल प्लेस एन ऑर्डर ओनली आफ़्टर आई रिसीव योर कैटलॉग एंड क्वोटेशन। प्लीज़ रिप्लाई विदिन अ वीक।",
+   dict(show=1, say="Two. The price of each item, and any trade discount.", en="Point 2: price of each item, trade discount."),
+   dict(show=2, say="Three. The quality, and the warranty or guarantee.", en="Point 3: quality and warranty."),
+   dict(show=3, say="Four. The mode of payment, the time needed for supply, and the transport charges.",
+        en="Point 4: payment, supply time, transport charges."),
+   dict(show=4, say="Paragraph three. I will place an order only after I receive your catalogue and quotation. "
+                    "Please reply within a week.",
         en="Paragraph 3: order only after the quotation. Reply within a week."),
-   dict(show=5, say="और आख़िर में, थैंक यू, यॉर्स फ़ेथफ़ुली, और प्रोप्राइटर। बस, पाँच मार्क्स पक्के।", en="Thank you, Yours faithfully, Proprietor. Five marks."),
+   dict(show=5, say="And at the end, thank you, yours faithfully, and proprietor. That is five marks secured.",
+        en="Thank you, Yours faithfully, Proprietor. Five marks."),
   ]),
  dict(kind="scene", title="Quick check: enquiry", section="Enquiry", theme="night", els=[
    dict(id="q2", kind="quiz", t="An enquiry is written by the ___ to the ___ ?", ans="By the buyer to the seller", x=640, y=250),
   ], beats=[
-   dict(do=[("quiz", "q2", 5)], say="टेस्ट। एन्क्वायरी कौन किसको लिखता है? पाँच सेकंड।", en="Quiz: who writes an enquiry, to whom?"),
-   dict(do=[("reveal", "q2")], say="सही जवाब। बायर, सेलर को। जानकारी माँगने के लिए।", en="Answer: the buyer, to the seller."),
+   dict(do=[("quiz", "q2", 5)], say="Quick test. Who writes an enquiry, and to whom? Five seconds.", en="Quiz: who writes an enquiry, to whom?"),
+   dict(do=[("reveal", "q2")], say="Correct answer. The buyer writes it to the seller, to ask for details.", en="Answer: the buyer, to the seller."),
   ]),
  # ------------------------------------------------------------------ quotation
  dict(kind="scene", title="Quotation: the seller's reply with prices", section="Quotation", theme="green", els=[
@@ -229,14 +272,17 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
    dict(id="tag", kind="chip", t="₹ price list + terms", color=GREEN, x=640, y=160, size=24),
    dict(id="rule", kind="text", t="A buyer should be charged only the price quoted.", x=640, y=440, w=900, size=26, color=RED),
   ], beats=[
-   dict(do=[("in", "hd", "zoom")], say="अब दूसरा लेटर, क्वोटेशन। वर्कबुक की परिभाषा, अ क्वोटेशन इज़ अ स्टेटमेंट कोटिंग द प्राइस ऑफ़ गुड्स एंड सर्विसेज़।",
+   dict(do=[("in", "hd", "zoom")], say="Now the second letter, the quotation. Here is the workbook definition. A quotation is a "
+                                        "statement quoting the price of goods and services.",
         en="A quotation is a statement quoting the price of goods."),
    dict(do=[("in", "buyer", "left"), ("in", "buyerl", "up"), ("in", "seller", "right"), ("in", "sellerl", "up"),
             ("flow", "seller", "buyer", "✉️", 3), ("arrow", "seller", "buyer", "Quotation", GREEN), ("in", "tag", "pop"), ("key", "Seller → Buyer")],
-        say="इस बार उल्टा। सेलर, बायर की एन्क्वायरी का जवाब देता है। साथ में कीमतों की लिस्ट और शर्तें, यानी टर्म्स।",
+        say="This time it goes the other way. The seller replies to the buyer's enquiry, and sends a list of prices "
+            "along with the terms.",
         en="Now the seller replies to the buyer, with prices and terms."),
    dict(do=[("in", "rule", "up"), ("hl", "tag")],
-        say="एक ज़रूरी नियम। बायर से वही कीमत ली जानी चाहिए जो क्वोट की गई है। कीमत बदली, तो बायर दोबारा ऑर्डर नहीं देगा।",
+        say="One important rule. A buyer should be charged only the price quoted. If the price changes, the buyer will "
+            "not place a repeat order.",
         en="Rule: charge only the quoted price, or lose the repeat order."),
   ]),
  dict(kind="points", title="7 things every quotation must state", section="Quotation", lines=[
@@ -248,12 +294,16 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "6. **Lead time** (time to supply)",
   "7. **Validity** — e.g. subject to acceptance within 10 days"],
   beats=[
-   dict(show=[0, 1], say="क्वोटेशन भेजते समय वर्कबुक के सात पॉइंट्स। एक, प्रोडक्ट का साफ़ डिस्क्रिप्शन। दो, हो सके तो सैम्पल।",
+   dict(show=[0, 1], say="The workbook lists seven points for every quotation. One, a clear description of the products. "
+                         "Two, samples, wherever possible.",
         en="1. Clear description. 2. Samples if possible."),
-   dict(show=[2, 3], say="तीन, कीमतें और शर्तें। चार, डिस्काउंट, अगर है।", en="3. Prices and terms. 4. Discount."),
-   dict(show=[4, 5], say="पाँच, डिलीवरी की शर्तें, जैसे कैरिज पेड या कैरिज फ़ॉरवर्ड। छह, लीड टाइम, यानी सप्लाई में कितना समय।",
+   dict(show=[2, 3], say="Three, the prices and terms. Four, the discount, if any.", en="3. Prices and terms. 4. Discount."),
+   dict(show=[4, 5], say="Five, the terms of delivery, such as carriage paid or carriage forward. Six, the lead time, which "
+                         "means how long the supply will take.",
         en="5. Delivery terms. 6. Lead time."),
-   dict(show=6, say="और सात, वैलिडिटी, यानी यह कीमत कब तक मान्य है। जैसे, दस दिन के अंदर स्वीकार करना होगा।", en="7. Validity, e.g. accept within ten days."),
+   dict(show=6, say="And seven, the validity, which means how long the price will stand. For example, subject to acceptance "
+                    "within ten days.",
+        en="7. Validity, e.g. accept within ten days."),
   ]),
  dict(kind="scene", title="The quotation body: thank → table → terms → close", section="Quotation", theme="paper", els=[
    dict(id="s1", kind="card", title="Ref + Thank you", body="“Thank you for your letter …”", color=BLUE, x=170, y=200, w=260),
@@ -262,12 +312,17 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
    dict(id="s4", kind="card", title="Close", body="hope for your order · Encl: catalogue", color=RED, x=1110, y=200, w=240),
    dict(id="pg", kind="paper", t="Please send your order if the terms suit you. **A catalogue is enclosed.**", x=640, y=420, w=860),
   ], beats=[
-   dict(do=[("in", "s1", "up")], say="क्वोटेशन की बॉडी चार हिस्सों में। पहला, रेफ़ लाइन में उनके लेटर की तारीख़, और थैंक यू फ़ॉर योर लेटर।",
+   dict(do=[("in", "s1", "up")], say="The body of a quotation has four steps. Step one is the reference line with the date of "
+                                      "their letter, and a thank you for the letter.",
         en="Step 1: refer to their letter and thank them."),
-   dict(do=[("in", "s2", "up"), ("arrow", "s1", "s2")], say="दूसरा, क्वोटेशन की टेबल। आइटम, कीमत, और मात्रा।", en="Step 2: the quotation table."),
-   dict(do=[("in", "s3", "up"), ("arrow", "s2", "s3")], say="तीसरा, शर्तें, नंबर डालकर। डिस्काउंट, डिलीवरी, पेमेंट, और वैलिडिटी।", en="Step 3: numbered terms."),
+   dict(do=[("in", "s2", "up"), ("arrow", "s1", "s2")], say="Step two is the quotation table, with the items, prices and quantities.",
+        en="Step 2: the quotation table."),
+   dict(do=[("in", "s3", "up"), ("arrow", "s2", "s3")], say="Step three is the terms, written as a numbered list. Discount, "
+                                                             "delivery, payment and validity.",
+        en="Step 3: numbered terms."),
    dict(do=[("in", "s4", "up"), ("arrow", "s3", "s4"), ("in", "pg", "up"), ("mark", "pg", 1.6), ("key", "4 steps")],
-        say="और चौथा, क्लोज़। ऑर्डर की उम्मीद, और साथ भेजा कैटलॉग। जैसे, प्लीज़ सेंड योर ऑर्डर इफ़ द टर्म्स सूट यू। अ कैटलॉग इज़ एन्क्लोज़्ड।",
+        say="And step four is the close. Hope for their order, and mention the catalogue you are sending. For example, please "
+            "send your order if the terms suit you. A catalogue is enclosed.",
         en="Step 4: hope for the order; catalogue enclosed."),
   ]),
  dict(kind="points", title="2025 paper Q3(2): Quotation for books — the answer", section="Quotation", lines=[
@@ -281,13 +336,19 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "| An Anthology of One-Act Plays | Paperback | 170 |",
   "| Communicative English Textbook | Paperback | 200 |"],
   beats=[
-   dict(show=0, say="अब पिछले साल का दूसरा सवाल। असयूम दैट यू हैव रिसीव्ड अ लेटर फ़ॉर क्वोटेशन फ़ॉर द बुक्स, ड्राफ़्ट द क्वोटेशन। हेडिंग, चेतन बुक्स, दावणगेरे, और तारीख़ बीस अगस्त।",
+   dict(show=0, say="Now last year's second question. Assume that you have received a letter for quotation for the books "
+                    "available with you. Draft the quotation. The heading is Chetan Books, Davangere, and the date is "
+                    "20 August.",
         en="2025 question: draft a quotation for books. Heading and date."),
-   dict(show=1, say="टू एड्रेस, द प्रोप्राइटर, विनायक बुक हाउस, नेहरू रोड, शिमोगा। डिअर सर।", en="To: Vinayaka Book House, Shimoga. Dear Sir,"),
-   dict(show=2, say="सब्जेक्ट, क्वोटेशन फ़ॉर बुक्स। और रेफ़, योर लेटर आस्किंग फ़ॉर अ क्वोटेशन, डेटेड बारह अगस्त। यह रेफ़ लाइन दिखाती है कि यह जवाब है।",
+   dict(show=1, say="The to address. The Proprietor, Vinayaka Book House, Nehru Road, Shimoga. Dear Sir.",
+        en="To: Vinayaka Book House, Shimoga. Dear Sir,"),
+   dict(show=2, say="Subject. Quotation for books. And the reference. Your letter asking for a quotation, dated 12 August. "
+                    "This reference line shows that our letter is a reply.",
         en="Subject, and Ref: their letter of 12 August."),
-   dict(show=3, say="पहली लाइन, थैंक यू फ़ॉर योर लेटर। वी आर प्लीज़्ड टू कोट फ़ॉर द बुक्स इन आवर स्टॉक।", en="Thank them, then quote."),
-   dict(show=[4, 5, 6, 7, 8], say="फिर टेबल। किताब का नाम, बाइंडिंग, और एक कॉपी की कीमत। जैसे, एन एंथोलॉजी ऑफ़ इंग्लिश प्रोज़, पेपरबैक, एक सौ अस्सी रुपये।",
+   dict(show=3, say="The first line. Thank you for your letter. We are pleased to quote for the books in our stock.",
+        en="Thank them, then quote."),
+   dict(show=[4, 5, 6, 7, 8], say="Then the table. The name of the book, the binding, and the price of one copy. For example, "
+                                  "An Anthology of English Prose, paperback, 180 rupees.",
         en="Then the table: book, binding, price per copy."),
   ]),
  dict(kind="points", title="2025 Q3(2): Quotation — terms and close", section="Quotation", lines=[
@@ -298,20 +359,25 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "Please send your order if the terms suit you. A catalogue is enclosed.",
   "Thank you.   **Yours faithfully,**   Proprietor"],
   beats=[
-   dict(show=0, say="फिर शर्तें। एक, डिस्काउंट, किसी भी किताब की पचास से ज़्यादा कॉपी पर पंद्रह परसेंट।", en="1. Discount: 15% above 50 copies."),
-   dict(show=1, say="दो, डिलीवरी, कन्फ़र्म ऑर्डर के सात वर्किंग डेज़ में। और दस हज़ार से ऊपर के ऑर्डर पर ट्रांसपोर्ट फ़्री।",
+   dict(show=0, say="Then the terms. One, discount. Fifteen percent on an order of more than fifty copies of any title.",
+        en="1. Discount: 15% above 50 copies."),
+   dict(show=1, say="Two, delivery. Within seven working days of a confirmed order. And transport is free if the order is "
+                    "above ten thousand rupees.",
         en="2. Delivery in 7 working days; free transport above Rs. 10,000."),
-   dict(show=2, say="तीन, पेमेंट, इनवॉइस के पंद्रह दिन के अंदर ऑनलाइन ट्रांसफ़र से।", en="3. Payment: online, within 15 days."),
-   dict(show=3, say="चार, वैलिडिटी, यह क्वोटेशन तीस दिन के लिए मान्य है।", en="4. Valid for 30 days."),
-   dict(show=4, say="फिर क्लोज़। प्लीज़ सेंड योर ऑर्डर इफ़ द टर्म्स सूट यू। अ कैटलॉग इज़ एन्क्लोज़्ड।", en="Ask for the order; catalogue enclosed."),
-   dict(show=5, say="थैंक यू, यॉर्स फ़ेथफ़ुली, प्रोप्राइटर। यह था पूरा क्वोटेशन।", en="Thank you, Yours faithfully, Proprietor."),
+   dict(show=2, say="Three, payment. By online transfer within fifteen days of the invoice.", en="3. Payment: online, within 15 days."),
+   dict(show=3, say="Four, validity. This quotation is valid for thirty days.", en="4. Valid for 30 days."),
+   dict(show=4, say="Then the close. Please send your order if the terms suit you. A catalogue is enclosed.",
+        en="Ask for the order; catalogue enclosed."),
+   dict(show=5, say="Thank you, yours faithfully, proprietor. That is the complete quotation.", en="Thank you, Yours faithfully, Proprietor."),
   ]),
  dict(kind="scene", title="Quick check: quotation", section="Quotation", theme="night", els=[
    dict(id="q3", kind="quiz", t="In a quotation, which line tells it is a reply to their letter?", ans="Ref: Your letter … dated …", x=640, y=250),
   ], beats=[
-   dict(do=[("quiz", "q3", 5)], say="आख़िरी टेस्ट। क्वोटेशन में कौन सी लाइन बताती है कि यह उनके लेटर का जवाब है? पाँच सेकंड।",
+   dict(do=[("quiz", "q3", 5)], say="Last test. In a quotation, which line tells the reader that it is a reply to their letter? "
+                                     "Five seconds.",
         en="Quiz: which line shows the quotation is a reply?"),
-   dict(do=[("reveal", "q3"), ("key", "Ref line")], say="सही जवाब। रेफ़ लाइन, यानी रेफ़, योर लेटर, डेटेड, और तारीख़।", en="Answer: the Ref line with their letter's date."),
+   dict(do=[("reveal", "q3"), ("key", "Ref line")], say="Correct answer. The reference line. Ref, your letter, dated, and the date.",
+        en="Answer: the Ref line with their letter's date."),
   ]),
  # ------------------------------------------------------------------ recap
  dict(kind="points", title="Recap: Enquiry vs Quotation", section="Recap", lines=[
@@ -322,12 +388,19 @@ LESSONS = [dict(n=4, id="eng-letters-1", file="english-4-letters-layout-enquiry-
   "| Ends with | Please reply soon · Thank you | Hope for your order · Encl: catalogue |",
   "🔑 Same frame every time: head · ref · date · to · Dear Sir · Sub · body · Yours faithfully · sign"],
   beats=[
-   dict(show=[0, 1], say="अब पूरा रिवीज़न एक टेबल में। एन्क्वायरी बायर सेलर को लिखता है, क्वोटेशन सेलर बायर को।", en="Enquiry: buyer to seller. Quotation: seller to buyer."),
-   dict(show=2, say="एन्क्वायरी जानकारी माँगती है, क्वोटेशन कीमतें और शर्तें देता है।", en="Enquiry asks; quotation gives prices and terms."),
-   dict(show=3, say="एन्क्वायरी की बॉडी, आप कौन, नंबर वाली लिस्ट, कैटलॉग माँगो। क्वोटेशन की, रेफ़ और थैंक्स, कीमत की टेबल, और शर्तें।",
+   dict(show=[0, 1], say="Now a full revision in one table. The buyer writes the enquiry to the seller. The seller writes the "
+                         "quotation to the buyer.",
+        en="Enquiry: buyer to seller. Quotation: seller to buyer."),
+   dict(show=2, say="The enquiry asks for details. The quotation gives the prices and the terms.",
+        en="Enquiry asks; quotation gives prices and terms."),
+   dict(show=3, say="The body of an enquiry has who you are, a numbered list, and a request for the catalogue. The body of a "
+                    "quotation has the reference and thanks, a price table, and the terms.",
         en="Their bodies: list of questions versus price table and terms."),
-   dict(show=4, say="एन्क्वायरी ख़त्म होती है जल्दी जवाब माँगकर, क्वोटेशन ऑर्डर की उम्मीद और कैटलॉग के साथ।", en="Endings: reply soon versus hope for your order."),
-   dict(show=5, say="और ढाँचा हमेशा एक ही। हेडिंग, रेफ़, तारीख़, टू एड्रेस, डिअर सर, सब्जेक्ट, बॉडी, यॉर्स फ़ेथफ़ुली, साइन। अगले वीडियो में ऑर्डर, कम्प्लेंट और सर्कुलर। धन्यवाद।",
+   dict(show=4, say="An enquiry ends by asking for a quick reply. A quotation ends with the hope of an order and the catalogue.",
+        en="Endings: reply soon versus hope for your order."),
+   dict(show=5, say="And the frame is always the same. Heading, reference, date, to address, Dear Sir, subject, body, yours "
+                    "faithfully, and signature. In the next video, we will learn the order, complaint and circular letters. "
+                    "Thank you.",
         en="Same frame every time. Next: order, complaint and circular."),
   ]),
 ])]
