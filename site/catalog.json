@@ -1,5 +1,5 @@
 {
- "built": "01 December 2026, 11:11 PM IST",
+ "built": "02 December 2026, 12:21 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -2277,6 +2277,7 @@
    "name": "English: Full Lessons, Animated",
    "kind": "Video course",
    "about": "The whole English paper explained in simple English: the three stories scene by scene (The Overcoat, Kirubunkal, On the Way to Goregaon) with the short notes and long answers, how to write every business letter with the 2025 questions solved, and all the commercial terms as animated flashcards. Quick quizzes in every lesson.",
+   "subject": "english",
    "videos": [
     {
      "title": "The Overcoat — Nikolai Gogol",
@@ -2322,42 +2323,49 @@
    "name": "Hindi Plays: Full Story, Animated",
    "kind": "Video course",
    "about": "All six plays of एकांकी कुंज explained scene by scene, for anyone who missed the classes. The characters walk on a small stage, speak their real lines from the book in speech bubbles, and a simple English line at the bottom says what is happening. Each video ends with the exam part: व्याख्या lines, one-word answers, टिप्पणी and how to write the 10-mark summary. Watch these first, then the short Hindi Preparation lessons.",
+   "subject": "hindi",
    "videos": [
     {
      "title": "दो कलाकार — भगवतीचरण वर्मा",
      "src": "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4?v=41bc1730",
      "size": "12.7 MB",
-     "minutes": 13.6
+     "minutes": 13.6,
+     "en": "Do Kalakar (Two Artists) · Bhagwaticharan Verma"
     },
     {
      "title": "राजरानी सीता — डॉ. रामकुमार वर्मा",
      "src": "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4?v=53fbfbde",
      "size": "17.6 MB",
-     "minutes": 16.8
+     "minutes": 16.8,
+     "en": "Rajrani Sita (Queen Sita) · Dr Ramkumar Verma"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
      "src": "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4?v=2a1e1046",
      "size": "13.6 MB",
-     "minutes": 14.2
+     "minutes": 14.2,
+     "en": "Shivaji ka Saccha Swaroop (The True Shivaji) · Seth Govinddas"
     },
     {
      "title": "सूखी डाली — उपेन्द्रनाथ ‘अश्क’",
      "src": "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4?v=e948ab07",
      "size": "16.7 MB",
-     "minutes": 16.7
+     "minutes": 16.7,
+     "en": "Sukhi Dali (The Dry Branch) · Upendranath Ashk"
     },
     {
      "title": "एक दिन — लक्ष्मीनारायण मिश्र",
      "src": "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4?v=4ad59fdc",
      "size": "17.7 MB",
-     "minutes": 18.9
+     "minutes": 18.9,
+     "en": "Ek Din (One Day) · Lakshminarayan Mishra"
     },
     {
      "title": "माँ — विष्णु प्रभाकर",
      "src": "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4?v=02c137e8",
      "size": "15.4 MB",
-     "minutes": 16.0
+     "minutes": 16.0,
+     "en": "Maa (Mother) · Vishnu Prabhakar"
     }
    ],
    "guide": []
@@ -2367,42 +2375,49 @@
    "name": "Hindi Essays & Translation, Animated",
    "kind": "Video course",
    "about": "The five syllabus essays (बैंक, कर, बीमा, कुटीर तथा लघु उद्योग, नई शिक्षा नीति) and अनुवाद, explained with moving diagrams, highlighted exam lines and quick quizzes. Each essay ends with exactly how to write it in the exam; the translation lesson solves both 2025 passages word by word.",
+   "subject": "hindi",
    "videos": [
     {
      "title": "निबन्ध: बैंक",
      "src": "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4?v=76e5525c",
      "size": "13.4 MB",
-     "minutes": 9.8
+     "minutes": 9.8,
+     "en": "Essay: Bank"
     },
     {
      "title": "निबन्ध: कर (Tax)",
      "src": "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4?v=1c09b44d",
      "size": "12.1 MB",
-     "minutes": 8.8
+     "minutes": 8.8,
+     "en": "Essay: Tax (Kar)"
     },
     {
      "title": "निबन्ध: बीमा (Insurance)",
      "src": "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4?v=34cd6f0d",
      "size": "10.6 MB",
-     "minutes": 7.6
+     "minutes": 7.6,
+     "en": "Essay: Insurance (Bima)"
     },
     {
      "title": "निबन्ध: कुटीर तथा लघु उद्योग",
      "src": "papers/hindi-essays-animated/videos/hindi-essay-4-kutir-laghu-udyog.mp4?v=6816d3c8",
      "size": "10.2 MB",
-     "minutes": 7.3
+     "minutes": 7.3,
+     "en": "Essay: Cottage and Small Industries"
     },
     {
      "title": "निबन्ध: नई शिक्षा नीति 2020",
      "src": "papers/hindi-essays-animated/videos/hindi-essay-5-nai-shiksha-niti.mp4?v=6cee76d9",
      "size": "11.9 MB",
-     "minutes": 9.2
+     "minutes": 9.2,
+     "en": "Essay: New Education Policy 2020"
     },
     {
      "title": "अनुवाद (Translation) — नियम और 2025 के दोनों अनुच्छेद",
      "src": "papers/hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4?v=7e50c5e2",
      "size": "12.4 MB",
-     "minutes": 9.4
+     "minutes": 9.4,
+     "en": "Translation (Anuvad): rules and both 2025 passages"
     }
    ],
    "guide": []
@@ -2412,6 +2427,7 @@
    "name": "Hindi Preparation",
    "kind": "Video course",
    "about": "Learn the whole Hindi paper from zero: 11 short video lessons with a Hindi voice, explained in simple Hinglish, and a study guide with the full exam answers. Watch the lessons in order, then read the guide.",
+   "subject": "hindi",
    "videos": [
     {
      "title": "What is in the Hindi paper — what to study, what to skip",
@@ -2423,37 +2439,43 @@
      "title": "दो कलाकार (Two Artists) — भगवतीचरण वर्मा",
      "src": "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4?v=5ab4e234",
      "size": "2.2 MB",
-     "minutes": 2.9
+     "minutes": 2.9,
+     "en": "Do Kalakar (Two Artists)"
     },
     {
      "title": "राजरानी सीता (Queen Sita) — डॉ. रामकुमार वर्मा",
      "src": "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4?v=93ef9a4b",
      "size": "2.1 MB",
-     "minutes": 2.7
+     "minutes": 2.7,
+     "en": "Rajrani Sita (Queen Sita)"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
      "src": "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4?v=79bc0e32",
      "size": "1.7 MB",
-     "minutes": 2.1
+     "minutes": 2.1,
+     "en": "Shivaji ka Saccha Swaroop (The True Shivaji)"
     },
     {
      "title": "सूखी डाली (The Dry Branch) — उपेन्द्रनाथ ‘अश्क’",
      "src": "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4?v=1350afc4",
      "size": "1.6 MB",
-     "minutes": 2.1
+     "minutes": 2.1,
+     "en": "Sukhi Dali (The Dry Branch)"
     },
     {
      "title": "एक दिन (One Day) — लक्ष्मीनारायण मिश्र",
      "src": "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4?v=501fa16f",
      "size": "1.5 MB",
-     "minutes": 1.9
+     "minutes": 1.9,
+     "en": "Ek Din (One Day)"
     },
     {
      "title": "माँ (Mother) — विष्णु प्रभाकर",
      "src": "papers/hindi-study-guide/videos/hindi-07-maa.mp4?v=b37277c8",
      "size": "1.2 MB",
-     "minutes": 1.6
+     "minutes": 1.6,
+     "en": "Maa (Mother)"
     },
     {
      "title": "How to write: summary, सप्रसंग व्याख्या, टिप्पणी",
@@ -2477,7 +2499,8 @@
      "title": "अनुवाद (Translation), revision and exam tips",
      "src": "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4?v=1e793ea5",
      "size": "1.6 MB",
-     "minutes": 2.1
+     "minutes": 2.1,
+     "en": "Translation (Anuvad), revision and exam tips"
     }
    ],
    "guide": [

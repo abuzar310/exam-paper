@@ -2,6 +2,7 @@
  "id": "hindi-preparation",
  "name": "Hindi Preparation",
  "kind": "Video course",
+ "subject": "hindi",
  "about": "Learn the whole Hindi paper from zero: 11 short video lessons with a Hindi voice, explained in simple Hinglish, and a study guide with the full exam answers. Watch the lessons in order, then read the guide.",
  "lessons": [
   {
@@ -12,32 +13,38 @@
   {
    "title": "दो कलाकार (Two Artists) — भगवतीचरण वर्मा",
    "file": "videos/hindi-02-do-kalakar.mp4",
-   "minutes": 2.9
+   "minutes": 2.9,
+   "en": "Do Kalakar (Two Artists)"
   },
   {
    "title": "राजरानी सीता (Queen Sita) — डॉ. रामकुमार वर्मा",
    "file": "videos/hindi-03-rajrani-sita.mp4",
-   "minutes": 2.7
+   "minutes": 2.7,
+   "en": "Rajrani Sita (Queen Sita)"
   },
   {
    "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
    "file": "videos/hindi-04-shivaji.mp4",
-   "minutes": 2.1
+   "minutes": 2.1,
+   "en": "Shivaji ka Saccha Swaroop (The True Shivaji)"
   },
   {
    "title": "सूखी डाली (The Dry Branch) — उपेन्द्रनाथ ‘अश्क’",
    "file": "videos/hindi-05-sukhi-dali.mp4",
-   "minutes": 2.1
+   "minutes": 2.1,
+   "en": "Sukhi Dali (The Dry Branch)"
   },
   {
    "title": "एक दिन (One Day) — लक्ष्मीनारायण मिश्र",
    "file": "videos/hindi-06-ek-din.mp4",
-   "minutes": 1.9
+   "minutes": 1.9,
+   "en": "Ek Din (One Day)"
   },
   {
    "title": "माँ (Mother) — विष्णु प्रभाकर",
    "file": "videos/hindi-07-maa.mp4",
-   "minutes": 1.6
+   "minutes": 1.6,
+   "en": "Maa (Mother)"
   },
   {
    "title": "How to write: summary, सप्रसंग व्याख्या, टिप्पणी",
@@ -57,7 +64,8 @@
   {
    "title": "अनुवाद (Translation), revision and exam tips",
    "file": "videos/hindi-11-anuvad-revision.mp4",
-   "minutes": 2.1
+   "minutes": 2.1,
+   "en": "Translation (Anuvad), revision and exam tips"
   }
  ]
 }

@@ -196,14 +196,15 @@ def build():
         folder = ROOT / c
         meta = json.loads((folder / "course.json").read_text(encoding="utf-8"))
         videos = [{"title": l["title"], "src": ver(folder / l["file"]), "size": size_label(folder / l["file"]),
-                   "minutes": l["minutes"]} for l in meta["lessons"] if (folder / l["file"]).exists()]
+                   "minutes": l["minutes"]} | ({"en": l["en"]} if l.get("en") else {}) | ({"youtube": l["youtube"]} if l.get("youtube") else {})
+                  for l in meta["lessons"] if (folder / l["file"]).exists()]
         guide = []
         for name, label in ((folder.name, "Two columns, for printing"), (f"{folder.name}-single", "Single column, for reading")):
             vpdf = folder / "output" / f"{name}.pdf"
             if vpdf.exists():
                 guide.append({"label": label, "pdf": ver(vpdf), "pdf_pages": pdf_pages(vpdf),
                               "pdf_size": size_label(vpdf), "images": thumbs_for(folder, name)})
-        courses.append({k: meta[k] for k in ("id", "name", "kind", "about")} | {"videos": videos, "guide": guide})
+        courses.append({k: meta[k] for k in ("id", "name", "kind", "about")} | {"subject": meta.get("subject", ""), "videos": videos, "guide": guide})
 
     ist = datetime.now(timezone(timedelta(hours=5, minutes=30)))
     data = {"built": ist.strftime("%d %B %Y, %I:%M %p IST"),

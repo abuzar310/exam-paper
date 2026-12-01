@@ -55,25 +55,32 @@
 
   function courseTile(c, i) {
     const mins = Math.round(c.videos.reduce((n, v) => n + v.minutes, 0));
-    return `<li style="--i:${i}"><a class="subject course" href="#/${esc(c.id)}">
-      <span class="course__kind">${icon.play}${esc(c.kind)}</span>
-      <span class="subject__name">${esc(c.name)}</span>
-      <span class="subject__codes">${plural(c.videos.length, "video lesson")} · about ${mins} min · study guide</span>
-      <span class="subject__foot"><span class="counts"><span class="count count--course">Start learning</span></span>${icon.arrow}</span>
+    const meta = [plural(c.videos.length, "lesson"), `${mins} min`, c.guide.length ? "study guide" : ""].filter(Boolean).join(" · ");
+    return `<li style="--i:${i}"><a class="course" href="#/${esc(c.id)}">
+      <span class="course__play" aria-hidden="true">${icon.play}</span>
+      <span class="course__name">${esc(c.name)}</span>
+      <span class="course__meta">${esc(meta)}</span>
     </a></li>`;
   }
+
+  // A swipe row of video courses (home page, and on the subject the courses belong to).
+  const courseRow = (list, id, title) => list.length ? `<section class="courses" aria-labelledby="${id}">
+      <div class="courses__head"><h2 id="${id}">${icon.play}${esc(title)}</h2><span>${plural(list.length, "course")}${list.length > 1 ? " · swipe" : ""}</span></div>
+      <ul class="course-row">${list.map((c, i) => courseTile(c, i)).join("")}</ul></section>` : "";
+
+  const printTip = `<p class="tip">${icon.print}<span>Printing nine pages to a sheet? Print the <strong>PDF</strong>, not the page images. The PDF stays sharp; the images go blurry when shrunk.</span></p>`;
 
   function renderHome() {
     document.title = "Exam Paper · III B.Com solved papers";
     const solved = data.subjects.reduce((n, s) => n + seen(s).solved.length, 0);
     view.innerHTML = `
       <section class="intro">
-        <h1>Solved papers for every subject, ready to print.</h1>
-        <p>The seven subjects of the third semester. Open a subject to view or download its solved papers (${solved} so far) and its question papers.</p>
-        <p class="tip">${icon.print}<span>Printing nine pages to a sheet? Print the <strong>PDF</strong>, not the page images. The PDF stays sharp; the images go blurry when shrunk.</span></p>
+        <h1>III B.Com solved papers, ready to print.</h1>
+        <p>Pick a subject for its solved papers (${solved} so far) and question papers, or watch the video lessons.</p>
       </section>
       <section class="landed" id="landed" aria-labelledby="h-landed" hidden></section>
-      ${(data.courses || []).length ? `<section class="courses" aria-labelledby="h-courses"><h2 id="h-courses">Exam preparation</h2><ul class="shelf">${data.courses.map((c, i) => courseTile(c, i)).join("")}</ul></section>` : ""}
+      ${courseRow(data.courses || [], "h-courses", "Video lessons")}
+      <h2 class="sr-only" id="h-subjects">Subjects</h2>
       <div class="find">
         <label for="q">Find a subject</label>
         ${icon.search}
@@ -114,7 +121,7 @@
     const meta = [plural(v.pdf_pages, "page"), v.pdf_size, v.images.length ? plural(v.images.length, "PNG page") : ""].filter(Boolean);
     return `<section class="version">
       <div class="version__head">
-        <h4>${esc(v.label)}</h4>
+        <h3 class="version__title">${esc(v.label)}</h3>
         <p class="paper__meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</p>
       </div>
       <div class="actions">
@@ -208,9 +215,11 @@
         <h1 tabindex="-1">${esc(s.name)}</h1>
         <p>${esc(s.semester ? `${s.semester} · ${counts}` : counts)}</p>
       </header>
+      ${courseRow((data.courses || []).filter((c) => c.subject === s.id), "h-subject-videos", `${s.name} video lessons`)}
       <section class="section" aria-labelledby="h-papers">
         <h2 id="h-papers">Papers</h2>
         <p class="section__hint">Tap a paper, then choose the question paper or the answers.</p>
+        ${items.length ? printTip : ""}
         ${items.length ? `<div class="items">${items.map((x) => paperItem(x, s)).join("")}</div>` : `<p class="empty">Nothing for ${esc(s.name)} yet.</p>`}
       </section>`;
     view.querySelectorAll("details.item").forEach((d) => d.addEventListener("toggle", () => {
@@ -228,17 +237,21 @@
       <header class="page-head">
         <p class="course__kind">${icon.play}${esc(c.kind)}</p>
         <h1 tabindex="-1">${esc(c.name)}</h1>
-        <p>${esc(c.about)}</p>
+        <p class="about" id="about">${esc(c.about)}</p>
+        <button type="button" class="more" aria-controls="about" aria-expanded="false">Read more</button>
       </header>
       <section class="section" aria-labelledby="h-videos">
         <h2 id="h-videos">Video lessons</h2>
         <p class="section__hint">${plural(c.videos.length, "lesson")}, about ${mins} minutes. Tap a lesson to play it. A lesson you have played once also plays without internet.</p>
         <ol class="lessons">${c.videos.map((v, i) => `
           <li><details class="lesson">
-            <summary><span class="lesson__n">${i + 1}</span><span class="lesson__title">${esc(v.title)}</span><span class="lesson__mins">${v.minutes} min</span></summary>
+            <summary><span class="lesson__n">${i + 1}</span><span class="lesson__title">${v.en ? `${esc(v.en)}<span class="lesson__hi" lang="hi">${esc(v.title)}</span>` : esc(v.title)}</span><span class="lesson__mins">${v.minutes} min</span></summary>
             <div class="lesson__body">
               <video controls playsinline preload="none" src="${esc(v.src)}"></video>
-              <a class="btn btn--small" href="${esc(v.src)}" download="${esc(fileName(v.src))}">${icon.download}Download video (${esc(v.size)})</a>
+              <div class="actions">
+                <a class="btn btn--small" href="${esc(v.src)}" download="${esc(fileName(v.src))}">${icon.download}Download (${esc(v.size)})</a>
+                ${v.youtube ? `<a class="btn btn--small" href="https://youtu.be/${esc(v.youtube)}" target="_blank" rel="noopener">${icon.open}Watch in HD on YouTube</a>` : ""}
+              </div>
             </div>
           </details></li>`).join("")}</ol>
       </section>
@@ -247,6 +260,13 @@
         <p class="section__hint">Everything in the videos, plus the full exam answers for the six play summaries and four essays.</p>
         ${c.guide.map((g) => versionBlock(g, `${c.name} study guide`)).join("")}
       </section>` : ""}`;
+    const more = view.querySelector(".more"), about = view.querySelector(".about");
+    more.hidden = about.scrollHeight <= about.clientHeight + 2;  // short enough: no button
+    more.addEventListener("click", () => {
+      const open = about.classList.toggle("is-open");
+      more.setAttribute("aria-expanded", String(open));
+      more.textContent = open ? "Show less" : "Read more";
+    });
     view.querySelectorAll("details.lesson").forEach((d) => d.addEventListener("toggle", () => {
       const v = d.querySelector("video");
       if (!d.open) v.pause();
