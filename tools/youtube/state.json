@@ -1,10 +1,96 @@
 {
- "videos": {},
+ "videos": {
+  "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "O7vFNItVgXw",
+  "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4": "DL4SGC71EoU",
+  "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4": "qUUF-KUDtGA",
+  "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4": "7K3_20IuRaU",
+  "papers/english-animated/videos/english-1-the-overcoat.mp4": "jItjuTLbiDI",
+  "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4": "61Ytv7YkZ48",
+  "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4": "YAeLXi37yIo",
+  "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4": "5MEZ8p4MvpE",
+  "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4": "-iqBrNvG2K4",
+  "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4": "vXM1op0hIao",
+  "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4": "pn-kCBTGwDA",
+  "papers/hindi-study-guide/videos/hindi-07-maa.mp4": "iskrcx_n0Pg",
+  "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4": "c_GSktEL4BA",
+  "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4": "3oEpZGJAI6c",
+  "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4": "2wX1WKRP5Ys",
+  "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "FUFBg4Iqi_E"
+ },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
   "B.Com 3rd Sem Hindi \u2014 Essays (\u0928\u093f\u092c\u0928\u094d\u0927) & Translation (\u0905\u0928\u0941\u0935\u093e\u0926), Animated": "PLPgTB3Je8Knc",
   "B.Com 3rd Sem English \u2014 Stories, Business Letters & Commercial Terms, Animated": "PLcdgGwMwNPqE",
-  "B.Com 3rd Sem Hindi \u2014 Quick Revision (short lessons)": "PLcvZMDZIgs7o"
+  "B.Com 3rd Sem Hindi \u2014 Quick Revision (short lessons)": "PLcvZMDZIgs7o",
+  "B.Com 3rd Sem Hindi: Ekanki Kunj (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) All 6 Plays Summary | Davangere University SEP": "PLajwz14fLJ_8",
+  "B.Com 3rd Sem Hindi Nibandh & Anuvad: Bank, Kar, Bima, Kutir Udyog, NEP | Davangere University SEP": "PLPgTB3Je8Knc",
+  "B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University": "PLcdgGwMwNPqE",
+  "B.Com 3rd Sem Hindi Quick Revision: 11 Short Lessons | Davangere University SEP": "PLcvZMDZIgs7o"
  },
- "added": []
+ "added": [
+  "PLajwz14fLJ_8:O7vFNItVgXw",
+  "PLajwz14fLJ_8:DL4SGC71EoU",
+  "PLajwz14fLJ_8:qUUF-KUDtGA",
+  "PLajwz14fLJ_8:7K3_20IuRaU",
+  "PLcdgGwMwNPqE:jItjuTLbiDI",
+  "PLcvZMDZIgs7o:61Ytv7YkZ48",
+  "PLcvZMDZIgs7o:YAeLXi37yIo",
+  "PLcvZMDZIgs7o:5MEZ8p4MvpE",
+  "PLcvZMDZIgs7o:-iqBrNvG2K4",
+  "PLcvZMDZIgs7o:vXM1op0hIao",
+  "PLcvZMDZIgs7o:pn-kCBTGwDA",
+  "PLcvZMDZIgs7o:iskrcx_n0Pg",
+  "PLcvZMDZIgs7o:c_GSktEL4BA",
+  "PLcvZMDZIgs7o:3oEpZGJAI6c",
+  "PLcvZMDZIgs7o:2wX1WKRP5Ys",
+  "PLcvZMDZIgs7o:FUFBg4Iqi_E"
+ ],
+ "playlist_ids": {
+  "hindi-plays": "PLajwz14fLJ_8",
+  "hindi-essays": "PLPgTB3Je8Knc",
+  "english-lessons": "PLcdgGwMwNPqE",
+  "hindi-preparation": "PLcvZMDZIgs7o"
+ },
+ "playlist_meta": {
+  "hindi-plays": "15c851e21abd60ab",
+  "hindi-essays": "0537f271b718ded2",
+  "english-lessons": "4ea572788930f0ea",
+  "hindi-preparation": "69a41054ea94d975"
+ },
+ "meta": {
+  "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "205922c0235eff50",
+  "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4": "c4dc4697ce74cd65",
+  "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4": "7131a16fe28b9c86",
+  "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4": "563e465336679558",
+  "papers/english-animated/videos/english-1-the-overcoat.mp4": "574c1968373f130f",
+  "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4": "2b666ad15ccd7d9a",
+  "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4": "441b14fe3c87ba57",
+  "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4": "41742c76ca0d6f81",
+  "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4": "062d48d1152df929",
+  "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4": "802432755e90b615",
+  "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4": "c28683c83899b1b0",
+  "papers/hindi-study-guide/videos/hindi-07-maa.mp4": "4221a429c67f613e",
+  "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4": "520a146e1c9d9a47",
+  "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4": "bb6d4be831ac70da",
+  "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4": "bdde9f82d44e3f09",
+  "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "282dc3a628925891"
+ },
+ "thumbs": {
+  "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "29b2f7e18bd242b5",
+  "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4": "566666abd51de38e",
+  "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4": "2517010b4741722d",
+  "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4": "e93064a07ad5153b",
+  "papers/english-animated/videos/english-1-the-overcoat.mp4": "fc4c45de1a803736",
+  "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4": "69349fd92bbb5737",
+  "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4": "31ec2969dcd6e5ab",
+  "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4": "81464b5b5425c429",
+  "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4": "e2ee3e97e647cb1f",
+  "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4": "1cf23d547417e5a0",
+  "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4": "b379b476b8f3947d",
+  "papers/hindi-study-guide/videos/hindi-07-maa.mp4": "093f2ef7fcf470df",
+  "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4": "8c352c285387ca03",
+  "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4": "4c33c73eb2cea2b9",
+  "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4": "514adff7883a28db",
+  "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "494c9598de03e6a4"
+ }
 }

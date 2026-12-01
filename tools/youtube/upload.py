@@ -395,6 +395,8 @@ def main():
             f = v["file"]
             sn = snippet(v, pid, st)
             if f not in st["videos"]:
+                if not os.path.exists(video(f)):              # not rendered yet: the next run uploads it
+                    skipped.append(v["title"]); continue
                 if not long_ok and seconds(video(f)) > LONG:
                     skipped.append(v["title"]); continue
                 t = time.time()
@@ -437,7 +439,7 @@ def main():
     if channel:                                 # last, so the trailer video exists
         update_channel(*channel, st)
     if skipped:
-        print(f"skipped {len(skipped)} over 15 min (channel not verified): " + "; ".join(t[:40] for t in skipped))
+        print(f"skipped {len(skipped)} (not rendered yet, or over 15 min on an unverified channel): " + "; ".join(t[:40] for t in skipped))
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## Waiting for Abuzar
 
-- [ ] **After the YouTube upload:** he resets the OAuth client secret (Google Cloud → Credentials) and removes the app at myaccount.google.com/permissions (a screenshot showed both tokens and the secret). A future upload needs a fresh OAuth Playground access token (secure form, host www.googleapis.com).
+- [ ] **YouTube, 1080p re-upload (1 Dec 2026):** 16 of 29 are up with SEO titles, chapters and thumbnails (`tools/youtube/state.json`). The other 13 (एक दिन, माँ, the 6 essays/translation, 5 English) are rendering with `tools/hindi-course/rerender_hd.py`; upload them with `python3 tools/youtube/upload.py --privacy public --video-dir <hd folder>` (cloud: a fresh OAuth Playground token in the secure form; his PC: `--login` once), push the new files to the `backup/media` branch, then add `youtube` ids to course.json and redeploy the site. By hand in YouTube Studio: name **Easy B.Com Classes**, handle `@EasyBComClasses`, link bcom3.vercel.app, end screens (`tools/youtube/CHANNEL.md`). Thumbnail art from an image model later (the Google AI Studio key needs billing). Rotate the Google key and tokens he pasted in chat.
 
 - [ ] **Accounting Standards model paper, Section B:** Q5 (borrowing cost, Rs. 50,00,000 at 10%) and Q6 (lawsuit, AS 29) were left out under the first-four rule. Answer them too?
 - [ ] **Branches not merged into `main`** (the solved papers were merged on 9 November 2026):
