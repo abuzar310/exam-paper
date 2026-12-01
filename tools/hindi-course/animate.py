@@ -205,7 +205,7 @@ def points_slide(sl, starts):
     return '<div class="main">' + "".join(items) + "</div>", "\n".join(js), [0.75] * len(starts)
 
 
-def stage_slide(sl, starts, chars):
+def stage_slide(sl, starts, chars, lang="hi-IN"):
     present = list(sl.get("cast", []))
     order = list(present)
     for b in sl["beats"]:
@@ -313,7 +313,7 @@ def stage_slide(sl, starts, chars):
         lens.append(ln)
     body += links + bubbles + notes + ["</div>"]
     if sl.get("flashback"):
-        body.append('<div class="fbtag">⏪ फ़्लैशबैक · Flashback</div>')
+        body.append('<div class="fbtag">⏪ Flashback</div>' if lang.startswith("en") else '<div class="fbtag">⏪ फ़्लैशबैक · Flashback</div>')
     return "".join(body), "\n".join(js), lens
 
 
@@ -354,7 +354,9 @@ def scene_slide(sl, starts, total, ends, lesson):
                 a[2] = esc(a[2])
             acts.append(a)
         beats.append({"t": round(t, 3), "end": round(e, 3), "do": acts})
-    spec = json.dumps({"els": els, "beats": beats, "total": round(total, 3)}, ensure_ascii=False).replace("</", "<\\/")
+    lang = lesson.get("lang", "hi-IN")
+    ui = {"quiz": "⏸ Pause and think!"} if lang.startswith("en") else {"quiz": "⏸ रुको और सोचो!"}
+    spec = json.dumps({"els": els, "beats": beats, "total": round(total, 3), "ui": ui}, ensure_ascii=False).replace("</", "<\\/")
     c = BLOBS.get(theme, BLOBS["sky"])
     blobs = "".join(f'<div class="blob" style="background:{c[i]};left:{x}px;top:{y}px"></div>'
                     for i, (x, y) in enumerate(((-120, -140), (820, 160), (300, 330))))
@@ -375,6 +377,8 @@ def build_lesson(lesson, out):
     d = os.path.join(out, "work", lesson["id"])
     os.makedirs(d, exist_ok=True)
     chars = lesson.get("chars", {})
+    lang = lesson.get("lang", "hi-IN")  # "en-IN" for the English lessons: English voice, English labels
+    pace = lesson.get("pace")
     pop, whoosh = pcm(os.path.join(HERE, "sfx/pop.wav")), pcm(os.path.join(HERE, "sfx/whoosh.wav"))
     chime = pcm(os.path.join(HERE, "sfx/chime.wav"))
     tick = pcm(os.path.join(HERE, "sfx/tick.wav"))
@@ -384,9 +388,10 @@ def build_lesson(lesson, out):
         voices = []
         for bi, b in enumerate(sl["beats"]):
             wv = os.path.join(d, f"v{k:02d}_{bi:02d}.wav")
-            if not os.path.exists(wv) or open(wv + ".say", encoding="utf-8").read() != b["say"]:
-                tts(b["say"], wv)
-                open(wv + ".say", "w", encoding="utf-8").write(b["say"])
+            key = b["say"] if lang == "hi-IN" else f"[{lang} {pace}] " + b["say"]
+            if not os.path.exists(wv) or open(wv + ".say", encoding="utf-8").read() != key:
+                tts(b["say"], wv, lang, pace)
+                open(wv + ".say", "w", encoding="utf-8").write(key)
             voices.append(pcm(wv))
         starts, ends, t = [], [], INTRO
         for v, b in zip(voices, sl["beats"]):
@@ -402,7 +407,7 @@ def build_lesson(lesson, out):
             body, js = scene_slide(sl, starts, total, ends, lesson)
             lens = []
         else:
-            body, js, lens = stage_slide(sl, starts, chars)
+            body, js, lens = stage_slide(sl, starts, chars, lang)
         for bi, b in enumerate(sl["beats"]):
             js += f'\ntl.to("#en{bi}", {{opacity: 1, duration: .3}}, {starts[bi]:.3f});'
             if bi + 1 < len(sl["beats"]):
