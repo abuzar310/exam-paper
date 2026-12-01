@@ -295,7 +295,7 @@ def check(text, english, what):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--thumbs", default=os.path.join(HERE, "thumbs"), help="folder with <video basename>.png thumbnails")
+    ap.add_argument("--thumbs", default=os.path.join(HERE, "thumbs"), help="folder with <video basename>.jpg (or .png) thumbnails")
     a = ap.parse_args()
     chp = os.path.join(HERE, "chapters.json")
     chapters = json.load(open(chp, encoding="utf-8")) if os.path.exists(chp) else {}
@@ -317,7 +317,7 @@ def main():
             parts = ["\n".join(x.replace("{minutes}", mins) for x in m["lines"]),
                      f"Lesson {i + 1} of {n} · {WHO}"]
             if m.get("full"):
-                parts.append(f"Full animated lesson with every exam answer: {{video:{m['full']}}}")
+                parts.append(f"Full animated lesson with every exam answer: {{video:papers/{m['full']}}}")
             if ch:
                 parts.append("Chapters\n" + "\n".join(f"{stamp(t)} {name}" for t, name in ch))
             parts += [f"All {n} lessons in order (playlist): {{playlist}}", links, f"{SIGN}\n{cfg['hashtags']}"]
@@ -328,8 +328,8 @@ def main():
             v = {"file": f"{folder}/{l['file']}", "title": title, "description": desc, "tags": tags, "lang": cfg["lang"]}
             if ch:
                 v["chapters"] = [{"t": t, "title": name} for t, name in ch]
-            thumb = os.path.join(a.thumbs, base + ".png")
-            if os.path.exists(thumb):
+            thumb = next((t for t in (os.path.join(a.thumbs, base + e) for e in (".jpg", ".png")) if os.path.exists(t)), "")
+            if thumb:
                 v["thumbnail"] = os.path.relpath(thumb, ROOT) if thumb.startswith(ROOT + os.sep) else thumb
             pl["videos"].append(v)
         out["playlists"].append(pl)
