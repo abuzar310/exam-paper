@@ -214,7 +214,7 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("rain", "❄️", 18), ("in", "ak", "fade"), ("in", "th", "pop"), ("in", "t1", "wipe")],
         say="बिना कोट के, ठंडी हवा में, और उस बेइज़्ज़ती के दर्द के साथ, अकाकी बीमार पड़ जाता है। तेज़ बुख़ार।",
         en="Coatless, cold and insulted, he gets a high fever."),
-   dict(do=[("in", "t2", "wipe"), ("key", "tragedy")], say="और कुछ ही दिनों में अकाकी की मौत हो जाती है। जिस कोट ने उसे सबसे बड़ी ख़ुशी दी, उसी ने सबसे बड़ा दुख भी।",
+   dict(do=[("in", "t2", "wipe"), ("key", "tragedy")], say="और कुछ ही दिनों में अकाकी की मौत हो जाती है। जिस कोट ने उसे सबसे बड़ी ख़ुशी दी, उसी ने सबसे बड़ा दुख भी। गोगोल हमें यह भी सोचने पर मजबूर करते हैं, कि अगर किसी ने थोड़ी सी दया दिखाई होती, तो शायद अकाकी की जान बच जाती।",
         en="Within a few days he dies. Greatest joy, then greatest sorrow."),
   ]),
  dict(kind="stage", title="Scene 9 — The ghost", bg="fort", cast=[], decor=[("🌙", 1000, 330)], beats=[
@@ -228,7 +228,7 @@ LESSONS = [dict(n=1, id="eng-overcoat", file="english-1-the-overcoat", title="Th
    dict(do=[("give", "vip", "ghost", "🧥 rich overcoat"), ("mood", "vip", "😱")], say="भूत अफ़सर का महँगा कोट छीन लेता है। अफ़सर डर से काँप जाता है।",
         en="The ghost takes the official's expensive coat. He is terrified."),
    dict(do=[("clear",), ("note", "The official becomes kinder · the ghost disappears"), ("exit", "ghost")],
-        say="इसके बाद वह अफ़सर लोगों के साथ नरमी से पेश आने लगता है। और भूत ग़ायब हो जाता है, जैसे अकाकी की आत्मा को इंसाफ़ मिल गया।",
+        say="इसके बाद वह अफ़सर लोगों के साथ नरमी से पेश आने लगता है। और भूत ग़ायब हो जाता है, जैसे अकाकी की आत्मा को इंसाफ़ मिल गया। गोगोल का संदेश साफ़ है, समाज की बेरुख़ी और क्रूरता ग़ायब नहीं होती, वह लौटकर गुनहगारों को सताती है।",
         en="The official becomes kinder; the ghost vanishes, as if justice is done."),
   ]),
  dict(kind="scene", title="Old coat vs new coat — the symbol", theme="sky", els=[
