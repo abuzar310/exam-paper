@@ -1,0 +1,38 @@
+{
+ "id": "hindi-essays",
+ "name": "Hindi Essays & Translation, Animated",
+ "kind": "Video course",
+ "about": "The five syllabus essays (बैंक, कर, बीमा, कुटीर तथा लघु उद्योग, नई शिक्षा नीति) and अनुवाद, explained with moving diagrams, highlighted exam lines and quick quizzes. Each essay ends with exactly how to write it in the exam; the translation lesson solves both 2025 passages word by word.",
+ "lessons": [
+  {
+   "title": "निबन्ध: बैंक",
+   "file": "videos/hindi-essay-1-bank.mp4",
+   "minutes": 11
+  },
+  {
+   "title": "निबन्ध: कर (Tax)",
+   "file": "videos/hindi-essay-2-kar.mp4",
+   "minutes": 10
+  },
+  {
+   "title": "निबन्ध: बीमा (Insurance)",
+   "file": "videos/hindi-essay-3-bima.mp4",
+   "minutes": 10
+  },
+  {
+   "title": "निबन्ध: कुटीर तथा लघु उद्योग",
+   "file": "videos/hindi-essay-4-kutir-laghu-udyog.mp4",
+   "minutes": 10
+  },
+  {
+   "title": "निबन्ध: नई शिक्षा नीति 2020",
+   "file": "videos/hindi-essay-5-nai-shiksha-niti.mp4",
+   "minutes": 10
+  },
+  {
+   "title": "अनुवाद (Translation) — नियम और 2025 के दोनों अनुच्छेद",
+   "file": "videos/hindi-6-anuvad-translation.mp4",
+   "minutes": 10
+  }
+ ]
+}

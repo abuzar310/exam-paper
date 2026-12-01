@@ -1,0 +1,38 @@
+{
+ "id": "english-lessons",
+ "name": "English: Full Lessons, Animated",
+ "kind": "Video course",
+ "about": "The whole English paper explained in simple English: the three stories scene by scene (The Overcoat, Kirubunkal, On the Way to Goregaon) with the short notes and long answers, how to write every business letter with the 2025 questions solved, and all the commercial terms as animated flashcards. Quick quizzes in every lesson.",
+ "lessons": [
+  {
+   "title": "The Overcoat — Nikolai Gogol",
+   "file": "videos/english-1-the-overcoat.mp4",
+   "minutes": 15
+  },
+  {
+   "title": "Kirubunkal — Ravikumar Neha",
+   "file": "videos/english-2-kirubunkal.mp4",
+   "minutes": 15
+  },
+  {
+   "title": "On the Way to Goregaon — Dr B. R. Ambedkar",
+   "file": "videos/english-3-on-the-way-to-goregaon.mp4",
+   "minutes": 15
+  },
+  {
+   "title": "Business Letters 1 — Layout, Enquiry, Quotation",
+   "file": "videos/english-4-letters-layout-enquiry-quotation.mp4",
+   "minutes": 12
+  },
+  {
+   "title": "Business Letters 2 — Order, Complaint, Circular",
+   "file": "videos/english-5-letters-order-complaint-circular.mp4",
+   "minutes": 13
+  },
+  {
+   "title": "Commercial Terms — all of them, with memory tricks",
+   "file": "videos/english-6-commercial-terms.mp4",
+   "minutes": 14
+  }
+ ]
+}
