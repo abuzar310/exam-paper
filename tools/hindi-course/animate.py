@@ -48,7 +48,9 @@ body{{margin:0;width:{W}px;height:{H}px;overflow:hidden;background:#fbfaf6;color
 .ln{{margin:5px 0;padding:2px 12px;border-radius:8px}} .li{{margin-left:10px}}
 .hook{{margin-top:12px;background:#fff1c9;border-left:8px solid #e0a400;padding:8px 16px}}
 .q{{margin-left:30px;border-left:5px solid #1f3b63;font-style:italic;color:#24406b;border-radius:0}}
-table{{border-collapse:collapse;margin:6px 0;font-size:24px}} td{{border:1px solid #c8cfdb;padding:5px 13px}}
+table{{border-collapse:separate;border-spacing:0;margin:6px 0;font-size:24px}}
+td:first-child{{border-left:1px solid #c8cfdb}} tr:first-child td{{border-top:1px solid #c8cfdb}}
+td{{border-right:1px solid #c8cfdb;border-bottom:1px solid #c8cfdb;padding:5px 13px}}
 tr.hd td{{background:#e6ecf5;font-weight:700}}
 b{{color:#9b2c1d}}
 .stage{{position:absolute;left:0;right:0;top:86px;bottom:70px;overflow:hidden}}
@@ -74,6 +76,7 @@ b{{color:#9b2c1d}}
 .fly{{position:absolute;opacity:0;font-size:22px;border-width:3px}}
 .bubble{{position:absolute;top:22px;max-width:540px;box-sizing:border-box;background:#fff;border:3px solid #1f3b63;border-radius:18px;
  padding:10px 18px;font-size:26px;line-height:1.35;opacity:0;box-shadow:0 4px 12px rgba(0,0,0,.12)}}
+.bubble.r:after{{left:auto;right:var(--tailr)}}
 .bubble:after{{content:'';position:absolute;bottom:-18px;left:var(--tail);border:12px solid transparent;border-top:16px solid #1f3b63}}
 .bubble .who{{font-size:16px;font-weight:700;color:#1f3b63;display:block;line-height:1.2}}
 .note{{position:absolute;left:50%;top:150px;transform:translateX(-50%);background:#fff1c9;border:3px solid #e0a400;border-radius:12px;
@@ -181,10 +184,15 @@ def stage_slide(sl, starts, chars):
             elif k == "bubble":
                 bid = f"b{bi}_{ai}"
                 x = xs[a[1]]
-                left = min(max(x - 110, 30), W - 590)
-                tail = max(min(x - left - 12, 480), 24)
+                # right-half speakers: anchor the bubble's right edge so the pointer stays on short bubbles
+                if x > W / 2:
+                    right = max(W - x - 110, 30)
+                    pos, cls = f"right:{right}px;--tailr:{W - x - right - 12}px", "bubble r"
+                else:
+                    left = max(x - 110, 30)
+                    pos, cls = f"left:{left}px;--tail:{x - left - 12}px", "bubble"
                 c = chars[a[1]]
-                bubbles.append(f'<div class="bubble" id="{bid}" style="left:{left}px;--tail:{tail}px">'
+                bubbles.append(f'<div class="{cls}" id="{bid}" style="{pos}">'
                                f'<span class="who">{esc(c["name"])}:</span>{esc(a[2])}</div>')
                 if last_bubble:
                     js.append(f'tl.to("#{last_bubble}", {{opacity: 0, duration: .2}}, {t:.3f});')
