@@ -242,11 +242,11 @@
             </div>
           </details></li>`).join("")}</ol>
       </section>
-      <section class="section" aria-labelledby="h-guide">
+      ${c.guide.length ? `<section class="section" aria-labelledby="h-guide">
         <h2 id="h-guide">Study guide</h2>
         <p class="section__hint">Everything in the videos, plus the full exam answers for the six play summaries and four essays.</p>
         ${c.guide.map((g) => versionBlock(g, `${c.name} study guide`)).join("")}
-      </section>`;
+      </section>` : ""}`;
     view.querySelectorAll("details.lesson").forEach((d) => d.addEventListener("toggle", () => {
       const v = d.querySelector("video");
       if (!d.open) v.pause();
