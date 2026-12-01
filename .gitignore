@@ -9,3 +9,6 @@ sessions/.redact
 
 # temporary file while brand.py re-encodes a lesson video
 *.branding.mp4
+
+# Google OAuth client files for tools/youtube/upload.py --login (never commit)
+client_secret*.json

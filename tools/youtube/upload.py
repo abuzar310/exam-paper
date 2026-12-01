@@ -15,8 +15,12 @@ Every run is a sync, so re-running is safe:
 - videos: uploaded once (resumable, 8 MB chunks). "{playlist}" and "{video:<file>}" in descriptions become links;
   an uploaded video whose title, description or tags differ from the manifest gets videos.update;
 - thumbnails: thumbnails.set with the manifest's PNG, again whenever the PNG changes.
-The access token is never in this file or on disk: the session's network proxy adds it to every request to
-www.googleapis.com. state.json remembers what is done, so a re-run carries on where it stopped (after an expired token,
+Sign-in, two ways:
+- cloud session: the network proxy adds a 1-hour access token (OAuth Playground, saved in the secure form) to every
+  request to www.googleapis.com; nothing is on disk.
+- own PC, once: `upload.py --login client_secret.json` (a "Desktop app" OAuth client from Google Cloud > Credentials)
+  opens the browser, you allow it, and the refresh token is kept in ~/.config/exam-paper-youtube/login.json (outside
+  the repo). Every later run gets fresh access tokens by itself; no more tokens to paste. `--logout` forgets it. state.json remembers what is done, so a re-run carries on where it stopped (after an expired token,
 or YouTube's daily limit).
 """
 import argparse, hashlib, json, os, re, socket, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
@@ -25,6 +29,72 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 API = "https://www.googleapis.com"
 AUTH = {"Authorization": "Bearer proxy-injected"}
+LOGIN = os.path.join(os.path.expanduser("~"), ".config", "exam-paper-youtube", "login.json")
+SCOPE = "https://www.googleapis.com/auth/youtube"
+_access = {"token": None, "exp": 0.0}
+
+
+def _token_post(fields):
+    req = urllib.request.Request("https://oauth2.googleapis.com/token", data=urllib.parse.urlencode(fields).encode(),
+                                 headers={"Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise Stop(f"Google sign-in failed ({e.code}): {e.read().decode(errors='replace')[:300]} "
+                   "If it says invalid_grant, sign in again with --login.")
+
+
+def auth_header(force=False):
+    """The proxy's header in the cloud; on a PC that ran --login, a fresh access token from the saved refresh token."""
+    if not os.path.exists(LOGIN):
+        return AUTH
+    if force or time.time() > _access["exp"] - 120:
+        L = json.load(open(LOGIN))
+        d = _token_post({"client_id": L["client_id"], "client_secret": L["client_secret"],
+                         "refresh_token": L["refresh_token"], "grant_type": "refresh_token"})
+        _access.update(token=d["access_token"], exp=time.time() + d.get("expires_in", 3600))
+    return {"Authorization": f"Bearer {_access['token']}"}
+
+
+def login(client_file):
+    """One-time sign-in on your own PC (loopback flow with PKCE); keeps only the refresh token, in LOGIN."""
+    import base64, http.server, secrets, webbrowser
+    c = json.load(open(client_file))
+    c = c.get("installed") or c.get("web") or c
+    verifier = secrets.token_urlsafe(64)
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    got = {}
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a): pass
+        def do_GET(self):
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            got.update({k: v[0] for k, v in q.items()})
+            self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8"); self.end_headers()
+            msg = "Sign-in cancelled." if "error" in got else "Signed in."
+            self.wfile.write(f"<h2>{msg} You can close this tab and go back to the terminal.</h2>".encode())
+
+    srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+    redirect = f"http://127.0.0.1:{srv.server_address[1]}"
+    url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
+        "client_id": c["client_id"], "redirect_uri": redirect, "response_type": "code", "scope": SCOPE,
+        "access_type": "offline", "prompt": "consent", "code_challenge": challenge, "code_challenge_method": "S256"})
+    print("Opening the browser to sign in. If it doesn't open, paste this link into it:\n" + url, flush=True)
+    webbrowser.open(url)
+    while "code" not in got and "error" not in got:
+        srv.handle_request()
+    if "error" in got:
+        raise Stop(f"Sign-in was cancelled or refused: {got['error']}")
+    d = _token_post({"code": got["code"], "client_id": c["client_id"], "client_secret": c["client_secret"],
+                     "redirect_uri": redirect, "grant_type": "authorization_code", "code_verifier": verifier})
+    if "refresh_token" not in d:
+        raise Stop("Google sent no refresh token. Remove the app at myaccount.google.com/permissions and run --login again.")
+    os.makedirs(os.path.dirname(LOGIN), exist_ok=True)
+    fd = os.open(LOGIN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        json.dump({"client_id": c["client_id"], "client_secret": c["client_secret"], "refresh_token": d["refresh_token"]}, f)
+    print(f"Signed in. Saved to {LOGIN} (only on this PC). From now on uploads need no token.")
 CHUNK = 8 * 1024 * 1024                      # a multiple of 256 KiB, as resumable uploads require
 LONG = 15 * 60                               # longer videos need a phone-verified channel, or YouTube deletes them
 SITE = "https://bcom3.vercel.app/"
@@ -38,7 +108,8 @@ class Stop(SystemExit):
 def explain(code, msg, what):
     if code == 401:
         return ("The token was refused (it lasts 1 hour). Make a new access token in the OAuth Playground, save it in "
-                "the secure form, and run this again: it carries on where it stopped.")
+                "the secure form, and run this again: it carries on where it stopped. (On your own PC: run --login once "
+                "and tokens renew by themselves.)")
     if "uploadLimitExceeded" in msg:
         return ("YouTube's daily upload limit for this channel is reached (it resets about 24 hours later). "
                 "Run this again tomorrow with a fresh token: it carries on where it stopped.")
@@ -53,7 +124,7 @@ def explain(code, msg, what):
 
 def call(method, url, body=None, headers=None, raw=None, ok=()):
     """Returns (status, headers, body). Status codes in `ok` (e.g. 308) come back instead of raising."""
-    h = {**AUTH, **(headers or {})}
+    h = {**auth_header(), **(headers or {})}
     data = raw if raw is not None else (json.dumps(body).encode() if body is not None else None)
     if body is not None and raw is None:
         h["Content-Type"] = "application/json; charset=UTF-8"
@@ -68,6 +139,8 @@ def call(method, url, body=None, headers=None, raw=None, ok=()):
             msg = e.read().decode(errors="replace")[:600]
             if e.code in (500, 502, 503, 504) and attempt < 4:
                 time.sleep(5 * (attempt + 1)); continue
+            if e.code == 401 and os.path.exists(LOGIN) and attempt == 0:   # expired mid-run: renew once and retry
+                h.update(auth_header(force=True)); continue
             raise Stop(explain(e.code, msg, f"{method} {url.split('?')[0]}"))
         except (urllib.error.URLError, ConnectionError, socket.timeout, TimeoutError) as e:
             if attempt < 4:
@@ -280,7 +353,15 @@ def main():
     ap.add_argument("--video-dir", help="folder with the video files to upload, matched by file name (e.g. the 1080p renders)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--whoami", action="store_true")
+    ap.add_argument("--login", metavar="CLIENT_SECRET_JSON", help="one-time sign-in on your own PC; later runs need no token")
+    ap.add_argument("--logout", action="store_true", help="forget the sign-in saved by --login")
     a = ap.parse_args()
+    if a.login:
+        return login(a.login)
+    if a.logout:
+        if os.path.exists(LOGIN):
+            os.remove(LOGIN)
+        return print("Signed out on this PC.")
     global VIDEO_DIR
     VIDEO_DIR = a.video_dir
     if a.whoami:

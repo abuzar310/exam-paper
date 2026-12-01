@@ -4,6 +4,7 @@ const fs = require('fs');
 (async () => {
   const shots = JSON.parse(fs.readFileSync(process.argv[2]));
   const w = +process.argv[3], h = +process.argv[4], scale = +(process.argv[5] || 1);  // 1.5 turns 1280x720 into 1920x1080
+  const resumeAfter = +(process.env.RESUME_AFTER || 0);
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: scale });
   for (const s of shots) {
@@ -13,6 +14,9 @@ const fs = require('fs');
     await page.waitForFunction(() => !!window.__tl, null, { polling: 100 });
     await page.evaluate(async () => { await document.fonts.ready; return 1; });
     for (let i = 0; i < s.times.length; i++) {
+      // RESUME_AFTER=<unix time>: keep frames captured after that moment (a render cut short by a restart)
+      const f = `${s.dir}/${String(i).padStart(5, '0')}.jpg`;
+      if (resumeAfter && fs.existsSync(f)) { const st = fs.statSync(f); if (st.mtimeMs / 1000 > resumeAfter && st.size > 10000) continue; }
       await page.evaluate(t => { window.__tl.seek(t, false); return 1; }, s.times[i]);
       await page.screenshot({ path: `${s.dir}/${String(i).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 90 });
     }
