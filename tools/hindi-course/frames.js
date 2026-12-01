@@ -3,9 +3,9 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 (async () => {
   const shots = JSON.parse(fs.readFileSync(process.argv[2]));
-  const w = +process.argv[3], h = +process.argv[4];
+  const w = +process.argv[3], h = +process.argv[4], scale = +(process.argv[5] || 1);  // 1.5 turns 1280x720 into 1920x1080
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: w, height: h } });
+  const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: scale });
   for (const s of shots) {
     fs.mkdirSync(s.dir, { recursive: true });
     await page.goto('file://' + s.html);

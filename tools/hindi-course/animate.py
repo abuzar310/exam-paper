@@ -29,7 +29,8 @@ os.environ.setdefault("HC_PACE", "1.0")
 from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
 from brand import finalize  # noqa: E402
 
-W, H, FPS, SR = 1280, 720, 25, 24000
+W, H, FPS, SR = 1280, 720, 25, 24000          # layout size; frames are captured at SCALE x this
+SCALE = float(os.environ.get("RENDER_SCALE", "1.5"))  # 1.5 = 1920x1080 (Full HD, his rule since 1 Dec 2026)
 INTRO, GAP, TAIL = 0.5, 0.35, 0.9
 SLOTS = {1: [640], 2: [430, 850], 3: [300, 640, 980], 4: [220, 500, 780, 1060], 5: [170, 400, 630, 860, 1090],
          6: [140, 330, 520, 710, 900, 1090]}
@@ -450,7 +451,7 @@ def build_lesson(lesson, out):
         offset += total
         print(f"  slide {k + 1}/{n}: {total:.1f}s, {len(times)} frames", flush=True)
     json.dump(shots, open(os.path.join(d, "shots.json"), "w"))
-    subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots.json"), str(W), str(H)], check=True)
+    subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots.json"), str(W), str(H), str(SCALE)], check=True)
     lst = []
     for sh in shots:
         ts = sh["times"] + [sh["total"]]
@@ -461,7 +462,7 @@ def build_lesson(lesson, out):
     open(os.path.join(d, "frames.txt"), "w").write("".join(lst))
     vid, wav = os.path.join(d, "video.mp4"), os.path.join(d, "audio.wav")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(d, "frames.txt"),
-                    "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", vid], check=True)
+                    "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if SCALE > 1 else "26", vid], check=True)
     a = np.concatenate(audio)
     a = np.clip(a / max(1.0, np.abs(a).max() / 0.95), -1, 1)
     with wave.open(wav, "wb") as w:
