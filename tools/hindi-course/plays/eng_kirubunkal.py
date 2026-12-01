@@ -81,9 +81,9 @@ LESSONS = [dict(n=2, id="eng-kirubunkal", file="english-2-kirubunkal", title="Ki
  dict(kind="stage", title="Scene 3: The soap war", bg="home", cast=["seena"], beats=[
    dict(do=[("note", "Seena is dark-skinned too!")], say="मज़े की बात, सीना ख़ुद भी साँवला है।",
         en="The funny part: Seena himself is dark-skinned too."),
-   dict(do=[("prop", "seena", "🧼 Lux"), ("prop", "seena", "🧼 Santoor")], say="तो गोरा बनने के लिए वह साबुन पर साबुन बदलता है। लक्स, संतूर,",
+   dict(do=[("prop", "seena", "🧼 Lux · Santoor")], say="तो गोरा बनने के लिए वह साबुन पर साबुन बदलता है। लक्स, संतूर,",
         en="He tries soap after soap to become fair: Lux, Santoor..."),
-   dict(do=[("prop", "seena", "🧼 Pears"), ("prop", "seena", "🧼 Dove"), ("bubble", "seena", "Nothing works! I hate my colour!"), ("mood", "seena", "😤")],
+   dict(do=[("prop", "seena", "🧼 Pears · Dove"), ("bubble", "seena", "Nothing works! I hate my colour!"), ("mood", "seena", "😤")],
         say="पीयर्स, डव। बार-बार चेहरा धोता है, पर कुछ नहीं बदलता। और वह अपने रंग को कोसता रहता है।",
         en="...Pears, Dove. Nothing works. He curses his skin colour."),
    dict(do=[("clear",), ("note", "🔑 Obsession with fair skin")],
