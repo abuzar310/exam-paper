@@ -4,6 +4,8 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## Waiting for Abuzar
 
+- [ ] **YouTube upload, 19 videos left** (channel "Tech & Ai", public, `tools/youtube/`): 10 went up on 1 Dec 2026, then YouTube's daily upload limit stopped the run, and it deleted the 4 plays over 15 minutes because the channel isn't phone-verified. Left: राजरानी सीता, सूखी डाली, एक दिन, माँ, नई शिक्षा नीति, अनुवाद, the 6 English lessons (Overcoat, Kirubunkal and Commercial Terms are over 15 min) and the 11 Quick Revision lessons. He verifies at youtube.com/verify, then the next day makes a new OAuth Playground access token (secure form, host www.googleapis.com) and runs `python3 tools/youtube/upload.py --privacy public`: it skips what is up (state.json) and skips over-15-minute videos while the channel isn't verified. After the last run: reset the OAuth client secret and remove the app at myaccount.google.com/permissions (a screenshot showed both tokens and the secret).
+
 - [ ] **Accounting Standards model paper, Section B:** Q5 (borrowing cost, Rs. 50,00,000 at 10%) and Q6 (lawsuit, AS 29) were left out under the first-four rule. Answer them too?
 - [ ] **Branches not merged into `main`** (the solved papers were merged on 9 November 2026):
 
@@ -27,6 +29,7 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## Done
 
+- 2026-12-01: YouTube uploader `tools/youtube/` (his request: all videos in one go). `make_manifest.py` builds titles and descriptions from each `course.json` (lesson name, "Lesson N of M", course about, bcom3 link, "Made by Abuzar"); `upload.py` creates one playlist per course and uploads with resumable 8 MB chunks; `state.json` keeps the video and playlist ids. First run, public: Hindi Plays playlist (दो कलाकार, शिवाजी) and Hindi Essays playlist (बैंक, कर, बीमा, कुटीर). The rest is in Waiting for Abuzar.
 - 2026-12-01: More animated video courses, all on the site (bcom3) with a small "Made by Abuzar" corner label and a 3-second "Made by Abuzar" end card (his request; `tools/hindi-course/brand.py`, also applied to the plays and the 11 older Hindi Preparation videos):
   - **English: Full Lessons, Animated** (`papers/english-animated/`, 6 videos, about 88 min, pure English narration at pace 0.82, his rule: no Hinglish in the English subject): The Overcoat, Kirubunkal (from the accurate sep-iii notes, not the wrong .docx), On the Way to Goregaon (journey map; no unsourced details), Business Letters 1 (layout, enquiry, quotation) and 2 (order, complaint and reply, circular) with the 2025 questions solved, Commercial Terms (all 39, flashcards and quizzes).
   - **Hindi Essays & Translation, Animated** (`papers/hindi-essays-animated/`, 6 videos, about 52 min): बैंक, कर (teacher's essay), बीमा, कुटीर तथा लघु उद्योग, नई शिक्षा नीति 2020 (teacher's essay), अनुवाद (rules + both 2025 passages).

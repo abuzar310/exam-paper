@@ -10,13 +10,14 @@ The access token is never in this file or on disk: the session's network proxy a
 www.googleapis.com. state.json remembers what is already uploaded, so a re-run skips those and carries on where it
 stopped (after an expired token, or YouTube's daily limit).
 """
-import argparse, json, os, socket, sys, time, urllib.error, urllib.request
+import argparse, json, os, socket, subprocess, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 API = "https://www.googleapis.com"
 AUTH = {"Authorization": "Bearer proxy-injected"}
 CHUNK = 8 * 1024 * 1024                      # a multiple of 256 KiB, as resumable uploads require
+LONG = 15 * 60                               # longer videos need a phone-verified channel, or YouTube deletes them
 
 
 class Stop(SystemExit):
@@ -27,8 +28,11 @@ def explain(code, msg, what):
     if code == 401:
         return ("The token was refused (it lasts 1 hour). Make a new access token in the OAuth Playground, save it in "
                 "the secure form, and run this again: it carries on where it stopped.")
-    if code == 403 and ("quotaExceeded" in msg or "uploadLimitExceeded" in msg or "dailyLimit" in msg):
-        return "YouTube's daily limit for this project is used up. Run this again tomorrow: it carries on where it stopped."
+    if "uploadLimitExceeded" in msg:
+        return ("YouTube's daily upload limit for this channel is reached (it resets about 24 hours later). "
+                "Run this again tomorrow with a fresh token: it carries on where it stopped.")
+    if code == 403 and ("quotaExceeded" in msg or "dailyLimit" in msg):
+        return "The API project's daily quota is used up. Run this again tomorrow: it carries on where it stopped."
     if code == 403 and "insufficient" in msg.lower():
         return "The token has the wrong scope. In the OAuth Playground pick https://www.googleapis.com/auth/youtube."
     return f"HTTP {code} on {what}: {msg}"
@@ -56,6 +60,11 @@ def call(method, url, body=None, headers=None, raw=None, ok=()):
             if attempt < 4:
                 time.sleep(5 * (attempt + 1)); continue
             raise Stop(f"Network error on {method} {url.split('?')[0]}: {e}")
+
+
+def seconds(path):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                                capture_output=True, text=True, check=True).stdout)
 
 
 def next_offset(headers):
@@ -119,6 +128,14 @@ def main():
     sp = os.path.join(HERE, "state.json")
     st = json.load(open(sp)) if os.path.exists(sp) else {"videos": {}, "playlists": {}, "added": []}
     save = lambda: json.dump(st, open(sp, "w"), indent=1)
+    long_ok = True
+    if not a.dry_run:
+        _, _, out = call("GET", f"{API}/youtube/v3/channels?part=status&mine=true")
+        long_ok = json.loads(out)["items"][0]["status"].get("longUploadsStatus") == "allowed"
+        if not long_ok:
+            print("This channel can't take videos over 15 minutes yet (verify it at youtube.com/verify): "
+                  "those are skipped this run.", flush=True)
+    skipped = []
     for pl in m["playlists"]:
         if only and pl["id"] not in only:
             continue
@@ -126,22 +143,28 @@ def main():
             print(f"PLAYLIST {pl['title']}  [{pl['id']}, {len(pl['videos'])} videos, {a.privacy}]")
             for v in pl["videos"]:
                 done = "  (already up)" if v["file"] in st["videos"] else ""
-                print(f"   {os.path.getsize(os.path.join(ROOT, v['file'])) / 1e6:5.1f} MB  {v['title']}{done}")
+                f = os.path.join(ROOT, v["file"]); long = "  [over 15 min]" if seconds(f) > LONG else ""
+                print(f"   {os.path.getsize(f) / 1e6:5.1f} MB  {v['title']}{long}{done}")
             continue
         if pl["title"] not in st["playlists"]:
             st["playlists"][pl["title"]] = playlist(pl["title"], pl["description"], a.privacy); save()
             print(f"playlist created: {pl['title']}", flush=True)
         pid = st["playlists"][pl["title"]]
-        for pos, v in enumerate(pl["videos"]):
+        for v in pl["videos"]:
             if v["file"] not in st["videos"]:
+                if not long_ok and seconds(os.path.join(ROOT, v["file"])) > LONG:
+                    skipped.append(v["title"]); continue
                 t = time.time()
                 vid, priv = upload_video(v, a.privacy)
                 st["videos"][v["file"]] = vid; save()
                 print(f"uploaded ({priv}, {time.time() - t:.0f}s)  https://youtu.be/{vid}  {v['title'][:60]}", flush=True)
             key = f"{pid}:{st['videos'][v['file']]}"
-            if key not in st["added"]:
+            if key not in st["added"]:          # position = how many earlier lessons are already in the playlist
+                pos = sum(f"{pid}:{st['videos'].get(w['file'])}" in st["added"] for w in pl["videos"][:pl["videos"].index(v)])
                 add_to_playlist(pid, st["videos"][v["file"]], pos); st["added"].append(key); save()
         print(f"done: {pl['title']}  https://www.youtube.com/playlist?list={pid}", flush=True)
+    if skipped:
+        print(f"skipped {len(skipped)} over 15 min (channel not verified): " + "; ".join(t[:40] for t in skipped))
 
 
 if __name__ == "__main__":
