@@ -342,6 +342,32 @@ LESSONS = [dict(n=2, id="eng-kirubunkal", file="english-2-kirubunkal", title="Ki
    dict(show=[3, 4, 5], say="वह चंद्रन्ना के खेत के पास गिरकर मर जाता है। वजह पर कई कहानियाँ बनती हैं, सच दब जाता है, और मौत को बीमारी बता दिया जाता है। यह जाति, अफ़वाह और ताक़त की हिंसा है।",
         en="He dies; rumours bury the truth; 'disease' cover-up; violence of power."),
   ]),
+ dict(kind="points", title="Short note: Seena's obsession in life", lines=[
+  "• Grows up lonely and confused after Mudli's death",
+  "• Lives on his mobile phone: reels and videos of pretty girls",
+  "• Unhappy with his dark-skinned wife Shalini — and with himself",
+  "• Keeps washing his face, hoping to become fair",
+  "• The phone is his escape; he ignores family, marriage and village",
+  "🔑 Technology and fantasy push the young into illusion"],
+  beats=[
+   dict(show=[0, 1, 2], say="एक और शॉर्ट नोट जो आ सकता है, सीना का ऑब्सेशन। पिता की मौत के बाद सीना अकेला और उलझा हुआ बड़ा होता है। वह फ़ोन पर ही जीता है, सुंदर लड़कियों की रील्स देखता है, और अपनी साँवली पत्नी से, और ख़ुद से भी, नाख़ुश रहता है।",
+        en="Seena's obsession: lonely after Mudli's death, lives on reels, unhappy."),
+   dict(show=[3, 4, 5], say="वह गोरा बनने के लिए बार-बार चेहरा धोता है। फ़ोन उसके लिए असलियत से भागने का रास्ता है। आख़िर में लिखो, तकनीक और कल्पना युवाओं को भ्रम और ग़ैर-ज़िम्मेदारी की तरफ़ ले जाती हैं।",
+        en="Keeps washing his face; the phone is his escape. Technology breeds illusion."),
+  ]),
+ dict(kind="points", title="Short note (college exam): Sahukar Chandranna", lines=[
+  "• Rich, influential and powerful man of the village",
+  "• Many tales revolve around him and Mudli's death",
+  "• Uses the sickness outbreak to say Mudli died of disease",
+  "• Buries him quickly, without proper rituals",
+  "• His status lets him control the story and hide the truth",
+  "🔑 Stands for how the powerful shape the fate of weaker families"],
+  beats=[
+   dict(show=[0, 1, 2], say="और कॉलेज एग्ज़ाम में आया था, साहूकार चंद्रन्ना का महत्व। वह गाँव का अमीर और ताक़तवर आदमी है। मुदली की मौत की ज़्यादातर कहानियाँ उसी के आसपास घूमती हैं। वह बीमारी के डर का फ़ायदा उठाकर कहता है कि मुदली बीमारी से मरा।",
+        en="Chandranna (college exam): rich, powerful; uses the epidemic as cover."),
+   dict(show=[3, 4, 5], say="वह उसे जल्दी, बिना रस्मों के दफ़नवा देता है। अपनी हैसियत से वह कहानी को काबू करता है और सच छुपाता है। यानी वह दिखाता है कि ताक़तवर लोग कमज़ोर परिवारों की क़िस्मत कैसे तय करते हैं।",
+        en="Quick burial; controls the story. The powerful decide the fate of the weak."),
+  ]),
  dict(kind="points", title="Characters in one line", lines=[
   "| Character | Who they are / what they stand for |",
   "| Seena | Lazy, phone-addicted youth; obsessed with fair skin |",
