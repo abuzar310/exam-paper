@@ -16,6 +16,16 @@ const fs = require('fs');
       await page.evaluate(t => { window.__tl.seek(t, false); return 1; }, s.times[i]);
       await page.screenshot({ path: `${s.dir}/${String(i).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 90 });
     }
+    const warn = await page.evaluate(() => {
+      const w = [], r = e => e.getBoundingClientRect();
+      const m = document.querySelector('.main');
+      if (m && m.scrollHeight > m.clientHeight + 2) w.push(`text runs ${m.scrollHeight - m.clientHeight}px past the bottom`);
+      document.querySelectorAll('.bubble').forEach(b => { if (r(b).bottom > 240) w.push(`bubble more than 2 lines: ${b.innerText.slice(0, 40)}`); });
+      document.querySelectorAll('.note').forEach(b => { if (r(b).width > 1180) w.push(`note too wide: ${b.innerText.slice(0, 40)}`); });
+      document.querySelectorAll('.chip:not(.fly)').forEach(b => { if (r(b).bottom > 648) w.push(`object chip below the stage: ${b.innerText}`); });
+      return w;
+    });
+    for (const x of warn) console.log(`WARN ${s.html.split('/').pop()}: ${x}`);
   }
   await browser.close();
 })();

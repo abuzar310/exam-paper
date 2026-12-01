@@ -20,7 +20,12 @@ from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
 
 W, H, FPS, SR = 1280, 720, 25, 24000
 INTRO, GAP, TAIL = 0.5, 0.35, 0.9
-SLOTS = {1: [640], 2: [430, 850], 3: [300, 640, 980], 4: [220, 500, 780, 1060], 5: [170, 400, 630, 860, 1090]}
+SLOTS = {1: [640], 2: [430, 850], 3: [300, 640, 980], 4: [220, 500, 780, 1060], 5: [170, 400, 630, 860, 1090],
+         6: [140, 330, 520, 710, 900, 1090]}
+# stage settings: wall colour, floor colours, door shown
+BGS = dict(room=("#f6efe2", "#d8c3a0", "#cdb48c", True), home=("#f3ead8", "#c9a77c", "#b88f63", True),
+           garden=("#e4f1e0", "#9cc58a", "#7fae6c", False), fort=("#ece6dc", "#b8ab96", "#a2947c", True),
+           palace=("#f4ecdc", "#c9a86a", "#b08d4f", True), clinic=("#eef4f7", "#c7d3da", "#b3c2cb", True))
 
 
 def esc(s):
@@ -46,8 +51,14 @@ body{{margin:0;width:{W}px;height:{H}px;overflow:hidden;background:#fbfaf6;color
 table{{border-collapse:collapse;margin:6px 0;font-size:24px}} td{{border:1px solid #c8cfdb;padding:5px 13px}}
 tr.hd td{{background:#e6ecf5;font-weight:700}}
 b{{color:#9b2c1d}}
-.stage{{position:absolute;left:0;right:0;top:86px;bottom:70px;overflow:hidden;
- background:linear-gradient(#f6efe2 0,#f6efe2 78%,#d8c3a0 78%,#cdb48c 100%)}}
+.stage{{position:absolute;left:0;right:0;top:86px;bottom:70px;overflow:hidden}}
+.fb .stage{{filter:sepia(.55) saturate(.8)}}
+.fbtag{{position:absolute;left:18px;top:100px;background:#6b4a2d;color:#fff;border-radius:14px;padding:3px 14px;font-size:18px;
+ font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;z-index:5}}
+.link{{position:absolute;top:307px;height:5px;background:#9aa6b8;transform-origin:left center;opacity:0;z-index:0}}
+.link span{{position:absolute;left:50%;top:-74px;transform:translateX(-50%);background:#fff;border:2px solid #9aa6b8;border-radius:12px;
+ padding:0 10px;font-size:18px;white-space:nowrap}}
+.char{{z-index:1}}
 .door{{position:absolute;right:26px;top:110px;width:92px;height:300px;background:#6b4a2d;border-radius:6px 6px 0 0;perspective:500px}}
 .door .pn{{position:absolute;inset:6px;background:#8a6340;border-radius:4px;transform-origin:left center}}
 .door .pn:after{{content:'';position:absolute;right:10px;top:150px;width:10px;height:10px;border-radius:5px;background:#e4c083}}
@@ -71,7 +82,7 @@ b{{color:#9b2c1d}}
 
 
 def slide_doc(lesson, k, sl, n, body, script):
-    big = "big" if sl.get("big") else ""
+    big = ("big " if sl.get("big") else "") + ("fb" if sl.get("flashback") else "")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style>
 <script src="file://{HERE}/assets/gsap.min.js"></script></head><body class="{big}"><div id="root">
 {body}
@@ -129,10 +140,13 @@ def stage_slide(sl, starts, chars):
             if a[0] == "enter" and a[1] not in order:
                 order.append(a[1])
     xs = dict(zip(order, SLOTS[len(order)]))
-    body = ['<div class="stage">', '<div class="door"><div class="pn"></div></div>']
+    wall, f1, f2, door = BGS[sl.get("bg", "room")]
+    body = [f'<div class="stage" style="background:linear-gradient({wall} 0,{wall} 78%,{f1} 78%,{f2} 100%)">']
+    if door:
+        body.append('<div class="door"><div class="pn"></div></div>')
     for d in sl.get("decor", []):
         body.append(f'<div class="decor" style="left:{d[1]}px;top:{d[2]}px">{d[0]}</div>')
-    props, bubbles, notes, flies = {}, [], [], []
+    props, bubbles, notes, flies, links = {}, [], [], [], []
     for bi, b in enumerate(sl["beats"]):
         for ai, a in enumerate(b.get("do", [])):
             if a[0] in ("prop", "give"):
@@ -204,11 +218,18 @@ def stage_slide(sl, starts, chars):
                 js.append(f'tl.to("#{fid}", {{opacity: 0, duration: .2}}, {t + 1.05:.3f});')
                 js.append(f'tl.fromTo("#p{bi}_{ai}", {{opacity: 0, scale: .4}}, {{opacity: 1, scale: 1, duration: .35, ease: "back.out(2.5)"}}, {t + 1.0:.3f});')
                 ln = max(ln, 1.45)
+            elif k == "link":
+                lid = f"l{bi}_{ai}"
+                x1, x2 = sorted((xs[a[1]], xs[a[2]]))
+                links.append(f'<div class="link" id="{lid}" style="left:{x1}px;width:{x2 - x1}px"><span>{esc(a[3])}</span></div>')
+                js.append(f'tl.fromTo("#{lid}", {{opacity: 1, scaleX: 0}}, {{scaleX: 1, duration: .6, ease: "power2.out"}}, {t + .1:.3f});')
             elif k == "mood":
                 js.append(f'tl.set("#m_{a[1]}", {{textContent: "{a[2]}"}}, {t:.3f});')
                 js.append(f'tl.fromTo("#m_{a[1]}", {{opacity: 0, scale: .3}}, {{opacity: 1, scale: 1, duration: .35, ease: "back.out(3)"}}, {t + .05:.3f});')
         lens.append(ln)
-    body += bubbles + notes + ["</div>"]
+    body += links + bubbles + notes + ["</div>"]
+    if sl.get("flashback"):
+        body.append('<div class="fbtag">⏪ फ़्लैशबैक · Flashback</div>')
     return "".join(body), "\n".join(js), lens
 
 
@@ -277,7 +298,7 @@ def build_lesson(lesson, out):
     open(os.path.join(d, "frames.txt"), "w").write("".join(lst))
     vid, wav = os.path.join(d, "video.mp4"), os.path.join(d, "audio.wav")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(d, "frames.txt"),
-                    "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", vid], check=True)
+                    "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", vid], check=True)
     a = np.concatenate(audio)
     a = np.clip(a / max(1.0, np.abs(a).max() / 0.95), -1, 1)
     with wave.open(wav, "wb") as w:
@@ -285,7 +306,7 @@ def build_lesson(lesson, out):
         w.writeframes((a * 32767).astype(np.int16).tobytes())
     outp = os.path.join(out, f"{lesson['file']}.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "96k", "-ar", "48000", "-shortest", "-movflags", "+faststart", outp], check=True)
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "64k", "-ar", "48000", "-shortest", "-movflags", "+faststart", outp], check=True)
     return outp
 
 
