@@ -4,39 +4,21 @@
   Choice rule: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both.
   Redone 20-11-2026 from the textbook एकांकी कुंज (notes/hindi/ekanki-kunj/): Section I, II, III and IV checked line by line.
   One-markers 4, 5 from the teacher's one-mark notes; बीमा from the teacher's textbook essay PDF; कर from the teacher's own essay message.
+  Section I is a numbered list (1-10), not ten Q headings: it keeps the sheet to 2 pages (his request, 2 Dec 2026).
 -->
 
 # I
 
-## Q1.
-पचास रुपये में।
-
-## Q2.
-"चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
-
-## Q3.
-लंका की अशोक वाटिका में अशोक वृक्ष के नीचे।
-
-## Q4.
-मर्यादा, अनुशासन और संस्कार का।
-
-## Q5.
-विदेश।
-
-## Q6.
-नायब तहसीलदार के पद पर।
-
-## Q7.
-बेला (छोटी बहू) ने।
-
-## Q8.
-1648 ई० की।
-
-## Q9.
-चित्रकार है।
-
-## Q10.
-माता के समान।
+1. पचास रुपये में।
+2. "चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
+3. लंका की अशोक वाटिका में अशोक वृक्ष के नीचे।
+4. मर्यादा, अनुशासन और संस्कार का।
+5. विदेश।
+6. नायब तहसीलदार के पद पर।
+7. बेला (छोटी बहू) ने।
+8. 1648 ई० की।
+9. चित्रकार है।
+10. माता के समान।
 
 # II
 
