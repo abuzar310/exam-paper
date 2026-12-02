@@ -215,7 +215,7 @@ def make_image(path, caption, st, col_w, max_h):
     return flow
 
 
-SHORT_TITLE = 12  # a section title this short ("I", "SECTION A", "PART II") shares a line with what follows
+SHORT_TITLE = 12  # in the Hindi look, a section title this short ("I", "VI") shares a line with what follows
 
 
 def join_titles(blocks):
@@ -234,25 +234,29 @@ def join_titles(blocks):
     return out
 
 
-def build(blocks, st, col_w, image_base=None, max_h=700):
+def build(blocks, st, col_w, image_base=None, max_h=700, compact=False):
     # Each heading gets a CondPageBreak = "start a new column unless the heading plus the
     # first piece of its answer fits", so no heading is left alone at a column bottom
     # while long answers may still split. One check per run of headings: a break between
     # a section title and its first question would stop their spaces from overlapping.
     out, prev = [], None
     heads = ("h1", "q", "sub", "h1q")
-    for kind, *rest in join_titles(blocks):
+    # compact = the Hindi look (the user's call, 2 Dec 2026, Hindi only): a short section title shares its line
+    # with what follows, and no rules under titles or questions. Other subjects keep the measured reference look.
+    navy_rule = lambda: [] if compact else [HRFlowable(width="100%", thickness=1.6, color=NAVY, spaceBefore=2.4, spaceAfter=3.2)]
+    grey_rule = lambda: [] if compact else [HRFlowable(width="100%", thickness=0.55, color=GREY, spaceBefore=0.6, spaceAfter=1.2)]
+    for kind, *rest in (join_titles(blocks) if compact else blocks):
         if kind in heads and prev not in heads:
             out.append(CondPageBreak(0))
         if kind == "h1q":
-            out += heading(Paragraph(f'{inline(rest[0])}&nbsp;&nbsp;&nbsp;<font size="8.5" color="#2B5683">{inline(rest[1])}</font>', st["h1"]))
+            out += heading(Paragraph(f'{inline(rest[0])}&nbsp;&nbsp;&nbsp;<font size="8.5" color="#2B5683">{inline(rest[1])}</font>', st["h1"]), *navy_rule())
         elif kind == "h1item":
             mark = "•" if rest[1] in "-*•" else rest[1]
             out.append(Paragraph(f'<font size="9.3" color="#1F4E79"><b>{inline(rest[0])}</b></font>&nbsp;&nbsp;<b>{mark}</b> {inline(rest[2])}', st["item_first"]))
-        elif kind == "h1":  # no rule under titles or questions (the user's rule, 2 Dec 2026)
-            out += heading(Paragraph(inline(rest[0]), st["h1"]))
+        elif kind == "h1":
+            out += heading(Paragraph(inline(rest[0]), st["h1"]), *navy_rule())
         elif kind == "q":
-            out += heading(Paragraph(inline(rest[0]), st["q"]))
+            out += heading(Paragraph(inline(rest[0]), st["q"]), *grey_rule())
         elif kind == "sub":
             out += heading(Paragraph(inline(rest[0]), st["sub"]))
         elif kind == "para":
@@ -314,7 +318,7 @@ def render(md, paper="a4", dpi=300, out_dir=None, scale=SCALE, columns=COLUMNS, 
     for style in st.values():
         style.shaping = int(hindi)  # HarfBuzz puts Hindi vowel signs and joined letters in place
     frame_h = h - mt - mb - 8
-    doc.build(build(parse(text), st, col_w, md.parent, frame_h))
+    doc.build(build(parse(text), st, col_w, md.parent, frame_h, compact=hindi))
 
     for old in out_dir.glob(f"{name}-page-*.png"):
         old.unlink()

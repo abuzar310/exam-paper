@@ -85,8 +85,8 @@ Don't mark or mention sources, on the page or in chat (the user's call, 2026-11-
   numbers run on across a part (English Q1 short notes, Q2 long answers), one `# PART I` heading (the user's rule,
   2026-12-02). A paper with no section labels: `# 2 MARKS`, `# 5 MARKS`, `# 10 MARKS`. Question banks keep their
   topic headings (`# MODULE 1: … – 2 MARKS`).
-- One-mark sections (one word / one sentence answers): a numbered list `1. …` under the section title, not a
-  `## Q` line per answer (saves a line each; the user's call, 2026-12-02).
+- Hindi one-mark section (one word / one sentence answers): a numbered list `1. …` under `# I`, not a
+  `## Q` line per answer (saves a line each; the user's call, 2026-12-02, Hindi only).
 - Question line = the number only: `## Q3.` (parts as on the paper, `## Q3. (a)`).
   Never copy the question text; the user matches answers to the paper by number.
   (The sample has full question text only because it rebuilds the user's old pages.)
@@ -134,9 +134,9 @@ Colours, sizes and spacing in `render.py` were measured off the reference pages 
 `samples/hrm-question-bank/reference/` (Letter, 1236 × 1600 px). Deliberate changes
 since: answer text 10 pt with 12.05 pt lines and 12.8 pt hanging indent (was 8.5 /
 10.25 / 10.9), the question line 8.5 pt (it holds only the number now), table text
-7.4 pt (was 6.45), and a table's first column widens to fit its longest word. Since 2026-12-02 (the user's call): a short section title shares the
-line with what follows (`II  Q1.`, `I  1. …`; titles over 12 characters keep their own line), and there are no
-horizontal rules under titles or question numbers. After any
+7.4 pt (was 6.45), and a table's first column widens to fit its longest word. Since 2026-12-02, **Hindi papers only** (the user's call; render.py turns it on when the
+paper has Devanagari): a short section title shares the line with what follows (`II  Q1.`, `I  1. …`), and there are
+no horizontal rules under titles or question numbers. Other subjects keep the rules and their own title lines. After any
 change to `render.py`, re-render `samples/hrm-question-bank/numbers-only.md` (the real
 format) and `answers.md`, look at the pages, and make sure no column ends with a
 question number or sub-heading. To judge the 9-in-1 print, put the PDF pages 3×3 on A4
