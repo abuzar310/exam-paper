@@ -18,7 +18,17 @@
   "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "FUFBg4Iqi_E",
   "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4": "o5tnZrNqvKI",
   "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4": "ujCT2HBV5V0",
-  "papers/english-animated/videos/english-2-kirubunkal.mp4": "DTkblynnNh4"
+  "papers/english-animated/videos/english-2-kirubunkal.mp4": "DTkblynnNh4",
+  "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4": "kTVavHgIvik",
+  "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4": "z3kd23rtDbI",
+  "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4": "ZRt2Z8Fv7kA",
+  "papers/hindi-essays-animated/videos/hindi-essay-4-kutir-laghu-udyog.mp4": "VWs-zKW7sV0",
+  "papers/hindi-essays-animated/videos/hindi-essay-5-nai-shiksha-niti.mp4": "0vWslEFyhhM",
+  "papers/hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4": "GIM0Hj64VlU",
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon.mp4": "eRX1Xnl3Cks",
+  "papers/english-animated/videos/english-4-letters-layout-enquiry-quotation.mp4": "m0KgUJIpgow",
+  "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4": "fGICOl89T3E",
+  "papers/english-animated/videos/english-6-commercial-terms.mp4": "r2XK3xPMWZI"
  },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
@@ -49,7 +59,17 @@
   "PLcvZMDZIgs7o:FUFBg4Iqi_E",
   "PLajwz14fLJ_8:o5tnZrNqvKI",
   "PLajwz14fLJ_8:ujCT2HBV5V0",
-  "PLcdgGwMwNPqE:DTkblynnNh4"
+  "PLcdgGwMwNPqE:DTkblynnNh4",
+  "PLPgTB3Je8Knc:kTVavHgIvik",
+  "PLPgTB3Je8Knc:z3kd23rtDbI",
+  "PLPgTB3Je8Knc:ZRt2Z8Fv7kA",
+  "PLPgTB3Je8Knc:VWs-zKW7sV0",
+  "PLPgTB3Je8Knc:0vWslEFyhhM",
+  "PLPgTB3Je8Knc:GIM0Hj64VlU",
+  "PLcdgGwMwNPqE:eRX1Xnl3Cks",
+  "PLcdgGwMwNPqE:m0KgUJIpgow",
+  "PLcdgGwMwNPqE:fGICOl89T3E",
+  "PLcdgGwMwNPqE:r2XK3xPMWZI"
  ],
  "playlist_ids": {
   "hindi-plays": "PLajwz14fLJ_8",
@@ -77,12 +97,22 @@
   "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4": "eec7d5f9c6842ccd",
   "papers/hindi-study-guide/videos/hindi-07-maa.mp4": "fde361210697f92f",
   "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4": "520a146e1c9d9a47",
-  "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4": "bb6d4be831ac70da",
-  "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4": "bdde9f82d44e3f09",
-  "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "282dc3a628925891",
+  "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4": "fd1738addf02a027",
+  "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4": "3b91ac6b29b5327f",
+  "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "55038e6f9d67c0a5",
   "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4": "f130cfde6f054eb3",
   "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4": "366208a2dcd4c4f1",
-  "papers/english-animated/videos/english-2-kirubunkal.mp4": "29982af668bf3831"
+  "papers/english-animated/videos/english-2-kirubunkal.mp4": "29982af668bf3831",
+  "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4": "9680451ea6a79773",
+  "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4": "96a6561ebeb89f6e",
+  "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4": "dbdfa54d0cacdd3c",
+  "papers/hindi-essays-animated/videos/hindi-essay-4-kutir-laghu-udyog.mp4": "b5371ec6ff41d850",
+  "papers/hindi-essays-animated/videos/hindi-essay-5-nai-shiksha-niti.mp4": "d90428cc609ac0f4",
+  "papers/hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4": "93e28dd4d9b2bf91",
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon.mp4": "7a11e628df452745",
+  "papers/english-animated/videos/english-4-letters-layout-enquiry-quotation.mp4": "e34e764f4c9ca35e",
+  "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4": "26e258695b37f479",
+  "papers/english-animated/videos/english-6-commercial-terms.mp4": "e96f497a667159b5"
  },
  "thumbs": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "29b2f7e18bd242b5",
@@ -103,6 +133,16 @@
   "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "494c9598de03e6a4",
   "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4": "f81ea520565e0c8c",
   "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4": "0670fd66b0281bd1",
-  "papers/english-animated/videos/english-2-kirubunkal.mp4": "da1d1ddb8b5c9bda"
+  "papers/english-animated/videos/english-2-kirubunkal.mp4": "da1d1ddb8b5c9bda",
+  "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4": "281eacc0f1c0ab94",
+  "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4": "41731c7ae7026335",
+  "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4": "016c241cb49834aa",
+  "papers/hindi-essays-animated/videos/hindi-essay-4-kutir-laghu-udyog.mp4": "95e9676c0b10e8b3",
+  "papers/hindi-essays-animated/videos/hindi-essay-5-nai-shiksha-niti.mp4": "2704a719a98bd24a",
+  "papers/hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4": "5fc73ffccae7a643",
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon.mp4": "4e6e9972a257e63d",
+  "papers/english-animated/videos/english-4-letters-layout-enquiry-quotation.mp4": "4d9e29b737909919",
+  "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4": "e6e252f8d4527d4c",
+  "papers/english-animated/videos/english-6-commercial-terms.mp4": "253044fbcbd78119"
  }
 }
