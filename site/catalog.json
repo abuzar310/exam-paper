@@ -1,5 +1,5 @@
 {
- "built": "02 December 2026, 09:29 PM IST",
+ "built": "02 December 2026, 09:49 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -173,37 +173,37 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=3f341a6d",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=f5a7b8d7",
        "pdf_pages": 2,
        "pdf_size": "62 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=5a4b2b4b",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=14a2ec52"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=3c8381b7",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=0f40d4c5"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=c8c846dc",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=742c4b8e"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=b02fb8ae",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=d9eb09ad"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=88e8d954",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=10a7ccc8",
        "pdf_pages": 3,
        "pdf_size": "63 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=efe89a0d",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=318b6147"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=f2528461",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=6ce6a7da"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=1dac0e49",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=e1965205"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=a4337acf",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=003c183c"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=ac15b176",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=f7020aed"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=b9da50cc",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=f0b7ddd6"
         }
        ]
       }

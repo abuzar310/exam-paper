@@ -101,6 +101,7 @@ def make_styles(font, bold):
         "sub": ParagraphStyle("sub", fontName=bold, fontSize=7.4, leading=LEADING, textColor=QBLUE),
         "body": body,
         "item": ParagraphStyle("item", parent=body, leftIndent=INDENT, firstLineIndent=-INDENT),
+        "item_first": ParagraphStyle("item_first", parent=body, leftIndent=INDENT, firstLineIndent=-INDENT, spaceBefore=3.15),
         # tables: 6.45 pt in the reference, raised so they survive 9-in-1 printing
         "th": ParagraphStyle("th", fontName=bold, fontSize=7.4, leading=8.8, textColor=white),
         "td": ParagraphStyle("td", fontName=font, fontSize=7.4, leading=8.8, textColor=black),
@@ -214,21 +215,44 @@ def make_image(path, caption, st, col_w, max_h):
     return flow
 
 
+SHORT_TITLE = 12  # a section title this short ("I", "SECTION A", "PART II") shares a line with what follows
+
+
+def join_titles(blocks):
+    """A short section title and the block right after it become one line (the user's rule, 2 Dec 2026):
+    "II" + "Q1." -> "II  Q1.", and "I" + list item "1. ..." -> "I  1. ...". Long titles keep their own line."""
+    out, i = [], 0
+    while i < len(blocks):
+        b = blocks[i]
+        nxt = blocks[i + 1] if i + 1 < len(blocks) else None
+        if b[0] == "h1" and len(b[1]) <= SHORT_TITLE and nxt and nxt[0] in ("q", "item"):
+            out.append(["h1q", b[1], nxt[1]] if nxt[0] == "q" else ["h1item", b[1], nxt[1], nxt[2]])
+            i += 2
+            continue
+        out.append(b)
+        i += 1
+    return out
+
+
 def build(blocks, st, col_w, image_base=None, max_h=700):
     # Each heading gets a CondPageBreak = "start a new column unless the heading plus the
     # first piece of its answer fits", so no heading is left alone at a column bottom
     # while long answers may still split. One check per run of headings: a break between
     # a section title and its first question would stop their spaces from overlapping.
     out, prev = [], None
-    for kind, *rest in blocks:
-        if kind in ("h1", "q", "sub") and prev not in ("h1", "q", "sub"):
+    heads = ("h1", "q", "sub", "h1q")
+    for kind, *rest in join_titles(blocks):
+        if kind in heads and prev not in heads:
             out.append(CondPageBreak(0))
-        if kind == "h1":
-            out += heading(Paragraph(inline(rest[0]), st["h1"]),
-                           HRFlowable(width="100%", thickness=1.6, color=NAVY, spaceBefore=2.4, spaceAfter=3.2))
+        if kind == "h1q":
+            out += heading(Paragraph(f'{inline(rest[0])}&nbsp;&nbsp;&nbsp;<font size="8.5" color="#2B5683">{inline(rest[1])}</font>', st["h1"]))
+        elif kind == "h1item":
+            mark = "•" if rest[1] in "-*•" else rest[1]
+            out.append(Paragraph(f'<font size="9.3" color="#1F4E79"><b>{inline(rest[0])}</b></font>&nbsp;&nbsp;<b>{mark}</b> {inline(rest[2])}', st["item_first"]))
+        elif kind == "h1":  # no rule under titles or questions (the user's rule, 2 Dec 2026)
+            out += heading(Paragraph(inline(rest[0]), st["h1"]))
         elif kind == "q":
-            out += heading(Paragraph(inline(rest[0]), st["q"]),
-                           HRFlowable(width="100%", thickness=0.55, color=GREY, spaceBefore=0.6, spaceAfter=1.2))
+            out += heading(Paragraph(inline(rest[0]), st["q"]))
         elif kind == "sub":
             out += heading(Paragraph(inline(rest[0]), st["sub"]))
         elif kind == "para":
@@ -244,7 +268,7 @@ def build(blocks, st, col_w, image_base=None, max_h=700):
         else:
             t = make_table(rest[0], st, col_w)
             h = t.wrap(col_w, 1e6)[1]
-            if h <= KEEP_TABLE and prev not in ("h1", "q", "sub"):
+            if h <= KEEP_TABLE and prev not in heads:
                 # keep a short table in one piece, together with a one- or two-line lead-in
                 lead = out[-1] if prev == "para" and out[-1].wrap(col_w, 1e6)[1] <= 2 * LEADING + 1 else None
                 at = len(out) - 1 if lead else len(out)
