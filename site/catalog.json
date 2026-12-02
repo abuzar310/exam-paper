@@ -1,5 +1,5 @@
 {
- "built": "02 December 2026, 09:49 PM IST",
+ "built": "02 December 2026, 10:00 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -35,41 +35,37 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper.pdf?v=b5059831",
-       "pdf_pages": 3,
-       "pdf_size": "64 kB",
+       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper.pdf?v=212b188b",
+       "pdf_pages": 2,
+       "pdf_size": "62 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-1.png?v=83d00d71",
-         "thumb": "site/thumbs/hindi-predicted-paper/1.webp?v=315c8149"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-1.png?v=817b77d5",
+         "thumb": "site/thumbs/hindi-predicted-paper/1.webp?v=143f5d8f"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-2.png?v=6ae1c2b4",
-         "thumb": "site/thumbs/hindi-predicted-paper/2.webp?v=69894640"
-        },
-        {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-3.png?v=d9d2de9c",
-         "thumb": "site/thumbs/hindi-predicted-paper/3.webp?v=c5971cb7"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-2.png?v=0b009c48",
+         "thumb": "site/thumbs/hindi-predicted-paper/2.webp?v=77a53a66"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single.pdf?v=9f8b7f45",
+       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single.pdf?v=a14025ee",
        "pdf_pages": 3,
-       "pdf_size": "64 kB",
+       "pdf_size": "63 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-1.png?v=439cff46",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/1.webp?v=fe977e85"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-1.png?v=11d121e1",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/1.webp?v=d88d8dd4"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-2.png?v=d47daf86",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/2.webp?v=918a1fce"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-2.png?v=ecdcb291",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/2.webp?v=d722ff2a"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-3.png?v=f0ed1533",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/3.webp?v=fd489cfc"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-3.png?v=fd49ab31",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/3.webp?v=193f2224"
         }
        ]
       }
@@ -168,42 +164,42 @@
     },
     {
      "title": "Q.P. 54303, December 2025 / January 2026",
-     "answered": "Answered: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both. Section I is a numbered list (1-10), not ten Q headings: it keeps the sheet to 2 pages (his request, 2 Dec 2026).",
+     "answered": "Answered: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both. Section I is a numbered list (1-10), not ten Q headings: it keeps the sheet to 2 pages (his request, 2 Dec 2026). Section I (one-word answers) is printed last, after VI (his request, 2 Dec 2026).",
      "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=f5a7b8d7",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=d86d6933",
        "pdf_pages": 2,
        "pdf_size": "62 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=3c8381b7",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=0f40d4c5"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=086af758",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=f230080a"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=b02fb8ae",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=d9eb09ad"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=9ef1f03a",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=e4037621"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=10a7ccc8",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=d77f33dc",
        "pdf_pages": 3,
        "pdf_size": "63 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=f2528461",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=6ce6a7da"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=d6642f7d",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=7381f01a"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=a4337acf",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=003c183c"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=199d2c93",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=0dbf6cfc"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=b9da50cc",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=f0b7ddd6"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=ce10b781",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=60b648d0"
         }
        ]
       }

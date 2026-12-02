@@ -1,39 +1,8 @@
 <!--
   हिन्दी प्रश्नपत्र I: पिछले प्रश्नपत्र (code 54303) के प्रारूप में संभावित प्रश्नपत्र, उत्तर सहित।
   23-11-2026 को बनाया। उत्तर papers/hindi-theory-bank/answers.md से (पाठ्यपुस्तक एकांकी कुंज से जाँचे हुए)।
+  Section I (one-word answers) is printed last, after VI (his request, 2 Dec 2026).
 -->
-
-# I
-
-## Q1.
-पचास रुपये में।
-
-## Q2.
-चित्रकार है।
-
-## Q3.
-मर्यादा, अनुशासन और संस्कार का (पुस्तक में: राजनाथ)।
-
-## Q4.
-विदेश।
-
-## Q5.
-1648 ई० की।
-
-## Q6.
-माता के समान।
-
-## Q7.
-लंका में अशोक के वृक्ष के नीचे।
-
-## Q8.
-"चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
-
-## Q9.
-नायब तहसीलदार के पद पर।
-
-## Q10.
-बेला (छोटी बहू) ने।
 
 # II
 
@@ -191,3 +160,16 @@
 
 ## Q2.
 We should become aware of our high standing and see ourselves as citizens of a developed nation. Ours has been a great civilisation, and each one of us born here should have faith in the knowledge of this civilisation. Our scriptures tell us that there is no barrier between us and the rest of the world. We are a form of the world in the same way as the world is within us.
+
+# I
+
+1. पचास रुपये में।
+2. चित्रकार है।
+3. मर्यादा, अनुशासन और संस्कार का (पुस्तक में: राजनाथ)।
+4. विदेश।
+5. 1648 ई० की।
+6. माता के समान।
+7. लंका में अशोक के वृक्ष के नीचे।
+8. "चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
+9. नायब तहसीलदार के पद पर।
+10. बेला (छोटी बहू) ने।

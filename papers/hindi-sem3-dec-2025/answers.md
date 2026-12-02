@@ -5,20 +5,8 @@
   Redone 20-11-2026 from the textbook एकांकी कुंज (notes/hindi/ekanki-kunj/): Section I, II, III and IV checked line by line.
   One-markers 4, 5 from the teacher's one-mark notes; बीमा from the teacher's textbook essay PDF; कर from the teacher's own essay message.
   Section I is a numbered list (1-10), not ten Q headings: it keeps the sheet to 2 pages (his request, 2 Dec 2026).
+  Section I (one-word answers) is printed last, after VI (his request, 2 Dec 2026).
 -->
-
-# I
-
-1. पचास रुपये में।
-2. "चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
-3. लंका की अशोक वाटिका में अशोक वृक्ष के नीचे।
-4. मर्यादा, अनुशासन और संस्कार का।
-5. विदेश।
-6. नायब तहसीलदार के पद पर।
-7. बेला (छोटी बहू) ने।
-8. 1648 ई० की।
-9. चित्रकार है।
-10. माता के समान।
 
 # II
 
@@ -160,3 +148,16 @@
 
 ## Q1. (आ)
 We should become aware of our high standing and see ourselves as citizens of a developed nation. Ours has been a great civilisation, and each one of us born here should have faith in the knowledge of this civilisation. Our scriptures tell us that there is no barrier between us and the rest of the world. We are a form of the world in the same way as the world is within us.
+
+# I
+
+1. पचास रुपये में।
+2. "चुप रह दुष्ट! क्या तुझे लज्जा नहीं आती?"
+3. लंका की अशोक वाटिका में अशोक वृक्ष के नीचे।
+4. मर्यादा, अनुशासन और संस्कार का।
+5. विदेश।
+6. नायब तहसीलदार के पद पर।
+7. बेला (छोटी बहू) ने।
+8. 1648 ई० की।
+9. चित्रकार है।
+10. माता के समान।

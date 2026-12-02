@@ -103,6 +103,8 @@ The 2 / 5 / 10 point layout above is for HRM-style theory papers. Two subjects d
   (a) **प्रसंग:** पाठ का नाम, लेखक का नाम ("प्रस्तुत अवतरण '…' एकांकी से लिया गया है। इसके लेखक … हैं।");
   (b) **संदर्भ:** किसने, किससे कहा? कब? (one sentence); (c) **स्पष्टीकरण:** क्यों? (3–4 sentences: the moment in the play and what the line means).
   No विशेषता part, and प्रसंग/संदर्भ are not the other way round.
+- **Hindi section order:** Section I (one-word answers, as a numbered list) is printed last, after VI (अनुवाद);
+  the other sections keep the paper's order (the user's call, 2026-12-02).
 
 ## Size: the user prints 9-in-1
 
