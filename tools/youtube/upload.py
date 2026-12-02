@@ -305,7 +305,7 @@ def update_channel(want, trailer, st):
     bs["channel"] = {**bs.get("channel", {}), **want}
     call("PUT", f"{API}/youtube/v3/channels?part=brandingSettings", {"id": ch["id"], "brandingSettings": bs})
     print(f"channel updated: description ({len(want['description'])} chars), keywords ({len(want['keywords'])} chars). "
-          f"The name is still '{bs['channel'].get('title', '?')}': rename it and set the handle in YouTube Studio.",
+          f"Channel name: '{bs['channel'].get('title', '?')}' (the name and handle change only in YouTube Studio).",
           flush=True)
 
 

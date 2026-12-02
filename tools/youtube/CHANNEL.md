@@ -1,6 +1,6 @@
 # Channel: from "Tech & Ai" to a B.Com study channel
 
-**Chosen (2026-12-02): Easy B.Com Classes, handle `@EasyBComClasses`** (fallbacks if taken: `@EasyBComClass`, `@EasyBCom.Classes`, `@EasyBComClassesDVG`). He wanted a "___ Classes" study brand without his name.
+**Chosen (2026-12-02): Easy B.Com Classes, handle `@EasyBComClasses`; set by him as "EasyBComClass", `@easybcomclass` (the fallback)** (fallbacks if taken: `@EasyBComClass`, `@EasyBCom.Classes`, `@EasyBComClassesDVG`). He wanted a "___ Classes" study brand without his name.
 
 ## Name options (first round, not chosen) (each 30 characters or fewer, plain, searchable, honest)
 
