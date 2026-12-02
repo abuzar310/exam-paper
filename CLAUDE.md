@@ -35,6 +35,12 @@ Start every session by reading PROJECT_CONTEXT.md (the standing context) and TAS
 
 ## "Solve the paper that just landed"
 
+**Paused since 2026-12-02 (the user's call: nobody uploads).** `UPLOADS = false` in `site/app.js` hides the camera
+button, "Just landed", alerts and admin sign-in, and the site no longer calls the upload service (its check every
+minute had used 75% of the free Vercel Blob allowance). Papers hidden from classmates are now listed in
+`site/hidden.json` (build.py copies it into catalog.json): edit that file to hide or show a paper. The steps below
+apply only if the user turns uploads back on.
+
 Question papers photographed with the site's camera button land in the upload service
 (`upload-api/`, project `exam-paper-upload` on the second Vercel account, Blob storage).
 

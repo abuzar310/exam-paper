@@ -1,3 +1,6 @@
+> **Paused on 2 Dec 2026.** The website no longer calls this service (`UPLOADS = false` in `site/app.js`). The Vercel
+> project and its Blob store are left as they are; nothing was deleted. Hidden papers now live in `site/hidden.json`.
+
 # Upload service
 
 Receives photos of question papers from the camera button on https://bcom3.vercel.app/ and

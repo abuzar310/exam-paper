@@ -210,7 +210,10 @@ def build():
     data = {"built": ist.strftime("%d %B %Y, %I:%M %p IST"),
             "subjects": [catalogue[s["id"]] for s in cfg["subjects"]],
             "earlier": [catalogue[s["id"]] for s in cfg["earlier"]],
-            "courses": courses}
+            "courses": courses,
+            # Papers hidden from classmates (keys as app.js makes them). Kept here since the upload service
+            # that used to hold this list was paused on 2 Dec 2026.
+            "hidden": json.loads((SITE / "hidden.json").read_text(encoding="utf-8")) if (SITE / "hidden.json").exists() else []}
     (SITE / "catalog.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
     solved = sum(len(s["solved"]) for s in data["subjects"] + data["earlier"])
     qs = sum(len(s["questions"]) for s in data["subjects"] + data["earlier"])

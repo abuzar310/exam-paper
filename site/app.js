@@ -7,6 +7,10 @@
   const viewerOpen = document.getElementById("viewer-open");
   const viewerDl = document.getElementById("viewer-dl");
   const UPLOAD_API = (location.hostname === "localhost" && localStorage.getItem("api")) || "https://exam-paper-upload.vercel.app/api";
+  // Paused on 2 Dec 2026 (his call: nobody uploads). Off means no camera button, no "Just landed", no alerts and no
+  // admin sign-in, and the site never calls the upload service: its "Just landed" check every minute had used 75% of
+  // the free Vercel Blob allowance. Hidden papers now come from site/hidden.json (in catalog.json). true turns it all back on.
+  const UPLOADS = false;
   let data = null;
   let landed = [];
   let gallery = { items: [], index: 0, label: "" };
@@ -396,7 +400,7 @@
   // ---- Bottom bar (phones): which tab the current page belongs to; tapping the current tab scrolls to the top.
   const tabbar = document.getElementById("tabbar");
   function markTab(id, s, c) {
-    const tab = id === "videos" || c ? "videos" : id === "search" ? "search" : id === "admin" ? "" : "papers";
+    const tab = id === "videos" || c ? "videos" : id === "search" ? "search" : id === "admin" && UPLOADS ? "" : "papers";
     tabbar.querySelectorAll("a").forEach((a) => {
       if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -450,7 +454,7 @@
     const s = [...data.subjects, ...data.earlier].find((x) => x.id === id);
     const c = (data.courses || []).find((x) => x.id === id);
     const draw = () => {
-      id === "admin" ? renderAdmin() : id === "videos" ? renderVideos() : id === "search" ? renderSearch()
+      id === "admin" && UPLOADS ? renderAdmin() : id === "videos" ? renderVideos() : id === "search" ? renderSearch()
         : s ? renderSubject(s) : c ? renderCourse(c) : renderHome();
       view.classList.remove("view-enter");
       void view.offsetWidth;
@@ -568,13 +572,14 @@
   }
 
   function loadLanded() {
+    if (!UPLOADS) return;
     fetch(`${UPLOAD_API}/inbox`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : { items: [] }))
       .then((d) => { landed = d.items || []; renderLanded(); noticeNew(landed); takeHidden(d.hidden); })
       .catch(() => {});
   }
 
-  setInterval(() => { if (!document.hidden) loadLanded(); }, 60000);
+  if (UPLOADS) setInterval(() => { if (!document.hidden) loadLanded(); }, 60000);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) return;
     unseen = 0;
@@ -592,7 +597,7 @@
     bell.title = on ? "You will get a notification when a new paper lands while this site is open."
       : Notification.permission === "denied" ? "Notifications are blocked for this site in your browser settings." : "";
   }
-  if ("Notification" in window) {
+  if (UPLOADS && "Notification" in window) {
     bell.hidden = false;
     drawBell();
     bell.addEventListener("click", () => Notification.requestPermission().then(drawBell));
@@ -604,7 +609,7 @@
     get() { try { const t = JSON.parse(localStorage.getItem("admin-token") || "null"); return t && t.exp > Date.now() ? t : null; } catch { return null; } },
     set(t) { try { t ? localStorage.setItem("admin-token", JSON.stringify(t)) : localStorage.removeItem("admin-token"); } catch { /* private mode */ } },
   };
-  let admin = tokenStore.get();
+  let admin = UPLOADS ? tokenStore.get() : null;
   let hidden = new Set((() => { try { return JSON.parse(localStorage.getItem("hidden-items") || "[]"); } catch { return []; } })());
 
   const paperKey = (p) => `p:${(p.versions[0]?.pdf || "").split("/")[1] || ""}`;
@@ -880,6 +885,7 @@
     }
   });
 
+  document.getElementById("fab").hidden = !UPLOADS;
   document.getElementById("fab").addEventListener("click", () => {
     const current = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     subjectSel.innerHTML = '<option value="">Choose a subject</option>' +
@@ -947,6 +953,10 @@
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((d) => {
       data = d;
+      if (!UPLOADS && Array.isArray(d.hidden)) {
+        hidden = new Set(d.hidden);
+        try { localStorage.setItem("hidden-items", JSON.stringify(d.hidden)); } catch { /* private mode */ }
+      }
       document.getElementById("built").textContent = `Last updated ${d.built}`;
       if ("serviceWorker" in navigator) {
         navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage({ type: "keep", urls: keepList(d) })).catch(() => {});
