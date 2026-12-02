@@ -592,3 +592,21 @@ p { margin: 0; text-wrap: pretty; }
 .jump__btn span { color: var(--ink-2); font-weight: 700; }
 .jump__btn:hover { background: oklch(0.92 0.04 254); }
 .results__group { scroll-margin-top: 76px; }
+
+/* ---- Header on phones and tablets: icon buttons only, so the row always fits.
+   Signed in as admin with the iPhone install button, five labelled buttons overflowed a 390 px screen;
+   Safari then zoomed the whole page out (2 Dec 2026). The site name gives way ("Exam Pa…") before anything overflows. */
+.admin-pill { gap: 6px; }
+.mark { min-width: 0; }
+.mark span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.top__right { flex: none; }
+body { overflow-x: clip; }
+@media (max-width: 760px) {
+  .top__meta { display: none; }
+  .top__right { gap: 6px; }
+  .bell, .cam, .admin-pill { width: 44px; min-width: 44px; padding: 0; justify-content: center; }
+  .bell .bell__label, .bell #bell-label, .cam__label, .admin-pill__label {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+}
+@media (max-width: 980px) { .top__meta { display: none; } }
