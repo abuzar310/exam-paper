@@ -451,6 +451,12 @@
   function route() {
     if (!data) return;
     const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    if (id === "no-alerts") {  // the owner opens #/no-alerts once on his own devices: they stop sending visit alerts
+      try { localStorage.setItem("visit-mute", "1"); } catch { /* private mode */ }
+      location.replace("#/");
+      toast("This device no longer sends visit alerts to Discord.", false);
+      return;
+    }
     const s = [...data.subjects, ...data.earlier].find((x) => x.id === id);
     const c = (data.courses || []).find((x) => x.id === id);
     const draw = () => {
@@ -948,6 +954,32 @@
     toast("On iPhone: tap the Share button in Safari, then \u201cAdd to Home Screen\u201d. The site then opens like an app, also without internet.", false);
   });
 
+  // ---- Visit alert: one message per browser session to the owner's Discord (api/visit.mjs, his request 2 Dec 2026).
+  // Sends the device details the browser knows; the place comes from Vercel on the server. Test browsers
+  // (navigator.webdriver), muted devices (#/no-alerts) and the GitHub Pages copy (no server there) send nothing.
+  async function sendVisit() {
+    try {
+      if (!/vercel\.app$/.test(location.hostname) || navigator.webdriver) return;
+      if (localStorage.getItem("visit-mute") || sessionStorage.getItem("visit-sent")) return;
+      sessionStorage.setItem("visit-sent", "1");
+      let visitor = localStorage.getItem("visitor");
+      if (!visitor) { visitor = Math.random().toString(36).slice(2, 8); localStorage.setItem("visitor", visitor); }
+      const visits = Number(localStorage.getItem("visits") || 0) + 1;
+      localStorage.setItem("visits", String(visits));
+      let hints = null;
+      if (navigator.userAgentData?.getHighEntropyValues) {
+        hints = await navigator.userAgentData.getHighEntropyValues(["model", "platformVersion"]).catch(() => null);
+      }
+      const body = {
+        visitor, visits, hints: hints && { model: hints.model, platformVersion: hints.platformVersion },
+        page: decodeURIComponent(location.hash.replace(/^#\/?/, "")), title: document.title.split(" · ")[0],
+        ref: document.referrer, screen: `${screen.width}×${screen.height}`, lang: navigator.language,
+        net: navigator.connection?.effectiveType || "", app: standalone,
+      };
+      fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+    } catch { /* private mode or blocked storage: no alert */ }
+  }
+
   window.addEventListener("hashchange", route);
   fetch("site/catalog.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -962,6 +994,7 @@
         navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage({ type: "keep", urls: keepList(d) })).catch(() => {});
       }
       route();
+      sendVisit();
       if (location.hash.replace(/^#\/?/, "")) loadLanded();
       if (admin) adminCall({ action: "check" }).catch(() => {});
     })
