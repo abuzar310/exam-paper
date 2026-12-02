@@ -1,10 +1,33 @@
 {
- "built": "02 December 2026, 02:40 PM IST",
+ "built": "02 December 2026, 02:46 PM IST",
  "subjects": [
   {
    "id": "hindi",
    "name": "Hindi",
    "solved": [
+    {
+     "title": "Hindi Play Summaries",
+     "answered": "",
+     "updated": "2 Dec 2026",
+     "versions": [
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-play-summaries/output/hindi-play-summaries-single.pdf?v=83a7d2a8",
+       "pdf_pages": 2,
+       "pdf_size": "56 kB",
+       "images": [
+        {
+         "full": "papers/hindi-play-summaries/output/hindi-play-summaries-single-page-1.png?v=370f7379",
+         "thumb": "site/thumbs/hindi-play-summaries-single/1.webp?v=5d5f2486"
+        },
+        {
+         "full": "papers/hindi-play-summaries/output/hindi-play-summaries-single-page-2.png?v=6654bb5c",
+         "thumb": "site/thumbs/hindi-play-summaries-single/2.webp?v=f90ca3d2"
+        }
+       ]
+      }
+     ]
+    },
     {
      "title": "Hindi Predicted Paper",
      "answered": "",
@@ -185,130 +208,6 @@
         {
          "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=4d1b0040",
          "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=04939890"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Hindi Summary Do Kalakar",
-     "answered": "",
-     "updated": "2 Dec 2026",
-     "versions": [
-      {
-       "label": "Two columns, for printing",
-       "pdf": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar.pdf?v=c0473180",
-       "pdf_pages": 1,
-       "pdf_size": "43 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-page-1.png?v=4253ca7e",
-         "thumb": "site/thumbs/hindi-summary-do-kalakar/1.webp?v=07921f2c"
-        }
-       ]
-      },
-      {
-       "label": "Single column, for reading",
-       "pdf": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-single.pdf?v=a15add02",
-       "pdf_pages": 1,
-       "pdf_size": "43 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-single-page-1.png?v=f309f9d1",
-         "thumb": "site/thumbs/hindi-summary-do-kalakar-single/1.webp?v=bf945058"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Hindi Summary Rajrani Sita",
-     "answered": "",
-     "updated": "2 Dec 2026",
-     "versions": [
-      {
-       "label": "Two columns, for printing",
-       "pdf": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita.pdf?v=d9aa76ac",
-       "pdf_pages": 1,
-       "pdf_size": "44 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-page-1.png?v=4b313fb0",
-         "thumb": "site/thumbs/hindi-summary-rajrani-sita/1.webp?v=914bc157"
-        }
-       ]
-      },
-      {
-       "label": "Single column, for reading",
-       "pdf": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-single.pdf?v=8d3dd241",
-       "pdf_pages": 1,
-       "pdf_size": "44 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-single-page-1.png?v=f1247478",
-         "thumb": "site/thumbs/hindi-summary-rajrani-sita-single/1.webp?v=10abb681"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Hindi Summary Shivaji Ka Saccha Swaroop",
-     "answered": "",
-     "updated": "2 Dec 2026",
-     "versions": [
-      {
-       "label": "Two columns, for printing",
-       "pdf": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop.pdf?v=8da7f49c",
-       "pdf_pages": 1,
-       "pdf_size": "44 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-page-1.png?v=b680d0e9",
-         "thumb": "site/thumbs/hindi-summary-shivaji-ka-saccha-swaroop/1.webp?v=d6112561"
-        }
-       ]
-      },
-      {
-       "label": "Single column, for reading",
-       "pdf": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-single.pdf?v=d89fdf82",
-       "pdf_pages": 1,
-       "pdf_size": "44 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-single-page-1.png?v=cdadd203",
-         "thumb": "site/thumbs/hindi-summary-shivaji-ka-saccha-swaroop-single/1.webp?v=d3add9fa"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "title": "Hindi Summary Sukhi Dali",
-     "answered": "",
-     "updated": "2 Dec 2026",
-     "versions": [
-      {
-       "label": "Two columns, for printing",
-       "pdf": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali.pdf?v=4c11a1ef",
-       "pdf_pages": 1,
-       "pdf_size": "42 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-page-1.png?v=68449a8d",
-         "thumb": "site/thumbs/hindi-summary-sukhi-dali/1.webp?v=fc856145"
-        }
-       ]
-      },
-      {
-       "label": "Single column, for reading",
-       "pdf": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-single.pdf?v=4de13f43",
-       "pdf_pages": 1,
-       "pdf_size": "42 kB",
-       "images": [
-        {
-         "full": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-single-page-1.png?v=e3275ac8",
-         "thumb": "site/thumbs/hindi-summary-sukhi-dali-single/1.webp?v=9f544a3d"
         }
        ]
       }
