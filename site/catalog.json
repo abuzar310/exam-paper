@@ -1,5 +1,5 @@
 {
- "built": "02 December 2026, 02:11 PM IST",
+ "built": "02 December 2026, 02:40 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -8,7 +8,7 @@
     {
      "title": "Hindi Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -55,7 +55,7 @@
     {
      "title": "Hindi Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -146,7 +146,7 @@
     {
      "title": "Q.P. 54303, December 2025 / January 2026",
      "answered": "Answered: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -191,9 +191,133 @@
      ]
     },
     {
+     "title": "Hindi Summary Do Kalakar",
+     "answered": "",
+     "updated": "2 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar.pdf?v=c0473180",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-page-1.png?v=4253ca7e",
+         "thumb": "site/thumbs/hindi-summary-do-kalakar/1.webp?v=07921f2c"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-single.pdf?v=a15add02",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-do-kalakar/output/hindi-summary-do-kalakar-single-page-1.png?v=f309f9d1",
+         "thumb": "site/thumbs/hindi-summary-do-kalakar-single/1.webp?v=bf945058"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hindi Summary Rajrani Sita",
+     "answered": "",
+     "updated": "2 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita.pdf?v=d9aa76ac",
+       "pdf_pages": 1,
+       "pdf_size": "44 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-page-1.png?v=4b313fb0",
+         "thumb": "site/thumbs/hindi-summary-rajrani-sita/1.webp?v=914bc157"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-single.pdf?v=8d3dd241",
+       "pdf_pages": 1,
+       "pdf_size": "44 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-rajrani-sita/output/hindi-summary-rajrani-sita-single-page-1.png?v=f1247478",
+         "thumb": "site/thumbs/hindi-summary-rajrani-sita-single/1.webp?v=10abb681"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hindi Summary Shivaji Ka Saccha Swaroop",
+     "answered": "",
+     "updated": "2 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop.pdf?v=8da7f49c",
+       "pdf_pages": 1,
+       "pdf_size": "44 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-page-1.png?v=b680d0e9",
+         "thumb": "site/thumbs/hindi-summary-shivaji-ka-saccha-swaroop/1.webp?v=d6112561"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-single.pdf?v=d89fdf82",
+       "pdf_pages": 1,
+       "pdf_size": "44 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-shivaji-ka-saccha-swaroop/output/hindi-summary-shivaji-ka-saccha-swaroop-single-page-1.png?v=cdadd203",
+         "thumb": "site/thumbs/hindi-summary-shivaji-ka-saccha-swaroop-single/1.webp?v=d3add9fa"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hindi Summary Sukhi Dali",
+     "answered": "",
+     "updated": "2 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali.pdf?v=4c11a1ef",
+       "pdf_pages": 1,
+       "pdf_size": "42 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-page-1.png?v=68449a8d",
+         "thumb": "site/thumbs/hindi-summary-sukhi-dali/1.webp?v=fc856145"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-single.pdf?v=4de13f43",
+       "pdf_pages": 1,
+       "pdf_size": "42 kB",
+       "images": [
+        {
+         "full": "papers/hindi-summary-sukhi-dali/output/hindi-summary-sukhi-dali-single-page-1.png?v=e3275ac8",
+         "thumb": "site/thumbs/hindi-summary-sukhi-dali-single/1.webp?v=9f544a3d"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Hindi Theory Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -287,7 +411,7 @@
     {
      "title": "Corporate Accounting Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -445,7 +569,7 @@
     {
      "title": "Q.P. 54321, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -589,7 +713,7 @@
     {
      "title": "College model exam, 6 November 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -640,7 +764,7 @@
     {
      "title": "English Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -782,7 +906,7 @@
     {
      "title": "Q.P. 54302, December 2025 / January 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -870,7 +994,7 @@
     {
      "title": "Q.P. 54323, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -917,7 +1041,7 @@
     {
      "title": "College model exam, November 2026",
      "answered": "Answered: Section A, all ten. Section B, the first four only (Q1 to Q4). Section C says answer all.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -964,7 +1088,7 @@
     {
      "title": "Accounting Standards Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1246,7 +1370,7 @@
     {
      "title": "Q.P. 54322, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q9 (Q8, Q9 added 2026-11-10 from a friend's solved notes), Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1293,7 +1417,7 @@
     {
      "title": "Business Statistics Expected Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -1328,7 +1452,7 @@
     {
      "title": "Business Statistics Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1506,7 +1630,7 @@
     {
      "title": "Q.P. 50374, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1549,7 +1673,7 @@
     {
      "title": "Q.P. 50374, November / December 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1588,7 +1712,7 @@
     {
      "title": "College model exam, 12 November 2026",
      "answered": "Answered: Section A Q1-Q10, Section B Q1-Q6, Section C Q1-Q4.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1635,7 +1759,7 @@
     {
      "title": "Human Resource Development Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1888,7 +2012,7 @@
     {
      "title": "Q.P. 54324, December 2025 / January 2026",
      "answered": "Answered: only the first N of each section.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1919,7 +2043,7 @@
     {
      "title": "College model exam, 13 November 2026",
      "answered": "Answered: Section A 1(a)-(e) and Section B Q2-Q7 (the first five and the first six).",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1954,7 +2078,7 @@
     {
      "title": "Personality Development Predicted Paper",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -2052,7 +2176,7 @@
     {
      "title": "Personality Development Question Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -2199,7 +2323,7 @@
     {
      "title": "Q.P. 54224, May / June 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
-     "updated": "1 Dec 2026",
+     "updated": "2 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
