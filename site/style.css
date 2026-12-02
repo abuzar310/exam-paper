@@ -521,3 +521,74 @@ p { margin: 0; text-wrap: pretty; }
 .more { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--brand); cursor: pointer; }
 .more[hidden] { display: none; }
 @media (min-width: 561px) { .more { display: none; } }
+
+/* ---- Bottom bar on phones: Papers · Videos · Search (thumb reach, no scrolling back to the top). */
+.tabbar { display: none; }
+@media (max-width: 760px) {
+  .tabbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky);
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+    padding: 4px 8px calc(4px + env(safe-area-inset-bottom));
+    background: color-mix(in oklch, var(--bg) 94%, transparent);
+    backdrop-filter: saturate(1.4) blur(10px);
+    border-top: 1px solid var(--line);
+  }
+  .tabbar a {
+    display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 56px;
+    color: var(--ink-2); text-decoration: none; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.01em;
+    border-radius: var(--radius-sm); -webkit-tap-highlight-color: transparent;
+  }
+  .tabbar svg { box-sizing: content-box; padding: 3px 18px; border-radius: 999px; transition: background-color 180ms var(--ease), color 180ms var(--ease); }
+  .tabbar a:active svg { background: var(--surface-2); }
+  .tabbar a[aria-current="page"] { color: var(--brand); }
+  .tabbar a[aria-current="page"] svg { background: var(--brand-soft); }
+  body { padding-bottom: calc(65px + env(safe-area-inset-bottom)); }
+  .foot { margin-top: 40px; }
+  .foot__row { padding-bottom: 20px; }
+  .crumb--wide { display: none; }
+  .page-head--tab { padding-top: 20px; }
+  .lesson, .item { scroll-margin-bottom: calc(80px + env(safe-area-inset-bottom)); }
+}
+@media print { .tabbar { display: none; } }
+.lesson, .item { scroll-margin-top: 76px; }
+
+/* Home: "See all" link in the video row's head */
+.courses__all { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 0.9375rem; white-space: nowrap; }
+
+/* Videos page: courses as a list of cards */
+.course-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.course-list > li { animation: lift 420ms var(--ease) both; animation-delay: calc(var(--i, 0) * 35ms); }
+
+/* Search page */
+.find--page { margin: 20px 0 8px; }
+.results { display: grid; gap: 4px; }
+.results__group { padding-top: 16px; display: grid; gap: 8px; }
+.results__group h2 { font-size: 1.05rem; font-weight: 800; }
+.results__group h2 span { color: var(--ink-2); font-weight: 700; font-size: 0.9rem; margin-left: 4px; }
+.hits { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.hit {
+  display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px;
+  min-height: 56px; padding: 10px 14px; text-decoration: none; color: var(--ink);
+  border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg);
+  transition: border-color 160ms var(--ease), background-color 160ms var(--ease);
+}
+.hit:hover { color: var(--ink); background: var(--surface); border-color: var(--brand-line); }
+.hit__icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--brand-soft); color: var(--brand); }
+.hit__icon svg { width: 20px; height: 20px; }
+.hit__icon .arrow { transform: none; }
+.hit__text { display: grid; gap: 1px; min-width: 0; }
+.hit__title { font-weight: 700; line-height: 1.3; }
+.hit__hi { font-size: 0.9rem; color: var(--ink-2); }
+.hit__meta { font-size: 0.85rem; color: var(--ink-2); }
+.hit--video .hit__icon { background: var(--warm-strong); color: #fff; }
+.hit--video .hit__icon svg circle { display: none; }
+.hit--video .hit__icon svg { width: 26px; height: 26px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
+.jump__btn {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px;
+  font: inherit; font-size: 0.9375rem; font-weight: 700; color: var(--brand); cursor: pointer;
+  background: var(--brand-soft); border: 1px solid var(--brand-line); border-radius: 999px;
+}
+.jump__btn span { color: var(--ink-2); font-weight: 700; }
+.jump__btn:hover { background: oklch(0.92 0.04 254); }
+.results__group { scroll-margin-top: 76px; }

@@ -64,8 +64,11 @@
   }
 
   // A swipe row of video courses (home page, and on the subject the courses belong to).
-  const courseRow = (list, id, title) => list.length ? `<section class="courses" aria-labelledby="${id}">
-      <div class="courses__head"><h2 id="${id}">${icon.play}${esc(title)}</h2><span>${plural(list.length, "course")}${list.length > 1 ? " · swipe" : ""}</span></div>
+  // On home the count becomes a link to the Videos page.
+  const courseRow = (list, id, title, all = false) => list.length ? `<section class="courses" aria-labelledby="${id}">
+      <div class="courses__head"><h2 id="${id}">${icon.play}${esc(title)}</h2>${all
+        ? `<a class="courses__all" href="#/videos">See all ${list.length}</a>`
+        : `<span>${plural(list.length, "course")}${list.length > 1 ? " · swipe" : ""}</span>`}</div>
       <ul class="course-row">${list.map((c, i) => courseTile(c, i)).join("")}</ul></section>` : "";
 
   const printTip = `<p class="tip">${icon.print}<span>Printing nine pages to a sheet? Print the <strong>PDF</strong>, not the page images. The PDF stays sharp; the images go blurry when shrunk.</span></p>`;
@@ -79,7 +82,7 @@
         <p>Pick a subject for its solved papers (${solved} so far) and question papers, or watch the video lessons.</p>
       </section>
       <section class="landed" id="landed" aria-labelledby="h-landed" hidden></section>
-      ${courseRow(data.courses || [], "h-courses", "Video lessons")}
+      ${courseRow(data.courses || [], "h-courses", "Video lessons", true)}
       <h2 class="sr-only" id="h-subjects">Subjects</h2>
       <div class="find">
         <label for="q">Find a subject</label>
@@ -233,7 +236,7 @@
     document.title = `${c.name} · Exam Paper`;
     const mins = Math.round(c.videos.reduce((n, v) => n + v.minutes, 0));
     view.innerHTML = `
-      <a class="crumb" href="#/">${icon.back}All subjects</a>
+      <a class="crumb" href="#/videos">${icon.back}All video lessons</a>
       <header class="page-head">
         <p class="course__kind">${icon.play}${esc(c.kind)}</p>
         <h1 tabindex="-1">${esc(c.name)}</h1>
@@ -275,6 +278,139 @@
     markSaved();
   }
 
+  // ---- Videos tab: every course, grouped by the subject it belongs to.
+  function renderVideos() {
+    document.title = "Video lessons · Exam Paper";
+    const courses = data.courses || [];
+    const lessons = courses.reduce((n, c) => n + c.videos.length, 0);
+    const hours = courses.reduce((n, c) => n + c.videos.reduce((m, v) => m + v.minutes, 0), 0) / 60;
+    const groups = [...data.subjects, ...data.earlier]
+      .map((s) => ({ id: s.id, name: s.name, list: courses.filter((c) => c.subject === s.id) }))
+      .filter((g) => g.list.length);
+    const rest = courses.filter((c) => !groups.some((g) => g.list.includes(c)));
+    if (rest.length) groups.push({ id: "more", name: "More", list: rest });
+    view.innerHTML = `
+      <a class="crumb crumb--wide" href="#/">${icon.back}All subjects</a>
+      <header class="page-head page-head--tab">
+        <h1 tabindex="-1">Video lessons</h1>
+        <p>${plural(courses.length, "course")} · ${plural(lessons, "lesson")} · about ${Math.round(hours)} hours. A lesson you have played once also plays without internet.</p>
+      </header>
+      ${groups.map((g) => `<section class="section" aria-labelledby="h-v-${esc(g.id)}">
+        <h2 id="h-v-${esc(g.id)}">${esc(g.name)}</h2>
+        <ul class="course-list">${g.list.map((c, i) => courseTile(c, i)).join("")}</ul>
+      </section>`).join("")}`;
+    view.querySelector("h1").focus({ preventScroll: true });
+  }
+
+  // ---- Search tab: subjects, papers (by title or code) and video lessons, all from catalog.json.
+  let lastQuery = "";
+  let pending = null;  // what to open after a search result is tapped: { item } on a subject page, { lesson } on a course page
+  const fold = (t) => String(t || "").toLowerCase().replace(/[.,:;()·—–-]+/g, " ");
+
+  function searchIndex() {
+    const out = [];
+    [...data.subjects, ...data.earlier].map(seen).forEach((s) => {
+      const codes = codesOf(s);
+      out.push({ group: "Subjects", icon: icon.arrow, title: s.name, meta: s.semester || (codes.length ? `Q.P. ${codes.join(", ")}` : ""),
+        hay: [s.name, s.semester, ...codes].join(" "), href: `#/${s.id}` });
+      papersOf(s).forEach((x) => out.push({ group: "Papers", icon: x.answers ? icon.check : icon.paper, title: x.title,
+        meta: [s.name, x.answers ? "answers" : "", x.question ? "question paper" : ""].filter(Boolean).join(" · "),
+        hay: `${s.name} ${x.title}`, href: `#/${s.id}`, item: itemId(x) }));
+    });
+    (data.courses || []).forEach((c) => {
+      out.push({ group: "Video lessons", icon: icon.play, title: c.name, meta: `${c.kind} · ${plural(c.videos.length, "lesson")}`,
+        hay: `${c.name} ${c.kind}`, href: `#/${c.id}` });
+      c.videos.forEach((v, i) => out.push({ group: "Video lessons", icon: icon.play, title: v.en || v.title, hi: v.en ? v.title : "",
+        meta: `${c.name} · lesson ${i + 1} · ${v.minutes} min`, hay: `${v.en || ""} ${v.title} ${c.name}`, href: `#/${c.id}`, lesson: i }));
+    });
+    return out.map((r) => ({ ...r, hay: fold(r.hay) }));
+  }
+
+  function renderSearch() {
+    document.title = "Search · Exam Paper";
+    view.innerHTML = `
+      <a class="crumb crumb--wide" href="#/">${icon.back}All subjects</a>
+      <header class="page-head page-head--tab">
+        <h1>Search</h1>
+        <p>Subjects, paper codes and video lessons.</p>
+      </header>
+      <div class="find find--page">
+        <label for="sq" class="sr-only">Search</label>
+        ${icon.search}
+        <input id="sq" type="search" placeholder="54321, Goregaon, bank essay…" autocomplete="off" enterkeyhint="search" value="${esc(lastQuery)}">
+      </div>
+      <div id="results" class="results"></div>`;
+    const index = searchIndex();
+    const input = document.getElementById("sq");
+    const box = document.getElementById("results");
+    const draw = () => {
+      const terms = fold(input.value).split(/\s+/).filter(Boolean);
+      if (!terms.length) {
+        box.innerHTML = '<p class="section__hint">Type a subject, a paper code like 54321, or a lesson name like Goregaon.</p>';
+        return;
+      }
+      const hits = index.filter((r) => terms.every((t) => r.hay.includes(t)));
+      if (!hits.length) { box.innerHTML = `<p class="empty" role="status">Nothing matches “${esc(input.value.trim())}”.</p>`; return; }
+      const groups = ["Subjects", "Papers", "Video lessons"].map((g) => [g, hits.filter((r) => r.group === g)]).filter(([, l]) => l.length);
+      const gid = (g) => `r-${g.toLowerCase().replace(/\W+/g, "-")}`;
+      box.innerHTML = `<p class="sr-only" role="status">${plural(hits.length, "result")}</p>`
+        + (groups.length > 1 ? `<div class="jump" aria-label="Jump to">${groups.map(([g, list]) => `<button type="button" class="jump__btn" data-jump="${gid(g)}">${g} <span>${list.length}</span></button>`).join("")}</div>` : "")
+        + groups.map(([g, list]) => `
+        <section class="results__group" id="${gid(g)}"><h2>${g} <span>${list.length}</span></h2>
+          <ul class="hits">${list.map((r) => `<li><a class="hit${r.group === "Video lessons" ? " hit--video" : ""}" href="${esc(r.href)}"${r.item ? ` data-item-open="${esc(r.item)}"` : ""}${r.lesson != null ? ` data-lesson-open="${r.lesson}"` : ""}>
+            <span class="hit__icon" aria-hidden="true">${r.icon}</span>
+            <span class="hit__text"><span class="hit__title">${esc(r.title)}</span>${r.hi ? `<span class="hit__hi" lang="hi">${esc(r.hi)}</span>` : ""}<span class="hit__meta">${esc(r.meta)}</span></span>
+          </a></li>`).join("")}</ul>
+        </section>`).join("");
+    };
+    input.addEventListener("input", () => { lastQuery = input.value; draw(); });
+    box.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-jump]");
+      if (b) document.getElementById(b.dataset.jump).scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    });
+    draw();
+    input.focus({ preventScroll: true });
+  }
+
+  // A search result remembers what to open; the route opens it after drawing the page.
+  view.addEventListener("click", (e) => {
+    const a = e.target.closest(".hit");
+    if (!a) return;
+    pending = a.dataset.itemOpen ? { item: a.dataset.itemOpen } : a.dataset.lessonOpen ? { lesson: Number(a.dataset.lessonOpen) } : null;
+    if (pending?.item && !opened.has(pending.item)) opened.set(pending.item, "");
+  });
+
+  function openPending() {
+    const p = pending;
+    pending = null;
+    if (!p) return;
+    const el = p.item != null
+      ? [...view.querySelectorAll("details.item")].find((d) => d.dataset.item === p.item)
+      : view.querySelectorAll("details.lesson")[p.lesson];
+    if (!el) return;
+    el.open = true;
+    el.scrollIntoView({ block: "start" });
+    el.querySelector("summary").focus({ preventScroll: true });
+  }
+
+  // ---- Bottom bar (phones): which tab the current page belongs to; tapping the current tab scrolls to the top.
+  const tabbar = document.getElementById("tabbar");
+  function markTab(id, s, c) {
+    const tab = id === "videos" || c ? "videos" : id === "search" ? "search" : id === "admin" ? "" : "papers";
+    tabbar.querySelectorAll("a").forEach((a) => {
+      if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
+  tabbar.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    const here = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    if (a.getAttribute("href").replace(/^#\/?/, "") !== here) return;
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    if (a.dataset.tab === "search") document.getElementById("sq")?.focus({ preventScroll: true });
+  });
+
   // ---- Offline: which PDFs are saved on this phone (opened at least once)
   function markSaved() {
     if (!("caches" in window)) return;
@@ -314,13 +450,16 @@
     const s = [...data.subjects, ...data.earlier].find((x) => x.id === id);
     const c = (data.courses || []).find((x) => x.id === id);
     const draw = () => {
-      id === "admin" ? renderAdmin() : s ? renderSubject(s) : c ? renderCourse(c) : renderHome();
+      id === "admin" ? renderAdmin() : id === "videos" ? renderVideos() : id === "search" ? renderSearch()
+        : s ? renderSubject(s) : c ? renderCourse(c) : renderHome();
       view.classList.remove("view-enter");
       void view.offsetWidth;
       view.classList.add("view-enter");
     };
     draw();
+    markTab(id, s, c);
     window.scrollTo(0, 0);
+    openPending();
   }
 
   // Page viewer
