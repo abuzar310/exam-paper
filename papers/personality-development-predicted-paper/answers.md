@@ -3,7 +3,7 @@
   Made 23-11-2026. Answers copied word for word from papers/personality-development-theory-bank/answers.md.
 -->
 
-# SECTION A — 2 MARKS
+# SECTION A
 
 ## Q1.
 **Personality** is the set of behaviours, thoughts, emotions and habits that make a person unique. It reflects how a person reacts, communicates, thinks and presents themselves in different situations, and it is shaped by heredity, environment and situation.
@@ -26,7 +26,7 @@
 ## Q7.
 **Group discussion (GD)** is a structured conversation in which participants express their ideas and opinions on a given topic within a time limit. It is used in placements, entrance exams and job selection to test communication, thinking and leadership skills.
 
-# SECTION B — 5 MARKS
+# SECTION B
 
 ## Q2.
 **Self-awareness** is the ability to understand your own personality, emotions, behaviour, strengths and weaknesses. Its benefits are:

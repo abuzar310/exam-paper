@@ -4,7 +4,7 @@
   All answers follow notes/personality-development/short-notes.md.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1.
 **Personality** is the set of behaviours, thoughts, emotions and habits that make a person unique. It reflects how a person reacts, communicates, thinks and presents themselves in different situations, and it is shaped by heredity, environment and situation.
@@ -86,7 +86,7 @@ The **STAR technique** is a method of answering behavioural interview questions 
 1. **Confidence:** Speaking up clearly and without fear.
 2. **Active listening:** Listening to others and respecting their views.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q1.
 1. **Meaning:** Personality is the set of behaviours, thoughts, emotions and habits that make a person unique; it is shaped by heredity, environment and situation.

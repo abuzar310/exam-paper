@@ -1,5 +1,5 @@
 {
- "built": "02 December 2026, 01:54 PM IST",
+ "built": "02 December 2026, 02:11 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -12,41 +12,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper.pdf?v=0261fe74",
+       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper.pdf?v=b5059831",
        "pdf_pages": 3,
-       "pdf_size": "65 kB",
+       "pdf_size": "64 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-1.png?v=42daeb73",
-         "thumb": "site/thumbs/hindi-predicted-paper/1.webp?v=bc43e101"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-1.png?v=83d00d71",
+         "thumb": "site/thumbs/hindi-predicted-paper/1.webp?v=315c8149"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-2.png?v=3dd30894",
-         "thumb": "site/thumbs/hindi-predicted-paper/2.webp?v=917669f0"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-2.png?v=6ae1c2b4",
+         "thumb": "site/thumbs/hindi-predicted-paper/2.webp?v=69894640"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-3.png?v=14e35652",
-         "thumb": "site/thumbs/hindi-predicted-paper/3.webp?v=80c5d562"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-page-3.png?v=d9d2de9c",
+         "thumb": "site/thumbs/hindi-predicted-paper/3.webp?v=c5971cb7"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single.pdf?v=34f6e441",
+       "pdf": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single.pdf?v=9f8b7f45",
        "pdf_pages": 3,
-       "pdf_size": "65 kB",
+       "pdf_size": "64 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-1.png?v=08a4ecb0",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/1.webp?v=ea02905c"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-1.png?v=439cff46",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/1.webp?v=fe977e85"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-2.png?v=6215d7b7",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/2.webp?v=9a79de0b"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-2.png?v=d47daf86",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/2.webp?v=918a1fce"
         },
         {
-         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-3.png?v=ab31510f",
-         "thumb": "site/thumbs/hindi-predicted-paper-single/3.webp?v=f6a8d90b"
+         "full": "papers/hindi-predicted-paper/output/hindi-predicted-paper-single-page-3.png?v=f0ed1533",
+         "thumb": "site/thumbs/hindi-predicted-paper-single/3.webp?v=fd489cfc"
         }
        ]
       }
@@ -59,61 +59,61 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-predicted-questions/output/hindi-predicted-questions.pdf?v=1157387a",
+       "pdf": "papers/hindi-predicted-questions/output/hindi-predicted-questions.pdf?v=813c0041",
        "pdf_pages": 7,
        "pdf_size": "107 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-1.png?v=0d942f16",
-         "thumb": "site/thumbs/hindi-predicted-questions/1.webp?v=b0b6e7c2"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-1.png?v=5be5ba79",
+         "thumb": "site/thumbs/hindi-predicted-questions/1.webp?v=20ddc9b7"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-2.png?v=efca816e",
-         "thumb": "site/thumbs/hindi-predicted-questions/2.webp?v=cc669d3d"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-2.png?v=3b3627af",
+         "thumb": "site/thumbs/hindi-predicted-questions/2.webp?v=8ac61b62"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-3.png?v=f664edee",
-         "thumb": "site/thumbs/hindi-predicted-questions/3.webp?v=af7f0331"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-3.png?v=729ccf77",
+         "thumb": "site/thumbs/hindi-predicted-questions/3.webp?v=5b812be9"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-4.png?v=b2142703",
-         "thumb": "site/thumbs/hindi-predicted-questions/4.webp?v=bba6b979"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-4.png?v=fcba81a5",
+         "thumb": "site/thumbs/hindi-predicted-questions/4.webp?v=bf100704"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-5.png?v=000785e8",
-         "thumb": "site/thumbs/hindi-predicted-questions/5.webp?v=c097412f"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-5.png?v=10f34704",
+         "thumb": "site/thumbs/hindi-predicted-questions/5.webp?v=bd3d805c"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-6.png?v=6b9a8c81",
-         "thumb": "site/thumbs/hindi-predicted-questions/6.webp?v=e8f10e60"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-6.png?v=ae5a0a4e",
+         "thumb": "site/thumbs/hindi-predicted-questions/6.webp?v=25a9a14d"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-7.png?v=86efbe4e",
-         "thumb": "site/thumbs/hindi-predicted-questions/7.webp?v=332dd330"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-page-7.png?v=436e3fb3",
+         "thumb": "site/thumbs/hindi-predicted-questions/7.webp?v=7d4f9fd9"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single.pdf?v=c8d4959b",
+       "pdf": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single.pdf?v=ad3e87df",
        "pdf_pages": 10,
        "pdf_size": "110 kB",
        "images": [
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-1.png?v=d4b52939",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/1.webp?v=a3077500"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-1.png?v=4e4b3453",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/1.webp?v=da2bf254"
         },
         {
          "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-2.png?v=1404e0c3",
          "thumb": "site/thumbs/hindi-predicted-questions-single/2.webp?v=54dde4f6"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-3.png?v=50df63fb",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/3.webp?v=7a171d6c"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-3.png?v=01023996",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/3.webp?v=84b73fd9"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-4.png?v=e7735412",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/4.webp?v=9ce69ef5"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-4.png?v=425f982a",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/4.webp?v=0b4ccf6a"
         },
         {
          "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-5.png?v=e6099a75",
@@ -124,20 +124,20 @@
          "thumb": "site/thumbs/hindi-predicted-questions-single/6.webp?v=f59ca300"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-7.png?v=a1bd19de",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/7.webp?v=15659d46"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-7.png?v=272ca038",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/7.webp?v=7d362813"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-8.png?v=b22e2852",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/8.webp?v=1d321fbb"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-8.png?v=3182e991",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/8.webp?v=59bb1c21"
         },
         {
          "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-9.png?v=8df3362d",
          "thumb": "site/thumbs/hindi-predicted-questions-single/9.webp?v=9b2fcb2a"
         },
         {
-         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-10.png?v=ce46ffcb",
-         "thumb": "site/thumbs/hindi-predicted-questions-single/10.webp?v=6aded093"
+         "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-10.png?v=dca3a85e",
+         "thumb": "site/thumbs/hindi-predicted-questions-single/10.webp?v=d7cc8d23"
         }
        ]
       }
@@ -150,41 +150,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=2e8f152c",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025.pdf?v=ce5fac7d",
        "pdf_pages": 3,
-       "pdf_size": "66 kB",
+       "pdf_size": "64 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=b3ef2dab",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=826b3f9d"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-1.png?v=e64cd152",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/1.webp?v=6cf9f38d"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=35884bac",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=3e01e4ae"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-2.png?v=85a21f52",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/2.webp?v=b058b22f"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-3.png?v=52045884",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025/3.webp?v=079a2d83"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-page-3.png?v=55fac49d",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025/3.webp?v=26003600"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=25b57356",
+       "pdf": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single.pdf?v=a95c2f7f",
        "pdf_pages": 3,
-       "pdf_size": "65 kB",
+       "pdf_size": "64 kB",
        "images": [
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=8d247f2b",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=42ebfb53"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-1.png?v=b842c680",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/1.webp?v=39013e03"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=bd5091b2",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=c25a651b"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-2.png?v=27100dd3",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/2.webp?v=78836a97"
         },
         {
-         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=273e8018",
-         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=e4cfbabb"
+         "full": "papers/hindi-sem3-dec-2025/output/hindi-sem3-dec-2025-single-page-3.png?v=4d1b0040",
+         "thumb": "site/thumbs/hindi-sem3-dec-2025-single/3.webp?v=04939890"
         }
        ]
       }
@@ -197,53 +197,53 @@
      "versions": [
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hindi-theory-bank/output/hindi-theory-bank-single.pdf?v=eafff107",
+       "pdf": "papers/hindi-theory-bank/output/hindi-theory-bank-single.pdf?v=cc2fcd41",
        "pdf_pages": 11,
-       "pdf_size": "119 kB",
+       "pdf_size": "117 kB",
        "images": [
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-1.png?v=fbcb13e6",
-         "thumb": "site/thumbs/hindi-theory-bank-single/1.webp?v=d00920dc"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-1.png?v=417ec9b3",
+         "thumb": "site/thumbs/hindi-theory-bank-single/1.webp?v=a3ad776e"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-2.png?v=0b43ddee",
-         "thumb": "site/thumbs/hindi-theory-bank-single/2.webp?v=c393df98"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-2.png?v=2ff6269c",
+         "thumb": "site/thumbs/hindi-theory-bank-single/2.webp?v=0dafa7b1"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-3.png?v=e7aa9c2a",
-         "thumb": "site/thumbs/hindi-theory-bank-single/3.webp?v=32794ec1"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-3.png?v=3dd179c9",
+         "thumb": "site/thumbs/hindi-theory-bank-single/3.webp?v=6213782a"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-4.png?v=721cd0be",
-         "thumb": "site/thumbs/hindi-theory-bank-single/4.webp?v=0bf48f13"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-4.png?v=eb11e205",
+         "thumb": "site/thumbs/hindi-theory-bank-single/4.webp?v=1979bf77"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-5.png?v=34f6e5ad",
-         "thumb": "site/thumbs/hindi-theory-bank-single/5.webp?v=76a9d73a"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-5.png?v=580abd04",
+         "thumb": "site/thumbs/hindi-theory-bank-single/5.webp?v=9da0f7ec"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-6.png?v=ab21a0b9",
-         "thumb": "site/thumbs/hindi-theory-bank-single/6.webp?v=180c5f38"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-6.png?v=72bba374",
+         "thumb": "site/thumbs/hindi-theory-bank-single/6.webp?v=c7d5f664"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-7.png?v=eea3359f",
-         "thumb": "site/thumbs/hindi-theory-bank-single/7.webp?v=0a903b1a"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-7.png?v=e2cc449e",
+         "thumb": "site/thumbs/hindi-theory-bank-single/7.webp?v=dbb351d1"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-8.png?v=d341054a",
-         "thumb": "site/thumbs/hindi-theory-bank-single/8.webp?v=07bc7e9c"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-8.png?v=30d0d19b",
+         "thumb": "site/thumbs/hindi-theory-bank-single/8.webp?v=0c8fcd39"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-9.png?v=add1555c",
-         "thumb": "site/thumbs/hindi-theory-bank-single/9.webp?v=74f7634a"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-9.png?v=c70189ae",
+         "thumb": "site/thumbs/hindi-theory-bank-single/9.webp?v=26b57339"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-10.png?v=1450d6c0",
-         "thumb": "site/thumbs/hindi-theory-bank-single/10.webp?v=9f141a83"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-10.png?v=42ca3600",
+         "thumb": "site/thumbs/hindi-theory-bank-single/10.webp?v=2e55f2f5"
         },
         {
-         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-11.png?v=2cfe07b2",
-         "thumb": "site/thumbs/hindi-theory-bank-single/11.webp?v=49b10741"
+         "full": "papers/hindi-theory-bank/output/hindi-theory-bank-single-page-11.png?v=ef90e419",
+         "thumb": "site/thumbs/hindi-theory-bank-single/11.webp?v=e816ae91"
         }
        ]
       }
@@ -291,17 +291,17 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper.pdf?v=42ef2dee",
+       "pdf": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper.pdf?v=cbabf2d8",
        "pdf_pages": 3,
        "pdf_size": "52 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-page-1.png?v=f3766fc2",
-         "thumb": "site/thumbs/corporate-accounting-predicted-paper/1.webp?v=a6f7b148"
+         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-page-1.png?v=eb303842",
+         "thumb": "site/thumbs/corporate-accounting-predicted-paper/1.webp?v=5cc42541"
         },
         {
-         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-page-2.png?v=0a7176ac",
-         "thumb": "site/thumbs/corporate-accounting-predicted-paper/2.webp?v=f37cae28"
+         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-page-2.png?v=2b416d29",
+         "thumb": "site/thumbs/corporate-accounting-predicted-paper/2.webp?v=7235ccce"
         },
         {
          "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-page-3.png?v=b16f9051",
@@ -311,21 +311,21 @@
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single.pdf?v=c50e3584",
+       "pdf": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single.pdf?v=5a68ff10",
        "pdf_pages": 4,
        "pdf_size": "53 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-1.png?v=0c2de674",
-         "thumb": "site/thumbs/corporate-accounting-predicted-paper-single/1.webp?v=ba16bf79"
+         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-1.png?v=1622729c",
+         "thumb": "site/thumbs/corporate-accounting-predicted-paper-single/1.webp?v=2cf3ed4e"
         },
         {
          "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-2.png?v=59fa0274",
          "thumb": "site/thumbs/corporate-accounting-predicted-paper-single/2.webp?v=3c39ee4c"
         },
         {
-         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-3.png?v=be166d13",
-         "thumb": "site/thumbs/corporate-accounting-predicted-paper-single/3.webp?v=4e075ff7"
+         "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-3.png?v=2eb76335",
+         "thumb": "site/thumbs/corporate-accounting-predicted-paper-single/3.webp?v=77b4ad7e"
         },
         {
          "full": "papers/corporate-accounting-predicted-paper/output/corporate-accounting-predicted-paper-single-page-4.png?v=63d8385d",
@@ -449,21 +449,21 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025.pdf?v=8d65f230",
+       "pdf": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025.pdf?v=4f6a8044",
        "pdf_pages": 4,
-       "pdf_size": "734 kB",
+       "pdf_size": "773 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-1.png?v=6462fcd4",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/1.webp?v=c7f7e47c"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-1.png?v=7fa90d80",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/1.webp?v=695715ee"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-2.png?v=d9201616",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/2.webp?v=38f6bf0e"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-2.png?v=e024f4d2",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/2.webp?v=3450d8e6"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-3.png?v=6ca98c8d",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/3.webp?v=9d0ddb6b"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-3.png?v=5f773a99",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025/3.webp?v=d1e12449"
         },
         {
          "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-page-4.png?v=31e23edd",
@@ -473,41 +473,41 @@
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single.pdf?v=e7e32e43",
+       "pdf": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single.pdf?v=c83ee18a",
        "pdf_pages": 8,
-       "pdf_size": "810 kB",
+       "pdf_size": "777 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-1.png?v=c92da78c",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/1.webp?v=8378b8f9"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-1.png?v=d52287e5",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/1.webp?v=76ead803"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-2.png?v=62833fe2",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/2.webp?v=71368921"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-2.png?v=692bb809",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/2.webp?v=f51747c8"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-3.png?v=eefbf077",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/3.webp?v=04c68a70"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-3.png?v=6bf42929",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/3.webp?v=51d8e7a5"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-4.png?v=1c8a2a41",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/4.webp?v=22bbd8e9"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-4.png?v=8aefa6b3",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/4.webp?v=1cdad365"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-5.png?v=8b045fc7",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/5.webp?v=ee849cce"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-5.png?v=ba66eb27",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/5.webp?v=fee20e85"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-6.png?v=5f49a230",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/6.webp?v=73915e6e"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-6.png?v=0a8be929",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/6.webp?v=2cf72618"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-7.png?v=fdb3a165",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/7.webp?v=08a3759c"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-7.png?v=77ee7f80",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/7.webp?v=b7227700"
         },
         {
-         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-8.png?v=209b0c92",
-         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/8.webp?v=b0650bfe"
+         "full": "papers/corporate-accounting-sem3-dec-2025/output/corporate-accounting-sem3-dec-2025-single-page-8.png?v=374b9034",
+         "thumb": "site/thumbs/corporate-accounting-sem3-dec-2025-single/8.webp?v=d50bcac7"
         }
        ]
       }
@@ -593,53 +593,45 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026.pdf?v=63e3b0a3",
+       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026.pdf?v=549f28c5",
        "pdf_pages": 3,
-       "pdf_size": "12 kB",
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-1.png?v=66e0db48",
-         "thumb": "site/thumbs/english-model-6-nov-2026/1.webp?v=4b3236ce"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-1.png?v=c61c1d6c",
+         "thumb": "site/thumbs/english-model-6-nov-2026/1.webp?v=ffed535d"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-2.png?v=57d8a217",
-         "thumb": "site/thumbs/english-model-6-nov-2026/2.webp?v=3a0c5186"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-2.png?v=c23a8a83",
+         "thumb": "site/thumbs/english-model-6-nov-2026/2.webp?v=9334e6af"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-3.png?v=6961f8b4",
-         "thumb": "site/thumbs/english-model-6-nov-2026/3.webp?v=9769a3e1"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-3.png?v=54339cac",
+         "thumb": "site/thumbs/english-model-6-nov-2026/3.webp?v=37ba681a"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single.pdf?v=a741cc35",
-       "pdf_pages": 6,
-       "pdf_size": "15 kB",
+       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single.pdf?v=62762133",
+       "pdf_pages": 4,
+       "pdf_size": "52 kB",
        "images": [
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-1.png?v=fe660b80",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/1.webp?v=672e6c74"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-1.png?v=cdbf63b3",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/1.webp?v=579e5900"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-2.png?v=d575dae2",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/2.webp?v=cf7dc146"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-2.png?v=2bbf6541",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/2.webp?v=f284c9f2"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-3.png?v=98ad7a6e",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/3.webp?v=c8d87165"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-3.png?v=ba9e13c8",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/3.webp?v=23e0df0a"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-4.png?v=2d2b61ac",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/4.webp?v=7f445f5b"
-        },
-        {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-5.png?v=4e962b94",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/5.webp?v=f9095907"
-        },
-        {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-6.png?v=0b36bca1",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/6.webp?v=c21c0bd5"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-4.png?v=c3c795de",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/4.webp?v=2d02d64d"
         }
        ]
       }
@@ -652,45 +644,45 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-predicted-paper/output/english-predicted-paper.pdf?v=11fa88d9",
+       "pdf": "papers/english-predicted-paper/output/english-predicted-paper.pdf?v=4ed0d915",
        "pdf_pages": 3,
-       "pdf_size": "14 kB",
+       "pdf_size": "53 kB",
        "images": [
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-1.png?v=8f18cc80",
-         "thumb": "site/thumbs/english-predicted-paper/1.webp?v=7cc82cb9"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-1.png?v=d949895e",
+         "thumb": "site/thumbs/english-predicted-paper/1.webp?v=45c53895"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-2.png?v=5ffec934",
-         "thumb": "site/thumbs/english-predicted-paper/2.webp?v=37ab2f71"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-2.png?v=da7324d2",
+         "thumb": "site/thumbs/english-predicted-paper/2.webp?v=3ca1ed53"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-3.png?v=9a14414b",
-         "thumb": "site/thumbs/english-predicted-paper/3.webp?v=a51b7bfa"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-3.png?v=22cc240a",
+         "thumb": "site/thumbs/english-predicted-paper/3.webp?v=b201a1dd"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-predicted-paper/output/english-predicted-paper-single.pdf?v=9f153b8e",
+       "pdf": "papers/english-predicted-paper/output/english-predicted-paper-single.pdf?v=49c33e23",
        "pdf_pages": 4,
-       "pdf_size": "15 kB",
+       "pdf_size": "53 kB",
        "images": [
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-1.png?v=87eb1281",
-         "thumb": "site/thumbs/english-predicted-paper-single/1.webp?v=5db12ecf"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-1.png?v=c4e32439",
+         "thumb": "site/thumbs/english-predicted-paper-single/1.webp?v=c87cf20b"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-2.png?v=370e3d54",
-         "thumb": "site/thumbs/english-predicted-paper-single/2.webp?v=893ef458"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-2.png?v=ccaf74f4",
+         "thumb": "site/thumbs/english-predicted-paper-single/2.webp?v=62bd2de7"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-3.png?v=892dfc57",
-         "thumb": "site/thumbs/english-predicted-paper-single/3.webp?v=c62b0077"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-3.png?v=49f23166",
+         "thumb": "site/thumbs/english-predicted-paper-single/3.webp?v=47eeda13"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-4.png?v=62fe958d",
-         "thumb": "site/thumbs/english-predicted-paper-single/4.webp?v=7c2037ab"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-4.png?v=01a5865e",
+         "thumb": "site/thumbs/english-predicted-paper-single/4.webp?v=26439b0f"
         }
        ]
       }
@@ -794,41 +786,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=c027bae3",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=9e32bb9c",
        "pdf_pages": 3,
-       "pdf_size": "11 kB",
+       "pdf_size": "50 kB",
        "images": [
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-1.png?v=10290955",
-         "thumb": "site/thumbs/english-sem3-dec-2025/1.webp?v=0f11b652"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-1.png?v=34ce6c88",
+         "thumb": "site/thumbs/english-sem3-dec-2025/1.webp?v=0235732f"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-2.png?v=cc85d5b7",
-         "thumb": "site/thumbs/english-sem3-dec-2025/2.webp?v=d8efdb7d"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-2.png?v=0c3cf1bf",
+         "thumb": "site/thumbs/english-sem3-dec-2025/2.webp?v=99e962b5"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=9b0db732",
-         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=3af03ea8"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=c41342b0",
+         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=ee1d80e3"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=0f768ff3",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=7fac60bc",
        "pdf_pages": 3,
-       "pdf_size": "12 kB",
+       "pdf_size": "50 kB",
        "images": [
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-1.png?v=fd85b839",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/1.webp?v=140c025a"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-1.png?v=ccf642a8",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/1.webp?v=b41b4687"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-2.png?v=ac6e10a9",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/2.webp?v=9afc8bb3"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-2.png?v=7bd7d81d",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/2.webp?v=2b57a039"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-3.png?v=1ddf721c",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/3.webp?v=acadaf96"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-3.png?v=5c9f7c82",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/3.webp?v=a1b6faa2"
         }
        ]
       }
@@ -882,45 +874,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/accounting-standards-54323/output/accounting-standards-54323.pdf?v=9aec9600",
-       "pdf_pages": 6,
-       "pdf_size": "13 kB",
+       "pdf": "papers/accounting-standards-54323/output/accounting-standards-54323.pdf?v=d2ad1a56",
+       "pdf_pages": 3,
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-1.png?v=bd15c805",
-         "thumb": "site/thumbs/accounting-standards-54323/1.webp?v=cf90a702"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-1.png?v=c9f32031",
+         "thumb": "site/thumbs/accounting-standards-54323/1.webp?v=12df099a"
         },
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-2.png?v=dbdb675e",
-         "thumb": "site/thumbs/accounting-standards-54323/2.webp?v=9c538947"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-2.png?v=f1da1594",
+         "thumb": "site/thumbs/accounting-standards-54323/2.webp?v=47d1a77b"
         },
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-3.png?v=c29aed2e",
-         "thumb": "site/thumbs/accounting-standards-54323/3.webp?v=da113cee"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-page-3.png?v=3ea2f4a8",
+         "thumb": "site/thumbs/accounting-standards-54323/3.webp?v=2098283f"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/accounting-standards-54323/output/accounting-standards-54323-single.pdf?v=46edfb1a",
-       "pdf_pages": 4,
-       "pdf_size": "13 kB",
+       "pdf": "papers/accounting-standards-54323/output/accounting-standards-54323-single.pdf?v=cf87122c",
+       "pdf_pages": 3,
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-1.png?v=f5f8c026",
-         "thumb": "site/thumbs/accounting-standards-54323-single/1.webp?v=ba840c52"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-1.png?v=586b0d7e",
+         "thumb": "site/thumbs/accounting-standards-54323-single/1.webp?v=893eecc1"
         },
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-2.png?v=d5485444",
-         "thumb": "site/thumbs/accounting-standards-54323-single/2.webp?v=9a7e8aeb"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-2.png?v=dbd8a12f",
+         "thumb": "site/thumbs/accounting-standards-54323-single/2.webp?v=7505363d"
         },
         {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-3.png?v=33cd9623",
-         "thumb": "site/thumbs/accounting-standards-54323-single/3.webp?v=fc20a270"
-        },
-        {
-         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-4.png?v=e669342b",
-         "thumb": "site/thumbs/accounting-standards-54323-single/4.webp?v=b9d8dd43"
+         "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-3.png?v=af1eca74",
+         "thumb": "site/thumbs/accounting-standards-54323-single/3.webp?v=c68e8114"
         }
        ]
       }
@@ -933,41 +921,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026.pdf?v=341a886a",
+       "pdf": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026.pdf?v=36ee16b5",
        "pdf_pages": 3,
-       "pdf_size": "13 kB",
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-1.png?v=4d2803a0",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026/1.webp?v=baaac10c"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-1.png?v=d8bced4e",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026/1.webp?v=7236c74d"
         },
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-2.png?v=fe1b6c5c",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026/2.webp?v=3096aab7"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-2.png?v=f527824a",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026/2.webp?v=69806c6c"
         },
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-3.png?v=842e72e9",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026/3.webp?v=a7c3ecda"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-page-3.png?v=07562d62",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026/3.webp?v=2aca9a5c"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single.pdf?v=20aea0c5",
+       "pdf": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single.pdf?v=0de9b2b3",
        "pdf_pages": 3,
-       "pdf_size": "12 kB",
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-1.png?v=a382f0fa",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/1.webp?v=5b13b580"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-1.png?v=7fa663d3",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/1.webp?v=96c1feaf"
         },
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-2.png?v=648ba3b5",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/2.webp?v=25e2779f"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-2.png?v=d9d564d1",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/2.webp?v=9915ced1"
         },
         {
-         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-3.png?v=52872f29",
-         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/3.webp?v=16ea30d2"
+         "full": "papers/accounting-standards-model-nov-2026/output/accounting-standards-model-nov-2026-single-page-3.png?v=cf61c2a1",
+         "thumb": "site/thumbs/accounting-standards-model-nov-2026-single/3.webp?v=2bdd3d66"
         }
        ]
       }
@@ -980,17 +968,17 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper.pdf?v=17137b9f",
+       "pdf": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper.pdf?v=dad99d46",
        "pdf_pages": 3,
        "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-page-1.png?v=7c269748",
-         "thumb": "site/thumbs/accounting-standards-predicted-paper/1.webp?v=1426ae85"
+         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-page-1.png?v=d3e2827f",
+         "thumb": "site/thumbs/accounting-standards-predicted-paper/1.webp?v=71ab9f28"
         },
         {
-         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-page-2.png?v=9f92e158",
-         "thumb": "site/thumbs/accounting-standards-predicted-paper/2.webp?v=8afb9e04"
+         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-page-2.png?v=e3068b74",
+         "thumb": "site/thumbs/accounting-standards-predicted-paper/2.webp?v=2a61e2eb"
         },
         {
          "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-page-3.png?v=26bd6f8c",
@@ -1000,17 +988,17 @@
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single.pdf?v=241a236b",
+       "pdf": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single.pdf?v=ae2ec496",
        "pdf_pages": 3,
        "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single-page-1.png?v=61a24aeb",
-         "thumb": "site/thumbs/accounting-standards-predicted-paper-single/1.webp?v=ff6bb7f6"
+         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single-page-1.png?v=d1293c12",
+         "thumb": "site/thumbs/accounting-standards-predicted-paper-single/1.webp?v=a0afbf8b"
         },
         {
-         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single-page-2.png?v=c348bdf6",
-         "thumb": "site/thumbs/accounting-standards-predicted-paper-single/2.webp?v=411a4961"
+         "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single-page-2.png?v=90ea99d0",
+         "thumb": "site/thumbs/accounting-standards-predicted-paper-single/2.webp?v=ce63b623"
         },
         {
          "full": "papers/accounting-standards-predicted-paper/output/accounting-standards-predicted-paper-single-page-3.png?v=b759be7d",
@@ -1262,41 +1250,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/business-statistics-54322/output/business-statistics-54322.pdf?v=ff978887",
+       "pdf": "papers/business-statistics-54322/output/business-statistics-54322.pdf?v=ed269582",
        "pdf_pages": 2,
-       "pdf_size": "156 kB",
+       "pdf_size": "122 kB",
        "images": [
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-page-1.png?v=052829cf",
-         "thumb": "site/thumbs/business-statistics-54322/1.webp?v=2ab1e7b8"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-page-1.png?v=555d5044",
+         "thumb": "site/thumbs/business-statistics-54322/1.webp?v=a0f2071b"
         },
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-page-2.png?v=5823d87e",
-         "thumb": "site/thumbs/business-statistics-54322/2.webp?v=79c97123"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-page-2.png?v=c0fd942f",
+         "thumb": "site/thumbs/business-statistics-54322/2.webp?v=5b026911"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/business-statistics-54322/output/business-statistics-54322-single.pdf?v=999315f2",
+       "pdf": "papers/business-statistics-54322/output/business-statistics-54322-single.pdf?v=8f747754",
        "pdf_pages": 4,
-       "pdf_size": "158 kB",
+       "pdf_size": "124 kB",
        "images": [
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-1.png?v=594acc40",
-         "thumb": "site/thumbs/business-statistics-54322-single/1.webp?v=aee63e05"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-1.png?v=c308e3c6",
+         "thumb": "site/thumbs/business-statistics-54322-single/1.webp?v=4cad7aa4"
         },
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-2.png?v=76906944",
-         "thumb": "site/thumbs/business-statistics-54322-single/2.webp?v=c165942a"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-2.png?v=84c36f0a",
+         "thumb": "site/thumbs/business-statistics-54322-single/2.webp?v=bcb8295b"
         },
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-3.png?v=0f313798",
-         "thumb": "site/thumbs/business-statistics-54322-single/3.webp?v=cc37a8e1"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-3.png?v=141ea175",
+         "thumb": "site/thumbs/business-statistics-54322-single/3.webp?v=0d7a54a9"
         },
         {
-         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-4.png?v=c684ea82",
-         "thumb": "site/thumbs/business-statistics-54322-single/4.webp?v=b48f5611"
+         "full": "papers/business-statistics-54322/output/business-statistics-54322-single-page-4.png?v=a39eb49b",
+         "thumb": "site/thumbs/business-statistics-54322-single/4.webp?v=70f29c32"
         }
        ]
       }
@@ -1309,21 +1297,21 @@
      "versions": [
       {
        "label": "Single column, for reading",
-       "pdf": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single.pdf?v=36b11d49",
+       "pdf": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single.pdf?v=3f9e2289",
        "pdf_pages": 5,
        "pdf_size": "142 kB",
        "images": [
         {
-         "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-1.png?v=7ed310b7",
-         "thumb": "site/thumbs/business-statistics-expected-paper-single/1.webp?v=42066969"
+         "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-1.png?v=f22e83b4",
+         "thumb": "site/thumbs/business-statistics-expected-paper-single/1.webp?v=ce710039"
         },
         {
          "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-2.png?v=ac22e6cc",
          "thumb": "site/thumbs/business-statistics-expected-paper-single/2.webp?v=fdb7c9c3"
         },
         {
-         "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-3.png?v=08e11d5c",
-         "thumb": "site/thumbs/business-statistics-expected-paper-single/3.webp?v=99ca522a"
+         "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-3.png?v=bfc5de57",
+         "thumb": "site/thumbs/business-statistics-expected-paper-single/3.webp?v=103675d2"
         },
         {
          "full": "papers/business-statistics-expected-paper/output/business-statistics-expected-paper-single-page-4.png?v=f1a745de",
@@ -1344,33 +1332,33 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper.pdf?v=74088660",
+       "pdf": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper.pdf?v=c5d47adc",
        "pdf_pages": 2,
        "pdf_size": "49 kB",
        "images": [
         {
-         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-page-1.png?v=e0d9b0c1",
-         "thumb": "site/thumbs/business-statistics-predicted-paper/1.webp?v=69667735"
+         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-page-1.png?v=945c6acc",
+         "thumb": "site/thumbs/business-statistics-predicted-paper/1.webp?v=c3001e0f"
         },
         {
-         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-page-2.png?v=da3c1cbf",
-         "thumb": "site/thumbs/business-statistics-predicted-paper/2.webp?v=57f3fd33"
+         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-page-2.png?v=c1253b22",
+         "thumb": "site/thumbs/business-statistics-predicted-paper/2.webp?v=3f60456b"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single.pdf?v=363ff9ce",
+       "pdf": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single.pdf?v=5597f7a1",
        "pdf_pages": 3,
        "pdf_size": "50 kB",
        "images": [
         {
-         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single-page-1.png?v=0ac2b440",
-         "thumb": "site/thumbs/business-statistics-predicted-paper-single/1.webp?v=6908919c"
+         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single-page-1.png?v=37688620",
+         "thumb": "site/thumbs/business-statistics-predicted-paper-single/1.webp?v=49027442"
         },
         {
-         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single-page-2.png?v=2fdb5afd",
-         "thumb": "site/thumbs/business-statistics-predicted-paper-single/2.webp?v=8bcb9ae5"
+         "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single-page-2.png?v=07aa010c",
+         "thumb": "site/thumbs/business-statistics-predicted-paper-single/2.webp?v=c71faa4a"
         },
         {
          "full": "papers/business-statistics-predicted-paper/output/business-statistics-predicted-paper-single-page-3.png?v=d7fe4784",
@@ -1522,37 +1510,37 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hrd-50374/output/hrd-50374.pdf?v=f413175a",
+       "pdf": "papers/hrd-50374/output/hrd-50374.pdf?v=6d4c1aab",
        "pdf_pages": 2,
-       "pdf_size": "81 kB",
+       "pdf_size": "48 kB",
        "images": [
         {
-         "full": "papers/hrd-50374/output/hrd-50374-page-1.png?v=73370fc5",
-         "thumb": "site/thumbs/hrd-50374/1.webp?v=9b472e9d"
+         "full": "papers/hrd-50374/output/hrd-50374-page-1.png?v=edf7e9d6",
+         "thumb": "site/thumbs/hrd-50374/1.webp?v=78abfe5d"
         },
         {
-         "full": "papers/hrd-50374/output/hrd-50374-page-2.png?v=0a1ff9b7",
-         "thumb": "site/thumbs/hrd-50374/2.webp?v=82672919"
+         "full": "papers/hrd-50374/output/hrd-50374-page-2.png?v=ad9bb932",
+         "thumb": "site/thumbs/hrd-50374/2.webp?v=f9f3eb34"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hrd-50374/output/hrd-50374-single.pdf?v=157f7e41",
+       "pdf": "papers/hrd-50374/output/hrd-50374-single.pdf?v=a40b22a2",
        "pdf_pages": 3,
-       "pdf_size": "82 kB",
+       "pdf_size": "49 kB",
        "images": [
         {
-         "full": "papers/hrd-50374/output/hrd-50374-single-page-1.png?v=16877ee4",
-         "thumb": "site/thumbs/hrd-50374-single/1.webp?v=27ec8605"
+         "full": "papers/hrd-50374/output/hrd-50374-single-page-1.png?v=b0537ec4",
+         "thumb": "site/thumbs/hrd-50374-single/1.webp?v=6c1a07d3"
         },
         {
-         "full": "papers/hrd-50374/output/hrd-50374-single-page-2.png?v=d85c89d5",
-         "thumb": "site/thumbs/hrd-50374-single/2.webp?v=701534c7"
+         "full": "papers/hrd-50374/output/hrd-50374-single-page-2.png?v=3c44b772",
+         "thumb": "site/thumbs/hrd-50374-single/2.webp?v=a69b58a2"
         },
         {
-         "full": "papers/hrd-50374/output/hrd-50374-single-page-3.png?v=7d5f3b73",
-         "thumb": "site/thumbs/hrd-50374-single/3.webp?v=63327cca"
+         "full": "papers/hrd-50374/output/hrd-50374-single-page-3.png?v=d23c149f",
+         "thumb": "site/thumbs/hrd-50374-single/3.webp?v=ab0eea32"
         }
        ]
       }
@@ -1565,13 +1553,13 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026.pdf?v=e35cd1b5",
+       "pdf": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026.pdf?v=addd17a2",
        "pdf_pages": 2,
        "pdf_size": "47 kB",
        "images": [
         {
-         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-page-1.png?v=436cdbf1",
-         "thumb": "site/thumbs/hrd-50374-nov-dec-2026/1.webp?v=7d8c6eed"
+         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-page-1.png?v=8efc035e",
+         "thumb": "site/thumbs/hrd-50374-nov-dec-2026/1.webp?v=d58632ac"
         },
         {
          "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-page-2.png?v=e51b7ef7",
@@ -1581,17 +1569,17 @@
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single.pdf?v=3268bd73",
+       "pdf": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single.pdf?v=529012c1",
        "pdf_pages": 2,
        "pdf_size": "46 kB",
        "images": [
         {
-         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single-page-1.png?v=1b9d4ad9",
-         "thumb": "site/thumbs/hrd-50374-nov-dec-2026-single/1.webp?v=9416ab55"
+         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single-page-1.png?v=c9bb9480",
+         "thumb": "site/thumbs/hrd-50374-nov-dec-2026-single/1.webp?v=bfb8f745"
         },
         {
-         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single-page-2.png?v=f5321017",
-         "thumb": "site/thumbs/hrd-50374-nov-dec-2026-single/2.webp?v=160ccbef"
+         "full": "papers/hrd-50374-nov-dec-2026/output/hrd-50374-nov-dec-2026-single-page-2.png?v=e9ac2691",
+         "thumb": "site/thumbs/hrd-50374-nov-dec-2026-single/2.webp?v=e2033c77"
         }
        ]
       }
@@ -1604,41 +1592,41 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026.pdf?v=13f41f3f",
+       "pdf": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026.pdf?v=d49bcc48",
        "pdf_pages": 3,
-       "pdf_size": "84 kB",
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-1.png?v=f75135e1",
-         "thumb": "site/thumbs/hrd-model-nov-2026/1.webp?v=d06d076f"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-1.png?v=1982f5b4",
+         "thumb": "site/thumbs/hrd-model-nov-2026/1.webp?v=292c4d71"
         },
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-2.png?v=e49f7230",
-         "thumb": "site/thumbs/hrd-model-nov-2026/2.webp?v=1cb7267b"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-2.png?v=12b7d6b0",
+         "thumb": "site/thumbs/hrd-model-nov-2026/2.webp?v=debdb0ec"
         },
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-3.png?v=d3ac48e3",
-         "thumb": "site/thumbs/hrd-model-nov-2026/3.webp?v=568ccdc4"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-page-3.png?v=3c2b9a5c",
+         "thumb": "site/thumbs/hrd-model-nov-2026/3.webp?v=887ca242"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single.pdf?v=d6f9af4f",
+       "pdf": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single.pdf?v=4f6d5492",
        "pdf_pages": 3,
-       "pdf_size": "84 kB",
+       "pdf_size": "51 kB",
        "images": [
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-1.png?v=6e2d60e7",
-         "thumb": "site/thumbs/hrd-model-nov-2026-single/1.webp?v=83d0eacd"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-1.png?v=e759f4ab",
+         "thumb": "site/thumbs/hrd-model-nov-2026-single/1.webp?v=ad663d93"
         },
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-2.png?v=5ed96c6e",
-         "thumb": "site/thumbs/hrd-model-nov-2026-single/2.webp?v=24490559"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-2.png?v=fce58381",
+         "thumb": "site/thumbs/hrd-model-nov-2026-single/2.webp?v=a8b3c71d"
         },
         {
-         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-3.png?v=99e6bc98",
-         "thumb": "site/thumbs/hrd-model-nov-2026-single/3.webp?v=9bb576ff"
+         "full": "papers/hrd-model-nov-2026/output/hrd-model-nov-2026-single-page-3.png?v=775a86ac",
+         "thumb": "site/thumbs/hrd-model-nov-2026-single/3.webp?v=ff763880"
         }
        ]
       }
@@ -1651,45 +1639,45 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper.pdf?v=2ad5012e",
+       "pdf": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper.pdf?v=a37dbcb6",
        "pdf_pages": 3,
-       "pdf_size": "15 kB",
+       "pdf_size": "53 kB",
        "images": [
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-1.png?v=fb1c13a7",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper/1.webp?v=bea82376"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-1.png?v=651a0174",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper/1.webp?v=e4a15228"
         },
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-2.png?v=7b8299ac",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper/2.webp?v=e0e02b84"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-2.png?v=04b173f3",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper/2.webp?v=7ced5f86"
         },
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-3.png?v=8e6061bb",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper/3.webp?v=f850a03f"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-page-3.png?v=949779d4",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper/3.webp?v=736a0b36"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single.pdf?v=4e420eb3",
+       "pdf": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single.pdf?v=2ba39fd3",
        "pdf_pages": 4,
-       "pdf_size": "16 kB",
+       "pdf_size": "54 kB",
        "images": [
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-1.png?v=c7ea0baf",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/1.webp?v=a4ed12e1"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-1.png?v=f2110f3b",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/1.webp?v=65487f23"
         },
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-2.png?v=12e4bf71",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/2.webp?v=1ee0ba10"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-2.png?v=d828da4e",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/2.webp?v=6d2e17cd"
         },
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-3.png?v=a976064f",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/3.webp?v=e4dcbfed"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-3.png?v=194513ab",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/3.webp?v=47eb530b"
         },
         {
-         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-4.png?v=498220e3",
-         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/4.webp?v=7f93f840"
+         "full": "papers/human-resource-development-predicted-paper/output/human-resource-development-predicted-paper-single-page-4.png?v=d18c8daa",
+         "thumb": "site/thumbs/human-resource-development-predicted-paper-single/4.webp?v=741b6367"
         }
        ]
       }
@@ -1904,25 +1892,25 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/personality-development-54324/output/personality-development-54324.pdf?v=0ed29204",
+       "pdf": "papers/personality-development-54324/output/personality-development-54324.pdf?v=3c879e98",
        "pdf_pages": 1,
-       "pdf_size": "77 kB",
+       "pdf_size": "44 kB",
        "images": [
         {
-         "full": "papers/personality-development-54324/output/personality-development-54324-page-1.png?v=66c52a2a",
-         "thumb": "site/thumbs/personality-development-54324/1.webp?v=c43d4804"
+         "full": "papers/personality-development-54324/output/personality-development-54324-page-1.png?v=a54acab2",
+         "thumb": "site/thumbs/personality-development-54324/1.webp?v=ad407c5e"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/personality-development-54324/output/personality-development-54324-single.pdf?v=51bc7a0a",
+       "pdf": "papers/personality-development-54324/output/personality-development-54324-single.pdf?v=8fcdfda7",
        "pdf_pages": 1,
-       "pdf_size": "77 kB",
+       "pdf_size": "43 kB",
        "images": [
         {
-         "full": "papers/personality-development-54324/output/personality-development-54324-single-page-1.png?v=935a78c6",
-         "thumb": "site/thumbs/personality-development-54324-single/1.webp?v=49d4f1b2"
+         "full": "papers/personality-development-54324/output/personality-development-54324-single-page-1.png?v=ee255eac",
+         "thumb": "site/thumbs/personality-development-54324-single/1.webp?v=4d70f1e1"
         }
        ]
       }
@@ -1935,29 +1923,29 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026.pdf?v=9639d723",
+       "pdf": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026.pdf?v=117a0def",
        "pdf_pages": 1,
-       "pdf_size": "77 kB",
+       "pdf_size": "44 kB",
        "images": [
         {
-         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-page-1.png?v=ea7747b3",
-         "thumb": "site/thumbs/personality-development-model-nov-2026/1.webp?v=2660f7fb"
+         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-page-1.png?v=63418075",
+         "thumb": "site/thumbs/personality-development-model-nov-2026/1.webp?v=3420e65c"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single.pdf?v=7f29d2d6",
+       "pdf": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single.pdf?v=9ba98d01",
        "pdf_pages": 2,
-       "pdf_size": "78 kB",
+       "pdf_size": "45 kB",
        "images": [
         {
-         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single-page-1.png?v=a33ddb9e",
-         "thumb": "site/thumbs/personality-development-model-nov-2026-single/1.webp?v=f08e6091"
+         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single-page-1.png?v=659c5d32",
+         "thumb": "site/thumbs/personality-development-model-nov-2026-single/1.webp?v=ac869c6e"
         },
         {
-         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single-page-2.png?v=60d9f7f9",
-         "thumb": "site/thumbs/personality-development-model-nov-2026-single/2.webp?v=5ec2faa4"
+         "full": "papers/personality-development-model-nov-2026/output/personality-development-model-nov-2026-single-page-2.png?v=b5a8c0ff",
+         "thumb": "site/thumbs/personality-development-model-nov-2026-single/2.webp?v=fff2b63e"
         }
        ]
       }
@@ -1970,33 +1958,33 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper.pdf?v=51e523d0",
+       "pdf": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper.pdf?v=1ffd5bea",
        "pdf_pages": 2,
-       "pdf_size": "7 kB",
+       "pdf_size": "45 kB",
        "images": [
         {
-         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-page-1.png?v=05636e73",
-         "thumb": "site/thumbs/personality-development-predicted-paper/1.webp?v=37b5f0a7"
+         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-page-1.png?v=1ca24f04",
+         "thumb": "site/thumbs/personality-development-predicted-paper/1.webp?v=91bd6121"
         },
         {
-         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-page-2.png?v=0f95d820",
-         "thumb": "site/thumbs/personality-development-predicted-paper/2.webp?v=f857e059"
+         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-page-2.png?v=c95930d9",
+         "thumb": "site/thumbs/personality-development-predicted-paper/2.webp?v=8a77341c"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single.pdf?v=f119cbb7",
+       "pdf": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single.pdf?v=443847c0",
        "pdf_pages": 2,
-       "pdf_size": "7 kB",
+       "pdf_size": "45 kB",
        "images": [
         {
-         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single-page-1.png?v=6d903df4",
-         "thumb": "site/thumbs/personality-development-predicted-paper-single/1.webp?v=f1c88cbd"
+         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single-page-1.png?v=d5c8b4ce",
+         "thumb": "site/thumbs/personality-development-predicted-paper-single/1.webp?v=e55b1471"
         },
         {
-         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single-page-2.png?v=9d87d238",
-         "thumb": "site/thumbs/personality-development-predicted-paper-single/2.webp?v=312460a8"
+         "full": "papers/personality-development-predicted-paper/output/personality-development-predicted-paper-single-page-2.png?v=20ea3b25",
+         "thumb": "site/thumbs/personality-development-predicted-paper-single/2.webp?v=3a097da4"
         }
        ]
       }
@@ -2068,25 +2056,25 @@
      "versions": [
       {
        "label": "Single column, for reading",
-       "pdf": "papers/personality-development-question-bank/output/personality-development-question-bank-single.pdf?v=7fe2e2c7",
+       "pdf": "papers/personality-development-question-bank/output/personality-development-question-bank-single.pdf?v=45a7d957",
        "pdf_pages": 4,
-       "pdf_size": "88 kB",
+       "pdf_size": "55 kB",
        "images": [
         {
-         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-1.png?v=fddd67e5",
-         "thumb": "site/thumbs/personality-development-question-bank-single/1.webp?v=510a1075"
+         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-1.png?v=f90ab094",
+         "thumb": "site/thumbs/personality-development-question-bank-single/1.webp?v=04c0ddf4"
         },
         {
-         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-2.png?v=a51ecf83",
-         "thumb": "site/thumbs/personality-development-question-bank-single/2.webp?v=5e1c3171"
+         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-2.png?v=99eab7a2",
+         "thumb": "site/thumbs/personality-development-question-bank-single/2.webp?v=0f8ae6a9"
         },
         {
-         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-3.png?v=ad108c77",
-         "thumb": "site/thumbs/personality-development-question-bank-single/3.webp?v=5b6ac91a"
+         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-3.png?v=fcdf152e",
+         "thumb": "site/thumbs/personality-development-question-bank-single/3.webp?v=6addc07f"
         },
         {
-         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-4.png?v=37061b1d",
-         "thumb": "site/thumbs/personality-development-question-bank-single/4.webp?v=1ff64a22"
+         "full": "papers/personality-development-question-bank/output/personality-development-question-bank-single-page-4.png?v=ccd757d7",
+         "thumb": "site/thumbs/personality-development-question-bank-single/4.webp?v=7fbd4b60"
         }
        ]
       }
@@ -2215,37 +2203,37 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026.pdf?v=572e80fc",
+       "pdf": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026.pdf?v=836ffa0f",
        "pdf_pages": 2,
-       "pdf_size": "82 kB",
+       "pdf_size": "49 kB",
        "images": [
         {
-         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-page-1.png?v=69727e25",
-         "thumb": "site/thumbs/corporate-administration-sem2-may-2026/1.webp?v=21aba7e6"
+         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-page-1.png?v=e11b8b4f",
+         "thumb": "site/thumbs/corporate-administration-sem2-may-2026/1.webp?v=db78ee84"
         },
         {
-         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-page-2.png?v=df1ab1ff",
-         "thumb": "site/thumbs/corporate-administration-sem2-may-2026/2.webp?v=4f2438dc"
+         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-page-2.png?v=4e085038",
+         "thumb": "site/thumbs/corporate-administration-sem2-may-2026/2.webp?v=3b19073c"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single.pdf?v=8b95bbb8",
+       "pdf": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single.pdf?v=5d0b2cf0",
        "pdf_pages": 3,
-       "pdf_size": "83 kB",
+       "pdf_size": "50 kB",
        "images": [
         {
-         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-1.png?v=d0b7eac9",
-         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/1.webp?v=c1a82476"
+         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-1.png?v=304d7cf4",
+         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/1.webp?v=47fecd45"
         },
         {
-         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-2.png?v=97414e36",
-         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/2.webp?v=2b5ed655"
+         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-2.png?v=3424281a",
+         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/2.webp?v=566ec6b3"
         },
         {
-         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-3.png?v=38ca9031",
-         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/3.webp?v=367f9328"
+         "full": "papers/corporate-administration-sem2-may-2026/output/corporate-administration-sem2-may-2026-single-page-3.png?v=8540f0f6",
+         "thumb": "site/thumbs/corporate-administration-sem2-may-2026-single/3.webp?v=6a6619d8"
         }
        ]
       }
@@ -2537,7 +2525,7 @@
    "guide": [
     {
      "label": "Two columns, for printing",
-     "pdf": "papers/hindi-study-guide/output/hindi-study-guide.pdf?v=29233685",
+     "pdf": "papers/hindi-study-guide/output/hindi-study-guide.pdf?v=68dc7356",
      "pdf_pages": 7,
      "pdf_size": "113 kB",
      "images": [
@@ -2550,30 +2538,30 @@
        "thumb": "site/thumbs/hindi-study-guide/2.webp?v=aa27afaa"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-3.png?v=5c7f99c9",
-       "thumb": "site/thumbs/hindi-study-guide/3.webp?v=654cf1ae"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-3.png?v=43994f21",
+       "thumb": "site/thumbs/hindi-study-guide/3.webp?v=dbcf679e"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-4.png?v=be41e487",
-       "thumb": "site/thumbs/hindi-study-guide/4.webp?v=63b3c73e"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-4.png?v=d28f78bf",
+       "thumb": "site/thumbs/hindi-study-guide/4.webp?v=5eb5f615"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-5.png?v=6ea81f2a",
-       "thumb": "site/thumbs/hindi-study-guide/5.webp?v=1736ec75"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-5.png?v=53a3bdf0",
+       "thumb": "site/thumbs/hindi-study-guide/5.webp?v=ec6bd4bb"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-6.png?v=26f650d2",
-       "thumb": "site/thumbs/hindi-study-guide/6.webp?v=1bed08c8"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-6.png?v=902f9f2e",
+       "thumb": "site/thumbs/hindi-study-guide/6.webp?v=cbca0271"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-7.png?v=160a6033",
-       "thumb": "site/thumbs/hindi-study-guide/7.webp?v=3fdb1e25"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-page-7.png?v=b18451d5",
+       "thumb": "site/thumbs/hindi-study-guide/7.webp?v=f6709bf8"
       }
      ]
     },
     {
      "label": "Single column, for reading",
-     "pdf": "papers/hindi-study-guide/output/hindi-study-guide-single.pdf?v=57946612",
+     "pdf": "papers/hindi-study-guide/output/hindi-study-guide-single.pdf?v=90f94e3d",
      "pdf_pages": 11,
      "pdf_size": "118 kB",
      "images": [
@@ -2594,12 +2582,12 @@
        "thumb": "site/thumbs/hindi-study-guide-single/4.webp?v=898d5755"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-single-page-5.png?v=29c39006",
-       "thumb": "site/thumbs/hindi-study-guide-single/5.webp?v=431666ed"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-single-page-5.png?v=7edf35a5",
+       "thumb": "site/thumbs/hindi-study-guide-single/5.webp?v=93dbf44c"
       },
       {
-       "full": "papers/hindi-study-guide/output/hindi-study-guide-single-page-6.png?v=d6b10d58",
-       "thumb": "site/thumbs/hindi-study-guide-single/6.webp?v=96de102b"
+       "full": "papers/hindi-study-guide/output/hindi-study-guide-single-page-6.png?v=37ba79ff",
+       "thumb": "site/thumbs/hindi-study-guide-single/6.webp?v=f64a3308"
       },
       {
        "full": "papers/hindi-study-guide/output/hindi-study-guide-single-page-7.png?v=98b4617b",

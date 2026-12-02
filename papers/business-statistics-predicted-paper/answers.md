@@ -4,7 +4,7 @@
   Every figure was computed and cross-checked in a script.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1.
 **Statistics** is the science of collecting, classifying, presenting, analysing and interpreting numerical data to help in decision-making.
@@ -42,7 +42,7 @@ The **coefficient of variation** = (Standard deviation ÷ Mean) × 100. It compa
 ## Q12.
 The **probable error** of the coefficient of correlation = 0.6745 × (1 − r²) ÷ √N. It tests the reliability of the value of r.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 Classification is done on four main bases:
@@ -134,7 +134,7 @@ Mean x̄ = Σx/n = 150/5 = **30**
 | 40 – 50 | 1 |
 | **Total** | **30** |
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 A = 25, c = 10, d' = (x − A)/c

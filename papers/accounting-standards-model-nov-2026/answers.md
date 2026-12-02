@@ -5,7 +5,7 @@
   Shape: a short paragraph, then points where the standard lists items. Problems are workings.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1.
 An **accounting standard** is a written statement of rules for recognising, measuring, presenting and disclosing transactions in the financial statements. In India the Accounting Standards Board prepares them and the Council of the ICAI issues them. A standard cannot override the law.
@@ -44,7 +44,7 @@ A **provision**, as per AS 29, is a liability that can be measured only by using
 ## Q10.
 Revenue from the sale of goods is recognised when the seller has transferred the property in the goods for a price. That point usually coincides with the transfer of the significant risks and rewards of ownership. If the two do not coincide, revenue is recognised when the significant risks and rewards pass to the buyer.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q1.
 The ICAI constituted the Accounting Standards Board in 1977 to prepare standards. The standard-setting process is:
@@ -96,7 +96,7 @@ The initial cost under AS 10 is the purchase price, the import duty, the non-ref
 
 The inauguration expenditure of Rs. 30,000 is charged to profit and loss. The machine is capitalised at **Rs. 25,00,000**.
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q1.
 AS 10 requires each significant part of an asset to be depreciated separately. The body and the engine are separate components. No residual value is given, so the whole cost is depreciated on the straight-line method.

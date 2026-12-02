@@ -4,7 +4,7 @@
   Choice rule: only the first N of each section. A: 1(a)-(e). B: Q2-Q7.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Personality** is the set of behaviours, thoughts, emotions and habits that make a person unique. It reflects how a person reacts, communicates, thinks and presents himself in different situations, and it is shaped by heredity, environment and situation.
@@ -21,7 +21,7 @@
 ## Q1. (e)
 **Group discussion (GD)** is a structured conversation in which participants express their ideas and opinions on a given topic within a time limit. It is used in placements, entrance exams and job selection to test communication, thinking and leadership skills.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Attitude and values of the perceiver:** A person sees things through his own beliefs and values, so two people may judge the same event differently.

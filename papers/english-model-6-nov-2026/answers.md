@@ -6,7 +6,7 @@
   Wording follows the English notes.
 -->
 
-# PART I - SHORT NOTES
+# PART I
 
 ## Q1. (1)
 Nikolai Gogol uses a narrative style that combines realism, humour, satire, irony, and the supernatural.
@@ -38,8 +38,6 @@ Near a stream, the water was dirty and not fit to drink. At the toll collector's
 
 Ambedkar saw that caste discrimination was not limited to social relationships. It reached a basic need such as drinking water. The incident shows the denial of a basic human right.
 
-# PART I - LONG ANSWERS
-
 ## Q2. (1)
 Nikolai Gogol mixes realism with satire and the grotesque. His characters often look unusual, but they stand for deeper truths about human life. Akaki Akakievich seems strange and humorous at first. Gogol then shows his innocence, loneliness, and humanity.
 
@@ -69,7 +67,7 @@ They dressed in good clothes and started by train. They carried their luggage an
 
 When they reached Masur railway station, they were alone in an unfamiliar place. They had to arrange transport to Goregaon. A journey begun in happiness became a turning point. The children belonged to the Mahar community, which was treated as untouchable. The journey exposed young Ambedkar to caste discrimination and to the injustice faced by oppressed people.
 
-# PART II - WRITING SKILLS
+# PART II
 
 ## Q3. (1)
 TEXTILE SHOP

@@ -4,7 +4,7 @@
   Answers copied word for word from papers/human-resource-development-theory-bank/answers.md.
 -->
 
-# SECTION A — 2 MARKS
+# SECTION A
 
 ## Q1.
 **Human Resource Development (HRD)** is a planned and continuous process of developing employees' knowledge, skills, abilities, attitudes and values so that they contribute effectively to organisational objectives and achieve personal growth. In simple words, HRD means improving the abilities and potential of employees for better performance.
@@ -46,7 +46,7 @@ A **learning style** is a person's preferred way of taking in and processing inf
 ## Q12.
 A **balanced scorecard** is a strategic performance management framework that turns an organisation's strategy into objectives and measures from four perspectives: financial, customer, internal process, and learning and growth. In HRD it links employee learning with processes, customers and financial results.
 
-# SECTION B — 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Personnel management (first stage):** The traditional, administrative stage; its focus was record keeping, wages, discipline and welfare, and its aim was to maintain employees.
@@ -106,7 +106,7 @@ A **balanced scorecard** is a strategic performance management framework that tu
 4. **Role of mentoring:** It supports confidence, career planning and understanding of the organisation, and shares knowledge between experienced and new employees.
 5. **Role in HRD:** Both are methods of leadership development; they help employees grow faster, build commitment and reduce early turnover.
 
-# SECTION C — 10 MARKS
+# SECTION C
 
 ## Q10.
 ### Planning and appraisal subsystems

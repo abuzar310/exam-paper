@@ -4,7 +4,7 @@
   All answers follow notes/personality-development/short-notes.md (this paper is its Model Question Paper 1).
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Personality** is the set of behaviours, thoughts, emotions and habits that make a person unique. It reflects how a person reacts, communicates, thinks and presents themselves in different situations, and it is shaped by heredity, environment and situation.
@@ -23,7 +23,7 @@
 1. **Clear vision and strong communication:** The leader knows the goal and explains it clearly to the team.
 2. **Integrity and honesty:** The leader is fair and truthful, so people trust and follow them.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Meaning:** Personality is the set of behaviours, thoughts, emotions and habits that make a person unique; it is shaped by heredity, environment and situation.

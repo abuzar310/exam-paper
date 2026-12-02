@@ -7,7 +7,7 @@
   Those two figures cannot both be right, so no sales ratio is invented.
 -->
 
-# SECTION A - 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Valuation of shares** is the process of finding the real worth of a company's share. It is done when shares are not quoted, or when the market price does not show the true value, for example on amalgamation, conversion of shares, or a purchase of a block of shares.
@@ -50,7 +50,7 @@ In the Statement of Profit and Loss (Schedule III of the Companies Act, 2013):
 
 ![](output/section-a.png)
 
-# SECTION B - 5 MARKS
+# SECTION B
 
 ## Q2.
 Net assets = Total tangible assets minus creditors = 22,00,000 minus 2,00,000 = **Rs. 20,00,000**. This agrees with paid-up capital Rs. 17,50,000 plus general reserve Rs. 2,50,000.
@@ -170,7 +170,7 @@ No underwriter is in surplus, so nothing is reallocated. **X takes 2,500 shares,
 
 ![](output/q7-underwriting-liability.png)
 
-# SECTION C - 10 MARKS
+# SECTION C
 
 ## Q10.
 These are the methods named in Davangere University B.Com. 3.1 (SEP). The prescribed books are Maheshwari, Jain and Narang, Shukla and Grewal, and Tulsian.

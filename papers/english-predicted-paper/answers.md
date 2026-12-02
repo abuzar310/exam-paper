@@ -3,7 +3,7 @@
   Made 23-11-2026. Wording follows the English notes; The Overcoat, Kirubunkal and the writing-skills answers are the solved 54302 answers; the Ambedkar (Goregaon) answers are written from notes/english/on-the-way-to-goregaon.md.
 -->
 
-# PART I — SHORT NOTES
+# PART I
 
 ## Q1. (a)
 Akaki Akakievich is a low-ranking government clerk in St. Petersburg. His office is where he spends most of his life. Gogol uses it to show the dull, mechanical life of ordinary clerks.
@@ -42,8 +42,6 @@ He offered them no help, no water and no shelter, and left the small children to
 Ambedkar's father was a disciplined and dutiful man. He served in the army of the East India Company and rose to the rank of Subhedar. After retirement he settled with the family at Satara and worked as a cashier at Koregaon on a famine-relief project.
 
 He valued education and wanted his children to study well. Though he was strict, he cared deeply for his family and their future. His position as a retired army officer gave the family a sense of dignity, but it could not protect them from the harsh caste system, as the children learnt painfully on their journey to meet him.
-
-# PART I — LONG ANSWERS
 
 ## Q2. (a)
 Nikolai Gogol describes the struggles of ordinary people. The Overcoat is the story of Akaki Akakievich, a poor clerk who lives a lonely and simple life. His greatest wish is a warm overcoat. Through that wish Gogol shows what poverty does to a common man.
@@ -92,7 +90,7 @@ On the way they stopped at a dry river to eat the food they had brought from hom
 
 At midnight they reached a toll-collector's hut at the foot of a hill. Hungry and thirsty, they asked for water. On the cartman's advice they even pretended to be Muslims, but the toll-collector still refused to give them water. They had food but could not eat it without water, so they slept hungry in the cart, keeping watch by turns out of fear. The next morning they went on and reached their father by about eleven o'clock. The journey showed Ambedkar how even a simple cart ride became an ordeal because of untouchability, and it left a lifelong impression on his mind.
 
-# PART II — WRITING SKILLS
+# PART II
 
 ## Q3. (1)
 LAKSHMI COSMETICS

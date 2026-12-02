@@ -4,7 +4,7 @@
   Shape: a short paragraph, then points where the standard lists items. Problems are workings.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 An **accounting standard** is a written statement of rules for recognising, measuring, presenting and disclosing transactions in the financial statements. In India the Accounting Standards Board prepares them and the Council of the ICAI issues them. A standard cannot override the law.
@@ -52,7 +52,7 @@ AS 15 (Revised) divides employee benefits into four types:
 ## Q1. (j)
 **AS 29** lays down when a provision, a contingent liability and a contingent asset are recognised. A provision is recorded only when a present obligation arises from a past event, an outflow of resources is probable, and the amount can be estimated reliably. A contingent liability is disclosed, not recognised. A contingent asset is not recognised.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 The ICAI constituted the Accounting Standards Board in 1977 to prepare standards. The standard-setting process is:
@@ -129,7 +129,7 @@ Value in use is the present value of cash flows from continuing use and from dis
 
 Recoverable amount is the higher of net selling price and value in use. Net selling price is Rs. 60 lakhs, so recoverable amount is **Rs. 121.92 lakhs**. The carrying amount of Rs. 100 lakhs is lower, so there is no impairment loss.
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 The Council of the ICAI, for accounting periods beginning on or after 1 April 2020, classifies non-company entities into four levels. Level I entities are large and comply with every Accounting Standard in full. Level II, Level III and Level IV are medium, small and micro entities. Together they are called MSMEs, and they are allowed certain relaxations.

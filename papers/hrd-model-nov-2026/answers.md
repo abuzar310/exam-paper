@@ -5,7 +5,7 @@
   All answers follow the notes in notes/human-resource-development/ (Modules 1-5, Module 3 notes and the Aarav Retail case).
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1.
 **Human Resource Development (HRD)** is a planned and continuous process of developing employees' knowledge, skills, abilities, attitudes and values so that they contribute effectively to organisational objectives and achieve personal growth. In simple words, HRD means improving the abilities and potential of employees for better performance.
@@ -41,7 +41,7 @@ An **HR audit** is a systematic examination and evaluation of an organisation's 
 ## Q10.
 A **balanced scorecard** is a strategic performance management framework that turns an organisation's strategy into objectives and measures from four perspectives: financial, customer, internal process, and learning and growth. In HRD it links employee learning with processes, customers and financial results.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q1.
 1. **Personnel management (first stage):** The traditional, administrative stage; its focus was record keeping, wages, discipline and welfare, and its aim was to maintain employees.
@@ -87,7 +87,7 @@ A **balanced scorecard** is a strategic performance management framework that tu
 4. **Meaning:** Attitudinal training develops positive work-related attitudes, values and behaviour towards work, customers, colleagues and change. Example: employees who are rude to customers learn empathy, patience and service attitude.
 5. **Methods and importance:** Role play, case studies, group discussion, behavioural modelling, self-assessment with feedback, and counselling; it improves discipline, customer service, morale and cooperation.
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q1.
 ### Meaning and levels of HRD

@@ -3,7 +3,7 @@
   Choice rule: only the first N of each section. A: 1(a)-(j). B: Q2-Q7. C: Q10-Q12.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Body corporate** (Sec. 2(11)) includes a company registered under the Companies Act and a company incorporated outside India. It does not include a co-operative society or any other body notified by the Central Government. It has a separate legal existence and can own property, sue and be sued in its own name.
@@ -36,7 +36,7 @@
 ## Q1. (j)
 **Defunct company** is a company that has stopped its business and is no longer active, with no business operations. The Registrar can strike its name off the register (Sec. 248) when it fails to start business within one year of incorporation, or does not carry on any business for two immediately preceding financial years.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Incorporated association:** A company comes into existence only when it is registered under the Companies Act, 2013.
@@ -82,7 +82,7 @@
 4. **Resolution by circulation (Sec. 175):** A board resolution passed without a meeting by sending the draft to all directors and getting their approval.
 5. **Resolution by postal ballot (Sec. 110):** Members vote by post or electronically without attending the meeting, e.g. for sale of the whole undertaking.
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 ### On the basis of liability

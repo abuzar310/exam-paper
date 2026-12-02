@@ -5,7 +5,7 @@
 
 # BUSINESS STATISTICS — EXPECTED PAPER (ANSWER SHEET)
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Statistics** is the science of collecting, presenting, analysing and interpreting numerical data. In the words of Croxton and Cowden, statistics may be defined as "the collection, presentation, analysis and interpretation of numerical data".
@@ -48,7 +48,7 @@ An **ogive** is a cumulative frequency curve. Cumulative frequencies are plotted
 ## Q1. (l)
 The **probable error** tests the reliability of the coefficient of correlation. PE = 0.6745 × (1 − r²) / √N. If r is more than 6 times PE, the correlation is significant.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 ### Functions
@@ -149,7 +149,7 @@ Each family's total is taken as 100 and each item is shown as its percentage (Fo
 
 ![](q9-bar-diagram.png)
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 A = 55, c = 10, d' = (x − A) / c

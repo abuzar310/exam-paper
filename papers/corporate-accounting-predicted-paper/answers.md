@@ -5,7 +5,7 @@
   Every figure was computed and cross-checked in a script; problem conventions follow the solved 54321.
 -->
 
-# SECTION A — 2 MARKS
+# SECTION A
 
 ## Q1.
 **Underwriting of shares** is a contract in which underwriters agree, for a commission, to take up the shares or debentures that the public does not subscribe. It assures the company that the whole issue will be taken up.
@@ -45,7 +45,7 @@ Under Schedule III:
 ## Q12.
 **Liquidator's remuneration** is the commission paid to the liquidator for winding up the company. It is usually a percentage on the assets realised and a percentage on the amount distributed to creditors or shareholders.
 
-# SECTION B — 5 MARKS
+# SECTION B
 
 ## Q2.
 Gross liability: X 50% = 15,000, Y 30% = 9,000, Z 20% = 6,000 shares.
@@ -144,7 +144,7 @@ No tax is given, so profit for the year is **Rs. 1,85,100**.
 4. **Creditors' voluntary winding up:** when the company is insolvent and cannot pay its debts in full.
 5. **Winding up under the Insolvency and Bankruptcy Code, 2016:** liquidation after the corporate insolvency resolution process fails.
 
-# SECTION C — 10 MARKS
+# SECTION C
 
 ## Q10.
 Gross liability: A 40% = 40,000, B 35% = 35,000, C 25% = 25,000.

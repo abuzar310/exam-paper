@@ -6,7 +6,7 @@
   Wording follows the English notes. The paper prints "examination" in question 5; the letter uses that word.
 -->
 
-# PART I - SHORT NOTES
+# PART I
 
 ## Q1. (a)
 Akaki Akakievich is a low-ranking government clerk in St. Petersburg. His office is where he spends most of his life. Gogol uses it to show the dull, mechanical life of ordinary clerks.
@@ -35,8 +35,6 @@ Kirubunkal shows the Indian tradition of storytelling, in which tales, or kathe,
 Elders such as Hirikateyajji carry the tales from one generation to the next. They give life to nature, people, and culture. Tales travel from village to village, change their form, and mix truth with imagination. They explain strange events, moral questions, and social relations.
 
 In Kirubunkal that sacred tradition grows weak. False rumours and sensational stories take the place of meaningful tales. Instead of wisdom, the new tales spread fear, lust, division, and lies. Through the talking tales, the story shows that India's storytelling heritage once guided society, and that it is now threatened by misinformation and the loss of values.
-
-# PART I - LONG ANSWERS
 
 ## Q2. (a)
 Nikolai Gogol describes the struggles of ordinary people. The Overcoat is the story of Akaki Akakievich, a poor clerk who lives a lonely and simple life. His greatest wish is a warm overcoat. Through that wish Gogol shows what poverty does to a common man.
@@ -71,7 +69,7 @@ Neha does not treat one tradition as wholly right and the other as wholly wrong.
 
 The combination teaches that a society grows when it respects both tradition and progress. Old stories show people their roots. Modern ideas help them face the future.
 
-# PART II - WRITING SKILLS
+# PART II
 
 ## Q3. (1)
 LAKSHMI COSMETICS

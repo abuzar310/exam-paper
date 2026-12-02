@@ -2,7 +2,7 @@
 Human Resources Development (Elective), Q.P. code 50374, November / December 2026.
 Choice rule: A: 1(a)-(j). B: Q2-Q7. C: Q10-Q12.
 -->
-# SECTION A – 2 MARKS
+# SECTION A
 ## Q1. (a)
 **Human resource planning** is the process of forecasting how many employees an organisation will need and what skills they must have. It compares future needs with the available workforce and plans how to fill gaps.
 ## Q1. (b)
@@ -25,7 +25,7 @@ Choice rule: A: 1(a)-(j). B: Q2-Q7. C: Q10-Q12.
 ## Q1. (j)
 **The balanced scorecard** measures performance from four perspectives: financial, customer, internal processes, and learning and growth. It connects daily performance measures with long-term goals.
 
-# SECTION B – 5 MARKS
+# SECTION B
 ## Q2.
 **Potential appraisal** assesses an employee's capacity to handle future roles and greater responsibility.
 1. **Identify talent:** It reveals abilities that the present job gives an employee little chance to use.
@@ -64,7 +64,7 @@ Choice rule: A: 1(a)-(j). B: Q2-Q7. C: Q10-Q12.
 4. **Conflict resolution:** Listening to both sides helps settle disagreements constructively.
 5. **Performance:** Supportive working relationships improve morale and coordination.
 
-# SECTION C – 10 MARKS
+# SECTION C
 ## Q10.
 ### Micro level – within the organisation
 1. **Identify needs:** Appraisal reveals the gap between present skills and job requirements.

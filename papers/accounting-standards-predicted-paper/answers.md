@@ -4,7 +4,7 @@
   Shape follows the notes: a short paragraph then points; problems are a working with one result line.
 -->
 
-# SECTION A — 2 MARKS
+# SECTION A
 
 ## Q1.
 An **accounting standard** is a written statement of rules for recognising, measuring, presenting and disclosing transactions in the financial statements. In India the Accounting Standards Board prepares them and the Council of the ICAI issues them. A standard cannot override the law.
@@ -56,7 +56,7 @@ Intangible assets have no physical substance. Four examples are:
 ## Q12.
 A **provision**, as per AS 29, is a liability that can be measured only by using a substantial degree of estimation. It is recognised only when a present obligation arises from a past event, an outflow of resources is probable, and a reliable estimate can be made.
 
-# SECTION B — 5 MARKS
+# SECTION B
 
 ## Q2.
 The ICAI constituted the Accounting Standards Board in 1977 to prepare standards. The standard-setting process is:
@@ -130,7 +130,7 @@ When others use the resources of an enterprise, the enterprise earns interest, r
 2. **Royalties:** recognised on an accrual basis in accordance with the agreement. If the royalty depends on the number of copies sold, it is recognised on that basis.
 3. **Dividends:** recognised when the owner's right to receive payment is established, that is when the dividend is declared. A dividend merely proposed is not yet revenue.
 
-# SECTION C — 10 MARKS
+# SECTION C
 
 ## Q10.
 An **accounting standard** is a written statement of rules for recognising, measuring, presenting and disclosing transactions in the financial statements. In India the Accounting Standards Board (ASB), constituted by the ICAI in 1977, prepares them and the Council of the ICAI issues them.

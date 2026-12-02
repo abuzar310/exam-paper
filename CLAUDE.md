@@ -80,8 +80,11 @@ Don't mark or mention sources, on the page or in chat (the user's call, 2026-11-
   the question asks for examples.
 - Simple exam English, short sentences, British spelling (organisation, labour,
   programme). No filler intros or conclusions; the page is meant to be crammed.
-- Section titles: the paper's own (e.g. `# SECTION A`) if it has them, else
-  `# 2 MARKS`, `# 5 MARKS`, `# 10 MARKS`.
+- Section titles: only the paper's own section label: `# I`, `# SECTION A`, `# PART I`. Never the section's
+  instruction or its marks ("एक शब्द या वाक्य में उत्तर लिखिए", "(10 × 1 = 10)", "– 2 MARKS"); when the question
+  numbers run on across a part (English Q1 short notes, Q2 long answers), one `# PART I` heading (the user's rule,
+  2026-12-02). A paper with no section labels: `# 2 MARKS`, `# 5 MARKS`, `# 10 MARKS`. Question banks keep their
+  topic headings (`# MODULE 1: … – 2 MARKS`).
 - Question line = the number only: `## Q3.` (parts as on the paper, `## Q3. (a)`).
   Never copy the question text; the user matches answers to the paper by number.
   (The sample has full question text only because it rebuilds the user's old pages.)
@@ -94,6 +97,10 @@ The 2 / 5 / 10 point layout above is for HRM-style theory papers. Two subjects d
 
 - **Accounting standards:** follow the notes. A theory answer opens with a short paragraph, then points where the standard itself lists items (benefits, types, conditions, methods, levels). A problem is a working and a table, with one line for the result. Do not force exactly 5 or exactly 10 points.
 - **English:** paragraphs. Short notes and long answers are written in prose, the way the English notes are written. Do not turn them into numbered points.
+- **Hindi, सप्रसंग व्याख्या (4 marks):** the teacher's three parts (`notes/hindi/vyakhya-4-marks-format.md`, the user's rule, 2026-12-02), each its own paragraph:
+  (a) **प्रसंग:** पाठ का नाम, लेखक का नाम ("प्रस्तुत अवतरण '…' एकांकी से लिया गया है। इसके लेखक … हैं।");
+  (b) **संदर्भ:** किसने, किससे कहा? कब? (one sentence); (c) **स्पष्टीकरण:** क्यों? (3–4 sentences: the moment in the play and what the line means).
+  No विशेषता part, and प्रसंग/संदर्भ are not the other way round.
 
 ## Size: the user prints 9-in-1
 

@@ -6,7 +6,7 @@
   Q7: Σx², Σy², Σdxdy are read as deviation sums from the means (bxy = Σdxdy / Σdy²), the friend's method.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Statistics** is the science of collecting, presenting, analysing and interpreting numerical data. In the words of Croxton and Cowden, statistics may be defined as "the collection, presentation, analysis and interpretation of numerical data".
@@ -44,7 +44,7 @@ Coefficient of range = (L − S) / (L + S) = 80 / 120 = **0.67**.
 ## Q1. (j)
 A **histogram** is a graph of a frequency distribution in which the class intervals are shown on the X-axis and the frequencies on the Y-axis. Each class is shown by a rectangle whose height is its frequency, and the rectangles are drawn next to one another.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Geographical classification:** Data are grouped by place or area, such as country, state, district or city, for example the population of each state.
@@ -162,7 +162,7 @@ x = 1.5 (7) + 1 = 10.5 + 1 = **11.5**
 | 40 – 50 | IIII | 4 |
 | | **Total** | **30** |
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 A = 14.5, c = 10, d' = (x − A) / c; exclusive classes (9.5 – 19.5 …) for the median.

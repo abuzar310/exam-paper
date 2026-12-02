@@ -4,7 +4,7 @@
   Choice rule: only the first N of each section. A: 1(a)-(j). B: Q2-Q7. C: Q10-Q12.
 -->
 
-# SECTION A – 2 MARKS
+# SECTION A
 
 ## Q1. (a)
 **Human Resource Development (HRD)** is a planned and continuous process of developing employees' knowledge, skills, abilities, attitudes and values so that they contribute effectively to organisational objectives and achieve personal growth. In simple words, HRD means improving the abilities and potential of employees for better performance.
@@ -38,7 +38,7 @@
 ## Q1. (j)
 **Mentoring** is a developmental relationship in which a more experienced person (the mentor) gives guidance, advice, support and knowledge to a less experienced person (the mentee) for wider professional and career development.
 
-# SECTION B – 5 MARKS
+# SECTION B
 
 ## Q2.
 1. **Employees as assets with potential:** The developmental perspective views employees as people whose knowledge, skills and potential can be continuously developed.
@@ -82,7 +82,7 @@
 4. **Steps:** Planning, collecting information, examination, identifying problems, preparing the report and corrective action.
 5. **Importance:** It improves HR efficiency, finds weaknesses, supports compliance and reduces unnecessary costs.
 
-# SECTION C – 10 MARKS
+# SECTION C
 
 ## Q10.
 ### Planning and appraisal subsystems
