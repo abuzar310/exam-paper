@@ -1,5 +1,5 @@
 {
- "built": "03 December 2026, 06:24 PM IST",
+ "built": "03 December 2026, 07:46 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -681,7 +681,7 @@
     {
      "title": "College model exam, 6 November 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
-     "updated": "2 Dec 2026",
+     "updated": "3 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -732,7 +732,7 @@
     {
      "title": "English Predicted Paper",
      "answered": "",
-     "updated": "2 Dec 2026",
+     "updated": "3 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -787,7 +787,7 @@
     {
      "title": "English Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "3 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -882,11 +882,11 @@
     {
      "title": "Q.P. 54302, December 2025 / January 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
-     "updated": "2 Dec 2026",
+     "updated": "3 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=0376c756",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=cd453c8a",
        "pdf_pages": 3,
        "pdf_size": "51 kB",
        "images": [
@@ -899,14 +899,14 @@
          "thumb": "site/thumbs/english-sem3-dec-2025/2.webp?v=6452511b"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=bf3b45bf",
-         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=92c3d5d6"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=30c58532",
+         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=773b24c4"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=56b8273c",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=8126b75f",
        "pdf_pages": 4,
        "pdf_size": "52 kB",
        "images": [
@@ -923,8 +923,8 @@
          "thumb": "site/thumbs/english-sem3-dec-2025-single/3.webp?v=db320dc5"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-4.png?v=4e116088",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/4.webp?v=67670215"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-4.png?v=13908351",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/4.webp?v=a7eda281"
         }
        ]
       }

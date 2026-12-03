@@ -62,7 +62,7 @@ b{{color:#9b2c1d}}
 <div class="main">{''.join(body)}</div><div class="foot">हिन्दी · Lesson {lesson['n']} · {i + 1}/{n}</div></body></html>"""
 
 
-def tts(text, path, lang="hi-IN", pace=None):
+def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None):
     """Sarvam bulbul:v3 Hindi voice (key added by the network proxy). Long text is split at sentence ends."""
     import base64, urllib.request
     parts, cur = [], ""
@@ -74,7 +74,12 @@ def tts(text, path, lang="hi-IN", pace=None):
         parts.append(cur)
     wavs = []
     for k, chunk in enumerate(parts):
-        body = json.dumps({"inputs": [chunk], "target_language_code": lang, "model": "bulbul:v3", "pace": pace or PACE}).encode()
+        req_body = {"inputs": [chunk], "target_language_code": lang, "model": "bulbul:v3", "pace": pace or PACE}
+        if speaker:  # a named Sarvam voice, e.g. "shreya" (his pick for the English videos, 3 Dec 2026)
+            req_body["speaker"] = speaker
+        if temperature is not None:
+            req_body["temperature"] = temperature
+        body = json.dumps(req_body).encode()
         for attempt in range(5):
             try:
                 req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=body, headers={

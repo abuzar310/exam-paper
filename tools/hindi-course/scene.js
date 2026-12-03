@@ -30,10 +30,29 @@ window.buildScene = async function (tl) {
     else if (e.kind === 'quiz') inn.innerHTML = `<div class="qh">${(S.ui && S.ui.quiz) || "⏸ रुको और सोचो!"}</div><div class="qq">${e.t}</div>`
       + `<div class="qr"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" class="rbg"/><circle cx="50" cy="50" r="44" class="rfg"/></svg><span class="qn"></span></div>`
       + `<div class="qa">✅ ${e.ans || ''}</div>`;
+    else if (e.kind === 'sheet') {
+      // a ruled answer sheet; each line is revealed later by ("write", id, from, to). "a || b" = left and right halves.
+      const rh = e.rh || 34;
+      const rows = (e.lines || []).map((L) => {
+        const o = typeof L === 'string' ? { t: L } : L;
+        const halves = String(o.t).split(' || ');
+        const cells = String(o.t).split(' ¦ ');
+        const body = cells.length > 1 ? `<span class="tx row">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
+          : halves.length > 1 ? `<span class="tx two"><span>${halves[0]}</span><span>${halves[1]}</span></span>` : `<span class="tx">${o.t}</span>`;
+        return `<div class="sln ${o.a || ''} ${o.b ? 'b' : ''}" style="height:${rh}px;line-height:${rh}px">${body}</div>`;
+      }).join('');
+      inn.innerHTML = (e.label ? `<div class="sl">${e.label}</div>` : '')
+        + `<div class="pg" style="background-size:100% ${rh}px">${rows}</div><div class="pen">✍️</div>`;
+      inn.style.height = (e.h || 470) + 'px';
+      if (e.size) inn.style.setProperty('--fs', e.size + 'px');
+      d.dataset.rh = rh;
+    }
+    else if (e.kind === 'raw') inn.innerHTML = e.html || '';
     else inn.innerHTML = e.t || '';
     if (e.size) inn.style.fontSize = e.size + 'px';
     if (e.color) inn.style.setProperty('--c', e.color);
     if (e.w) inn.style.width = e.w + 'px';
+    if (e.h && e.kind !== 'sheet') inn.style.height = e.h + 'px';
     d.appendChild(inn);
     world.appendChild(d);
     E[e.id] = d;
@@ -42,8 +61,10 @@ window.buildScene = async function (tl) {
     gsap.set(d, { left: P[e.id].x, top: P[e.id].y, xPercent: -50, yPercent: -50, opacity: e.show ? 1 : 0 });
     if (e.idle) tl.to(inn, { y: -8, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil(S.total / 1.6) + 1, ...IR }, (e.id.length % 5) * 0.2);
     if (e.kind === 'count') inn.textContent = (e.pre || '') + fmt(e.from || 0) + (e.suf || '');
+    if (e.kind === 'sheet') gsap.set(inn.querySelectorAll('.sln'), { clipPath: 'inset(0 100% 0 0)' });
   };
   S.els.forEach(make);
+  const SCROLL = {};  // sheet id -> how far its page has scrolled up
   const deep = S.els.filter((e) => e.depth && e.depth !== 1);
 
   // the buddy: a round teacher who blinks and talks while the voice plays
@@ -215,6 +236,32 @@ window.buildScene = async function (tl) {
         tl.to(d.firstChild, { opacity: 0, duration: 0.2, ...IR }, t);
         tl.set(d.firstChild, { innerHTML: a[2] }, t + 0.2);
         tl.to(d.firstChild, { opacity: 1, duration: 0.25, ...IR }, t + 0.21);
+      }
+      else if (k === 'write') {
+        // ("write", sheet, from, to): lines from..to appear left to right, as if handwritten, spread over the spoken
+        // beat; a pen moves along each line and the page scrolls up when the writing reaches the bottom.
+        const inn = d.firstChild, pg = inn.querySelector('.pg'), pen = inn.querySelector('.pen');
+        const lines = [...pg.querySelectorAll('.sln')], from = a[2], to = a[3] ?? a[2];
+        const rh = +d.dataset.rh, viewH = inn.clientHeight - pg.offsetTop;
+        const sel = lines.slice(from, to + 1), lens = sel.map((l) => Math.max(6, l.textContent.length));
+        const total = lens.reduce((x, y) => x + y, 0), span = Math.max(0.6, beat.end - t - 0.15);
+        let tt = t;
+        sel.forEach((l, i) => {
+          const idx = from + i, dur = Math.max(0.22, span * lens[i] / total);
+          const need = Math.max(0, (idx + 3) * rh + 10 - viewH);  // keep two empty lines below the pen
+          if (need > (SCROLL[a[1]] || 0)) { SCROLL[a[1]] = need; tl.to(pg, { y: -need, duration: 0.35, ease: 'power1.inOut', ...IR }, tt); }
+          tl.fromTo(l, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: dur, ease: 'none', ...IR }, tt);
+          const tx = l.querySelector('.tx'), x0 = pg.offsetLeft + l.offsetLeft + tx.offsetLeft, y0 = pg.offsetTop + l.offsetTop - (SCROLL[a[1]] || 0);
+          tl.set(pen, { opacity: 1, left: x0, top: y0 - rh * 0.55 }, tt);
+          tl.to(pen, { left: x0 + tx.offsetWidth, duration: dur, ease: 'none', ...IR }, tt);
+          tt += dur;
+        });
+        tl.to(pen, { opacity: 0, duration: 0.2, ...IR }, tt);
+      }
+      else if (k === 'mark' || k === 'unmark') {
+        // ("mark", sheet, from, to, colour?): a highlighter over written lines while they are explained
+        const lines = [...d.firstChild.querySelectorAll('.sln')].slice(a[2], (a[3] ?? a[2]) + 1);
+        tl.to(lines, { backgroundColor: k === 'mark' ? (a[4] || 'rgba(255,214,0,.42)') : 'rgba(255,214,0,0)', duration: 0.35, ...IR }, t);
       }
       else if (k === 'strike') {
         const line = document.createElement('div');

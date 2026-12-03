@@ -29,6 +29,19 @@ os.environ.setdefault("HC_PACE", "1.0")
 from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
 from brand import finalize  # noqa: E402
 
+def install_fonts():
+    """The handwriting font (Kalam, OFL) for answer sheets: copied where Chromium's fontconfig finds it."""
+    import glob, shutil
+    dst = os.path.expanduser("~/.local/share/fonts")
+    new = [f for f in glob.glob(os.path.join(HERE, "assets", "fonts", "*.ttf")) if not os.path.exists(os.path.join(dst, os.path.basename(f)))]
+    if new:
+        os.makedirs(dst, exist_ok=True)
+        for f in new:
+            shutil.copy(f, dst)
+        subprocess.run(["fc-cache", "-f"], check=False)
+
+
+install_fonts()
 W, H, FPS, SR = 1280, 720, 25, 24000          # layout size; frames are captured at SCALE x this
 SCALE = float(os.environ.get("RENDER_SCALE", "1.5"))  # 1.5 = 1920x1080 (Full HD, his rule since 1 Dec 2026)
 INTRO, GAP, TAIL = 0.5, 0.35, 0.9
@@ -123,6 +136,17 @@ svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:vi
 .paper .in{{background:repeating-linear-gradient(#fffdf6 0 33px,#dfe6f2 33px 34px);border-left:5px solid #e8a0a0;padding:14px 26px;
  width:var(--w,900px);white-space:normal;font-size:30px;line-height:34px;color:#1d2433;box-shadow:0 10px 30px rgba(0,0,0,.18);
  transform:rotate(-1.2deg);border-radius:4px;box-sizing:border-box}}
+.sheet .in{{position:relative;overflow:hidden;background:#fffdf6;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18);white-space:normal}}
+.sheet .sl{{position:absolute;left:0;right:0;top:0;height:34px;background:#1f3b63;color:#fff;font-family:'Noto Sans',sans-serif;font-size:17px;font-weight:700;line-height:34px;padding-left:16px;z-index:3}}
+.sheet .pg{{position:absolute;left:0;right:0;top:34px;padding:6px 26px 40px 70px;background-image:linear-gradient(transparent calc(100% - 1px),#c9d6ea calc(100% - 1px));background-position:0 6px}}
+.sheet .pg::before{{content:'';position:absolute;left:56px;top:0;bottom:-2000px;width:2px;background:#e8a0a0}}
+.sheet .sln{{font-family:'Kalam',cursive;font-size:var(--fs,21px);color:#1b2f7a;white-space:nowrap;border-radius:4px}}
+.sheet .sln.b{{font-weight:700}} .sheet .sln.c{{text-align:center}} .sheet .sln.r{{text-align:right}}
+.sheet .tx{{display:inline-block}} .sheet .tx.two{{display:flex;justify-content:space-between;width:100%}}
+.sheet .tx.row{{display:grid;grid-template-columns:58% 22% 20%;width:100%}} .sheet .tx.row span{{overflow:hidden;text-overflow:clip}}
+.sheet .sln.i{{padding-left:26px}} .sheet .sln.u .tx{{text-decoration:underline}}
+.sheet .pen{{position:absolute;font-size:30px;opacity:0;z-index:4;pointer-events:none;transform:translate(-4px,-6px)}}
+.raw .in{{border-radius:0}}
 .mk{{background:linear-gradient(#ffe36e,#ffe36e) no-repeat 0 70%/0% 72%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}}
 .quiz .in{{background:#fff;border:5px solid #7b4bb3;border-radius:22px;padding:14px 26px;width:760px;white-space:normal;text-align:center;
  box-shadow:0 12px 32px rgba(0,0,0,.2);box-sizing:border-box;position:relative}}
@@ -352,8 +376,8 @@ def scene_slide(sl, starts, total, ends, lesson):
                 keys.append(esc(a[1])); a[1] = esc(a[1])
             elif a[0] == "arrow" and len(a) > 3 and a[3]:
                 a[3] = esc(a[3])
-            elif a[0] == "swap":
-                a[2] = esc(a[2])
+            elif a[0] == "swap":  # a lesson's own markup (it starts with "<") stays markup, e.g. a card's title and body
+                a[2] = a[2] if a[2].startswith("<") else esc(a[2])
             acts.append(a)
         beats.append({"t": round(t, 3), "end": round(e, 3), "do": acts})
     lang = lesson.get("lang", "hi-IN")
@@ -381,6 +405,7 @@ def build_lesson(lesson, out):
     chars = lesson.get("chars", {})
     lang = lesson.get("lang", "hi-IN")  # "en-IN" for the English lessons: English voice, English labels
     pace = lesson.get("pace")
+    speaker, temp = lesson.get("speaker"), lesson.get("temperature")   # e.g. "shreya", 0.8 (English videos from 3 Dec 2026)
     pop, whoosh = pcm(os.path.join(HERE, "sfx/pop.wav")), pcm(os.path.join(HERE, "sfx/whoosh.wav"))
     chime = pcm(os.path.join(HERE, "sfx/chime.wav"))
     tick = pcm(os.path.join(HERE, "sfx/tick.wav"))
@@ -391,8 +416,10 @@ def build_lesson(lesson, out):
         for bi, b in enumerate(sl["beats"]):
             wv = os.path.join(d, f"v{k:02d}_{bi:02d}.wav")
             key = b["say"] if lang == "hi-IN" else f"[{lang} {pace}] " + b["say"]
+            if speaker:  # a voice choice is part of the cache key, so lines made with another voice are re-made
+                key = f"[{speaker} {temp}] " + key
             if not os.path.exists(wv) or open(wv + ".say", encoding="utf-8").read() != key:
-                tts(b["say"], wv, lang, pace)
+                tts(b["say"], wv, lang, pace, speaker, temp)
                 open(wv + ".say", "w", encoding="utf-8").write(key)
             voices.append(pcm(wv))
         starts, ends, t = [], [], INTRO

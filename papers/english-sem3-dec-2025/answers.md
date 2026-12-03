@@ -266,7 +266,7 @@ Dear Customer,
 
 Sub: Invitation to our stall.
 
-We manufacture a range of cosmetic items, including creams, soaps, shampoos, and powders. We are glad to inform you that we have taken a stall in the examination to be held in the first week of next month.
+We manufacture a range of cosmetic items, including creams, soaps, shampoos, and powders. We are glad to inform you that we have taken a stall in the exhibition to be held in the first week of next month.
 
 Please visit our stall during that week. You can see the full range, and our staff will explain the quality and the prices. We will be happy to note your requirements there.
 
