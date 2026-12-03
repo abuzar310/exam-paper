@@ -154,8 +154,10 @@ window.buildScene = async function (tl) {
 
   for (const beat of S.beats) {
     const t0 = beat.t;
+    let lag = 0;  // ("wait", secs): the actions after it start that much later in the beat
     beat.do.forEach((a, ai) => {
-      const t = t0 + (a[0] === 'in' || a[0] === 'emit' ? 0 : 0) + ai * 0.12;
+      if (a[0] === 'wait') { lag += a[1]; return; }
+      const t = t0 + lag + ai * 0.12;
       const k = a[0], d = E[a[1]];
       if (k === 'in') { (IN[a[2] || 'pop'] || IN.pop)(d, t); vis[a[1]] = true; }
       else if (k === 'out') { tl.to(d, { opacity: 0, scale: 0.6, duration: 0.35, ...IR }, t); vis[a[1]] = false; }
