@@ -54,3 +54,19 @@ house (roof = sender's address, window = date, door = subject...).
 - Site: a new course `papers/english-questions-animated/course.json` (subject english) in `site/subjects.json` courses.
 - YouTube: add a playlist to `tools/youtube/make_manifest.py`, thumbnails in the illustrated style (tools/youtube/thumbs2.js),
   upload with `tools/youtube/upload.py` (needs a fresh token, EasyBComClass channel).
+
+## Part II (writing skills) in the video: teach the 6 letter types (his call, 3 Dec 2026)
+
+The paper's Part II is always 6 × 5 marks: Q1 enquiry, Q2 quotation, Q3 order, Q4 complaint OR reply to a complaint,
+Q5 circular, Q6 commercial terms (Dec 2025 paper: complaint; 6 Nov 2026 model paper: reply to complaint). Sources:
+`notes/english/harvest-ii-workbook.md` (Unit II, III sem: 1 Enquiry, 2 Quotations, 3 Orders, 4 Complaints and replies,
+5 Circulars, 6 Commercial terms) and the teacher's `notes/english/model-business-letters.md`.
+
+So instead of 10 letter answers one by one, Part II teaches how to write each type:
+1. The common layout once, as a "letter house" (roof = letterhead, window = ref. no. and date, door = receiver's address,
+   nameplate = subject, rooms = salutation and body, foundation = complimentary close and signature).
+2. Each of the 6 types (enquiry, quotation, order, complaint, reply to complaint, circular): theory (purpose and the
+   fixed body pattern), then one real exam question written out in full on an answer sheet, line by line; then the same
+   letter with only the firm and the items swapped; then a cue chain (e.g. Enquiry: Who → What → Price → Terms → Reply).
+3. Commercial terms: each term with a picture and a one-line meaning, then a quiz.
+About 30 minutes. Part I (Q1–Q47) stays question by question with memory scenes and the handwritten exam replay.
