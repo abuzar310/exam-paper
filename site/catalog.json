@@ -1,5 +1,5 @@
 {
- "built": "03 December 2026, 08:33 AM IST",
+ "built": "03 December 2026, 09:40 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -182,6 +182,49 @@
      ]
     },
     {
+     "title": "Hindi Sample Paper",
+     "answered": "Answered: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both. Section I is printed last, after VI (his rule for Hindi).",
+     "updated": "3 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-sample-paper/output/hindi-sample-paper.pdf?v=cb79fb12",
+       "pdf_pages": 2,
+       "pdf_size": "63 kB",
+       "images": [
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-page-1.png?v=4f6a0949",
+         "thumb": "site/thumbs/hindi-sample-paper/1.webp?v=afcc4465"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-page-2.png?v=980819e7",
+         "thumb": "site/thumbs/hindi-sample-paper/2.webp?v=e75ba708"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-sample-paper/output/hindi-sample-paper-single.pdf?v=72fd4b72",
+       "pdf_pages": 3,
+       "pdf_size": "64 kB",
+       "images": [
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-1.png?v=9ce5681b",
+         "thumb": "site/thumbs/hindi-sample-paper-single/1.webp?v=31a9df36"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-2.png?v=59a15366",
+         "thumb": "site/thumbs/hindi-sample-paper-single/2.webp?v=27ef7a1b"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-3.png?v=7d454ac5",
+         "thumb": "site/thumbs/hindi-sample-paper-single/3.webp?v=5a186478"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Q.P. 54303, December 2025 / January 2026",
      "answered": "Answered: Section I all 10. Section II passages 1, 2 and 3. Section III Q1-Q2. Section IV Q1-Q2. Section V Q1-Q2. Section VI both. Section I is a numbered list (1-10), not ten Q headings: it keeps the sheet to 2 pages (his request, 2 Dec 2026). Section I (one-word answers) is printed last, after VI (his request, 2 Dec 2026).",
      "updated": "2 Dec 2026",
@@ -285,6 +328,21 @@
     }
    ],
    "questions": [
+    {
+     "title": "Hindi Sample Paper (photo)",
+     "photos": [
+      {
+       "full": "papers/hindi-sample-paper/question-paper-1.jpg?v=f71e1878",
+       "thumb": "site/thumbs/hindi-sample-paper-photos/1.webp?v=189ea646",
+       "view": "site/thumbs/hindi-sample-paper-photos/1-view.webp?v=7258cdde"
+      },
+      {
+       "full": "papers/hindi-sample-paper/question-paper-2.jpg?v=bf9d0f15",
+       "thumb": "site/thumbs/hindi-sample-paper-photos/2.webp?v=7c2bda69",
+       "view": "site/thumbs/hindi-sample-paper-photos/2-view.webp?v=78d5ac28"
+      }
+     ]
+    },
     {
      "title": "Q.P. 54303, December 2025 / January 2026 (photo)",
      "photos": [
