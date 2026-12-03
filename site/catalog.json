@@ -1,10 +1,29 @@
 {
- "built": "02 December 2026, 10:00 PM IST",
+ "built": "03 December 2026, 08:33 AM IST",
  "subjects": [
   {
    "id": "hindi",
    "name": "Hindi",
    "solved": [
+    {
+     "title": "Hindi Characters",
+     "answered": "",
+     "updated": "3 Dec 2026",
+     "versions": [
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-characters/output/hindi-characters-single.pdf?v=b3104b3d",
+       "pdf_pages": 1,
+       "pdf_size": "42 kB",
+       "images": [
+        {
+         "full": "papers/hindi-characters/output/hindi-characters-single-page-1.png?v=3ec0361c",
+         "thumb": "site/thumbs/hindi-characters-single/1.webp?v=19391d1a"
+        }
+       ]
+      }
+     ]
+    },
     {
      "title": "Hindi Play Summaries",
      "answered": "",
