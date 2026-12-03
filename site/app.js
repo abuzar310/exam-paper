@@ -32,6 +32,7 @@
     check: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7zM14 3v4h4M9 14l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     play: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M10 8.6v6.8l5.6-3.4z" fill="currentColor"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+    edit: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   };
 
   const codesOf = (s) => {
@@ -82,6 +83,7 @@
     const solved = data.subjects.reduce((n, s) => n + seen(s).solved.length, 0);
     view.innerHTML = `
       <section class="intro">
+        ${helloChip()}
         <h1>III B.Com solved papers, ready to print.</h1>
         <p>Pick a subject for its solved papers (${solved} so far) and question papers, or watch the video lessons.</p>
       </section>
@@ -954,30 +956,155 @@
     toast("On iPhone: tap the Share button in Safari, then \u201cAdd to Home Screen\u201d. The site then opens like an app, also without internet.", false);
   });
 
-  // ---- Visit alert: one message per browser session to the owner's Discord (api/visit.mjs, his request 2 Dec 2026).
-  // Sends the device details the browser knows; the place comes from Vercel on the server. Test browsers
-  // (navigator.webdriver), muted devices (#/no-alerts) and the GitHub Pages copy (no server there) send nothing.
+  // ---- "Who's studying today?" card (his request, 3 Dec 2026): a classmate's name, course and college, kept on this
+  // device and sent to the owner's Discord (api/visit.mjs). Asked once per device; "Not now" asks again next visit.
+  // Not shown on #/admin or #/no-alerts, nor to test browsers and bots (navigator.webdriver, headless Chrome).
+  const COURSES = ["B.Com", "BBA"];
+  const tidy = (t, n) => [...String(t ?? "").replace(/\s+/g, " ").trim()].slice(0, n).join("").trim();
+  const isName = (t) => [...t].length >= 2 && /\p{L}/u.test(t);
+  const keyOf = (s) => JSON.stringify([s.name, s.course, s.college || ""]);
+  const me = {
+    get() {
+      try {
+        const s = JSON.parse(localStorage.getItem("student") || "null");
+        return s && typeof s.name === "string" && isName(s.name) && COURSES.includes(s.course) ? s : null;
+      } catch { return null; }
+    },
+    set(s) { try { localStorage.setItem("student", JSON.stringify(s)); } catch { /* private mode: asked again next visit */ } },
+  };
+  const firstName = (s) => s.name.split(" ")[0];
+  const initial = (t) => (window.Intl?.Segmenter ? [...new Intl.Segmenter().segment(t)][0]?.segment : [...t][0]) || "";
+  const robot = () => navigator.webdriver || /HeadlessChrome|Lighthouse|PhantomJS|[a-z]bot\/|crawler|spider|facebookexternalhit|TelegramBot/i.test(navigator.userAgent);
+  const hashId = () => decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  const openedAt = hashId();  // #/no-alerts turns itself into #/ before the card is considered
+
+  // "Hi, Asha" on the home page; tapping it reopens the card to change the details.
+  function helloChip() {
+    const s = me.get();
+    if (!s) return '<span id="hello" hidden></span>';
+    const n = firstName(s);
+    return `<button type="button" class="hello" id="hello" aria-label="Hi, ${esc(n)}. Change your details" title="Change your details">
+      <span class="hello__dot" aria-hidden="true">${esc(initial(n).toLocaleUpperCase())}</span>
+      <span class="hello__text" aria-hidden="true">Hi, ${esc(n)}</span>${icon.edit}</button>`;
+  }
+  const drawHello = () => { const el = document.getElementById("hello"); if (el) el.outerHTML = helloChip(); };
+  view.addEventListener("click", (e) => { if (e.target.closest("#hello")) openCard(true); });
+
+  const card = document.getElementById("namecard");
+  const ncForm = document.getElementById("nc-form");
+  const ncName = document.getElementById("nc-name");
+  const ncCollege = document.getElementById("nc-college");
+  const ncGo = document.getElementById("nc-go");
+  const ncLater = document.getElementById("nc-later");
+  let editing = false;
+
+  const typedIn = () => ({
+    name: tidy(ncName.value, 40),
+    course: ncForm.querySelector('input[name="course"]:checked')?.value || "",
+    college: tidy(ncCollege.value, 60),
+  });
+  const valid = (s) => isName(s.name) && COURSES.includes(s.course);
+  const checkCard = () => { ncGo.disabled = !valid(typedIn()); };
+  ncForm.addEventListener("input", checkCard);
+  ncForm.addEventListener("change", checkCard);
+
+  function openCard(edit) {
+    if (card.open || viewer.open || sheet.open) return;
+    editing = edit;
+    const s = me.get();
+    ncName.value = s?.name || "";
+    ncCollege.value = s?.college || "";
+    ncForm.querySelectorAll('input[name="course"]').forEach((r) => { r.checked = r.value === s?.course; });
+    document.getElementById("nc-title").textContent = edit ? "Your details" : "Welcome! Who's studying today?";
+    ncGo.textContent = edit ? "Save" : "Continue";
+    ncLater.textContent = edit ? "Cancel" : "Not now";
+    checkCard();
+    card.showModal();
+  }
+
+  // "Not now" (or Esc, or a tap outside the card): asked again on the next visit, not in this browser session.
+  const notNow = () => { if (!editing) try { sessionStorage.setItem("student-later", "1"); } catch { /* asked again on reload */ } };
+  ncLater.addEventListener("click", () => { notNow(); card.close(); });
+  card.addEventListener("cancel", notNow);
+  card.addEventListener("click", (e) => { if (e.target === card) { notNow(); card.close(); } });
+
+  ncForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const s = typedIn();
+    if (!valid(s)) { checkCard(); return; }
+    const old = me.get();
+    me.set({ ...s, told: old?.told || "" });
+    card.close();
+    drawHello();
+    toast(old ? "Your details are saved." : `Thanks, ${firstName(s)}! Happy studying.`, false);
+    sendHello();
+  });
+
+  function askWho() {
+    const skip = () => [openedAt, hashId()].some((h) => h === "admin" || h === "no-alerts") || robot() || me.get();
+    if (skip()) return;
+    try { if (sessionStorage.getItem("student-later")) return; } catch { /* no session storage: ask */ }
+    setTimeout(() => { if (!skip()) openCard(false); }, 600);  // the page shows first
+  }
+
+  // ---- Visit alerts to the owner's Discord (api/visit.mjs, his request 2 Dec 2026): one per browser session, plus a
+  // "New student" message when the card is filled in. The browser sends what it knows about the device; the place
+  // comes from Vercel on the server. Test browsers (navigator.webdriver), muted devices (#/no-alerts) and the GitHub
+  // Pages copy (no server there) send nothing. The card itself works everywhere.
+  const canReport = () => {
+    try { return /vercel\.app$/.test(location.hostname) && !navigator.webdriver && !localStorage.getItem("visit-mute"); }
+    catch { return false; }
+  };
+  function visitorId() {
+    let visitor = localStorage.getItem("visitor");
+    if (!visitor) { visitor = Math.random().toString(36).slice(2, 8); localStorage.setItem("visitor", visitor); }
+    return visitor;
+  }
+  async function device() {
+    let hints = null;
+    if (navigator.userAgentData?.getHighEntropyValues) {
+      hints = await navigator.userAgentData.getHighEntropyValues(["model", "platformVersion"]).catch(() => null);
+    }
+    return {
+      hints: hints && { model: hints.model, platformVersion: hints.platformVersion },
+      page: hashId(), title: document.title.split(" · ")[0],
+      ref: document.referrer, screen: `${screen.width}×${screen.height}`, lang: navigator.language,
+      net: navigator.connection?.effectiveType || "", app: standalone,
+    };
+  }
+  const report = (body) => fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true });
+
   async function sendVisit() {
     try {
-      if (!/vercel\.app$/.test(location.hostname) || navigator.webdriver) return;
-      if (localStorage.getItem("visit-mute") || sessionStorage.getItem("visit-sent")) return;
+      if (!canReport() || sessionStorage.getItem("visit-sent")) return;
       sessionStorage.setItem("visit-sent", "1");
-      let visitor = localStorage.getItem("visitor");
-      if (!visitor) { visitor = Math.random().toString(36).slice(2, 8); localStorage.setItem("visitor", visitor); }
       const visits = Number(localStorage.getItem("visits") || 0) + 1;
       localStorage.setItem("visits", String(visits));
-      let hints = null;
-      if (navigator.userAgentData?.getHighEntropyValues) {
-        hints = await navigator.userAgentData.getHighEntropyValues(["model", "platformVersion"]).catch(() => null);
-      }
-      const body = {
-        visitor, visits, hints: hints && { model: hints.model, platformVersion: hints.platformVersion },
-        page: decodeURIComponent(location.hash.replace(/^#\/?/, "")), title: document.title.split(" · ")[0],
-        ref: document.referrer, screen: `${screen.width}×${screen.height}`, lang: navigator.language,
-        net: navigator.connection?.effectiveType || "", app: standalone,
-      };
-      fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+      const s = me.get();
+      const who = s ? { name: s.name, course: s.course, college: s.college || "" } : {};
+      report({ visitor: visitorId(), visits, ...who, ...(await device()) }).catch(() => {});
     } catch { /* private mode or blocked storage: no alert */ }
+  }
+
+  // Sent once for each new set of details ("told" remembers what the owner was last sent). If the phone was
+  // offline, or the card was filled in on the GitHub Pages copy, it goes on the next visit to bcom3.
+  let helloBusy = false;
+  async function sendHello() {
+    const s = me.get();
+    if (!s || helloBusy || !canReport() || s.told === keyOf(s)) return;
+    helloBusy = true;
+    const key = keyOf(s);
+    try {
+      await report({
+        kind: "hello", update: Boolean(s.told), visitor: visitorId(), visits: Number(localStorage.getItem("visits")) || 1,
+        name: s.name, course: s.course, college: s.college || "", ...(await device()),
+      });
+      const now = me.get();
+      if (now && keyOf(now) === key) me.set({ ...now, told: key });
+    } catch { /* offline: sent on the next visit */ }
+    helloBusy = false;
+    const now = me.get();
+    if (now && keyOf(now) !== key && keyOf(now) !== now.told) sendHello();  // changed again while this was sending
   }
 
   window.addEventListener("hashchange", route);
@@ -994,7 +1121,9 @@
         navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage({ type: "keep", urls: keepList(d) })).catch(() => {});
       }
       route();
+      askWho();
       sendVisit();
+      sendHello();
       if (location.hash.replace(/^#\/?/, "")) loadLanded();
       if (admin) adminCall({ action: "check" }).catch(() => {});
     })

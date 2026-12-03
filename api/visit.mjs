@@ -2,11 +2,32 @@
 // The site calls this once per browser session (site/app.js, sendVisit). The webhook URL is the Vercel
 // environment variable DISCORD_VISIT_WEBHOOK on the exam-paper-bcom project; it is never in this repo.
 // Place comes from Vercel's own IP lookup (city level, approximate). The IP address itself is not sent.
+// Since 3 Dec 2026 a classmate can tell the site their name, course and college (the "Who's studying today?" card):
+// the card's first send is kind "hello" ("New student: ..."), and later visit alerts carry the same details.
 
 const SITES = new Set(["https://bcom3.vercel.app", "https://exam-paper-bcom.vercel.app"]);
 const recent = new Map(); // visitor id -> last post time, so a burst of reloads posts once (best effort)
+const hellos = new Map(); // visitor id + details -> last post time: the same card sent twice posts once
+const COURSES = new Set(["B.Com", "BBA"]);
 
 const clean = (t, n = 80) => String(t ?? "").replace(/[@*_`~|>#\[\]<]/g, "").replace(/\s+/g, " ").trim().slice(0, n);
+// What a student typed: line breaks and tabs made spaces, control and invisible characters removed (the joiners
+// Kannada and Hindi need are kept), cut to n characters. Then made safe for Discord: markdown escaped so it shows as
+// typed, mentions broken so @everyone, @here or <@123> can never ping anyone, and "https\://" is no link.
+function typed(t, n) {
+  const s = String(t ?? "").normalize("NFC").replace(/\s+/g, " ")
+    .replace(/(?![\u200c\u200d])[\p{Cc}\p{Cf}]/gu, "").replace(/ {2,}/g, " ").trim();
+  return [...s].slice(0, n).join("").trim();
+}
+const safe = (t) => t
+  .replace(/[\\*_~`|>#\-\[\]()<:]/g, "\\$&")  // markdown; the < of <@id>, <#channel>, <t:time>; the : of links
+  .replace(/@/g, "@\u200b");                  // @everyone, @here, @name
+function student(v) {
+  const name = typed(v.name, 40), college = typed(v.college, 60), course = String(v.course ?? "").trim();
+  if ([...name].length < 2 || !/\p{L}/u.test(name) || !COURSES.has(course)) return null;
+  return { name: safe(name), course, college: safe(college), raw: `${name}|${course}|${college}` };
+}
+
 const header = (req, k) => { try { return decodeURIComponent(req.headers.get(k) || ""); } catch { return req.headers.get(k) || ""; } };
 
 const COUNTRIES = { IN: "India", US: "United States", GB: "United Kingdom", AE: "UAE", SA: "Saudi Arabia" };
@@ -63,9 +84,20 @@ export async function POST(request) {
   try { v = JSON.parse((await request.text()).slice(0, 4000)); } catch { return new Response(null, { status: 400 }); }
   const id = clean(v.visitor, 12) || "unknown";
   const now = Date.now();
-  if (now - (recent.get(id) || 0) < 10 * 60e3) return new Response(null, { status: 204 });
-  recent.set(id, now);
-  if (recent.size > 2000) recent.clear();
+  const hello = v.kind === "hello";
+  const who = student(v);
+  if (hello) {
+    // A filled-in card is never held back by the 10-minute visit limit; only the very same card sent again is.
+    if (!who) return new Response(null, { status: 400 });
+    const key = `${id}|${who.raw}`;
+    if (now - (hellos.get(key) || 0) < 10 * 60e3) return new Response(null, { status: 204 });
+    hellos.set(key, now);
+    if (hellos.size > 2000) hellos.clear();
+  } else {
+    if (now - (recent.get(id) || 0) < 10 * 60e3) return new Response(null, { status: 204 });
+    recent.set(id, now);
+    if (recent.size > 2000) recent.clear();
+  }
 
   const ua = request.headers.get("user-agent") || "";
   const d = device(ua, v.hints);
@@ -78,26 +110,40 @@ export async function POST(request) {
   const visits = Math.max(1, Math.min(99999, Number(v.visits) || 1));
   const page = v.page in PAGES ? PAGES[v.page] : clean(v.title || v.page, 60) || "Home";
 
-  const fields = [
-    ["🕒 Time", `${when} IST`],
-    ["📍 Place (approx.)", `${clean(place, 90)}${map}`],
-    ["📱 Device", [d.kind, d.model, d.os].filter(Boolean).join(" · ")],
-    ["🌐 Browser", `${d.browser}${v.app ? " · installed app" : ""}`],
+  const timeRow = ["🕒 Time", `${when} IST`];
+  const placeRow = ["📍 Place (approx.)", `${clean(place, 90)}${map}`];
+  const deviceRow = ["📱 Device", [d.kind, d.model, d.os].filter(Boolean).join(" · ")];
+  const browserRow = ["🌐 Browser", `${d.browser}${v.app ? " · installed app" : ""}`];
+  const visitorRow = ["🆔 Visitor", `${id} · visit ${visits}`];
+  const rows = hello ? [
+    ["🎓 Name", who.name],
+    ["📚 Course", who.course],
+    ["🏫 College", who.college || "Not given"],
+    timeRow, placeRow, deviceRow, browserRow, visitorRow,
+  ] : [
+    ...(who ? [["🎓 Student", [`**${who.name}**`, who.course, who.college].filter(Boolean).join(" · "), false]] : []),
+    timeRow, placeRow, deviceRow, browserRow,
     ["📄 Opened", page],
     ["🔗 Came from", cameFrom(clean(v.ref, 300))],
     ["🖥️ Screen", clean(v.screen, 20) || "?"],
     ["🗣️ Language", clean(v.lang, 20) || "?"],
     ["📶 Network", clean(v.net, 20) || "?"],
-    ["🆔 Visitor", `${id} · visit ${visits}`],
-  ].map(([name, value]) => ({ name, value: value || "?", inline: true }));
+    visitorRow,
+  ];
+  const fields = rows.map(([name, value, inline = true]) => ({ name, value: value || "?", inline }));
 
+  const title = hello
+    ? `${v.update ? "✏️ Student changed their details" : "🎓 New student"}: ${who.name} (${[who.course, who.college].filter(Boolean).join(", ")})`
+    : who
+      ? visits === 1 ? `👋 ${who.name} opened the site` : `🔁 ${who.name} opened the site (visit ${visits})`
+      : visits === 1 ? "👋 New visitor opened the site" : `🔁 Visitor came back (visit ${visits})`;
   const body = {
     username: "Exam Paper visits",
     allowed_mentions: { parse: [] },
     embeds: [{
-      title: visits === 1 ? "👋 New visitor opened the site" : `🔁 Visitor came back (visit ${visits})`,
+      title,
       url: "https://bcom3.vercel.app/",
-      color: visits === 1 ? 0x2f6fde : 0x7a8699,
+      color: hello ? 0x2e9d5b : visits === 1 ? 0x2f6fde : 0x7a8699,
       fields,
       footer: { text: "bcom3.vercel.app" },
       timestamp: new Date(now).toISOString(),

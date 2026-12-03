@@ -134,6 +134,40 @@
   </form>
 </dialog>
 
+<dialog id="namecard" class="sheet namecard" aria-labelledby="nc-title" aria-describedby="nc-private">
+  <form id="nc-form" method="dialog" novalidate>
+    <div class="namecard__head">
+      <span class="namecard__badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 11.5v4c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8v-4M21.5 9.5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <h2 id="nc-title" tabindex="-1" autofocus>Welcome! Who's studying today?</h2>
+    </div>
+
+    <div class="field">
+      <label for="nc-name">Name</label>
+      <input id="nc-name" name="name" type="text" required minlength="2" maxlength="40" autocomplete="name" autocapitalize="words" spellcheck="false" enterkeyhint="next" placeholder="Your name">
+    </div>
+    <fieldset class="chips">
+      <legend>Course</legend>
+      <div class="chips__row">
+        <label class="chip"><input type="radio" name="course" value="B.Com" class="chip__input" required><span class="chip__face">B.Com</span></label>
+        <label class="chip"><input type="radio" name="course" value="BBA" class="chip__input"><span class="chip__face">BBA</span></label>
+      </div>
+    </fieldset>
+    <div class="field">
+      <label for="nc-college">College <span class="field__hint">(optional)</span></label>
+      <input id="nc-college" name="college" type="text" maxlength="60" autocomplete="organization" autocapitalize="words" enterkeyhint="done" placeholder="e.g. AVK College, Davangere">
+    </div>
+
+    <p class="namecard__private" id="nc-private">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>
+      <span>Only the site owner sees this. It isn't shown to anyone else.</span>
+    </p>
+    <div class="namecard__actions">
+      <button type="submit" class="btn btn--primary btn--wide" id="nc-go" disabled>Continue</button>
+      <button type="button" class="namecard__later" id="nc-later">Not now</button>
+    </div>
+  </form>
+</dialog>
+
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="site/app.js" defer></script>
