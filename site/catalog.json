@@ -1,5 +1,5 @@
 {
- "built": "03 December 2026, 08:33 AM IST",
+ "built": "03 December 2026, 09:38 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -176,6 +176,49 @@
         {
          "full": "papers/hindi-predicted-questions/output/hindi-predicted-questions-single-page-10.png?v=dca3a85e",
          "thumb": "site/thumbs/hindi-predicted-questions-single/10.webp?v=d7cc8d23"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hindi Sample Paper",
+     "answered": "",
+     "updated": "3 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/hindi-sample-paper/output/hindi-sample-paper.pdf?v=b3bf94f2",
+       "pdf_pages": 2,
+       "pdf_size": "59 kB",
+       "images": [
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-page-1.png?v=a85b8548",
+         "thumb": "site/thumbs/hindi-sample-paper/1.webp?v=cecabe27"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-page-2.png?v=d3df1f80",
+         "thumb": "site/thumbs/hindi-sample-paper/2.webp?v=6c55ac27"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/hindi-sample-paper/output/hindi-sample-paper-single.pdf?v=bda484a7",
+       "pdf_pages": 3,
+       "pdf_size": "60 kB",
+       "images": [
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-1.png?v=5361f399",
+         "thumb": "site/thumbs/hindi-sample-paper-single/1.webp?v=87ad78fd"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-2.png?v=0be25c76",
+         "thumb": "site/thumbs/hindi-sample-paper-single/2.webp?v=1522b4d6"
+        },
+        {
+         "full": "papers/hindi-sample-paper/output/hindi-sample-paper-single-page-3.png?v=d17de188",
+         "thumb": "site/thumbs/hindi-sample-paper-single/3.webp?v=fde95f31"
         }
        ]
       }

@@ -29,6 +29,8 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## Done
 
+- 2026-12-03: Solved the uploaded Hindi sample paper: all ten one-mark answers, II.1–3, III.1–2, IV.1–2, V.1–2 and both translations. Used the latest three-part annotation format and placed numbered Section I last. Print PDF: 2 pages; single column: 3 pages; 300 dpi PNGs for both. Typed question paper saved; original chat images were not available as local files. I.10 follows the supplied one-mark key, although that detail is not established in the textbook version of माँ.
+
 - 2026-12-03 (IST): Hindi character list (his request): every character of the four circled plays (दो कलाकार, राजरानी सीता, शिवाजी का सच्चा स्वरूप, सूखी डाली), one line each, from the textbook's cast lists plus the names the play text adds (इन्दु, अहमद की पुत्रवधू, जगदीश). `papers/hindi-characters`, single column, 1 page, on the site as "Hindi Characters".
 - 2026-12-02 (IST): Hindi Q.P. 54303 and the Hindi predicted paper: Section I (one-word answers) moved to the end, after VI (his call, now the Hindi rule in CLAUDE.md), as a numbered list, in the new look (title on the same line, no horizontal lines). Both are 2 pages in two columns (the predicted paper was 3), 3 pages single column.
 - 2026-12-02 (IST): render.py, his look: a short section title shares its line with the first question or list item ("II  Q1.", "I  1. …"), and no horizontal lines under titles or questions. Applied to Hindi Q.P. 54303 (still 2 pages at 10 pt; single column 3). Then, at his word ("this is only for Hindi"), render.py uses this look only for Hindi papers; other subjects render exactly as before (checked pixel for pixel).
