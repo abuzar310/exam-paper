@@ -24,6 +24,7 @@ Open items first. When a task is finished, move it to Done with the date. Dates 
 
 ## To solve
 
+- **The Overcoat: full story** (his request, 2026-12-03): a new ~25-minute video from the typed textbook (`notes/english/the-overcoat-textbook.md`), more scenes than the 15-minute one plus the exam part, with that video's slips fixed (robbery in the square, the watchman, the name-day party, the Kolomna ending, *The Inspector General*). Both stay on the site: the new one as the full story, the 15-minute one as revision. Queued in the video session (after Goregaon and Kirubunkal, branch `claude/english-story-videos`); site and YouTube only on his word.
 - सूखी डाली: the retaken photos (`notes/hindi/ekanki-kunj-retake.pdf`) are sharper; re-reading its left-hand pages 130–150 would clear most `[?]` marks. Optional: every exam line was already read clearly.
 - Predicted papers made for all subjects (HRD, Corporate Accounting, Personality Development, English, Business Statistics, Accounting Standards, Hindi).
 
