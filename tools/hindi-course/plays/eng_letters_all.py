@@ -39,9 +39,8 @@ def letter(folder, q):
 
     for p in paras:
         flat = p.replace("\xa0", " ")
-        if stage == "lh" and (flat.startswith("Web:") or flat.startswith("E-mail:")):
-            m = re.match(r"(\S+: \S+)\s{2,}(.*)", flat)
-            add([m.group(1) + " || " + m.group(2) if m else flat], "lh"); continue
+        if stage == "lh" and flat.startswith(("Web:", "E-mail:", "Telephone:", "Mobile:")):
+            add([flat], "lh"); continue  # the textbook's four contact lines, one under the other, on the left
         if stage == "lh" and not re.match(r"(Our |Your )?Ref\. No|CIRCULAR|\d{1,2} [A-Z][a-z]+ \d{4}|Date:", flat):
             add([dict(t=flat, a="c", b=flat.isupper())], "lh"); continue
         if stage in ("lh", "ref") and re.match(r"(Our |Your )?Ref\. No|CIRCULAR|Circular No|\d{1,2} [A-Z][a-z]+ \d{4}|Date:", flat):
@@ -106,8 +105,8 @@ HOUSE_BEATS = [
          say="Here is the big secret of Part Two. Every business letter is the same house. Learn the house once, and you can write any letter. Let's build it, from the roof to the foundation!",
          en="Every business letter is the same house. Learn it once."),
     dict(do=[("in", "h_roof", "drop"), ("hl", "h_roof"),
-             ("swap", "info", card("Roof = the letterhead", "Line 1: Web … Telephone …<br>Line 2: E-mail … Mobile …<br>Then the FIRM'S NAME and its address, in the centre."))],
-         say="The roof is the letterhead. First line, the website on the left and the telephone on the right. Second line, the email on the left and the mobile number on the right. Then the name of the firm in capitals, and its address, in the centre. Your workbook says every letterhead has these.",
+             ("swap", "info", card("Roof = the letterhead", "Web …<br>E-mail …<br>Telephone …<br>Mobile …<br>(4 lines, one under the other, on the left)<br>Then the FIRM'S NAME and its address, in the centre."))],
+         say="The roof is the letterhead. Four lines, one under the other, on the left: the website, the email, the telephone number, and the mobile number. Then the name of the firm in capitals, and its address, in the centre. This is exactly how your textbook sets it out.",
          en="Roof = letterhead: web, telephone, email, mobile, firm name, address."),
     dict(do=[("unhl", "h_roof"), ("in", "h_window", "pop"), ("hl", "h_window"),
              ("swap", "info", card("Window = Ref. No. and date", "Ref. No.: CBD/218/2025<br>12 August 2025<br>(day, full month, full year)"))],
@@ -137,7 +136,7 @@ HOUSE_BEATS = [
 
 # ------------------------------------------------------------------------------------------------- the six letters
 ENQ = dict(
-    lh=("Let's write it! The roof first: Lakshmi Cosmetics' website and telephone, then the email and mobile, then the shop's name and address in the centre.",
+    lh=("Let's write it! The roof first: Lakshmi Cosmetics' website, email, telephone and mobile, one under the other, then the shop's name and address in the centre.",
         "Letterhead of Lakshmi Cosmetics."),
     ref=("The window: our reference number, L C slash E N Q, enquiry, and the date.", "Ref. No. and date."),
     to=("The door: To, the Sales Manager of Karnataka Cosmetics, Hubli. That is the company we are asking.", "To: the supplier's Sales Manager."),
@@ -151,7 +150,7 @@ ENQ = dict(
     close=("And the foundation: Thank you, Yours faithfully, and Proprietor. A complete enquiry!", "Thank you, Yours faithfully, Proprietor."))
 
 QUO = dict(
-    lh=("Now the quotation. We are Chetan Books, so the roof is Chetan Books' letterhead, exactly like your teacher's model.", "Letterhead of Chetan Books."),
+    lh=("Now the quotation. We are Chetan Books, so the roof is Chetan Books' letterhead, four contact lines and then the name.", "Letterhead of Chetan Books."),
     ref=("The window: reference number C B D slash Q U O, quotation, and the date.", "Ref. No. and date."),
     to=("The door: To, the Proprietor of Vinayaka Book House, Shimoga, the shop that asked us.", "To: the shop that asked for prices."),
     sal=("Dear Sir, and the subject: Quotation for books.", "Dear Sir, subject."),

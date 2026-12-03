@@ -1,5 +1,5 @@
 {
- "built": "03 December 2026, 09:13 PM IST",
+ "built": "03 December 2026, 09:56 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -679,13 +679,60 @@
    "name": "English",
    "solved": [
     {
+     "title": "English Business Letters",
+     "answered": "",
+     "updated": "3 Dec 2026",
+     "versions": [
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/english-business-letters/output/english-business-letters-single.pdf?v=659a93f1",
+       "pdf_pages": 8,
+       "pdf_size": "62 kB",
+       "images": [
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-1.png?v=0a040751",
+         "thumb": "site/thumbs/english-business-letters-single/1.webp?v=7f71b78e"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-2.png?v=70aff187",
+         "thumb": "site/thumbs/english-business-letters-single/2.webp?v=6cd05e10"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-3.png?v=673de061",
+         "thumb": "site/thumbs/english-business-letters-single/3.webp?v=ec2f325b"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-4.png?v=bf4b233a",
+         "thumb": "site/thumbs/english-business-letters-single/4.webp?v=46219fe8"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-5.png?v=ae7aa7ae",
+         "thumb": "site/thumbs/english-business-letters-single/5.webp?v=9fe4d0f4"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-6.png?v=5916ed08",
+         "thumb": "site/thumbs/english-business-letters-single/6.webp?v=615e47ee"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-7.png?v=bc47fb7f",
+         "thumb": "site/thumbs/english-business-letters-single/7.webp?v=4a4d3abe"
+        },
+        {
+         "full": "papers/english-business-letters/output/english-business-letters-single-page-8.png?v=ef92fba5",
+         "thumb": "site/thumbs/english-business-letters-single/8.webp?v=539fc33e"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "College model exam, 6 November 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
      "updated": "3 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026.pdf?v=cddf7994",
+       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026.pdf?v=569c6897",
        "pdf_pages": 3,
        "pdf_size": "51 kB",
        "images": [
@@ -694,18 +741,18 @@
          "thumb": "site/thumbs/english-model-6-nov-2026/1.webp?v=ffed535d"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-2.png?v=9644eb6d",
-         "thumb": "site/thumbs/english-model-6-nov-2026/2.webp?v=3080b16c"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-2.png?v=8f758388",
+         "thumb": "site/thumbs/english-model-6-nov-2026/2.webp?v=76755015"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-3.png?v=e186ba91",
-         "thumb": "site/thumbs/english-model-6-nov-2026/3.webp?v=52113165"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-page-3.png?v=be129083",
+         "thumb": "site/thumbs/english-model-6-nov-2026/3.webp?v=63b0b92c"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single.pdf?v=971e5a6f",
+       "pdf": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single.pdf?v=2ddb6706",
        "pdf_pages": 4,
        "pdf_size": "52 kB",
        "images": [
@@ -714,16 +761,16 @@
          "thumb": "site/thumbs/english-model-6-nov-2026-single/1.webp?v=579e5900"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-2.png?v=7e18498b",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/2.webp?v=3bd5a800"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-2.png?v=a43274fe",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/2.webp?v=d1131fdd"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-3.png?v=bbb3fb2e",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/3.webp?v=8c5591a6"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-3.png?v=14bbd76a",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/3.webp?v=cd3c89b3"
         },
         {
-         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-4.png?v=20ab5b33",
-         "thumb": "site/thumbs/english-model-6-nov-2026-single/4.webp?v=13219c65"
+         "full": "papers/english-model-6-nov-2026/output/english-model-6-nov-2026-single-page-4.png?v=e96bc118",
+         "thumb": "site/thumbs/english-model-6-nov-2026-single/4.webp?v=21ed3315"
         }
        ]
       }
@@ -736,7 +783,7 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-predicted-paper/output/english-predicted-paper.pdf?v=325f940e",
+       "pdf": "papers/english-predicted-paper/output/english-predicted-paper.pdf?v=b1670806",
        "pdf_pages": 4,
        "pdf_size": "54 kB",
        "images": [
@@ -745,12 +792,12 @@
          "thumb": "site/thumbs/english-predicted-paper/1.webp?v=45c53895"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-2.png?v=45feb07b",
-         "thumb": "site/thumbs/english-predicted-paper/2.webp?v=a3fec122"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-2.png?v=d9ffc421",
+         "thumb": "site/thumbs/english-predicted-paper/2.webp?v=9f0863c8"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-3.png?v=8303abab",
-         "thumb": "site/thumbs/english-predicted-paper/3.webp?v=4cff5861"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-page-3.png?v=2947ebdb",
+         "thumb": "site/thumbs/english-predicted-paper/3.webp?v=b9e0eea1"
         },
         {
          "full": "papers/english-predicted-paper/output/english-predicted-paper-page-4.png?v=c9243ad0",
@@ -760,25 +807,29 @@
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-predicted-paper/output/english-predicted-paper-single.pdf?v=f4b2daa3",
-       "pdf_pages": 4,
-       "pdf_size": "54 kB",
+       "pdf": "papers/english-predicted-paper/output/english-predicted-paper-single.pdf?v=cee3d045",
+       "pdf_pages": 5,
+       "pdf_size": "55 kB",
        "images": [
         {
          "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-1.png?v=c4e32439",
          "thumb": "site/thumbs/english-predicted-paper-single/1.webp?v=c87cf20b"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-2.png?v=f0380b9c",
-         "thumb": "site/thumbs/english-predicted-paper-single/2.webp?v=0d8d91eb"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-2.png?v=5a2e1418",
+         "thumb": "site/thumbs/english-predicted-paper-single/2.webp?v=3da21378"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-3.png?v=559c75f4",
-         "thumb": "site/thumbs/english-predicted-paper-single/3.webp?v=f3760200"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-3.png?v=8d00377a",
+         "thumb": "site/thumbs/english-predicted-paper-single/3.webp?v=55738095"
         },
         {
-         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-4.png?v=28614843",
-         "thumb": "site/thumbs/english-predicted-paper-single/4.webp?v=711a9851"
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-4.png?v=acb6d400",
+         "thumb": "site/thumbs/english-predicted-paper-single/4.webp?v=ba427545"
+        },
+        {
+         "full": "papers/english-predicted-paper/output/english-predicted-paper-single-page-5.png?v=9e20748d",
+         "thumb": "site/thumbs/english-predicted-paper-single/5.webp?v=f8422836"
         }
        ]
       }
@@ -791,7 +842,7 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-predicted-questions/output/english-predicted-questions.pdf?v=550819a9",
+       "pdf": "papers/english-predicted-questions/output/english-predicted-questions.pdf?v=d88f8c6d",
        "pdf_pages": 8,
        "pdf_size": "74 kB",
        "images": [
@@ -812,26 +863,26 @@
          "thumb": "site/thumbs/english-predicted-questions/4.webp?v=8e268cef"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-5.png?v=863f1638",
-         "thumb": "site/thumbs/english-predicted-questions/5.webp?v=7a9cf1db"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-5.png?v=a88dab82",
+         "thumb": "site/thumbs/english-predicted-questions/5.webp?v=19980627"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-6.png?v=38dd898f",
-         "thumb": "site/thumbs/english-predicted-questions/6.webp?v=c97ac7c1"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-6.png?v=ab82ea32",
+         "thumb": "site/thumbs/english-predicted-questions/6.webp?v=d21fffe0"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-7.png?v=dc678cf7",
-         "thumb": "site/thumbs/english-predicted-questions/7.webp?v=e7748fa3"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-7.png?v=d1fb5613",
+         "thumb": "site/thumbs/english-predicted-questions/7.webp?v=a6613704"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-8.png?v=14287ba2",
-         "thumb": "site/thumbs/english-predicted-questions/8.webp?v=e7afedd0"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-page-8.png?v=498c39af",
+         "thumb": "site/thumbs/english-predicted-questions/8.webp?v=dbb1267d"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-predicted-questions/output/english-predicted-questions-single.pdf?v=4650eae7",
+       "pdf": "papers/english-predicted-questions/output/english-predicted-questions-single.pdf?v=d3576bf1",
        "pdf_pages": 10,
        "pdf_size": "76 kB",
        "images": [
@@ -856,24 +907,24 @@
          "thumb": "site/thumbs/english-predicted-questions-single/5.webp?v=57b92aa9"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-6.png?v=d6b3f168",
-         "thumb": "site/thumbs/english-predicted-questions-single/6.webp?v=e618a0d8"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-6.png?v=c8be4e7c",
+         "thumb": "site/thumbs/english-predicted-questions-single/6.webp?v=3f7ff86b"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-7.png?v=1082c511",
-         "thumb": "site/thumbs/english-predicted-questions-single/7.webp?v=415deec2"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-7.png?v=af9dae57",
+         "thumb": "site/thumbs/english-predicted-questions-single/7.webp?v=afd301d3"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-8.png?v=0b73035f",
-         "thumb": "site/thumbs/english-predicted-questions-single/8.webp?v=b9986674"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-8.png?v=96549d00",
+         "thumb": "site/thumbs/english-predicted-questions-single/8.webp?v=9a966969"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-9.png?v=83fa558f",
-         "thumb": "site/thumbs/english-predicted-questions-single/9.webp?v=bbfc45b1"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-9.png?v=6e4669ac",
+         "thumb": "site/thumbs/english-predicted-questions-single/9.webp?v=8febdc13"
         },
         {
-         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-10.png?v=0019486d",
-         "thumb": "site/thumbs/english-predicted-questions-single/10.webp?v=fb1589fa"
+         "full": "papers/english-predicted-questions/output/english-predicted-questions-single-page-10.png?v=2304104c",
+         "thumb": "site/thumbs/english-predicted-questions-single/10.webp?v=b3c2b2d0"
         }
        ]
       }
@@ -886,7 +937,7 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=cd453c8a",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025.pdf?v=a34ce02a",
        "pdf_pages": 3,
        "pdf_size": "51 kB",
        "images": [
@@ -895,18 +946,18 @@
          "thumb": "site/thumbs/english-sem3-dec-2025/1.webp?v=0235732f"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-2.png?v=7b428b56",
-         "thumb": "site/thumbs/english-sem3-dec-2025/2.webp?v=6452511b"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-2.png?v=18413ae6",
+         "thumb": "site/thumbs/english-sem3-dec-2025/2.webp?v=35ef23e4"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=30c58532",
-         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=773b24c4"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-page-3.png?v=c47b5a37",
+         "thumb": "site/thumbs/english-sem3-dec-2025/3.webp?v=7e457526"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=8126b75f",
+       "pdf": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single.pdf?v=fa7d23a6",
        "pdf_pages": 4,
        "pdf_size": "52 kB",
        "images": [
@@ -915,16 +966,16 @@
          "thumb": "site/thumbs/english-sem3-dec-2025-single/1.webp?v=b41b4687"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-2.png?v=c05fb635",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/2.webp?v=72c95c60"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-2.png?v=0dee5157",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/2.webp?v=b6f29eae"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-3.png?v=c30682f1",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/3.webp?v=db320dc5"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-3.png?v=6a7aba34",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/3.webp?v=d6181631"
         },
         {
-         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-4.png?v=13908351",
-         "thumb": "site/thumbs/english-sem3-dec-2025-single/4.webp?v=a7eda281"
+         "full": "papers/english-sem3-dec-2025/output/english-sem3-dec-2025-single-page-4.png?v=cabe0c99",
+         "thumb": "site/thumbs/english-sem3-dec-2025-single/4.webp?v=ffce2b36"
         }
        ]
       }
