@@ -70,6 +70,10 @@ When they reached Masur railway station, they were alone in an unfamiliar place.
 # PART II
 
 ## Q3. (1)
+Web: www.textileshopctd.com    Telephone: 08194 223344
+
+E-mail: textileshopctd@gmail.com    Mobile: 94485 67890
+
 TEXTILE SHOP
 
 Chitradurga - 577501
@@ -104,6 +108,10 @@ Yours faithfully,
 (Proprietor)
 
 ## Q3. (2)
+Web: www.bpmills.com    Telephone: 08182 289543
+
+E-mail: bpmills@gmail.com    Mobile: 74484 78837
+
 BHADRAVATHI PAPER MILLS
 
 D. V. G. Road, Industrial Area, Bhadravathi - 560002
@@ -151,6 +159,10 @@ Yours faithfully,
 Encl.: Samples of paper
 
 ## Q3. (3)
+Web: www.generalstoresdwd.com    Telephone: 0836 2445566
+
+E-mail: generalstoresdwd@gmail.com    Mobile: 94486 78901
+
 GENERAL STORES
 
 Station Road, Dharwad
@@ -192,13 +204,9 @@ Yours faithfully,
 (Proprietor)
 
 ## Q3. (4)
-Web: www.nilfur.in
+Web: www.nilfur.in    Telephone: 022 5482484
 
-E-mail: nilfur@gmail.com
-
-Telephone: 022 5482484
-
-Mobile: 7817824567
+E-mail: nilfur@gmail.com    Mobile: 7817824567
 
 NEELKAMAL FURNITURE
 
@@ -241,19 +249,19 @@ for NEELKAMAL FURNITURE
 Sales Manager
 
 ## Q3. (5)
-Web: www.malnaad.com
+Web: www.malnaad.com    Telephone: 08182 434215
 
-E-mail: malnaad@gmail.com
-
-Telephone: 08182 434215
-
-Mobile: 9448199442
+E-mail: malnaad@gmail.com    Mobile: 9448199442
 
 MALNAD FOOTWEARS
 
 No. 328, Near Gopi Circle, Nehru Road, Shivamogga - 577201
 
-20 March 2025
+CIRCULAR
+
+Date: 20 March 2025
+
+Circular No.: MF/CIR/34/2025
 
 Dear Sir/Madam,
 

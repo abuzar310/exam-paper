@@ -72,11 +72,19 @@ The combination teaches that a society grows when it respects both tradition and
 # PART II
 
 ## Q3. (1)
+Web: www.lakshmicosmetics.com    Telephone: 08192 234567
+
+E-mail: lakshmicosmetics@gmail.com    Mobile: 94481 23456
+
 LAKSHMI COSMETICS
 
 Bazaar Street, Davangere - 577002
 
+Ref. No.: LC/ENQ/30/2025
+
 12 August 2025
+
+To
 
 The Sales Manager
 
@@ -104,11 +112,19 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (2)
+Web: www.chetanbooks.com    Telephone: 08192 29482
+
+E-mail: chetanbooks@gmail.com    Mobile: 98863 10390
+
 CHETAN BOOKS
 
 P.B. Road, Near Bus Stand, Davangere - 577002
 
+Ref. No.: CBD/QUO/31/2025
+
 20 August 2025
+
+To
 
 The Proprietor
 
@@ -145,11 +161,19 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (3)
+Web: www.vinayakabookhouse.com    Telephone: 08182 245678
+
+E-mail: vinayakabookhouse@gmail.com    Mobile: 94482 34567
+
 VINAYAKA BOOK HOUSE
 
 Nehru Road, Shimoga
 
+Ref. No.: VBH/ORD/32/2025
+
 28 August 2025
+
+To
 
 The Manager
 
@@ -187,11 +211,19 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (4)
+Web: www.srivinayakamedicals.com    Telephone: 08182 256789
+
+E-mail: srivinayakamedicals@gmail.com    Mobile: 94483 45678
+
 SRI VINAYAKA MEDICALS
 
 Nehru Road, Shimoga
 
+Ref. No.: SVM/COM/33/2025
+
 5 September 2025
+
+To
 
 Nutan Medical Wholesale Dealers
 
@@ -216,11 +248,19 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (5)
+Web: www.deepacosmetics.com    Telephone: 08192 267890
+
+E-mail: deepacosmetics@gmail.com    Mobile: 94484 56789
+
 DEEPA COSMETICS
 
 Industrial Estate, Davangere - 577002
 
-1 October 2025
+CIRCULAR
+
+Date: 1 October 2025
+
+Circular No.: DC/CIR/34/2025
 
 Dear Customer,
 

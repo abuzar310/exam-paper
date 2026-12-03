@@ -70,3 +70,6 @@ So instead of 10 letter answers one by one, Part II teaches how to write each ty
    letter with only the firm and the items swapped; then a cue chain (e.g. Enquiry: Who → What → Price → Terms → Reply).
 3. Commercial terms: each term with a picture and a one-line meaning, then a quiz.
 About 30 minutes. Part I (Q1–Q47) stays question by question with memory scenes and the handwritten exam replay.
+Every letter in the video shows the FULL letterhead (Web, E-mail, Telephone, Mobile, firm, address), Ref. No., date and
+To; a circular shows CIRCULAR / Date / Circular No. The old Letters 1 & 2 videos said this in theory but their worked examples
+skipped it, so the remakes must fix it.

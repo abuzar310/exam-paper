@@ -320,11 +320,19 @@ Later in life, as a great leader, thinker, and the chief architect of the Indian
 # PART II — WRITING SKILLS (5 MARKS)
 
 ## Q48. Enquiry: cosmetics shop, for different cosmetic items.
+Web: www.lakshmicosmetics.com    Telephone: 08192 234567
+
+E-mail: lakshmicosmetics@gmail.com    Mobile: 94481 23456
+
 LAKSHMI COSMETICS
 
 Bazaar Street, Davangere - 577002
 
+Ref. No.: LC/ENQ/17/2025
+
 12 August 2025
+
+To
 
 The Sales Manager
 
@@ -352,11 +360,19 @@ Yours faithfully,
 Proprietor
 
 ## Q49. Quotation for books (reply to a letter asking for one).
+Web: www.chetanbooks.com    Telephone: 08192 29482
+
+E-mail: chetanbooks@gmail.com    Mobile: 98863 10390
+
 CHETAN BOOKS
 
 P.B. Road, Near Bus Stand, Davangere - 577002
 
+Ref. No.: CBD/QUO/68/2025
+
 20 August 2025
+
+To
 
 The Proprietor
 
@@ -393,11 +409,19 @@ Yours faithfully,
 Proprietor
 
 ## Q50. Order: book store, for the required books.
+Web: www.vinayakabookhouse.com    Telephone: 08182 245678
+
+E-mail: vinayakabookhouse@gmail.com    Mobile: 94482 34567
+
 VINAYAKA BOOK HOUSE
 
 Nehru Road, Shimoga
 
+Ref. No.: VBH/ORD/77/2025
+
 28 August 2025
+
+To
 
 The Manager
 
@@ -435,11 +459,19 @@ Yours faithfully,
 Proprietor
 
 ## Q51. Complaint: Sri Vinayaka Medicals to Nutan Medical, Hubli.
+Web: www.srivinayakamedicals.com    Telephone: 08182 256789
+
+E-mail: srivinayakamedicals@gmail.com    Mobile: 94483 45678
+
 SRI VINAYAKA MEDICALS
 
 Nehru Road, Shimoga
 
+Ref. No.: SVM/COM/74/2025
+
 5 September 2025
+
+To
 
 Nutan Medical Wholesale Dealers
 
@@ -464,11 +496,19 @@ Yours faithfully,
 Proprietor
 
 ## Q52. Circular: cosmetics stall at the exhibition.
+Web: www.deepacosmetics.com    Telephone: 08192 267890
+
+E-mail: deepacosmetics@gmail.com    Mobile: 94484 56789
+
 DEEPA COSMETICS
 
 Industrial Estate, Davangere - 577002
 
-1 October 2025
+CIRCULAR
+
+Date: 1 October 2025
+
+Circular No.: DC/CIR/80/2025
 
 Dear Customer,
 
@@ -485,6 +525,10 @@ Yours faithfully,
 Proprietor
 
 ## Q53. Enquiry: textile shop, readymade garments for kids.
+Web: www.textileshopctd.com    Telephone: 08194 223344
+
+E-mail: textileshopctd@gmail.com    Mobile: 94485 67890
+
 TEXTILE SHOP
 
 Chitradurga - 577501
@@ -519,6 +563,10 @@ Yours faithfully,
 (Proprietor)
 
 ## Q54. Quotation: Bhadravathi Paper Mills to Chethan Publishers.
+Web: www.bpmills.com    Telephone: 08182 289543
+
+E-mail: bpmills@gmail.com    Mobile: 74484 78837
+
 BHADRAVATHI PAPER MILLS
 
 D. V. G. Road, Industrial Area, Bhadravathi - 560002
@@ -566,6 +614,10 @@ Yours faithfully,
 Encl.: Samples of paper
 
 ## Q55. Order: grocery from Bhuvi Grain Merchants, Dharwad.
+Web: www.generalstoresdwd.com    Telephone: 0836 2445566
+
+E-mail: generalstoresdwd@gmail.com    Mobile: 94486 78901
+
 GENERAL STORES
 
 Station Road, Dharwad
@@ -607,13 +659,9 @@ Yours faithfully,
 (Proprietor)
 
 ## Q56. Reply to complaint: Neelkamal Furniture to Sai Garden Dhaba.
-Web: www.nilfur.in
+Web: www.nilfur.in    Telephone: 022 5482484
 
-E-mail: nilfur@gmail.com
-
-Telephone: 022 5482484
-
-Mobile: 7817824567
+E-mail: nilfur@gmail.com    Mobile: 7817824567
 
 NEELKAMAL FURNITURE
 
@@ -656,19 +704,19 @@ for NEELKAMAL FURNITURE
 Sales Manager
 
 ## Q57. Circular: Malnad Footwears, new product for the monsoon.
-Web: www.malnaad.com
+Web: www.malnaad.com    Telephone: 08182 434215
 
-E-mail: malnaad@gmail.com
-
-Telephone: 08182 434215
-
-Mobile: 9448199442
+E-mail: malnaad@gmail.com    Mobile: 9448199442
 
 MALNAD FOOTWEARS
 
 No. 328, Near Gopi Circle, Nehru Road, Shivamogga - 577201
 
-20 March 2025
+CIRCULAR
+
+Date: 20 March 2025
+
+Circular No.: MF/CIR/17/2025
 
 Dear Sir/Madam,
 
