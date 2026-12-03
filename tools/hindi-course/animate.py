@@ -24,6 +24,7 @@ import html, importlib, json, os, re, subprocess, sys, wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+ART = os.path.abspath(os.path.join(HERE, "..", "english-art"))  # the story pictures (backgrounds, characters, icons)
 sys.path.insert(0, HERE)
 os.environ.setdefault("HC_PACE", "1.0")
 from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
@@ -147,6 +148,15 @@ svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:vi
 .sheet .sln.i{{padding-left:26px}} .sheet .sln.u .tx{{text-decoration:underline}}
 .sheet .pen{{position:absolute;font-size:30px;opacity:0;z-index:4;pointer-events:none;transform:translate(-4px,-6px)}}
 .raw .in{{border-radius:0}}
+.bd{{position:absolute;left:0;top:0;width:1280px;height:564px}} .bdi{{position:absolute;inset:0}}
+.bgi{{position:absolute;inset:0;width:1280px;height:564px;object-fit:cover}}
+.tint{{position:absolute;inset:-40px;background:rgba(10,20,60,0);pointer-events:none}}
+.img .in{{border-radius:0;filter:drop-shadow(0 10px 8px rgba(0,0,0,.28))}}
+.quote .in{{background:rgba(255,250,236,.96);border-left:8px solid var(--c,#b9772e);border-radius:14px;padding:12px 26px 14px 66px;
+ width:var(--w,640px);white-space:normal;box-shadow:0 10px 28px rgba(0,0,0,.25);position:relative;box-sizing:border-box}}
+.quote .qm{{position:absolute;left:14px;top:-6px;font:800 84px Georgia,serif;color:var(--c,#b9772e);line-height:1}}
+.quote .qt{{font-size:30px;font-style:italic;font-weight:600;line-height:1.35;color:#2a2116}} .quote .qb{{font-size:19px;color:#6b5a40;margin-top:4px;text-align:right}}
+.th-book{{background:#2a2116}}
 .mk{{background:linear-gradient(#ffe36e,#ffe36e) no-repeat 0 70%/0% 72%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}}
 .quiz .in{{background:#fff;border:5px solid #7b4bb3;border-radius:22px;padding:14px 26px;width:760px;white-space:normal;text-align:center;
  box-shadow:0 12px 32px rgba(0,0,0,.2);box-sizing:border-box;position:relative}}
@@ -365,7 +375,7 @@ def scene_slide(sl, starts, total, ends, lesson):
         e = dict(e)
         for f in ("t", "title", "body", "ans"):
             if f in e:
-                e[f] = esc(e[f])
+                e[f] = esc(e[f]).replace("&lt;br&gt;", "<br>")  # a line break inside a card stays a line break
         els.append(e)
     beats, keys = [], []
     for b, t, e in zip(sl["beats"], starts, ends):
@@ -382,10 +392,20 @@ def scene_slide(sl, starts, total, ends, lesson):
         beats.append({"t": round(t, 3), "end": round(e, 3), "do": acts})
     lang = lesson.get("lang", "hi-IN")
     ui = {"quiz": "⏸ Pause and think!"} if lang.startswith("en") else {"quiz": "⏸ रुको और सोचो!"}
-    spec = json.dumps({"els": els, "beats": beats, "total": round(total, 3), "ui": ui}, ensure_ascii=False).replace("</", "<\\/")
+    for e in els:  # pictures: paths under tools/english-art unless absolute
+        if e.get("kind") == "img" and not e["src"].startswith("/"):
+            e["src"] = "file://" + os.path.join(ART, e["src"])
+    spec = {"els": els, "beats": beats, "total": round(total, 3), "ui": ui}
+    for k in ("drift", "bg0", "tint0"):
+        if k in sl:
+            spec[k] = sl[k]
+    spec = json.dumps(spec, ensure_ascii=False).replace("</", "<\\/")
     c = BLOBS.get(theme, BLOBS["sky"])
     blobs = "".join(f'<div class="blob" style="background:{c[i]};left:{x}px;top:{y}px"></div>'
                     for i, (x, y) in enumerate(((-120, -140), (820, 160), (300, 330))))
+    if sl.get("backdrop"):  # picture-book stage: the pictures replace the colour blobs
+        imgs = "".join(f'<img class="bgi" src="file://{os.path.join(ART, b)}">' for b in sl["backdrop"])
+        blobs = f'<div class="bd"><div class="bdi">{imgs}<div class="tint"></div></div></div>'
     body = (f'<div class="sc-stage th-{theme}">{blobs}<div class="world">'
             '<svg class="arrows"><defs><marker id="head" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto">'
             '<path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs></svg></div>'
