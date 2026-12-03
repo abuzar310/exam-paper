@@ -100,8 +100,9 @@ The 2 / 5 / 10 point layout above is for HRM-style theory papers. Two subjects d
 - **Accounting standards:** follow the notes. A theory answer opens with a short paragraph, then points where the standard itself lists items (benefits, types, conditions, methods, levels). A problem is a working and a table, with one line for the result. Do not force exactly 5 or exactly 10 points.
 - **English:** paragraphs. Short notes and long answers are written in prose, the way the English notes are written. Do not turn them into numbered points.
 - **English business letters (Part II):** every letter has all the parts in the workbook (`notes/english/harvest-ii-workbook.md`,
-  Unit II) and the teacher's models (`notes/english/model-business-letters.md`): a letterhead of two lines, `Web: … Telephone: …`
-  and `E-mail: … Mobile: …` (make sensible ones up; the phone part joined with no-break spaces so it never splits), the firm's name
+  Unit II) and the teacher's models (`notes/english/model-business-letters.md`): a letterhead of four lines, one under the other
+  as the printed textbook sets them (`notes/english/textbook-letters-unit.pdf`): `Web: …`, `E-mail: …`, `Telephone: …`, `Mobile: …`
+  (make sensible ones up; the user's call, 2026-12-03, replacing the teacher's two-line form), then the firm's name
   and address, `Ref. No.: CODE/ENQ|QUO|ORD|COM|REP/nn/year`, the date, `To` and the receiver's address, `Dear Sir,`, `Sub:`, the body,
   `Yours faithfully,` and the signature. A circular has no `To`: `CIRCULAR`, `Date: …`, `Circular No.: …`, `Dear Customers,`
   (the user's call, 2026-12-03, after the letters had been missing these parts).

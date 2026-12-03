@@ -70,9 +70,13 @@ When they reached Masur railway station, they were alone in an unfamiliar place.
 # PART II
 
 ## Q3. (1)
-Web: www.textileshopctd.com    Telephone: 08194 223344
+Web: www.textileshopctd.com
 
-E-mail: textileshopctd@gmail.com    Mobile: 94485 67890
+E-mail: textileshopctd@gmail.com
+
+Telephone: 08194 223344
+
+Mobile: 94485 67890
 
 TEXTILE SHOP
 
@@ -108,9 +112,13 @@ Yours faithfully,
 (Proprietor)
 
 ## Q3. (2)
-Web: www.bpmills.com    Telephone: 08182 289543
+Web: www.bpmills.com
 
-E-mail: bpmills@gmail.com    Mobile: 74484 78837
+E-mail: bpmills@gmail.com
+
+Telephone: 08182 289543
+
+Mobile: 74484 78837
 
 BHADRAVATHI PAPER MILLS
 
@@ -159,9 +167,13 @@ Yours faithfully,
 Encl.: Samples of paper
 
 ## Q3. (3)
-Web: www.generalstoresdwd.com    Telephone: 0836 2445566
+Web: www.generalstoresdwd.com
 
-E-mail: generalstoresdwd@gmail.com    Mobile: 94486 78901
+E-mail: generalstoresdwd@gmail.com
+
+Telephone: 0836 2445566
+
+Mobile: 94486 78901
 
 GENERAL STORES
 
@@ -204,9 +216,13 @@ Yours faithfully,
 (Proprietor)
 
 ## Q3. (4)
-Web: www.nilfur.in    Telephone: 022 5482484
+Web: www.nilfur.in
 
-E-mail: nilfur@gmail.com    Mobile: 7817824567
+E-mail: nilfur@gmail.com
+
+Telephone: 022 5482484
+
+Mobile: 7817824567
 
 NEELKAMAL FURNITURE
 
@@ -249,9 +265,13 @@ for NEELKAMAL FURNITURE
 Sales Manager
 
 ## Q3. (5)
-Web: www.malnaad.com    Telephone: 08182 434215
+Web: www.malnaad.com
 
-E-mail: malnaad@gmail.com    Mobile: 9448199442
+E-mail: malnaad@gmail.com
+
+Telephone: 08182 434215
+
+Mobile: 9448199442
 
 MALNAD FOOTWEARS
 

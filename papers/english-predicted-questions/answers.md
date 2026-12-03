@@ -320,9 +320,13 @@ Later in life, as a great leader, thinker, and the chief architect of the Indian
 # PART II — WRITING SKILLS (5 MARKS)
 
 ## Q48. Enquiry: cosmetics shop, for different cosmetic items.
-Web: www.lakshmicosmetics.com    Telephone: 08192 234567
+Web: www.lakshmicosmetics.com
 
-E-mail: lakshmicosmetics@gmail.com    Mobile: 94481 23456
+E-mail: lakshmicosmetics@gmail.com
+
+Telephone: 08192 234567
+
+Mobile: 94481 23456
 
 LAKSHMI COSMETICS
 
@@ -360,9 +364,13 @@ Yours faithfully,
 Proprietor
 
 ## Q49. Quotation for books (reply to a letter asking for one).
-Web: www.chetanbooks.com    Telephone: 08192 29482
+Web: www.chetanbooks.com
 
-E-mail: chetanbooks@gmail.com    Mobile: 98863 10390
+E-mail: chetanbooks@gmail.com
+
+Telephone: 08192 29482
+
+Mobile: 98863 10390
 
 CHETAN BOOKS
 
@@ -409,9 +417,13 @@ Yours faithfully,
 Proprietor
 
 ## Q50. Order: book store, for the required books.
-Web: www.vinayakabookhouse.com    Telephone: 08182 245678
+Web: www.vinayakabookhouse.com
 
-E-mail: vinayakabookhouse@gmail.com    Mobile: 94482 34567
+E-mail: vinayakabookhouse@gmail.com
+
+Telephone: 08182 245678
+
+Mobile: 94482 34567
 
 VINAYAKA BOOK HOUSE
 
@@ -459,9 +471,13 @@ Yours faithfully,
 Proprietor
 
 ## Q51. Complaint: Sri Vinayaka Medicals to Nutan Medical, Hubli.
-Web: www.srivinayakamedicals.com    Telephone: 08182 256789
+Web: www.srivinayakamedicals.com
 
-E-mail: srivinayakamedicals@gmail.com    Mobile: 94483 45678
+E-mail: srivinayakamedicals@gmail.com
+
+Telephone: 08182 256789
+
+Mobile: 94483 45678
 
 SRI VINAYAKA MEDICALS
 
@@ -496,9 +512,13 @@ Yours faithfully,
 Proprietor
 
 ## Q52. Circular: cosmetics stall at the exhibition.
-Web: www.deepacosmetics.com    Telephone: 08192 267890
+Web: www.deepacosmetics.com
 
-E-mail: deepacosmetics@gmail.com    Mobile: 94484 56789
+E-mail: deepacosmetics@gmail.com
+
+Telephone: 08192 267890
+
+Mobile: 94484 56789
 
 DEEPA COSMETICS
 
@@ -525,9 +545,13 @@ Yours faithfully,
 Proprietor
 
 ## Q53. Enquiry: textile shop, readymade garments for kids.
-Web: www.textileshopctd.com    Telephone: 08194 223344
+Web: www.textileshopctd.com
 
-E-mail: textileshopctd@gmail.com    Mobile: 94485 67890
+E-mail: textileshopctd@gmail.com
+
+Telephone: 08194 223344
+
+Mobile: 94485 67890
 
 TEXTILE SHOP
 
@@ -563,9 +587,13 @@ Yours faithfully,
 (Proprietor)
 
 ## Q54. Quotation: Bhadravathi Paper Mills to Chethan Publishers.
-Web: www.bpmills.com    Telephone: 08182 289543
+Web: www.bpmills.com
 
-E-mail: bpmills@gmail.com    Mobile: 74484 78837
+E-mail: bpmills@gmail.com
+
+Telephone: 08182 289543
+
+Mobile: 74484 78837
 
 BHADRAVATHI PAPER MILLS
 
@@ -614,9 +642,13 @@ Yours faithfully,
 Encl.: Samples of paper
 
 ## Q55. Order: grocery from Bhuvi Grain Merchants, Dharwad.
-Web: www.generalstoresdwd.com    Telephone: 0836 2445566
+Web: www.generalstoresdwd.com
 
-E-mail: generalstoresdwd@gmail.com    Mobile: 94486 78901
+E-mail: generalstoresdwd@gmail.com
+
+Telephone: 0836 2445566
+
+Mobile: 94486 78901
 
 GENERAL STORES
 
@@ -659,9 +691,13 @@ Yours faithfully,
 (Proprietor)
 
 ## Q56. Reply to complaint: Neelkamal Furniture to Sai Garden Dhaba.
-Web: www.nilfur.in    Telephone: 022 5482484
+Web: www.nilfur.in
 
-E-mail: nilfur@gmail.com    Mobile: 7817824567
+E-mail: nilfur@gmail.com
+
+Telephone: 022 5482484
+
+Mobile: 7817824567
 
 NEELKAMAL FURNITURE
 
@@ -704,9 +740,13 @@ for NEELKAMAL FURNITURE
 Sales Manager
 
 ## Q57. Circular: Malnad Footwears, new product for the monsoon.
-Web: www.malnaad.com    Telephone: 08182 434215
+Web: www.malnaad.com
 
-E-mail: malnaad@gmail.com    Mobile: 9448199442
+E-mail: malnaad@gmail.com
+
+Telephone: 08182 434215
+
+Mobile: 9448199442
 
 MALNAD FOOTWEARS
 

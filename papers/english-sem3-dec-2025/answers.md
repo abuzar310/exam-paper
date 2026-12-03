@@ -72,9 +72,13 @@ The combination teaches that a society grows when it respects both tradition and
 # PART II
 
 ## Q3. (1)
-Web: www.lakshmicosmetics.com    Telephone: 08192 234567
+Web: www.lakshmicosmetics.com
 
-E-mail: lakshmicosmetics@gmail.com    Mobile: 94481 23456
+E-mail: lakshmicosmetics@gmail.com
+
+Telephone: 08192 234567
+
+Mobile: 94481 23456
 
 LAKSHMI COSMETICS
 
@@ -112,9 +116,13 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (2)
-Web: www.chetanbooks.com    Telephone: 08192 29482
+Web: www.chetanbooks.com
 
-E-mail: chetanbooks@gmail.com    Mobile: 98863 10390
+E-mail: chetanbooks@gmail.com
+
+Telephone: 08192 29482
+
+Mobile: 98863 10390
 
 CHETAN BOOKS
 
@@ -161,9 +169,13 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (3)
-Web: www.vinayakabookhouse.com    Telephone: 08182 245678
+Web: www.vinayakabookhouse.com
 
-E-mail: vinayakabookhouse@gmail.com    Mobile: 94482 34567
+E-mail: vinayakabookhouse@gmail.com
+
+Telephone: 08182 245678
+
+Mobile: 94482 34567
 
 VINAYAKA BOOK HOUSE
 
@@ -211,9 +223,13 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (4)
-Web: www.srivinayakamedicals.com    Telephone: 08182 256789
+Web: www.srivinayakamedicals.com
 
-E-mail: srivinayakamedicals@gmail.com    Mobile: 94483 45678
+E-mail: srivinayakamedicals@gmail.com
+
+Telephone: 08182 256789
+
+Mobile: 94483 45678
 
 SRI VINAYAKA MEDICALS
 
@@ -248,9 +264,13 @@ Yours faithfully,
 Proprietor
 
 ## Q3. (5)
-Web: www.deepacosmetics.com    Telephone: 08192 267890
+Web: www.deepacosmetics.com
 
-E-mail: deepacosmetics@gmail.com    Mobile: 94484 56789
+E-mail: deepacosmetics@gmail.com
+
+Telephone: 08192 267890
+
+Mobile: 94484 56789
 
 DEEPA COSMETICS
 
