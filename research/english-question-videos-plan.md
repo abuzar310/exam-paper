@@ -1,5 +1,10 @@
 # English question videos: plan (agreed 3 Dec 2026)
 
+**Changed on 3 Dec 2026 (his word):** ONE long video that explains all 58 predicted questions (chapters per question),
+and the 6 existing English lesson videos remade with proper illustrated animation (same narration, so no new voice).
+Pictures come from Codex: the list is `research/english-art-shotlist.md`. The per-question plan below still describes
+each question's segment inside the long video.
+
 **What:** one short video (about 2 minutes, 1080p) for each of the 58 answers in
 `papers/english-predicted-questions/answers.md` (22 short notes, 25 long answers, 10 letters, commercial terms).
 His goal: "a reel that plays in my mind while writing the exam". Pilot first: **Q1 Akaki's office**; he approves the look,
