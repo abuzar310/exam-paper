@@ -175,21 +175,17 @@ COURSES = {
                         "circumstances leading to the journey)."],
                  tags=["On the Way to Goregaon summary", "On the Way to Goregaon", "On the Way to Koregaon",
                        "Ambedkar Goregaon", "Waiting for a Visa"]),
-            dict(head="Business Letters: Layout, Enquiry & Quotation (2025 Paper Solved)",
-                 lines=["How to write business letters for B.Com 3rd Sem English, SEP, Davangere University: the layout, "
-                        "the letter of enquiry and the quotation letter.",
-                        "Inside: the 5 principles of a good business letter, the full layout built step by step, and the "
-                        "2025 paper's Q3(1) enquiry for cosmetics and Q3(2) quotation for books written out as model "
-                        "letters. From the Harvest II workbook."],
-                 tags=["business letters B.Com", "letter of enquiry", "quotation letter", "business letter layout",
-                       "enquiry letter format"]),
-            dict(head="Order, Complaint & Circular Letters (2025 Paper Solved)",
-                 lines=["Order letter, complaint letter, reply to a complaint and circular letter for B.Com 3rd Sem "
-                        "English, SEP, Davangere University.",
-                        "Inside: what each letter must contain, and the 2025 paper's Q3.3 (order), Q3.4 (complaint) and "
-                        "Q3.5 (circular) written out as model letters, plus exam tips. From the Harvest II workbook."],
-                 tags=["order letter", "complaint letter", "circular letter", "adjustment letter",
-                       "business letters B.Com"]),
+            dict(head="Business Letters: All 6 Types Written Out (Enquiry to Circular)",
+                 lines=["How to write all 6 business letters for B.Com 3rd Sem English, SEP, Davangere University: "
+                        "enquiry, quotation, order, complaint, reply to a complaint and circular, in the textbook's format.",
+                        "Inside: the letter house (one layout for every letter: letterhead, Ref. No. and date, To, Dear Sir "
+                        "and Sub, body, Yours faithfully), the small rules that win format marks, then each type's theory "
+                        "and memory chain with the full exam letter handwritten line by line (Dec 2025 paper and the "
+                        "Nov 2026 model paper).",
+                        "PDF with 18 solved letters, 3 of each type: "
+                        "https://bcom3.vercel.app/papers/english-business-letters/output/english-business-letters-single.pdf"],
+                 tags=["business letters B.Com", "letter of enquiry", "quotation letter", "order letter",
+                       "complaint letter", "reply to complaint", "circular letter", "business letter format"]),
             dict(head="All 39 Commercial Terms with Meanings & Memory Tricks",
                  lines=["All 39 commercial terms with meanings for B.Com 3rd Sem English, SEP, Davangere University, "
                         "from the Harvest II workbook, as animated flashcards with memory tricks.",
