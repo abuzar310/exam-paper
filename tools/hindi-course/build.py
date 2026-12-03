@@ -62,6 +62,57 @@ b{{color:#9b2c1d}}
 <div class="main">{''.join(body)}</div><div class="foot">हिन्दी · Lesson {lesson['n']} · {i + 1}/{n}</div></body></html>"""
 
 
+# Sarvam keys. Either one key saved as the environment's network secret for api.sarvam.ai (the proxy adds it), or a list
+# in the environment variable SARVAM_KEYS ("sk_a,sk_b,sk_c"; his choice, 3 Dec 2026, so he can give many keys at once).
+# With a list, the next key is used as soon as one answers "No credits available"; used-up keys are remembered in
+# ~/.cache/sarvam-used-keys.json so later runs skip them. A list only works once the network secret is deleted, because
+# the proxy replaces the header with the saved key otherwise.
+USED = os.path.expanduser("~/.cache/sarvam-used-keys.json")
+
+
+def _keys():
+    keys = [k.strip() for k in re.split(r"[,\s]+", os.environ.get("SARVAM_KEYS", "")) if k.strip()]
+    try:
+        used = set(json.load(open(USED)))
+    except Exception:
+        used = set()
+    return [k for k in keys if k not in used], used
+
+
+def _mark_used(key, used):
+    used.add(key)
+    os.makedirs(os.path.dirname(USED), exist_ok=True)
+    json.dump(sorted(used), open(USED, "w"))
+    print(f"  Sarvam key ...{key[-4:]} is out of credit; moving to the next one", flush=True)
+
+
+def sarvam_call(body):
+    import urllib.error, urllib.request
+    while True:
+        keys, used = _keys()
+        if os.environ.get("SARVAM_KEYS") and not keys:
+            raise SystemExit("All the Sarvam keys in SARVAM_KEYS are out of credit: add fresh keys to that variable.")
+        key = keys[0] if keys else "proxy-injected"
+        for attempt in range(5):
+            try:
+                req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=body, headers={
+                    "Content-Type": "application/json", "api-subscription-key": key})
+                return json.load(urllib.request.urlopen(req, timeout=120))
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode("utf-8", "replace")
+                if "insufficient_quota" in msg or "No credits" in msg:
+                    if key == "proxy-injected":
+                        raise SystemExit("The saved Sarvam key is out of credit: save a fresh one, or set SARVAM_KEYS.")
+                    _mark_used(key, used)
+                    break  # next key
+                if attempt == 4:
+                    raise SystemExit(f"Sarvam refused the request ({e.code}): {msg[:200]}")
+            except Exception:
+                if attempt == 4:
+                    raise
+            time.sleep(4 * (attempt + 1))
+
+
 def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None):
     """Sarvam bulbul:v3 Hindi voice (key added by the network proxy). Long text is split at sentence ends."""
     import base64, urllib.request
@@ -80,16 +131,7 @@ def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None):
         if temperature is not None:
             req_body["temperature"] = temperature
         body = json.dumps(req_body).encode()
-        for attempt in range(5):
-            try:
-                req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=body, headers={
-                    "Content-Type": "application/json", "api-subscription-key": "proxy-injected"})
-                d = json.load(urllib.request.urlopen(req, timeout=120))
-                break
-            except Exception as e:
-                if attempt == 4:
-                    raise
-                time.sleep(4 * (attempt + 1))
+        d = sarvam_call(body)
         w = f"{path}.{k}.wav"
         open(w, "wb").write(base64.b64decode(d["audios"][0]))
         wavs.append(w)
