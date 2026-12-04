@@ -5,14 +5,9 @@ For any AI agent (ChatGPT, Codex, Cursor, a new Claude session) that continues t
 
 ## The branch
 
-All current work is on **`claude/hindi-detailed-lessons`**. `main` is about 22 commits behind it (the letters video
-changes, the English textbook notes, the three full-story videos, the YouTube work). Check out that branch, not `main`:
-
-```
-git fetch origin claude/hindi-detailed-lessons && git checkout claude/hindi-detailed-lessons
-```
-
-Merge it into `main` and deploy only when the user says so. GitHub Pages serves `main`; bcom3.vercel.app needs a deploy.
+`main` has everything (fast-forwarded to `claude/hindi-detailed-lessons` on 4 Dec 2026, at the user's request). Start new
+work on your own branch from `main`; merge into `main` only when the user says so. GitHub Pages serves `main`;
+bcom3.vercel.app needs its own deploy and has NOT been deployed since 3 Dec (the three full-story videos are not on it yet).
 
 ## Done and live
 
