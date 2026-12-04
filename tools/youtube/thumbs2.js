@@ -22,6 +22,8 @@ const plays = [
 ];
 
 // Each row gives the art/JPG basename, series, headline, subtitle and optional duration.
+// The English full-story thumbnails are his own designs (tools/youtube/thumbs/*-full-story.jpg, 4 Dec 2026):
+// they are not drawn here, so a re-run never overwrites them.
 const lessons = [
   ...plays.map(([slug, title, sub], i) => [`hindi-play-${i + 1}-${slug}`, 'plays', title, sub]),
   ['hindi-essay-1-bank', 'essays', 'बैंक', 'Bank Essay'],
