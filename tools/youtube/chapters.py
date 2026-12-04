@@ -126,6 +126,25 @@ CHAPTERS = {
         (14, "Circular written out (Dec 2025 Q3.5)"),
         (15, "Recap: one house, six letters"),
     ]),
+    "english-1b-the-overcoat-full-story": ("full/work/eng-overcoat-full", [
+        (0, "The Overcoat: Gogol and his Russia"), (3, "Part 1: Akakii, a certain official"),
+        (9, "Part 2: the Northern cold and Petrovich"), (15, "Part 3: a year of saving, sixty roubles"),
+        (20, "Part 4: the new coat and the name-day party"), (25, "Part 5: robbery in the endless square"),
+        (30, "Part 6: the superintendent and the prominent personage"), (34, "Part 7: through the storm, his death"),
+        (37, "Part 8: the ghost at Kalinkin Bridge"), (43, "Exam: character sketch, themes, symbols"),
+        (45, "Long answers and short notes")]),
+    "english-2-kirubunkal-full-story": ("full/work/eng-kirubunkal-full", [
+        (0, "Kirubunkal: the author and this lesson"), (3, "Part 1: Eeri scolds Seena"),
+        (7, "Part 2: Mudli's family and the new-moon night"), (10, "Part 3: the fort of tales"),
+        (14, "Part 4: Hirikateyajji calls a meeting"), (19, "Part 5: Seena, Vimli and the attack on Mudli"),
+        (23, "Part 6: Hirikateyajji's plan"), (27, "Part 7: sickness and the secret burial"),
+        (31, "Part 8: tales turn into rumours"), (35, "Part 9: Hirikateyajji goes to Kirubunkal"),
+        (41, "Recap: is it a folktale? Exam answers")]),
+    "english-3-on-the-way-to-goregaon-full-story": ("full/work/eng-goregaon-full", [
+        (0, "On the Way to Goregaon: Dr B. R. Ambedkar"), (4, "Part 1: the family"), (6, "Part 2: Satara, 1901"),
+        (10, "Part 3: the invitation and the train"), (15, "Part 4: Masur station"), (19, "Part 5: no cart for Mahars"),
+        (23, "Part 6: the dry river and the night"), (29, "Part 7: the toll hut"), (34, "Part 8: Goregaon at last"),
+        (36, "Part 9: an indelible impression"), (42, "Recap and exam answers")]),
     "english-6-commercial-terms": ("eng/work/eng-terms", [
         (0, "Commercial terms: the easy 5 marks"), (1, "Selling and buying: catalogue, quotation, invoice…"),
         (3, "Office: agenda, dunning letters, warranty…"), (5, "Shipping: bill of lading, FOB, FOR, demurrage, tariff"),
@@ -140,9 +159,12 @@ def stamp(s):
     return f"{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60}:{s % 60:02d}"
 
 
-def build(work):
-    out = {}
+def build(work, only=None):
+    p = os.path.join(HERE, "chapters.json")
+    out = json.load(open(p, encoding="utf-8")) if only and os.path.exists(p) else {}
     for base, (sub, groups) in CHAPTERS.items():
+        if only and base not in only:
+            continue
         shots = json.load(open(os.path.join(work, sub, "shots.json"), encoding="utf-8"))
         end = shots[-1]["offset"] + shots[-1]["total"]
         idx = [i for i, _ in groups]
@@ -154,7 +176,6 @@ def build(work):
             assert "<" not in name and ">" not in name, name
         out[base] = [[t, name] for t, (_, name) in zip(times, groups)]
         print(f"{base}: {len(groups)} chapters, last at {stamp(times[-1])} of {stamp(end)}")
-    p = os.path.join(HERE, "chapters.json")
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"wrote {p}")
 
@@ -162,4 +183,6 @@ def build(work):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True, help="folder holding plays/ essays/ eng/ eng-oc/ (each with work/<lesson>/shots.json)")
-    build(ap.parse_args().work)
+    ap.add_argument("--only", help="comma-separated video basenames: rebuild just these, keep the rest of chapters.json")
+    a = ap.parse_args()
+    build(a.work, set(a.only.split(",")) if a.only else None)

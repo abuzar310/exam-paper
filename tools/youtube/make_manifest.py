@@ -158,6 +158,17 @@ COURSES = {
                         "asked in 2025; justify the title) and short-note outlines."],
                  tags=["The Overcoat summary", "The Overcoat Nikolai Gogol", "Akaki Akakievich", "The Overcoat short story",
                        "The Overcoat character sketch"]),
+            dict(head="The Overcoat by Gogol: Full Story, Scene by Scene",
+                 lines=["The Overcoat by Nikolai Gogol: the whole story, scene by scene, from the textbook, for B.Com "
+                        "3rd Sem English, SEP, Davangere University.",
+                        "Inside: Gogol and his Russia, how Akakii got his name, the office and \"I am thy brother\", "
+                        "Petrovich and the 150 roubles, a year of saving, the 60-rouble bonus, the cat-fur collar, the "
+                        "name-day party, the robbery in the endless square, the watchman, the prominent personage, the "
+                        "storm and his death, the ghost at Kalinkin Bridge and the Obukhoff Bridge ending, then the "
+                        "character sketch, themes, symbols and the exam answers.",
+                        "Short 15-minute version for quick revision: {video:papers/english-animated/videos/english-1-the-overcoat.mp4}"],
+                 tags=["The Overcoat full story", "The Overcoat summary", "The Overcoat Nikolai Gogol",
+                       "Akaki Akakievich", "The Overcoat explained"]),
             dict(head="Kirubunkal by Ravikumar Neha: Summary & Exam Answers",
                  lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: full summary in simple English for B.Com "
                         "3rd Sem English, SEP, Davangere University.",
@@ -166,6 +177,16 @@ COURSES = {
                         "of telling tales (2025), the attack on Mudli, Seena's obsession, Sahukar Chandranna."],
                  tags=["Kirubunkal summary", "Kirubunkal", "Kirubankal", "Kirabunkal", "Ravikumar Neha",
                        "Kirubunkal short notes"]),
+            dict(head="Kirubunkal by Ravikumar Neha: Full Story Explained",
+                 lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: the whole story, part by part, from the "
+                        "textbook, for B.Com 3rd Sem English, SEP, Davangere University.",
+                        "Inside: Eeri and Seena, Mudli's family and the new-moon night, the fort of tales, "
+                        "Hirikateyajji's meeting and the Three Night Tale, the attack on Mudli, the secret burial, the "
+                        "three rumours, Hirikateyajji at Kirubunkal, is it a folktale, and which part answers which "
+                        "exam question.",
+                        "Short 15-minute version for quick revision: {video:papers/english-animated/videos/english-2-kirubunkal.mp4}"],
+                 tags=["Kirubunkal full story", "Kirubunkal summary", "Kirubunkal", "Kirubankal", "Ravikumar Neha",
+                       "Kirubunkal explained"]),
             dict(head="On the Way to Goregaon by Ambedkar: Summary & Answers",
                  lines=["On the Way to Goregaon (also spelt Koregaon) by Dr B. R. Ambedkar: full summary in simple "
                         "English for B.Com 3rd Sem English, SEP, Davangere University.",
@@ -175,6 +196,16 @@ COURSES = {
                         "circumstances leading to the journey)."],
                  tags=["On the Way to Goregaon summary", "On the Way to Goregaon", "On the Way to Koregaon",
                        "Ambedkar Goregaon", "Waiting for a Visa"]),
+            dict(head="On the Way to Goregaon by Ambedkar: Full Story",
+                 lines=["On the Way to Goregaon (also spelt Koregaon) by Dr B. R. Ambedkar: the whole story, part by "
+                        "part, from the textbook, for B.Com 3rd Sem English, SEP, Davangere University.",
+                        "Inside: Ambedkar's life, the family at Satara in 1901, the journey by train, Masur station and "
+                        "the station master, no cart for Mahars, the dry river and the night, the toll hut, Goregaon at "
+                        "last, the indelible impression (school, water, the peon), and which part answers which exam "
+                        "question.",
+                        "Short 15-minute version for quick revision: {video:papers/english-animated/videos/english-3-on-the-way-to-goregaon.mp4}"],
+                 tags=["On the Way to Goregaon full story", "On the Way to Goregaon summary", "On the Way to Goregaon",
+                       "On the Way to Koregaon", "Ambedkar Goregaon"]),
             dict(head="Business Letters: All 6 Types Written Out (Enquiry to Circular)",
                  lines=["How to write all 6 business letters for B.Com 3rd Sem English, SEP, Davangere University: "
                         "enquiry, quotation, order, complaint, reply to a complaint and circular, in the textbook's format.",
