@@ -423,7 +423,7 @@ def main():
                 pos = sum(f"{pid}:{st['videos'].get(w['file'])}" in st["added"] for w in pl["videos"][:pl["videos"].index(v)])
                 add_to_playlist(pid, vid, pos); st["added"].append(key); save()
         if a.prune_playlists:
-            keep = {st["videos"][v["file"]] for v in pl["videos"] if v["file"] in st["videos"]}
+            keep = {st["videos"][f] for f in [v["file"] for v in pl["videos"]] + pl.get("keep", []) if f in st["videos"]}
             print(f"   pruned {prune_playlist(pid, keep)} old item(s)", flush=True)
         print(f"done: {pl['title']}  https://www.youtube.com/playlist?list={pid}", flush=True)
     # descriptions that link to another lesson ({video:...}) may have been written before that lesson was up

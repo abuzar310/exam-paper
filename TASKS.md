@@ -15,7 +15,7 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
   | `cursor/goregaon-notes-merge-cbe8` | Goregaon lesson summary merged with the exam answers |
 - [ ] **Old branches already inside `main`:** `as29-notes-md`, `as9-slides-md`, `as-7-notes`, `correlation-regression-md`, `english-54302-answers`, `english-notes-pdf`, `log-tables-md`, `print-blank-ask`, `scan-notes-md`, `sem3-notes`, `spot-check-by-subject`, `stats-papers-md`, `syllabi-photos-md` (all `cursor/…-cbe8`). They hold nothing new and can be deleted when he agrees.
 
-- [ ] **Kirubunkal videos in the book's own words** (his rule, 4 Dec 2026: the viewers are degree students; show the text as it is). Scripts done: `plays/eng_kirubunkal_full.py` now voices and shows the book's lines (Eeri's opening, Seena's "chicks" and "pigsty", Mudli's "strong push / good dick", Eeri "busty", "virile tool", "dark as a bear's ass", Konti, "illegitimate children", Vimli's puberty and "exploring each other's bodies", the pornography and wet dreams, "marital duties / nightly activities / titillated", the "amorous world" and menstrual-cycle rumour, "slept with / forced to sleep with", "private parts", "who the hell / we'll be fucked", "godforsaken hellhole", "these bastards", "video clips of girls peeing"), with a plain meaning on screen where a word is easy to misread. Short video `eng_kirubunkal.py`: the made-up "You lazy, useless boy!" replaced by Eeri's real words; rumour 2 in the book's words. **Not rendered:** needs `SARVAM_KEYS` (about 30,000 characters for the full story). Then re-upload to YouTube (a new video id; the old c0V6oJVmApM and DTkblynnNh4 to be unlisted or deleted on his word), update `course.json`, `site/build.py`, deploy.
+- [x] **Kirubunkal videos in the book's own words** (rendered and uploaded 4 Dec, see below) (his rule, 4 Dec 2026: the viewers are degree students; show the text as it is). Scripts done: `plays/eng_kirubunkal_full.py` now voices and shows the book's lines (Eeri's opening, Seena's "chicks" and "pigsty", Mudli's "strong push / good dick", Eeri "busty", "virile tool", "dark as a bear's ass", Konti, "illegitimate children", Vimli's puberty and "exploring each other's bodies", the pornography and wet dreams, "marital duties / nightly activities / titillated", the "amorous world" and menstrual-cycle rumour, "slept with / forced to sleep with", "private parts", "who the hell / we'll be fucked", "godforsaken hellhole", "these bastards", "video clips of girls peeing"), with a plain meaning on screen where a word is easy to misread. Short video `eng_kirubunkal.py`: the made-up "You lazy, useless boy!" replaced by Eeri's real words; rumour 2 in the book's words. **Not rendered:** needs `SARVAM_KEYS` (about 30,000 characters for the full story). Then re-upload to YouTube (a new video id; the old c0V6oJVmApM and DTkblynnNh4 to be unlisted or deleted on his word), update `course.json`, `site/build.py`, deploy.
 
 - [ ] **Owner dashboard at `#/admin` (built 4 Dec 2026, on branch `claude/stoic-newton-wbb6b2`, deployed to bcom3 the same day):** traffic per day,
   devices, cities, where people came from, popular papers/PDFs/videos, the students who filled in the card (search, CSV),
@@ -23,9 +23,13 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
   `api/site.mjs`, `api/_auth.mjs`, `api/_redis.mjs`, `site/app.js` (`renderDashboard`). Sign-in uses the same owner password
   (checked through the upload service). `ADMIN_SECRET` is set on exam-paper-bcom. Upstash Redis `upstash-kv-indigo-compass` is connected (KV_REST_API_* vars).
   Counting starts from the 4 Dec deploy. Left: merge the branch into `main` on his word.
-- [ ] **Kirubunkal renders (4 Dec): done and sent to him.** Full story 39 min 15 s (596 MB, sent as two halves plus an 89 MB copy)
-  and the 20-minute version 20 min 39 s (326 MB plus an 89 MB copy), in `/home/user/render`. Left: YouTube upload on a fresh
-  token (new video ids; the old c0V6oJVmApM to stay public as the clean version is his call), then `course.json`, build, deploy.
+- [x] **Kirubunkal uncensored videos on YouTube (4 Dec 2026):** full story https://youtu.be/4B55NKeqQkI (39 min) and the
+  20-minute version https://youtu.be/XFwbzeGugWo, both public, with chapters and thumbnails, in the English playlist after
+  the short Kirubunkal. The old full story c0V6oJVmApM is unlisted, out of the playlist, and its description opens with
+  links to the new ones (state.json "retired"). The playlist clean-up had dropped the two older letters videos; they are
+  back (after "All 6 Types") and now in the manifest's `keep` list. Site copies and `catalog.json` updated on the branch;
+  **not deployed yet.** Also left: `tools/hindi-course/plays/eng_kirubunkal_full.py` and `eng_kirubunkal_20min.py`
+  are the sources; `tools/english-art/kirubunkal/` holds the pictures.
 
 ## To collect
 

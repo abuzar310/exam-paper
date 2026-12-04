@@ -140,6 +140,9 @@ COURSES = {
         ]),
     "papers/english-animated": dict(
         subject="English", lang="en", page="english-lessons",
+        # On YouTube and in the playlist, but no longer lessons on the site: --prune-playlists must not remove them.
+        keep=["papers/english-animated/videos/english-4-letters-layout-enquiry-quotation.mp4",
+              "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4"],
         old_titles=["B.Com 3rd Sem English — Stories, Business Letters & Commercial Terms, Animated"],
         playlist="B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University",
         playlist_lines=[
@@ -345,7 +348,7 @@ def main():
         assert n == len(cfg["lessons"]), f"{folder}: {n} lessons in course.json, {len(cfg['lessons'])} here"
         links = f"Notes, solved papers and all video lessons: {SITE}\nThis course on the website: {page}"
         pl = {"id": c["id"], "title": cfg["playlist"][:150], "old_titles": cfg["old_titles"],
-              "description": "\n".join(cfg["playlist_lines"]) + f"\n\n{links}\n\n{SIGN}\n{cfg['hashtags']}", "videos": []}
+              "description": "\n".join(cfg["playlist_lines"]) + f"\n\n{links}\n\n{SIGN}\n{cfg['hashtags']}", "videos": []} | ({"keep": cfg["keep"]} if cfg.get("keep") else {})
         check(pl["title"] + pl["description"], eng, f"{c['id']} playlist")
         for i, (l, m) in enumerate(zip(c["lessons"], cfg["lessons"])):
             base = os.path.splitext(os.path.basename(l["file"]))[0]
