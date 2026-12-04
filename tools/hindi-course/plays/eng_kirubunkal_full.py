@@ -88,16 +88,16 @@ SLIDES = [
     banner("p", "Part 1 · Seena and his phone", "A mother's anger", y=120, color=RED),
     ch("seena", "seena", 380, 352, 330, show=True),
     ch("eeri", "eeri", 1450, 352, 330, show=True, flip=True),
-    quote("e1", "Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face!", 900, 95, 560, by="Eeri", color=RED),
-    quote("e2", "Your father ditched you here with me and disappeared. I'm working my ass off just to take care of you.", 900, 95, 580, by="Eeri", color=RED),
-    quote("e3", "I don't want to live this dirt poor life anymore!", 860, 110, 560, by="Eeri", color=RED),
+    quote("e1", "Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face!", 860, 215, 640, by="Eeri", color=RED),
+    quote("e2", "Your father ditched you here with me and disappeared. I'm working my ass off just to take care of you.", 860, 215, 640, by="Eeri", color=RED),
+    quote("e3", "I don't want to live this dirt poor life anymore!", 860, 200, 600, by="Eeri", color=RED),
    ], [
     B("Part one. The story opens with an angry mother. Eeri is scolding her son Seena, very harshly, for wasting his life on his phone.",
       "Part 1: Eeri scolds her son Seena harshly.", ("in", "p", "drop")),
     B("These are her words in the book: If I snatch it from you, why do you behave as though someone has stuck a rod up your ass? Why do you seem so lost in such bullshit thoughts? Screw your stupid face!",
       "\"Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face!\"", ("out", "p"), ("walk", "eeri", 900, 352, 2), ("in", "e1", "pop")),
     B("You fuck around aimlessly without any thoughts of your home or wife. There isn't anyone to tell you what to do. Those who tell you what to do are themselves lousy bastards.",
-      "\"You fuck around aimlessly without any thoughts of your home or wife.\" (fuck around: wander about, wasting time)", ("pulse", "e1")),
+      "\"You fuck around aimlessly\" = you wander about, wasting time.", ("pulse", "e1")),
     B("Your father ditched you here with me and disappeared. I'm working my ass off just to take care of you.",
       "\"Your father ditched you here with me. I'm working my ass off to take care of you.\"", ("out", "e1"), ("in", "e2", "pop")),
     B("And she ends: I don't want to live this dirt poor life anymore. I'm not hanging around to watch your antics much longer.",
@@ -150,7 +150,7 @@ SLIDES = [
     ch("seena", "seena", 950, 352, 330, show=True),
     card("f1", "Seena, alias Sreenivasa", "The one and only son of Eeri and Mudli", 950, 95, 420, BLUE),
     card("f2", "Eeri", "Very fair, round-faced, a busty chest: \"a feast for the eyes of the entire village\"", 640, 95, 460, PURPLE),
-    quote("f3", "You don't need all these to birth children, just a strong push!", 330, 95, 520, by="Mudli", color=GREEN),
+    quote("f3", "You don't need all these to birth children, just a strong push!", 400, 200, 560, by="Mudli", color=GREEN),
    ], [
     B("Part two. Seena, whose full name is Sreenivasa, was the one and only son of Eeri and Mudli.",
       "Part 2: Seena (Sreenivasa) was the only son of Eeri and Mudli.", ("in", "p", "drop"), ("wait", 2.4), ("out", "p"), ("in", "f1", "pop")),
@@ -531,7 +531,7 @@ SLIDES = [
     ch("vill", "villagers", 900, 400, 260, show=True, flip=True),
     card("g1", "Eeri is silenced", "The colourful tales reached Eeri, then Seena, and shut Eeri's mouth", 900, 100, 480, PURPLE),
     card("g2", "The men", "imagined themselves in Mudli's place and forgot the faces of their own wives", 900, 100, 480, RED),
-    quote("g3", "If she sleeps with Sahukar Chandranna, would her private parts tear apart? It's her own wish.", 900, 100, 560, by="the women", color=GREEN),
+    quote("g3", "If she sleeps with Sahukar Chandranna, would her private parts tear apart? It's her own wish.", 860, 210, 600, by="the women", color=GREEN),
     card("g4", "And Vimli?", "Where did she go? Is she even alive?", 640, 470, 460, PURPLE),
    ], [
     B("All these colourful tales travelled across the village. They reached Eeri, and then Seena. They shut Eeri's mouth.",
@@ -555,7 +555,7 @@ SLIDES = [
  S("Part 9 · Hirikateyajji goes to Kirubunkal", "Kirubunkal", ["tree-night"], [
     banner("p", "Part 9 · Kirubunkal speaks", "", y=120, color=NAVY),
     ch("ajji", "hirikateyajji", -300, 352, 330, show=True),
-    quote("k1", "Who the hell did I give this responsibility to? If it continues like this, we'll be fucked!", 860, 110, 620, by="Hirikateyajji", color=RED),
+    quote("k1", "Who the hell did I give this responsibility to? If it continues like this, we'll be fucked!", 860, 210, 620, by="Hirikateyajji", color=RED),
     card("k2", "Mother of tales", "\"You gave birth to magnificent tales. I too was born of you.\"", 900, 290, 460, GREEN),
     card("k3", "Good tales are weak now", "\"The village is overrun by bad tales. You alone can save this world.\"", 900, 450, 480, RED),
    ], [
