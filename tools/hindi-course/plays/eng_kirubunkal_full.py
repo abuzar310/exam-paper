@@ -45,7 +45,7 @@ def recap(title, section, backdrop, items, say_intro, say_end, en_end, **kw):
 
 SLIDES = [
  # ------------------------------------------------------------------------------------------ opening and author
- S("Kirubunkal", "Author", ["village"], [
+ S("Kirubunkal", "Author", ["kirubunkal-rock"], [
     banner("t", "Kirubunkal", "Ravikumar Neha · translated from Kannada by Shashikumar", y=150, color=GREEN),
     ic("i1", "banyan-tree", 330, 400, 150), ic("i2", "open-mouth-storyteller", 640, 400, 150), ic("i3", "mobile-phone", 950, 400, 140),
    ], [
@@ -83,7 +83,7 @@ SLIDES = [
     B("Remember this: Kirubunkal is a modern folktale. It mixes the old world of village tales with the new world of mobile phones and television. Keep this in mind as we go through the story.",
       "A modern folktale: old village tales and the new world of phones.", ("in", "b3", "up"), ("in", "b4", "pop"), ("kb", 640, 400, 1.1, 3)),
    ]),
- S("Who's who in Kirubunkal", "Author", ["village"], [
+ S("Who's who in Kirubunkal", "Author", ["jagtikatte-night"], [
     card("w1", "Eeri", "Seena's mother; once the beauty of the village", 150, 200, 230, PURPLE),
     card("w2", "Mudli", "Seena's father; handsome; killed on a new-moon night", 395, 200, 230, GREEN),
     card("w3", "Seena (Sreenivasa)", "their only son; lost in his mobile", 640, 200, 230, BLUE),
@@ -107,8 +107,8 @@ SLIDES = [
  # ------------------------------------------------------------------------------------------ 1 Seena
  S("Now · Part 1 · Eeri scolds Seena", "Seena", ["eeri-hut"], [
     banner("p", "Part 1 · Seena and his phone", "A mother's anger", y=120, color=RED),
-    ch("seena", "seena", 380, 352, 330, show=True),
-    ch("eeri", "eeri", 1450, 352, 330, show=True, flip=True),
+    ch("seena", "seena-lost", 380, 352, 330, show=True),
+    ch("eeri", "eeri-mother", 1450, 352, 330, show=True, flip=True),
     quote("e1", "Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face!", 860, 215, 640, by="Eeri", color=RED),
     quote("e2", "Your father ditched you here with me and disappeared. I'm working my ass off just to take care of you.", 860, 215, 640, by="Eeri", color=RED),
     quote("e3", "I don't want to live this dirt poor life anymore!", 860, 200, 600, by="Eeri", color=RED),
@@ -125,7 +125,7 @@ SLIDES = [
       "\"I don't want to live this dirt poor life anymore.\"", ("out", "e2"), ("in", "e3", "zoom"), ("kb", 900, 320, 1.12, 2)),
    ]),
  S("Now · Seena's world of reels", "Seena", ["eeri-hut"], [
-    ch("seena", "seena", 500, 352, 330, show=True),
+    ch("seena", "shalini-seena", 400, 352, 330, show=True),
     ic("ph", "mobile-phone", 860, 300, 150),
     card("r1", "Lost in reels", "Beautiful girls and couples on his mobile: \"Look at these people, they're so attractive!\"", 900, 100, 480, BLUE),
     card("r2", "His wife, Shalini", "He thinks she is ugly and dark, and blames his mother for the marriage", 900, 100, 480, RED),
@@ -164,11 +164,11 @@ SLIDES = [
     ("sunglasses", "Soaps", "Ashamed of his dark skin, he tries soap after soap: Lux, Santoor, Pears and Dove.", "Lux, Santoor, Pears, Dove."),
    ], "Part one, in three pictures.", "Eeri scolds, reels, soaps.", "Scolding → Reels → Soaps."),
  # ------------------------------------------------------------------------------------------ 2 Mudli
- S("The past · Part 2 · The family", "Mudli", ["village"], [
+ S("The past · Part 2 · The family", "Mudli", ["front-yard-sunrise"], [
     banner("p", "Part 2 · Eeri, Mudli and the new-moon night", "", y=120, color=BROWN),
     ch("mudli", "mudli", 330, 352, 330, show=True),
-    ch("eeri", "eeri", 640, 352, 330, show=True),
-    ch("seena", "seena", 950, 352, 330, show=True),
+    ch("eeri", "eeri-young", 640, 352, 330, show=True),
+    ch("seena", "seena-teen", 950, 352, 330, show=True),
     card("f1", "Seena, alias Sreenivasa", "The one and only son of Eeri and Mudli", 950, 95, 420, BLUE),
     card("f2", "Eeri", "Very fair, round-faced, a busty chest: \"a feast for the eyes of the entire village\"", 640, 95, 460, PURPLE),
     quote("f3", "You don't need all these to birth children, just a strong push!", 400, 200, 560, by="Mudli", color=GREEN),
@@ -182,7 +182,7 @@ SLIDES = [
     B("Mudli was like a virile tool that impregnated women at a single glance. He was not the sort to sit still with just one child. If he had remained alive, he would have caused Eeri's lap to overflow with at least five children. But what happened that day was like a bolt out of the blue. Virile means sexually strong. Impregnated means made pregnant. So the book says, as a joke, that Mudli could make a woman pregnant just by looking at her. Eeri's lap overflowing means having many children.",
       "Virile = sexually strong · impregnated = made pregnant", ("out", "f2"), ("kb", 640, 282, 1.0, 2), ("shake", "mudli")),
    ]),
- S("The past · The new-moon night", "Mudli", ["village", "tree-night"], [
+ S("The past · The new-moon night", "Mudli", ["chandranna-farm-pit", "kirubunkal-rock"], [
     ch("mudli", "mudli", 300, 352, 330, show=True),
     card("n1", "The night of the new moon", "So dark that no one could see the face of a neighbour", 640, 95, 560, NAVY),
     card("n2", "A strange sound", "Like a person in pain, but nobody could be seen", 900, 95, 440, RED),
@@ -200,7 +200,7 @@ SLIDES = [
     B("When morning came, Mudli lay collapsed in a pit outside Chandranna's farm. He had died quite a while before.",
       "In the morning, Mudli lay dead in a pit outside Chandranna's farm.", ("bg", 0, 2), ("in", "n4", "drop"), ("in", "n5", "pop")),
    ]),
- recap("Part 2 in pictures", "Mudli", ["tree-night"], [
+ recap("Part 2 in pictures", "Mudli", ["chandranna-farm-pit"], [
     ("broken-heart", "The family", "Eeri, the village beauty; Mudli, strong and handsome; Seena, their only son.", "Eeri, Mudli and their only son, Seena."),
     ("ghost", "Strange sound", "On a new-moon night, Mudli searched for Seena and followed a strange sound.", "A new-moon night and a strange sound."),
     ("gravestone", "Dead in a pit", "In the morning he lay dead in a pit outside Chandranna's farm.", "Dead outside Chandranna's farm."),
@@ -256,7 +256,7 @@ SLIDES = [
     ("mobile-phone", "No listeners", "Now phones and TV had taken the listeners away, and the tales were dying.", "Phones and TV: no listeners."),
    ], "Part three, in three pictures.", "Fort of tales, tales travel, no listeners.", "Fort → Travel → No listeners."),
  # ------------------------------------------------------------------------------------------ 4 the meeting is called
- S("Part 4 · Hirikateyajji calls a meeting", "The meeting", ["tree-night"], [
+ S("Part 4 · Hirikateyajji calls a meeting", "The meeting", ["jagtikatte-night"], [
     banner("p", "Part 4 · Hirikateyajji calls a meeting", "Grandmother to the tales", y=120, color=GREEN),
     ch("ajji", "hirikateyajji", 330, 352, 330, show=True),
     card("h1", "Hirikateyajji", "Grandmother to the tales, at the last step of her life", 900, 100, 460, GREEN),
@@ -271,13 +271,14 @@ SLIDES = [
     B("the tales of animals, of birds, of humans and of every living thing: all of them left their homes and came out.",
       "…tales of animals, birds, humans: all came out.", ("in", "h6", "pop"), ("in", "h7", "pop")),
    ]),
- S("The Puranapunya tales", "The meeting", ["tree-night"], [
+ S("The Puranapunya tales", "The meeting", ["brahmin-house"], [
     tale("u1", "Puranapunya tales", 640, 140, GOLD, 30),
+    ch("pp", "puranapunya", 640, 300, 190),
     card("u2", "Afraid of pollution", "They feared being touched by the tales of lower castes", 330, 300, 420, RED),
     card("u3", "\"We'll be written anyway\"", "\"There are so many to write us. Why must we join the others?\"", 950, 300, 420, BLUE),
     card("u4", "Then they decided to go", "In white dhotis, with a nama on the forehead, keeping their distance and touching no one", 640, 470, 680, GOLD),
    ], [
-    B("The Brahmanical Puranapunya tales wondered whether they should join the others. Brahmanical means belonging to the Brahmins, the highest caste in the old caste system. Puranapunya tales are the holy tales of the old religious books.", "Brahmanical = of the Brahmins, the highest caste · Puranapunya = holy tales of the old books", ("in", "u1", "drop")),
+    B("The Brahmanical Puranapunya tales wondered whether they should join the others. Brahmanical means belonging to the Brahmins, the highest caste in the old caste system. Puranapunya tales are the holy tales of the old religious books.", "Brahmanical = of the Brahmins, the highest caste · Puranapunya = holy tales of the old books", ("in", "u1", "drop"), ("in", "pp", "pop")),
     B("They were afraid of entering the homes of lower-caste tales and being touched by them. They feared they would be polluted. Where would they go to clean themselves if others touched them? Polluted means made unclean. This is untouchability: the false belief that touching a lower-caste person makes you impure. The writer is showing how caste lives on, even among tales.",
       "Polluted = made unclean · this is untouchability, the evil of the caste system", ("in", "u2", "left")),
     B("They kept telling themselves: we will be written anyway, there are so many people to write us down. Why must we join the other tales?",
@@ -285,7 +286,7 @@ SLIDES = [
     B("But when they saw that tales from every caste were going, they decided to go too. They planned to wear white dhotis and draw a nama on their foreheads. We will keep our distance and touch no one, they said. Let's go and see what happens. A dhoti, which the book calls dhotra, is the white cloth men wear round the waist, and a nama is the holy mark on the forehead. They dressed to show they were holy and apart from the others.",
       "Dhotra = dhoti · nama = holy mark on the forehead: dressed to stay apart", ("in", "u4", "up"), ("kb", 640, 380, 1.08, 3)),
    ]),
- S("\"The fort of tales must grow\"", "The meeting", ["tree-night"], [
+ S("\"The fort of tales must grow\"", "The meeting", ["jagtikatte-night"], [
     ch("ajji", "hirikateyajji", 330, 352, 330, show=True),
     card("g1", "The Jagtikatte", "the platform round the peepal tree at the heart of the village", 900, 100, 460, BROWN),
     card("g2", "Her tale is ending", "Great tales once lasted a decade or a generation; hers would last hardly a year", 900, 100, 460, RED),
@@ -301,8 +302,8 @@ SLIDES = [
     B("She gave the job of spreading the word to a short tale, one that would end in less than a week: the Three Night Tale.", "She gave the job to the Three Night Tale.",
       ("kb", 640, 282, 1.0, 2), ("in", "g4", "pop")),
    ]),
- S("The Three Night Tale", "The meeting", ["tales-map", "tree-night"], [
-    tale("x1", "Three Night Tale", 300, 330, BLUE, 30),
+ S("The Three Night Tale", "The meeting", ["tales-map", "jagtikatte-night"], [
+    ch("x1", "three-night-tale", 300, 330, 200),
     quote("x2", "Let people say what they want.", 900, 110, 520, by="the Three Night Tale", color=BLUE),
     label("x3", "\"This is how it is.\"", 900, 260, 30, bgc="rgba(31,59,99,.92)"),
     card("x4", "The weak tales woke up", "Tales that had forgotten how to speak, see or walk all felt new energy", 900, 400, 480, GREEN),
@@ -330,10 +331,12 @@ SLIDES = [
     ("footprints-path", "Three Night Tale", "The Three Night Tale carried the message to every house: this is how it is.", "The Three Night Tale spreads the word."),
    ], "Part four, in four pictures.", "Hirikateyajji, Puranapunya, must grow, Three Night Tale.", "Ajji → Puranapunya → Must grow → Three Night Tale."),
  # ------------------------------------------------------------------------------------------ 5 the attack
- S("The past · Part 5 · Seena and Vimli", "The attack", ["village", "tree-night"], [
+ S("The past · Part 5 · Seena and Vimli", "The attack", ["village", "kirubunkal-rock"], [
     banner("p", "Part 5 · What happened that night", "Seena, Vimli and Chandranna", y=120, color=RED),
-    ch("seena", "seena", 380, 352, 330, show=True),
+    ch("seena", "seena-vimli", 400, 352, 330, show=True),
     ch("chand", "chandranna", 1450, 352, 330, show=True, flip=True),
+    ch("drag", "chandranna-angry", 880, 352, 330),
+    ch("sb", "seena-beaten", 400, 470, 120),
     card("v1", "Vimli", "Chandranna's young daughter; she and Seena fell in love", 900, 100, 440, PURPLE),
     card("v2", "Meeting at Kirubunkal", "They met secretly outside the village, away from prying eyes", 900, 100, 460, PURPLE),
     card("v3", "Chandranna caught them", "He shouted at them; Vimli, shivering, begged him to forgive them", 640, 95, 560, RED),
@@ -349,15 +352,16 @@ SLIDES = [
       "Chandranna followed Vimli and saw them together.", ("out", "v2"), ("walk", "chand", 900, 352, 2.5)),
     B("He screamed at them. Vimli was shivering with fear, and begged him to forgive them.", "He screamed; Vimli begged for forgiveness.", ("in", "v3", "drop"), ("shake", "chand")),
     B("Chandranna beat Seena almost to death. I won't let you get away with this, he said, and he dragged Vimli away.",
-      "He beat Seena almost to death and dragged Vimli away.", ("out", "v3"), ("in", "v4", "up"), ("shake", "seena"), ("face", "chand", 1), ("walk", "chand", 1450, 352, 2)),
+      "He beat Seena almost to death and dragged Vimli away.", ("out", "v3"), ("out", "seena"), ("out", "chand"), ("in", "drag", "fade"), ("in", "sb", "fade"), ("in", "v4", "up"), ("shake", "sb")),
    ]),
- S("The past · Mudli finds his son", "The attack", ["tree-night", "eeri-hut"], [
-    ch("seena", "seena", 380, 400, 260, show=True),
+ S("The past · Mudli finds his son", "The attack", ["kirubunkal-rock", "eeri-hut-night"], [
+    ch("seena", "seena-beaten", 400, 470, 120, show=True),
     ch("mudli", "mudli", -300, 352, 330, show=True),
+    ch("carry", "mudli-carries-seena", 560, 352, 330),
     card("m1", "Like a dead tree", "Bleeding and numb with pain, Seena lay on the ground", 900, 100, 440, RED),
     card("m2", "Mudli wakes", "Seena's place on the mat was empty", 900, 100, 400, GREEN),
     card("m3", "At Kirubunkal", "Seena, unconscious, bleeding from the mouth. Mudli carried him home", 900, 100, 480, GREEN),
-    ch("eeri", "eeri", 1450, 352, 330, show=True, flip=True),
+    ch("eeri", "eeri-shocked", 1450, 352, 330, show=True, flip=True),
     card("m4", "Eeri cares for him", "Water, a herbal medicine, his wounds dressed", 900, 100, 440, PURPLE),
     quote("m5", "Ki… ra… bun… kal.", 640, 470, 460, by="Seena, after an hour", color=RED),
    ], [
@@ -368,15 +372,17 @@ SLIDES = [
     B("Where could he have gone? Did he go outside to defecate? Mudli waited a long time, then went out to search for him. He walked past the Jagtikatte and out of the village to Kirubunkal.",
       "He searched and went out to Kirubunkal.", ("walk", "mudli", 640, 352, 3)),
     B("There he found his son, unconscious. Blood and spittle poured from his mouth; spittle means spit. Mudli gently picked him up and carried him back to the hut.",
-      "He found Seena unconscious and carried him home.", ("out", "m2"), ("in", "m3", "pop"), ("bg", 1, 2), ("out", "mudli")),
+      "He found Seena unconscious and carried him home.", ("out", "m2"), ("in", "m3", "pop"), ("out", "seena"), ("out", "mudli"), ("in", "carry", "fade"), ("bg", 1, 2)),
     B("At home, Eeri was chewing betel nut, wondering where her husband and son had gone. She was shocked to see her son like this: What happened to him? Oh my god!",
       "Eeri was shocked: \"What happened to him?\"", ("out", "m3"), ("walk", "eeri", 900, 352, 2)),
     B("She gave him water, prepared a herbal medicine, and dressed his wounds. When he could breathe again, Mudli asked: What happened to you, son? Why were you lying there?",
       "She gave him water and medicine and dressed his wounds.", ("in", "m4", "pop")),
     B("It took Seena an hour to say just one word: Ki, ra, bun, kal.", "After an hour Seena said: \"Ki… ra… bun… kal.\"", ("out", "m4"), ("in", "m5", "zoom")),
    ]),
- S("The past · The attack on Mudli", "The attack", ["tree-night"], [
+ S("The past · The attack on Mudli", "The attack", ["kirubunkal-rock"], [
     ch("mudli", "mudli", 500, 352, 330, show=True),
+    ch("hm", "henchmen", 330, 352, 300),
+    ch("mb", "mudli-beaten", 500, 450, 200),
     card("k1", "Mudli goes to Kirubunkal", "Only holes in the ground, where a channel had worn away the soil", 900, 100, 460, BROWN),
     quote("k2", "Look at him, he's there, he's there!", 900, 110, 520, by="voices in the dark", color=RED),
     card("k3", "Five or six men", "beat him almost to death. He heard Chandranna's voice", 900, 100, 440, RED),
@@ -389,18 +395,18 @@ SLIDES = [
     B("Soon some people far away were heard shouting: Look at him, he's there, he's there! Who's that? shouted Mudli.",
       "\"He's there!\" \"Who's that?\"", ("out", "k1"), ("in", "k2", "pop"), ("face", "mudli", -1)),
     B("Then five or six men came towards Mudli and beat him almost to death. He heard Chandranna's voice. He wanted to ask him why, but the words stayed in his mouth.",
-      "Five or six men beat him; he heard Chandranna's voice.", ("out", "k2"), ("in", "k3", "drop"), ("shake", "mudli"), ("in", "k4", "up")),
+      "Five or six men beat him; he heard Chandranna's voice.", ("out", "k2"), ("in", "hm", "fade"), ("in", "k3", "drop"), ("shake", "mudli"), ("in", "k4", "up")),
     B("They had beaten him so badly that he could hardly speak or move, and he lay down right there. The men said: Beat him so much that he won't smell anything foul. Their voices crossed Kirubunkal and reached the Jagtikatte. Remember the new-moon night in part two, when Mudli walked towards a strange sound and was found dead outside Chandranna's farm? This is that same night, now told in full. But later the book also says Mudli died during the sickness. The story leaves it unclear on purpose: in this village, tales and truth are mixed.",
-      "This is the same new-moon night as Part 2, now told in full.", ("out", "k3"), ("tint", "rgba(80,0,0,.35)", 2), ("kb", 640, 282, 1.0, 2)),
+      "This is the same new-moon night as Part 2, now told in full.", ("out", "k3"), ("out", "k4"), ("out", "hm"), ("out", "mudli"), ("in", "mb", "fade"), ("tint", "rgba(80,0,0,.35)", 2), ("kb", 640, 282, 1.0, 2)),
    ]),
- recap("Part 5 in pictures", "The attack", ["tree-night"], [
+ recap("Part 5 in pictures", "The attack", ["kirubunkal-rock"], [
     ("broken-heart", "Vimli", "Seena and Vimli fell in love and met at Kirubunkal.", "Seena and Vimli."),
     ("money-bag", "Chandranna", "Chandranna, her rich father, beat Seena almost to death.", "Chandranna beats Seena."),
     ("lantern", "Mudli searches", "Mudli found his son and carried him home. Seena whispered: Kirubunkal.", "Mudli carries Seena home."),
     ("thief-hand", "The attack", "Mudli went back, and Chandranna's men beat him there.", "Chandranna's men attack Mudli."),
    ], "Part five, in four pictures.", "Vimli, Chandranna, Mudli searches, the attack.", "Vimli → Chandranna → Search → Attack."),
  # ------------------------------------------------------------------------------------------ 6 the tales' plan
- S("Part 6 · Hirikateyajji speaks", "The plan", ["tree-night"], [
+ S("Part 6 · Hirikateyajji speaks", "The plan", ["jagtikatte-night"], [
     banner("p", "Part 6 · The tales make a plan", "", y=120, color=GREEN),
     ch("ajji", "hirikateyajji", 330, 352, 330, show=True),
     card("j1", "Happy to meet", "The tales hugged and greeted each other after so long", 900, 100, 460, GREEN),
@@ -419,7 +425,7 @@ SLIDES = [
     B("There are no people to tell tales any more. We are here to tell them, but there is no one to listen. What will become of the gift our ancestors gave us? How long can we live like this? Then she gasped for breath and fell silent.",
       "\"There is no one to listen. How long can we live like this?\"", ("in", "j4", "up")),
    ]),
- S("Puranapunya's complaint", "The plan", ["tree-night"], [
+ S("Puranapunya's complaint", "The plan", ["jagtikatte-night"], [
     tale("c1", "Puranapunya", 300, 150, GOLD, 28),
     card("c2", "Lies have replaced truth", "\"We no longer know which tales are true and which are made up\"", 820, 140, 520, RED),
     card("c3", "TV is full of lying tales", "\"Tales should carry no deception. Millions of lives depend on them\"", 820, 310, 520, BLUE),
@@ -434,7 +440,7 @@ SLIDES = [
     B("But today, one man cannot tolerate the tale of another. We are tired of hearing false tales. Where will this end?",
       "\"One man can't tolerate another's tale. Where will this end?\"", ("in", "c4", "up"), ("kb", 640, 400, 1.08, 3)),
    ]),
- S("\"We'll run the lives of men\"", "The plan", ["tree-night"], [
+ S("\"We'll run the lives of men\"", "The plan", ["jagtikatte-night"], [
     ch("ajji", "hirikateyajji", 330, 352, 330, show=True),
     card("d1", "A man walks past", "The tales panicked, but he did not look at the Jagtikatte", 900, 100, 460, NAVY),
     tale("d2", "Three Night Tale", 900, 240, BLUE, 26),
@@ -456,7 +462,7 @@ SLIDES = [
     ("megaphone-shout", "Run men's lives", "The Three Night Tale: from now on, we will run the lives of men.", "\"We'll run the lives of men.\""),
    ], "Part six, in three pictures.", "No listeners, lies, run men's lives.", "No listeners → Lies → Run men's lives."),
  # ------------------------------------------------------------------------------------------ 7 sickness, death, Seena's marriage
- S("Part 7 · A sickness spreads", "Rumours", ["village"], [
+ S("Part 7 · A sickness spreads", "Rumours", ["village-sickness"], [
     banner("p", "Part 7 · Mudli's death", "A sickness, and a cover-up", y=120, color=RED),
     card("z1", "People dropped like dry leaves", "TV showed speeding ambulances and sudden deaths; a cough or a touch spread the disease", 640, 100, 680, RED),
     card("z2", "No cure", "Anyone who ran was shut in a closed room; the whole village shook with fear", 640, 100, 600, RED),
@@ -471,7 +477,7 @@ SLIDES = [
       "Within fifteen days, Mudli died. No one knew the real cause.", ("out", "z2"), ("in", "z3", "pop"), ("in", "z4", "up"), ("kb", 640, 380, 1.1, 3)),
    ]),
  S("Eeri waits", "Rumours", ["eeri-hut"], [
-    ch("eeri", "eeri", 380, 352, 330, show=True),
+    ch("eeri", "eeri-waiting", 380, 352, 330, show=True),
     card("y1", "\"Apply for compensation\"", "The villagers said the government would pay her for her husband's death", 900, 100, 460, BLUE),
     quote("y2", "Mudli gave me Seena. Please show me a way to help him settle down in life.", 860, 280, 600, by="Eeri", color=PURPLE),
     card("y3", "It never came", "The compensation that would come today or tomorrow never came; years passed in waiting", 860, 460, 560, RED),
@@ -483,21 +489,21 @@ SLIDES = [
     B("But the compensation that was coming today or tomorrow never came. The years passed in waiting. She was worn out by bringing up Seena. Seena was the only memory she had of Mudli.",
       "The money never came. Seena was her only memory of Mudli.", ("in", "y3", "up"), ("kb", 640, 282, 1.0, 2)),
    ]),
- S("The secret burial", "Rumours", ["chandranna-house"], [
-    ch("chand", "chandranna", 380, 352, 330, show=True),
+ S("The secret burial", "Rumours", ["burial-excavator"], [
     card("bb1", "Sahukar Chandranna", "the village chief, said Mudli died of the sickness", 900, 100, 460, RED),
     card("bb2", "Wounds hidden", "Mudli was wrapped in five or six sarees", 900, 260, 400, BROWN),
     card("bb3", "A deep pit", "dug by an excavator, as deep as two men are tall; he was dropped in and covered with mud", 900, 420, 460, BROWN),
     ic("bb4", "gravestone", 640, 300, 110),
    ], [
     B("Mudli had died mysteriously. Sahukar Chandranna, the village chief, made it sound as if Mudli had the disease. He pretended that the sickness that had hit the whole nation was the reason for Mudli's death. Sahukar means a rich man, a moneylender.",
-      "Chandranna said Mudli died of the sickness.", ("in", "bb1", "drop"), ("kb", 380, 320, 1.12, 2.5)),
+      "Chandranna said Mudli died of the sickness.", ("in", "bb1", "drop"), ("kb", 300, 400, 1.12, 2.5)),
     B("Mudli's body was wrapped in five or six sarees, and his wounds were covered up.", "His body was wrapped and his wounds hidden.", ("kb", 640, 282, 1.0, 2), ("in", "bb2", "pop")),
     B("An excavator dug a pit as deep as the height of two men. Mudli was dropped into it and covered with mud. Seena, lost in his own thoughts, was made to perform the last rites.",
       "Buried deep by an excavator; Seena did the last rites.", ("in", "bb3", "pop"), ("in", "bb4", "pop")),
    ]),
- S("Now · Seena after Mudli", "Rumours", ["eeri-hut"], [
-    ch("seena", "seena", 380, 352, 330, show=True),
+ S("Now · Seena after Mudli", "Rumours", ["eeri-hut-night", "eeri-hut"], [
+    ch("seena", "seena-lost", 380, 352, 330, show=True),
+    ch("sh", "shalini-seena", 400, 352, 330),
     ic("ph", "mobile-phone", 700, 280, 130),
     card("aa1", "A mobile from Eeri", "A fatherless boy: she gave him whatever he wanted", 950, 100, 440, PURPLE),
     card("aa2", "Married to Shalini", "a girl from the nearby village; he loved his phone more than her", 950, 100, 460, BLUE),
@@ -508,9 +514,9 @@ SLIDES = [
     B("Seena wanted a mobile, so Eeri bought him one. He watched girls on it all day long. He lay awake at night under the cover of his blanket, watching pornographic material and touching himself, waking up clammy after his wet dreams. Sometimes he seemed completely lost in his thoughts. Pornographic material means sex videos. Touching himself means masturbation, pleasing his own body. Wet dreams means sexual dreams in sleep that wet his clothes. Clammy means sticky and wet.",
       "Pornographic = sex videos · touching himself = masturbation · wet dreams = sexual dreams", ("in", "ph", "pop"), ("kb", 500, 300, 1.12, 2.5)),
     B("He was always laughing, lost in his mobile. Eeri felt he could not stay like this, so she found Shalini in a nearby village and got him married. But Seena loved his phone even more than Shalini.",
-      "Eeri married him to Shalini; he loved his phone more.", ("out", "aa1"), ("in", "aa2", "pop"), ("kb", 640, 282, 1.0, 2)),
+      "Eeri married him to Shalini; he loved his phone more.", ("out", "aa1"), ("out", "seena"), ("out", "ph"), ("bg", 1, 1.5), ("in", "sh", "fade"), ("in", "aa2", "pop"), ("kb", 640, 282, 1.0, 2)),
     B("If someone gave him a meal, he ate it. If not, he stayed lost in his phone all day. He remembered nothing of his wounds or of what had happened to him. An adult had become like a child, like a child who still played with toys being expected to perform marital duties. Whatever he did with Shalini, he told the entire village, telling them about Shalini's body and their nightly activities. The entire village was titillated by this. Marital duties here means sex between husband and wife. Nightly activities means what they did in bed at night. Titillated means sexually excited and curious.",
-      "Marital duties, nightly activities = sex life · titillated = sexually excited", ("in", "aa3", "up"), ("shake", "ph")),
+      "Marital duties, nightly activities = sex life · titillated = sexually excited", ("in", "aa3", "up"), ("pulse", "sh")),
    ]),
  # ------------------------------------------------------------------------------------------ 8 the rumours
  S("Part 8 · Tales turn into rumours", "Rumours", ["tales-map"], [
@@ -528,7 +534,7 @@ SLIDES = [
     B("Mudli's death laid the ground for such tales. A barren land, without stories, was suddenly soaked with rain, and many tales were born on it.",
       "Mudli's death made the barren land fertile for tales.", ("in", "rr3", "up"), ("kb", 640, 330, 1.1, 3)),
    ], drift=[1.0, 1.08, -20, 0]),
- S("Three rumours about Mudli", "Rumours", ["village"], [
+ S("Three rumours about Mudli", "Rumours", ["village-gossip"], [
     tale("o1", "Rumour 1", 220, 120, RED, 26),
     card("o2", "Chandranna did it", "A love affair between Chandranna's wife and Mudli; Chandranna and his men waited on the new-moon night and beat him to death", 700, 120, 700, RED),
     tale("o3", "Rumour 2", 220, 290, PURPLE, 26),
@@ -547,9 +553,9 @@ SLIDES = [
     B("And so Seena, who had looked like his father Mudli until then, now started to look like Chandranna to everyone. All the tales clapped their hands in surprise: why did this never occur to us?",
       "Suddenly Seena seemed to look like Chandranna.", ("shake", "o6"), ("kb", 700, 460, 1.08, 2.5)),
    ]),
- S("The village and the rumours", "Rumours", ["village"], [
-    ch("eeri", "eeri", 330, 352, 330, show=True),
-    ch("vill", "villagers", 900, 400, 260, show=True, flip=True),
+ S("The village and the rumours", "Rumours", ["village-gossip"], [
+    ch("eeri", "eeri-mother", 330, 352, 330, show=True),
+    ch("vim", "vimli", 1130, 352, 300),
     card("g1", "Eeri is silenced", "The colourful tales reached Eeri, then Seena, and shut Eeri's mouth", 900, 100, 480, PURPLE),
     card("g2", "The men", "imagined themselves in Mudli's place and forgot the faces of their own wives", 900, 100, 480, RED),
     quote("g3", "If she sleeps with Sahukar Chandranna, would her private parts tear apart? It's her own wish.", 860, 210, 600, by="the women", color=GREEN),
@@ -564,7 +570,7 @@ SLIDES = [
     B("The women saw it differently. This shouldn't have happened to Eeri, they said. They felt disturbed: If Eeri sleeps with Sahukar Chandranna, so be it. Why should these men care about it? Would her private parts tear apart? It's her own wish to do as she pleases. Private parts means the sexual parts of the body. In simple words, the women ask: if Eeri has sex with Chandranna, what harm does it do to these men? It is her own life.",
       "Private parts = sexual parts of the body · the women: it is Eeri's own life", ("out", "g2"), ("in", "g3", "pop")),
     B("And they worried about Vimli. Where did she go? Is she even alive and breathing? Have they stopped her breath?",
-      "They worried: where is Vimli? Is she alive?", ("in", "g4", "up")),
+      "They worried: where is Vimli? Is she alive?", ("in", "g4", "up"), ("in", "vim", "fade")),
    ]),
  recap("Part 7 and 8 in pictures", "Rumours", ["village"], [
     ("gravestone", "Sickness", "A deadly sickness spread, and Mudli died within fifteen days.", "A sickness; Mudli dies."),
@@ -573,7 +579,7 @@ SLIDES = [
     ("megaphone-shout", "Three rumours", "Three rumours about Mudli's death silenced Eeri, and Vimli was never seen again.", "Three rumours; Eeri silenced."),
    ], "Parts seven and eight, in four pictures.", "Sickness, cover-up, Seena and Shalini, three rumours.", "Sickness → Cover-up → Seena → Rumours."),
  # ------------------------------------------------------------------------------------------ 9 Kirubunkal speaks
- S("Part 9 · Hirikateyajji goes to Kirubunkal", "Kirubunkal", ["tree-night"], [
+ S("Part 9 · Hirikateyajji goes to Kirubunkal", "Kirubunkal", ["kirubunkal-rock"], [
     banner("p", "Part 9 · Kirubunkal speaks", "", y=120, color=NAVY),
     ch("ajji", "hirikateyajji", -300, 352, 330, show=True),
     quote("k1", "Who the hell did I give this responsibility to? If it continues like this, we'll be fucked!", 860, 210, 620, by="Hirikateyajji", color=RED),
@@ -591,11 +597,11 @@ SLIDES = [
     B("All these years we never came to you with bowed heads. Now we must beg you. I no longer have my old strength, and it is time for me to go. Now you, and you alone, can find a way to save this world.",
       "\"You alone can save this world.\"", ("pulse", "k3"), ("kb", 400, 330, 1.12, 2.5)),
    ]),
- S("Kirubunkal's sorrow", "Kirubunkal", ["tree-night"], [
+ S("Kirubunkal's sorrow", "Kirubunkal", ["kirubunkal-rock"], [
     quote("l1", "How are you, daughter? Once you left here, I never saw you again.", 640, 100, 700, by="Kirubunkal", color=NAVY),
     card("l2", "Alone", "Here since the village was born. The trees, animals and birds around me: where have they gone?", 330, 280, 460, BROWN),
     card("l3", "A heap of bodies", "Not just Mudli: many lives lost, buried in these streets. Green has turned blood red", 950, 280, 460, RED),
-    ic("l4", "banyan-tree", 640, 300, 160),
+    ch("l4", "kirubunkal-face", 640, 300, 230),
     label("l5", "\"These humans are chopping us into bits.\"", 640, 470, 26, bgc="rgba(192,57,43,.92)"),
    ], [
     B("Hirikateyajji's words touched Kirubunkal's heart, and at last Kirubunkal spoke: How are you, daughter? Once you left here, I never saw you again. Only now have you come.",
@@ -607,7 +613,7 @@ SLIDES = [
     B("Now, at last, you have come to ask me. Look at this village, it has become a godforsaken hellhole. These flesh-and-blood humans are chopping us into bits and throwing us away. Then Kirubunkal fell silent. Godforsaken hellhole means a terrible place, like hell, left even by God.",
       "\"These humans are chopping us into bits.\"", ("in", "l5", "up"), ("pulse", "l4")),
    ]),
- S("Unite, or fall apart", "Kirubunkal", ["tree-night"], [
+ S("Unite, or fall apart", "Kirubunkal", ["kirubunkal-rock"], [
     quote("m1", "If people want the world to go on, they must unite and come together as one.", 640, 110, 760, by="Kirubunkal", color=GREEN),
     card("m2", "Like grains of salt", "If everyone thinks only of themselves, the world will fall apart", 330, 300, 440, RED),
     card("m3", "A dying world", "Lifeless air, dried-up water; everyone living in a world of their own", 950, 300, 440, NAVY),
@@ -621,8 +627,8 @@ SLIDES = [
     B("Let us see what we can do, she said. We have to go forward with things as they are. No one knows when these bastards' lives will come to an end. If this were to pass, what will become of ours? And what will become of the humans? Hirikateyajji was deeply distressed by these words. These bastards is a curse word for these bad humans.",
       "Hirikateyajji was deeply distressed.", ("in", "m4", "up"), ("kb", 640, 330, 1.08, 3)),
    ]),
- S("The fall of Kirubunkal", "Kirubunkal", ["village", "tales-map"], [
-    ic("n1", "banyan-tree", 640, 290, 200),
+ S("The fall of Kirubunkal", "Kirubunkal", ["kirubunkal-rock", "kirubunkal-factories"], [
+    ch("n1", "kirubunkal-face", 640, 290, 250),
     card("n2", "Once: the village's wall", "Clouds would not move, and even the sun would not enter the village, without Kirubunkal's permission", 640, 100, 720, GREEN),
     card("n3", "Now", "Buildings on buildings, factories, explosions: Kirubunkal melting, its chest full of holes, still fighting", 640, 460, 720, RED),
    ], [
@@ -631,7 +637,7 @@ SLIDES = [
     B("The rain, the wind and the sunlight all ran smoothly. The clouds would not move without Kirubunkal's consent. Even the sun needed Kirubunkal's permission to enter the village.",
       "Even the sun needed its permission to enter the village.", ("pulse", "n1"), ("kb", 640, 290, 1.1, 3)),
     B("But now buildings were built one on top of another, and factories covered them. Kirubunkal was melting and losing its power. Day by day, explosions made it collapse. Its chest was caving in and full of holes. Yet even today its only worry was the safety of the village, and it went on fighting.",
-      "Buildings, factories, explosions: Kirubunkal is collapsing, but still fighting.", ("in", "n3", "up"), ("shake", "n1"), ("tint", "rgba(40,30,20,.35)", 3)),
+      "Buildings, factories, explosions: Kirubunkal is collapsing, but still fighting.", ("bg", 1, 2.5), ("in", "n3", "up"), ("shake", "n1"), ("tint", "rgba(40,30,20,.35)", 3)),
    ]),
  S("A village full of false stories", "Kirubunkal", ["tales-map"], [
     card("o1", "The tales live happily", "They had swallowed Mudli, Eeri, Chandranna and Vimli, and brought discord among the classes", 640, 100, 700, RED),
@@ -648,7 +654,7 @@ SLIDES = [
       "One tale a day became 3, 30, 300, 3000…", ("in", "o4", "pop"), ("in", "o5", "pop"), ("in", "o6", "pop"), ("in", "o7", "pop"), ("in", "o8", "pop"), ("kb", 640, 400, 1.1, 3)),
     B("becoming a village full of false stories. That is how the story ends.", "…a village full of false stories.", *[("pulse", f"o{4 + i}") for i in range(5)]),
    ], drift=[1.0, 1.08, -20, 0]),
- recap("Part 9 in pictures", "Kirubunkal", ["tree-night"], [
+ recap("Part 9 in pictures", "Kirubunkal", ["kirubunkal-rock"], [
     ("open-mouth-storyteller", "Ajji begs", "Hirikateyajji begged Kirubunkal, the mother of tales, to save the world.", "Hirikateyajji begs Kirubunkal."),
     ("banyan-tree", "Sorrow", "Kirubunkal spoke of the dead buried in its streets: green turned blood red.", "Kirubunkal's sorrow."),
     ("double-coins", "Unite", "People must unite, or the world falls apart like grains of salt.", "Unite, or fall apart like salt."),
