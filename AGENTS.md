@@ -1,6 +1,6 @@
 # Rules for other AI agents (Cursor, Codex, ...)
 
-Read PROJECT_CONTEXT.md and TASKS.md first, then CLAUDE.md and README.md, and follow
+Read HANDOFF.md (current state and the branch to use), then PROJECT_CONTEXT.md and TASKS.md, then CLAUDE.md and README.md, and follow
 every rule in them. Update TASKS.md before you finish. CLAUDE.md was written
 for Claude, but the rules are the same for every agent: answers from the user's notes
 first, 10 pt answers, question numbers only, only the first N of choice questions, no
