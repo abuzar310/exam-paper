@@ -19,6 +19,19 @@ window.buildScene = async function (tl) {
     tl.to(b, { x: (i % 2 ? -1 : 1) * (120 + 40 * i), y: (i % 3 ? 1 : -1) * 60, duration: S.total, ease: 'sine.inOut', ...IR }, 0);
   });
 
+  // picture-book backdrop (animate.py "backdrop"): images + a tint layer that the camera ("kb") moves; characters
+  // (kind "img", layer "bd") live on it, cards and icons stay in the world above it.
+  const bd = stage.querySelector('.bd'), bdi = bd && bd.querySelector('.bdi'), tint = bd && bd.querySelector('.tint');
+  if (bd) {
+    gsap.set(bd, { transformOrigin: '0 0', x: 0, y: 0, scale: 1 });
+    gsap.set(bdi, { transformOrigin: '50% 50%' });
+    const dr = S.drift || [1.0, 1.07, -18, -6];  // zoom from, zoom to, x and y drift over the slide
+    tl.fromTo(bdi, { scale: dr[0], x: 0, y: 0 }, { scale: dr[1], x: dr[2], y: dr[3], duration: S.total, ease: 'sine.inOut', ...IR }, 0);
+    const bgs = [...bd.querySelectorAll('.bgi')];
+    bgs.forEach((b, i) => gsap.set(b, { opacity: i === (S.bg0 || 0) ? 1 : 0 }));
+    if (S.tint0) gsap.set(tint, { backgroundColor: S.tint0 });
+  }
+
   const make = (e) => {
     const d = document.createElement('div');
     d.className = 'el ' + (e.kind === 'chip' ? 'pill' : e.kind || 'icon');
@@ -48,13 +61,16 @@ window.buildScene = async function (tl) {
       d.dataset.rh = rh;
     }
     else if (e.kind === 'raw') inn.innerHTML = e.html || '';
+    else if (e.kind === 'img') inn.innerHTML = `<img src="${e.src}" style="height:${e.h || 300}px;display:block">`;
+    else if (e.kind === 'quote') inn.innerHTML = `<div class="qm">“</div><div class="qt">${e.t || ''}</div>` + (e.by ? `<div class="qb">— ${e.by}</div>` : '');
     else inn.innerHTML = e.t || '';
     if (e.size) inn.style.fontSize = e.size + 'px';
     if (e.color) inn.style.setProperty('--c', e.color);
     if (e.w) inn.style.width = e.w + 'px';
     if (e.h && e.kind !== 'sheet') inn.style.height = e.h + 'px';
     d.appendChild(inn);
-    world.appendChild(d);
+    (e.layer === 'bd' && bd ? bdi : world).appendChild(d);
+    if (e.kind === 'img' && e.flip) gsap.set(inn.firstChild, { scaleX: -1 });
     E[e.id] = d;
     P[e.id] = { x: e.x ?? 640, y: e.y ?? 280 };
     vis[e.id] = !!e.show;
@@ -64,6 +80,12 @@ window.buildScene = async function (tl) {
     if (e.kind === 'sheet') gsap.set(inn.querySelectorAll('.sln'), { clipPath: 'inset(0 100% 0 0)' });
   };
   S.els.forEach(make);
+  await Promise.all([...stage.querySelectorAll('img')].map((i) => i.decode().catch(() => 0)));
+  // characters breathe a little, so a held picture is never quite still
+  S.els.filter((e) => e.kind === 'img' && e.layer === 'bd').forEach((e, i) => {
+    gsap.set(E[e.id].firstChild, { transformOrigin: '50% 100%' });
+    tl.to(E[e.id].firstChild, { scaleY: 1.012, duration: 1.7 + 0.2 * (i % 3), ease: 'sine.inOut', yoyo: true, repeat: Math.ceil(S.total / 1.7) + 1, ...IR }, 0.3 * i);
+  });
   const SCROLL = {};  // sheet id -> how far its page has scrolled up
   const deep = S.els.filter((e) => e.depth && e.depth !== 1);
 
@@ -132,8 +154,10 @@ window.buildScene = async function (tl) {
 
   for (const beat of S.beats) {
     const t0 = beat.t;
+    let lag = 0;  // ("wait", secs): the actions after it start that much later in the beat
     beat.do.forEach((a, ai) => {
-      const t = t0 + (a[0] === 'in' || a[0] === 'emit' ? 0 : 0) + ai * 0.12;
+      if (a[0] === 'wait') { lag += a[1]; return; }
+      const t = t0 + lag + ai * 0.12;
       const k = a[0], d = E[a[1]];
       if (k === 'in') { (IN[a[2] || 'pop'] || IN.pop)(d, t); vis[a[1]] = true; }
       else if (k === 'out') { tl.to(d, { opacity: 0, scale: 0.6, duration: 0.35, ...IR }, t); vis[a[1]] = false; }
@@ -262,6 +286,21 @@ window.buildScene = async function (tl) {
         // ("mark", sheet, from, to, colour?): a highlighter over written lines while they are explained
         const lines = [...d.firstChild.querySelectorAll('.sln')].slice(a[2], (a[3] ?? a[2]) + 1);
         tl.to(lines, { backgroundColor: k === 'mark' ? (a[4] || 'rgba(255,214,0,.42)') : 'rgba(255,214,0,0)', duration: 0.35, ...IR }, t);
+      }
+      else if (k === 'bg') {  // ("bg", index, secs?) cross-fade to another backdrop picture
+        [...bd.querySelectorAll('.bgi')].forEach((b, i) => tl.to(b, { opacity: i === a[1] ? 1 : 0, duration: a[2] || 1.4, ...IR }, t));
+      }
+      else if (k === 'tint') tl.to(tint, { backgroundColor: a[1], duration: a[2] || 2, ...IR }, t);  // ("tint", rgba, secs?) dusk / night
+      else if (k === 'kb') {  // ("kb", x, y, zoom, secs?) the camera on the picture: centre on x,y at this zoom
+        const z = Math.max(1, a[3]), cl = (v, lo) => Math.min(0, Math.max(lo, v));  // never past the picture's edge
+        tl.to(bd, { x: cl(W / 2 - a[1] * z, W - W * z), y: cl(H / 2 - a[2] * z, H - H * z), scale: z, duration: a[4] || 2.5, ease: 'power1.inOut', ...IR }, t);
+      }
+      else if (k === 'face') tl.to(d.firstChild.firstChild, { scaleX: a[2], duration: 0.25, ...IR }, t);  // ("face", id, 1 | -1)
+      else if (k === 'walk') {  // ("walk", id, x, y?, secs?) walk there, bobbing
+        const x = a[2], y = a[3] ?? P[a[1]].y, dur = a[4] || 1.6, n = Math.max(1, Math.round(dur / 0.36));
+        P[a[1]] = { x, y };
+        tl.to(d, { left: x, top: y, duration: dur, ease: 'none', ...IR }, t);
+        tl.to(d.firstChild, { y: -9, duration: dur / (2 * n), ease: 'sine.out', yoyo: true, repeat: 2 * n - 1, ...IR }, t);
       }
       else if (k === 'strike') {
         const line = document.createElement('div');
