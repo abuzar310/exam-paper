@@ -7,7 +7,7 @@ For any AI agent (ChatGPT, Codex, Cursor, a new Claude session) that continues t
 
 `main` has everything (fast-forwarded to `claude/hindi-detailed-lessons` on 4 Dec 2026, at the user's request). Start new
 work on your own branch from `main`; merge into `main` only when the user says so. GitHub Pages serves `main`;
-bcom3.vercel.app needs its own deploy and has NOT been deployed since 3 Dec (the three full-story videos are not on it yet).
+bcom3.vercel.app needs its own deploy; last deployed 4 Dec 2026 night with the three full-story videos.
 
 ## Done and live
 
@@ -24,8 +24,7 @@ bcom3.vercel.app needs its own deploy and has NOT been deployed since 3 Dec (the
 
 ## Waiting for the user
 
-1. **Website:** the three full-story videos and their YouTube buttons are in `papers/english-animated/course.json` and
-   `site/catalog.json` on the branch, but bcom3.vercel.app is not deployed yet. Deploy only on his word.
+1. **Website:** deployed 4 Dec 2026 night (his word): the three full-story videos and their YouTube buttons are live.
 2. **Old Letters 1 and 2** (m0KgUJIpgow, fGICOl89T3E) were deleted from YouTube by the user long ago. Their ids stay in
    `tools/youtube/state.json` only so `upload.py` never uploads them again.
 3. **Letters thumbnail:** aDyvkblDJf8 has a stand-in thumbnail; he may send a picture (same style as the full-story ones).
