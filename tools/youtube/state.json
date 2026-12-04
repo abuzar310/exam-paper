@@ -31,8 +31,9 @@
   "papers/english-animated/videos/english-6-commercial-terms.mp4": "r2XK3xPMWZI",
   "papers/english-animated/videos/english-4-business-letters-6-types.mp4": "aDyvkblDJf8",
   "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "Hi5uYI7NiV4",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "c0V6oJVmApM",
-  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "_LPaCfSYOsQ"
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "_LPaCfSYOsQ",
+  "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "XFwbzeGugWo",
+  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4B55NKeqQkI"
  },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
@@ -77,7 +78,8 @@
   "PLcdgGwMwNPqE:aDyvkblDJf8",
   "PLcdgGwMwNPqE:Hi5uYI7NiV4",
   "PLcdgGwMwNPqE:c0V6oJVmApM",
-  "PLcdgGwMwNPqE:_LPaCfSYOsQ"
+  "PLcdgGwMwNPqE:_LPaCfSYOsQ",
+  "PLcdgGwMwNPqE:XFwbzeGugWo"
  ],
  "playlist_ids": {
   "hindi-plays": "PLajwz14fLJ_8",
@@ -96,7 +98,7 @@
   "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4": "c4dc4697ce74cd65",
   "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4": "7131a16fe28b9c86",
   "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4": "563e465336679558",
-  "papers/english-animated/videos/english-1-the-overcoat.mp4": "3cf9b1c1fd8770d6",
+  "papers/english-animated/videos/english-1-the-overcoat.mp4": "245baae4fddda55c",
   "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4": "2b666ad15ccd7d9a",
   "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4": "441b14fe3c87ba57",
   "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4": "41742c76ca0d6f81",
@@ -110,7 +112,7 @@
   "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4": "55038e6f9d67c0a5",
   "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4": "f130cfde6f054eb3",
   "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4": "366208a2dcd4c4f1",
-  "papers/english-animated/videos/english-2-kirubunkal.mp4": "728219add23d2743",
+  "papers/english-animated/videos/english-2-kirubunkal.mp4": "fbfeb15bc90556a5",
   "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4": "9680451ea6a79773",
   "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4": "96a6561ebeb89f6e",
   "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4": "dbdfa54d0cacdd3c",
@@ -122,9 +124,10 @@
   "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4": "26e258695b37f479",
   "papers/english-animated/videos/english-6-commercial-terms.mp4": "51ee074d689ee61d",
   "papers/english-animated/videos/english-4-business-letters-6-types.mp4": "334adc3000c6df24",
-  "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "1caf6452959cbad5",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "020c077d962d47be",
-  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "b15154db1e1a5997"
+  "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "b110678f46d89f71",
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "b15154db1e1a5997",
+  "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "2ee1de69d686bc8b",
+  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "44046f5e189be1f1"
  },
  "thumbs": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "671b209e252de398",
@@ -158,7 +161,13 @@
   "papers/english-animated/videos/english-6-commercial-terms.mp4": "416b7505e8251837",
   "papers/english-animated/videos/english-4-business-letters-6-types.mp4": "5eb545acd9eff913",
   "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "0ed51f07da5bd9eb",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4919ee29daa3ed2e",
-  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "ea9c0acff73922c1"
+  "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "ea9c0acff73922c1",
+  "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "900db87e695546c4"
+ },
+ "retired": {
+  "c0V6oJVmApM": {
+   "file": "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4",
+   "why": "replaced 4 Dec 2026 by the uncensored version; unlisted"
+  }
  }
 }

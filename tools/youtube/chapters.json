@@ -1041,43 +1041,55 @@
    "Kirubunkal: the author and this lesson"
   ],
   [
-   101,
+   98,
+   "Who's who in Kirubunkal"
+  ],
+  [
+   148,
    "Part 1: Eeri scolds Seena"
   ],
   [
-   240,
+   352,
    "Part 2: Mudli's family and the new-moon night"
   ],
   [
-   338,
+   525,
    "Part 3: the fort of tales"
   ],
   [
-   472,
+   673,
    "Part 4: Hirikateyajji calls a meeting"
   ],
   [
-   677,
+   937,
    "Part 5: Seena, Vimli and the attack on Mudli"
   ],
   [
-   878,
+   1172,
    "Part 6: Hirikateyajji's plan"
   ],
   [
-   1040,
+   1341,
    "Part 7: sickness and the secret burial"
   ],
   [
-   1181,
+   1541,
    "Part 8: tales turn into rumours"
   ],
   [
-   1349,
+   1789,
    "Part 9: Hirikateyajji goes to Kirubunkal"
   ],
   [
-   1622,
+   2112,
+   "Hard words from the book"
+  ],
+  [
+   2173,
+   "The themes of Kirubunkal"
+  ],
+  [
+   2232,
    "Recap: is it a folktale? Exam answers"
   ]
  ],
@@ -1125,6 +1137,52 @@
   [
    1313,
    "Recap and exam answers"
+  ]
+ ],
+ "english-2-kirubunkal-20-minutes": [
+  [
+   0,
+   "Kirubunkal: who's who"
+  ],
+  [
+   55,
+   "Part 1: Eeri scolds Seena"
+  ],
+  [
+   190,
+   "Part 2: Mudli's family and the new-moon night"
+  ],
+  [
+   318,
+   "Part 3: the fort of tales"
+  ],
+  [
+   357,
+   "Part 4: Hirikateyajji calls a meeting"
+  ],
+  [
+   498,
+   "Part 5: Seena, Vimli and the attack on Mudli"
+  ],
+  [
+   627,
+   "Part 6: Hirikateyajji's plan"
+  ],
+  [
+   667,
+   "Part 7: sickness and the secret burial"
+  ],
+  [
+   843,
+   "Part 8: tales turn into rumours"
+  ],
+  [
+   1023,
+   "Part 9: Hirikateyajji goes to Kirubunkal"
+  ],
+  [
+   1178,
+   "The themes of Kirubunkal"
   ]
  ]
 }
