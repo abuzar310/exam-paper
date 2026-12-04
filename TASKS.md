@@ -17,13 +17,12 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 - [ ] **Kirubunkal videos in the book's own words** (his rule, 4 Dec 2026: the viewers are degree students; show the text as it is). Scripts done: `plays/eng_kirubunkal_full.py` now voices and shows the book's lines (Eeri's opening, Seena's "chicks" and "pigsty", Mudli's "strong push / good dick", Eeri "busty", "virile tool", "dark as a bear's ass", Konti, "illegitimate children", Vimli's puberty and "exploring each other's bodies", the pornography and wet dreams, "marital duties / nightly activities / titillated", the "amorous world" and menstrual-cycle rumour, "slept with / forced to sleep with", "private parts", "who the hell / we'll be fucked", "godforsaken hellhole", "these bastards", "video clips of girls peeing"), with a plain meaning on screen where a word is easy to misread. Short video `eng_kirubunkal.py`: the made-up "You lazy, useless boy!" replaced by Eeri's real words; rumour 2 in the book's words. **Not rendered:** needs `SARVAM_KEYS` (about 30,000 characters for the full story). Then re-upload to YouTube (a new video id; the old c0V6oJVmApM and DTkblynnNh4 to be unlisted or deleted on his word), update `course.json`, `site/build.py`, deploy.
 
-- [ ] **Owner dashboard at `#/admin` (built 4 Dec 2026, on branch `claude/stoic-newton-wbb6b2`, not deployed):** traffic per day,
+- [ ] **Owner dashboard at `#/admin` (built 4 Dec 2026, on branch `claude/stoic-newton-wbb6b2`, deployed to bcom3 the same day):** traffic per day,
   devices, cities, where people came from, popular papers/PDFs/videos, the students who filled in the card (search, CSV),
   latest visits, a notice line for everyone, and hide/show papers live. Code: `api/visit.mjs` (counts), `api/admin.mjs`,
   `api/site.mjs`, `api/_auth.mjs`, `api/_redis.mjs`, `site/app.js` (`renderDashboard`). Sign-in uses the same owner password
-  (checked through the upload service). `ADMIN_SECRET` is set on exam-paper-bcom. **Waiting for him:** create Upstash Redis in
-  Vercel (exam-paper-bcom → Storage → Create Database → Upstash for Redis, free plan, connect to the project), then deploy.
-  Counting starts from the deploy; nothing earlier was stored.
+  (checked through the upload service). `ADMIN_SECRET` is set on exam-paper-bcom. Upstash Redis `upstash-kv-indigo-compass` is connected (KV_REST_API_* vars).
+  Counting starts from the 4 Dec deploy. Left: merge the branch into `main` on his word.
 - [ ] **Kirubunkal renders (4 Dec):** full 39-min and 20-min uncensored versions rendering in `/home/user/render`; ~90 MB copies
   go to the scratchpad `videos/` folder. Then YouTube upload on a fresh token.
 
