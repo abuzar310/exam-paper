@@ -1,7 +1,7 @@
 // Owner sign-in for the dashboard at #/admin. Nothing secret is in this repo (it is public):
 // ADMIN_PASS_HASH ("s1$<salt>$<scrypt hash>", base64url) and ADMIN_SECRET (signs sign-in tokens) are
 // environment variables on the exam-paper-bcom project. Changing ADMIN_SECRET signs out every device.
-// Same scheme as upload-api/api/_admin.js.
+// Same scheme as upload-api/api/_admin.js. ADMIN_PASS_HASH is optional (see passwordOk).
 import { createHmac, scrypt, timingSafeEqual } from "node:crypto";
 
 const DAY = 86_400_000;
@@ -9,8 +9,17 @@ const same = (a, b) => a.length === b.length && timingSafeEqual(a, b);
 const hashOf = (password, salt) =>
   new Promise((ok, fail) => scrypt(password, salt, 32, { N: 16384, r: 8, p: 1 }, (e, k) => (e ? fail(e) : ok(k))));
 
+// Without ADMIN_PASS_HASH here, the password is checked by the upload service's own sign-in (the same owner
+// password, kept there as a protected value that cannot be copied).
+const LOGIN_CHECK = "https://exam-paper-upload.vercel.app/api/login";
 export async function passwordOk(password) {
   const [kind, salt, hash] = String(process.env.ADMIN_PASS_HASH || "").split("$");
+  if (!process.env.ADMIN_PASS_HASH) {
+    try {
+      const r = await fetch(LOGIN_CHECK, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: String(password).slice(0, 200) }) });
+      return r.ok;
+    } catch { return false; }
+  }
   if (kind !== "s1" || !salt || !hash) return false;
   const got = await hashOf(String(password).slice(0, 200), Buffer.from(salt, "base64url"));
   return same(got, Buffer.from(hash, "base64url"));
