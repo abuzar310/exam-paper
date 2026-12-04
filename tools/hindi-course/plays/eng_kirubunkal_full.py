@@ -678,6 +678,26 @@ SLIDES = [
    ]),
 ]
 
+
+def _split_long(slides, limit=480):
+    """The voice service takes at most 500 characters a line: a longer line is split at a sentence end into two beats
+    (the second keeps the subtitle and has no actions)."""
+    import re
+    for sl in slides:
+        out = []
+        for b in sl["beats"]:
+            t = b.get("say", "")
+            if len(t) <= limit:
+                out.append(b)
+                continue
+            cuts = [m.end() for m in re.finditer(r"[.?!] ", t)]
+            cut = min(cuts, key=lambda c: abs(c - len(t) / 2))
+            out += [dict(b, say=t[:cut].strip()), dict(say=t[cut:].strip(), en=b["en"], do=[])]
+        sl["beats"] = out
+
+
+_split_long(SLIDES)
+
 LESSONS = [dict(n=2, id="eng-kirubunkal-full", file="english-2-kirubunkal-full-story",
                 title="Kirubunkal — Ravikumar Neha (full story)", lang="en-IN", pace=1.05,
                 speaker="shreya", temperature=0.8, map=MAP, slides=SLIDES)]
