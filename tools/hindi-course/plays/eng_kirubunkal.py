@@ -59,7 +59,7 @@ LESSONS = [dict(n=2, id="eng-kirubunkal", file="english-2-kirubunkal", title="Ki
   ]),
  dict(kind="stage", title="Scene 1: A morning quarrel", bg="home", cast=["eeri", "seena"], beats=[
    dict(do=[("prop", "seena", "📱 phone"), ("bubble", "eeri", "Screw your stupid face! You fuck around aimlessly!"), ("mood", "eeri", "😠")],
-        say="The story opens with a quarrel. Eeri is scolding her son Seena in rough words: Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face! You fuck around aimlessly without any thoughts of your home or wife.",
+        say="The story opens with a quarrel. Eeri is scolding her son Seena in rough words: Why do you behave as though someone has stuck a rod up your ass? Screw your stupid face! You fuck around aimlessly without any thoughts of your home or wife. In simple words: why do you act as if you are in great pain when I take your phone? To hell with you! You wander about wasting time and forget your home and your wife.",
         en="Eeri swears at Seena: he wastes his life and forgets his home and wife."),
    dict(do=[("note", "😩 Poverty + a useless son")], say="Eeri is tired. She is tired of being poor, and she is tired of her son's behaviour.",
         en="She is tired of poverty, and of her son's behaviour."),
@@ -211,7 +211,7 @@ LESSONS = [dict(n=2, id="eng-kirubunkal", file="english-2-kirubunkal", title="Ki
         en="After Mudli's death, rumours spread. Nobody knows the truth."),
    dict(do=[("in", "r1", "up"), ("arrow", "dead", "r1", None, "#c0392b")], say="Some say Mudli had an affair with Chandranna's wife.",
         en="Rumour 1: Mudli and Chandranna's wife."),
-   dict(do=[("in", "r2", "up"), ("arrow", "dead", "r2", None, "#c0392b")], say="Some say Mudli showed Chandranna's young daughter, Vimli, the ways of the amorous world, and her menstrual cycle was disrupted.",
+   dict(do=[("in", "r2", "up"), ("arrow", "dead", "r2", None, "#c0392b")], say="Some say Mudli showed Chandranna's young daughter, Vimli, the ways of the amorous world, and her menstrual cycle was disrupted. In simple words, people said Mudli had sex with young Vimli and her periods stopped. It is only a rumour.",
         en="Rumour 2: Mudli and Vimli."),
    dict(do=[("in", "r3", "up"), ("arrow", "dead", "r3", None, "#c0392b")], say="And some say Chandranna had an affair with Eeri.",
         en="Rumour 3: Chandranna and Eeri."),
