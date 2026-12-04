@@ -1,6 +1,6 @@
 # Kirubunkal: image prompts (for the image model, 4 Dec 2026)
 
-16 pictures for the Kirubunkal full-story video: 10 backgrounds and 6 characters. Each prompt below is complete on its
+29 pictures for the Kirubunkal full-story video: 10 backgrounds and 19 characters. Each prompt below is complete on its
 own: copy it as it is.
 
 ## For the agent that makes the pull request
@@ -8,7 +8,7 @@ own: copy it as it is.
 - Save every picture as PNG in `tools/english-art/kirubunkal/`, with exactly the file name given above each prompt.
 - Backgrounds: 1920 × 1080 pixels. Characters: about 600 × 924 pixels (portrait), the figure filling the height.
 - Change nothing else in the repository: no scripts, no other pictures, no videos.
-- Branch from `main`, open one pull request titled "Kirubunkal: 16 new pictures", list the file names in it.
+- Branch from `main`, open one pull request titled "Kirubunkal: 29 new pictures", list the file names in it.
 - Look at `tools/english-art/contact-sheet.jpg` (rows 3 and 4 are Kirubunkal) and match that style.
 
 ## The style (already inside every prompt)
@@ -153,3 +153,107 @@ Warm hand-painted storybook illustration, on a plain flat cream background: Kiru
 rock with an old banyan tree growing from its top, and in the face of the rock the gentle, tired, wise face of an old
 woman carved by nature (eyes, nose and mouth formed by cracks in the stone). Moss and small cracks, the expression sad and
 loving. The whole rock fits inside the picture. About 900 × 924. No text or watermarks.
+
+---
+
+## Characters that change with the story (added 4 Dec 2026, his notes)
+
+The story moves between two times: **now** (Seena a married man glued to his phone, Eeri his middle-aged mother) and
+**the past** (Eeri a young village beauty, Seena a teenager in love with Vimli, Mudli alive). One picture per person in
+every scene is wrong: Eeri must be young and very beautiful in the past, as the book says, and Seena must look
+different when he is in love, beaten, or lost. Same size and cream background as the other characters, and the
+same face for the same person in all their pictures (keep Eeri, Seena and Mudli recognisable from `char-eeri.png`,
+`char-seena.png`, `char-mudli.png`).
+
+### 17. `char-eeri-young.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: young Eeri, about 22, the most
+beautiful woman of a Karnataka village. Very fair skin, a round face, big dark eyes, a full curvy figure, long black hair
+in a thick plait with flowers, a red bindi, wearing a bright green cotton saree with its end hiked up and tucked at the
+waist, holding a coconut-leaf broom as she sweeps the front yard at sunrise, glass bangles, anklets, bare feet. Confident,
+glowing, admired. Tasteful, fully clothed. No text or watermarks.
+
+### 18. `char-eeri-mother.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Eeri now, about 45, still fair and
+good-looking but tired and worn by poverty, a few grey hairs in her bun, a faded maroon cotton saree, glass bangles. She is
+furious: one hand on her hip, the other pointing sharply, mouth open, scolding her grown son. No text or watermarks.
+
+### 19. `char-eeri-shocked.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Eeri, about 40, fair and pretty, in
+a simple saree at night, both hands at her mouth in shock, a brass water pot dropped at her feet, eyes wide with fear for
+her injured son. No text or watermarks.
+
+### 20. `char-eeri-waiting.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Eeri, about 45, a widow, in a plain
+pale cotton saree, no flowers in her hair, holding a folded government application paper against her chest, standing
+patiently, sad and tired eyes looking into the distance, waiting for help that never comes. No text or watermarks.
+
+### 21. `char-seena-teen.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Seena at 18, a slim dark-skinned
+village boy with a thin first moustache, wavy hair, a cheap checked shirt and a white dhoti, a small smile, shy but bold,
+glancing sideways as if at a girl he loves. No phone. No text or watermarks.
+
+### 22. `char-seena-vimli.png` (wider, about 900 × 924)
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: teenage lovers Seena (18, slim,
+dark-skinned, checked shirt and dhoti) and Vimli (16, fair, half-saree in pink and green, jasmine in her plait) sitting
+close together on a low rock, holding hands, smiling shyly at each other, secret and happy. Innocent, fully clothed. No
+text or watermarks.
+
+### 23. `char-chandranna-angry.png` (wider, about 900 × 924)
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Chandranna, a stout rich village
+landlord with a big moustache, white shirt and dhoti, a green shawl, shouting in rage, one hand raised with a stick, the
+other gripping the wrist of his frightened daughter Vimli (16, half-saree, crying, shivering, begging with folded hands)
+and dragging her away. No blood. No text or watermarks.
+
+### 24. `char-seena-beaten.png` (lying down: about 1200 × 600)
+
+Warm hand-painted storybook illustration, on a plain flat cream background: Seena, an 18-year-old dark-skinned boy, lying
+on his side on the ground, unconscious after a beating, shirt torn, bruises on his face and arms, a little blood at the
+corner of his mouth, one arm stretched out. Sad, not gory. No text or watermarks.
+
+### 25. `char-mudli-carries-seena.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Mudli, a strong handsome village
+man with a moustache, green shirt and dhoti, a towel on his shoulder, carrying his unconscious teenage son Seena in his
+arms, walking slowly, his face full of worry and love. No text or watermarks.
+
+### 26. `char-mudli-beaten.png` (lying down: about 1200 × 600)
+
+Warm hand-painted storybook illustration, on a plain flat cream background: Mudli, a strong village man in a green shirt
+and dhoti, collapsed on the ground on his back after a brutal beating, eyes half closed, one hand raised weakly as if to
+ask "Why?", his towel fallen beside him, bruises, a little blood on his face. Sad, not gory. No text or watermarks.
+
+### 27. `char-seena-lost.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: Seena now, about 25, dark-skinned,
+in a loud printed shirt and dhoti, sunglasses pushed up on his head, staring at his mobile phone with a silly empty grin,
+completely lost in it, shoulders slouched, as if the world around him does not exist. No text or watermarks.
+
+### 28. `char-seena-mourning.png`
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: young Seena with a shaved head,
+bare-chested with a white dhoti, holding a clay pot with fire for his father's last rites, his face blank and confused, as
+if he does not understand what is happening. Respectful. No text or watermarks.
+
+### 29. `char-shalini-seena.png` (wider, about 900 × 924)
+
+Warm hand-painted storybook illustration, full body, on a plain flat cream background: a married village couple: Seena
+(25, dark-skinned, printed shirt, dhoti) sitting on a mat, grinning at his mobile phone, ignoring his wife Shalini (20,
+dark-skinned, flat nose, light blue cotton saree, mangalsutra) who stands beside him holding a plate of food, sad and
+ignored. No text or watermarks.
+
+## Where each picture goes
+
+| Part | Eeri | Seena | Others |
+|---|---|---|---|
+| 1 Seena and his phone (now) | 18 eeri-mother | 27 seena-lost | 12 shalini / 29 shalini-seena |
+| 2 The family (past) | 17 eeri-young | 21 seena-teen | Mudli (`char-mudli.png`) |
+| 5 Seena and Vimli (past) | 19 eeri-shocked | 21, 22, 24 | 11 vimli, 23 chandranna-angry, 25 mudli-carries-seena, 26 mudli-beaten, 13 henchmen |
+| 7 After Mudli (now) | 20 eeri-waiting | 28 seena-mourning, then 27 | 29 shalini-seena |
+| 8 Rumours | 18 | 27 | 11 vimli, `char-villagers.png` |
