@@ -29,7 +29,7 @@ bcom3.vercel.app needs its own deploy; last deployed 4 Dec 2026 night with the t
    `tools/youtube/state.json` only so `upload.py` never uploads them again.
 3. **Letters thumbnail:** aDyvkblDJf8 has a stand-in thumbnail; he may send a picture (same style as the full-story ones).
 4. **Branch `codex/thumbnails-v2`** has 2 commits (an illustrated thumbnail series) not merged anywhere; ask him.
-5. **Sarvam voice keys:** checked 4 Dec 2026: keys 1-4 answer "No credits available"; keys 5 (...ulvZ) and 6 (...IrNh, added the same night) work. He keeps the keys; they go
+5. **Sarvam voice keys:** checked 4 Dec 2026: keys 1-4 answer "No credits available"; keys 5-12 work (5 ...ulvZ, 6 ...IrNh, 7-12 ...TAVN ...Fg07 ...GEpg ...Cd0s ...JZlI ...rqVy, all added and tested the same night). He keeps the keys; they go
    only in the `SARVAM_KEYS` environment variable (comma-separated), never in a file or commit.
 
 ## Next job: problem-solving videos (planned, not started)
