@@ -13,8 +13,8 @@ bcom3.vercel.app needs its own deploy and has NOT been deployed since 3 Dec (the
 
 - **YouTube channel EasyBComClass** (@easybcomclass): 33 videos. English playlist order: The Overcoat (short,
   jItjuTLbiDI), The Overcoat full story (Hi5uYI7NiV4), Kirubunkal (DTkblynnNh4), Kirubunkal full story (c0V6oJVmApM),
-  Goregaon (eRX1Xnl3Cks), Goregaon full story (_LPaCfSYOsQ), Business Letters all 6 types (aDyvkblDJf8), old Letters 1
-  (m0KgUJIpgow) and 2 (fGICOl89T3E), Commercial Terms (r2XK3xPMWZI). Ids for every video: `tools/youtube/state.json`.
+  Goregaon (eRX1Xnl3Cks), Goregaon full story (_LPaCfSYOsQ), Business Letters all 6 types (aDyvkblDJf8), Commercial
+  Terms (r2XK3xPMWZI). Ids for every video: `tools/youtube/state.json`.
 - **Full-story thumbnails** are the user's own designs (`tools/youtube/thumbs/*-full-story.jpg`); `thumbs2.js` does not
   draw them, so never regenerate them.
 - **Notes:** the English textbook typed word for word: `notes/english/the-overcoat-textbook.md` (book pp. 9-30, whole
@@ -26,7 +26,8 @@ bcom3.vercel.app needs its own deploy and has NOT been deployed since 3 Dec (the
 
 1. **Website:** the three full-story videos and their YouTube buttons are in `papers/english-animated/course.json` and
    `site/catalog.json` on the branch, but bcom3.vercel.app is not deployed yet. Deploy only on his word.
-2. **Old Letters 1 and 2** are still public on YouTube. Unlist only if he says so.
+2. **Old Letters 1 and 2** (m0KgUJIpgow, fGICOl89T3E) were deleted from YouTube by the user long ago. Their ids stay in
+   `tools/youtube/state.json` only so `upload.py` never uploads them again.
 3. **Letters thumbnail:** aDyvkblDJf8 has a stand-in thumbnail; he may send a picture (same style as the full-story ones).
 4. **Branch `codex/thumbnails-v2`** has 2 commits (an illustrated thumbnail series) not merged anywhere; ask him.
 5. **Sarvam voice keys:** keys 1 and 2 are used up, 3 is partly used, 4 and 5 are unused. He keeps the keys; they go
