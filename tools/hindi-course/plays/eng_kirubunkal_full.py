@@ -354,7 +354,7 @@ SLIDES = [
     B("Chandranna beat Seena almost to death. I won't let you get away with this, he said, and he dragged Vimli away.",
       "He beat Seena almost to death and dragged Vimli away.", ("out", "v3"), ("out", "seena"), ("out", "chand"), ("in", "drag", "fade"), ("in", "sb", "fade"), ("in", "v4", "up"), ("shake", "sb")),
    ]),
- S("The past · Mudli finds his son", "The attack", ["kirubunkal-rock", "eeri-hut-night"], [
+ S("The past · Mudli finds his son", "The attack", ["kirubunkal-rock", "eeri-hut"], [
     ch("seena", "seena-beaten", 400, 470, 120, show=True),
     ch("mudli", "mudli", -300, 352, 330, show=True),
     ch("carry", "mudli-carries-seena", 560, 352, 330),
@@ -502,7 +502,6 @@ SLIDES = [
       "Buried deep by an excavator; Seena did the last rites.", ("in", "bb3", "pop"), ("in", "bb4", "pop")),
    ]),
  S("Now · Seena after Mudli", "Rumours", ["eeri-hut-night", "eeri-hut"], [
-    ch("seena", "seena-lost", 380, 352, 330, show=True),
     ch("sh", "shalini-seena", 400, 352, 330),
     ic("ph", "mobile-phone", 700, 280, 130),
     card("aa1", "A mobile from Eeri", "A fatherless boy: she gave him whatever he wanted", 950, 100, 440, PURPLE),
@@ -514,7 +513,7 @@ SLIDES = [
     B("Seena wanted a mobile, so Eeri bought him one. He watched girls on it all day long. He lay awake at night under the cover of his blanket, watching pornographic material and touching himself, waking up clammy after his wet dreams. Sometimes he seemed completely lost in his thoughts. Pornographic material means sex videos. Touching himself means masturbation, pleasing his own body. Wet dreams means sexual dreams in sleep that wet his clothes. Clammy means sticky and wet.",
       "Pornographic = sex videos · touching himself = masturbation · wet dreams = sexual dreams", ("in", "ph", "pop"), ("kb", 500, 300, 1.12, 2.5)),
     B("He was always laughing, lost in his mobile. Eeri felt he could not stay like this, so she found Shalini in a nearby village and got him married. But Seena loved his phone even more than Shalini.",
-      "Eeri married him to Shalini; he loved his phone more.", ("out", "aa1"), ("out", "seena"), ("out", "ph"), ("bg", 1, 1.5), ("in", "sh", "fade"), ("in", "aa2", "pop"), ("kb", 640, 282, 1.0, 2)),
+      "Eeri married him to Shalini; he loved his phone more.", ("out", "aa1"), ("out", "ph"), ("bg", 1, 1.5), ("in", "sh", "fade"), ("in", "aa2", "pop"), ("kb", 640, 282, 1.0, 2)),
     B("If someone gave him a meal, he ate it. If not, he stayed lost in his phone all day. He remembered nothing of his wounds or of what had happened to him. An adult had become like a child, like a child who still played with toys being expected to perform marital duties. Whatever he did with Shalini, he told the entire village, telling them about Shalini's body and their nightly activities. The entire village was titillated by this. Marital duties here means sex between husband and wife. Nightly activities means what they did in bed at night. Titillated means sexually excited and curious.",
       "Marital duties, nightly activities = sex life · titillated = sexually excited", ("in", "aa3", "up"), ("pulse", "sh")),
    ]),
