@@ -23,8 +23,9 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
   `api/site.mjs`, `api/_auth.mjs`, `api/_redis.mjs`, `site/app.js` (`renderDashboard`). Sign-in uses the same owner password
   (checked through the upload service). `ADMIN_SECRET` is set on exam-paper-bcom. Upstash Redis `upstash-kv-indigo-compass` is connected (KV_REST_API_* vars).
   Counting starts from the 4 Dec deploy. Left: merge the branch into `main` on his word.
-- [ ] **Kirubunkal renders (4 Dec):** full 39-min and 20-min uncensored versions rendering in `/home/user/render`; ~90 MB copies
-  go to the scratchpad `videos/` folder. Then YouTube upload on a fresh token.
+- [ ] **Kirubunkal renders (4 Dec): done and sent to him.** Full story 39 min 15 s (596 MB, sent as two halves plus an 89 MB copy)
+  and the 20-minute version 20 min 39 s (326 MB plus an 89 MB copy), in `/home/user/render`. Left: YouTube upload on a fresh
+  token (new video ids; the old c0V6oJVmApM to stay public as the clean version is his call), then `course.json`, build, deploy.
 
 ## To collect
 
