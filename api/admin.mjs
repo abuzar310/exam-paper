@@ -8,6 +8,7 @@
 //   notice {text}               a line shown at the top of every page ("" removes it)
 import { cleared, isAdmin, missed, newToken, passwordOk, tooMany } from "./_auth.mjs";
 import { dayOf, hasRedis, pipe } from "./_redis.mjs";
+import { STUDENTS_BEFORE } from "./_students-before.mjs";
 
 const SITES = new Set(["https://bcom3.vercel.app", "https://exam-paper-bcom.vercel.app"]);
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
@@ -52,6 +53,11 @@ async function stats(days) {
   const members = [];
   for (let k = 0; membersRaw && k < membersRaw.length; k += 2) {
     try { members.push({ id: membersRaw[k], ...JSON.parse(membersRaw[k + 1]), first: first[membersRaw[k]] || 0 }); } catch { /* skip */ }
+  }
+  for (const s of STUDENTS_BEFORE) {
+    const m = members.find((x) => x.id === s.id);
+    if (!m) members.push({ ...s });
+    else if (!m.first || s.first < m.first) m.first = s.first;
   }
   members.sort((a, b) => b.last - a.last);
   return {
