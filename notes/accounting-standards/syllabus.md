@@ -51,10 +51,14 @@ Note: the latest edition of reference books may be used.
 
 ## What the repo has for each module (5 December 2026)
 
-| Module | Teacher's notes in this folder | Solved / practice |
+Teacher's notes where he gave them; the rest from the ICAI Study Material (Intermediate Paper 1 Advanced Accounting,
+July 2026 edition), saved as faithful text copies with every Illustration and its Solution. The ICAI PDFs themselves
+are blocked from cloud sessions, so only the text copies are here (each file names its source URL).
+
+| Module | Notes in this folder | Solved / practice |
 | --- | --- | --- |
-| 1 Introduction | none (answers from standard textbooks) | Q.P. 54323 Q2 and Q10; theory bank |
-| 2 AS 2, AS 10, AS 13 | none; a short AS 10 passage in `as-9-study-material.md` | Q.P. 54323 Q5, Q6, Q11; model paper; predicted questions |
-| 3 AS 16, AS 19, AS 26, AS 28 | `as-16-borrowing-cost.md`, `as-26-intangible-assets.md`, `as-28-impairment.md` (no AS 19 notes) | Q.P. 54323 Q3, Q7, Q12; predicted questions |
+| 1 Introduction | `module-1-introduction-and-applicability.md` (ICAI Ch. 1 and 3; appendix with the old Levels I–IV from the April 2023 edition, since ICAI replaced them with MSME / Large entities in August 2024) | Q.P. 54323 Q2 and Q10; theory bank |
+| 2 AS 2, AS 10, AS 13 | `as-2-inventories.md`, `as-10-property-plant-equipment.md`, `as-13-investments.md` (ICAI); a short AS 10 passage in `as-9-study-material.md` | Q.P. 54323 Q5, Q6, Q11; model paper; predicted questions |
+| 3 AS 16, AS 19, AS 26, AS 28 | `as-16-borrowing-cost.md`, `as-26-intangible-assets.md`, `as-28-impairment.md` (teacher); `as-19-leases.md` (ICAI) | Q.P. 54323 Q3, Q7, Q12; predicted questions |
 | 4 AS 15, AS 29 | `unit-4-employee-benefits.md`, `as-29-provisions.md` | Q.P. 54323 Q4, Q8, Q13 |
 | 5 AS 7, AS 9 | `as-7-construction-contracts.md`, `unit-5-construction-contracts.md`, `as-9-revenue-recognition.md`, `as-9-study-material.md` | Q.P. 54323 Q9, Q14 |
