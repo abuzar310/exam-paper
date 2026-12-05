@@ -1,6 +1,9 @@
 // Exam Paper: renders site/catalog.json (made by site/build.py) into the shelf and subject pages.
 (() => {
   const view = document.getElementById("view");
+  // bcom3.vercel.app/admin opens the dashboard (his request, 5 Dec 2026): vercel.json redirects it to #/admin, and this
+  // covers the installed app, whose service worker can answer /admin with the home page.
+  if (/^\/admin\/?$/.test(location.pathname)) history.replaceState(null, "", "/#/admin");
   const viewer = document.getElementById("viewer");
   const viewerImg = document.getElementById("viewer-img");
   const viewerCaption = document.getElementById("viewer-caption");
