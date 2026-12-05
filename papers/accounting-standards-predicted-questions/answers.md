@@ -484,13 +484,14 @@ Investment in 10% Debentures Account for the year ended 31 March 2025:
 | | Particulars | Nominal | Interest | Cost |
 | --- | --- | --- | --- | --- |
 | Dr | To Bank | 5,00,000 | 12,500 | 4,74,175 |
-| Dr | To Profit and loss (profit) | | | 4,370 |
+| Dr | To Profit and loss (profit on sale) | | | 4,370 |
+| Dr | To Profit and loss (interest income) | | 41,666.67 | |
 | Cr | By Bank, 30 June | | 25,000 | |
 | Cr | By Bank, sale | 2,00,000 | 6,666.67 | 1,94,040 |
 | Cr | By Bank, 31 December | | 15,000 | |
-| Cr | By Profit and loss (interest) | | 41,666.67 | |
-| Cr | By Profit and loss (valuation) | | | 8,505 |
-| Cr | By Accrued interest | | 7,500 | |
+| Cr | By Profit and loss (fall in value) | | | 8,505 |
+| Cr | By Balance c/d | 3,00,000 | 7,500 | 2,76,000 |
+| | **Total, each side** | **5,00,000** | **54,166.67** | **4,78,545** |
 
 Interest of Rs. 54,166.67 agrees on both sides. Nominal still to be carried is 5,00,000 − 2,00,000 = Rs. 3,00,000. Cost still to be carried is 4,78,545 − 2,02,545 = Rs. 2,76,000. The balance brought down on 1 April 2025 is 3,000 debentures, cost Rs. 2,76,000, with accrued interest of Rs. 7,500.
 
