@@ -8,7 +8,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const out = path.join(__dirname, 'thumbs');
-const CA = 'Corporate Accounting';
+const CA = 'Corporate Accounting', AS = 'Accounting Standards';
 // name, subject, title (<br> for two lines), highlighted line, paper line, part, of
 const thumbs = [
   ['corporate-accounting-1-underwriting', CA, 'Underwriting', 'Net liability of underwriters', 'Dec 2025 paper · 5 &amp; 10 marks', 1, 6],
@@ -17,6 +17,12 @@ const thumbs = [
   ['corporate-accounting-4-valuation-of-shares', CA, 'Valuation<br>of Shares', 'Net assets · yield · fair value', 'Dec 2025 paper · 5 &amp; 10 marks', 4, 6],
   ['corporate-accounting-5-final-accounts', CA, 'Final Accounts', 'P&amp;L and Balance Sheet', 'Schedule III · Dec 2025 paper', 5, 6],
   ['corporate-accounting-6-liquidation', CA, 'Liquidation', 'Remuneration · final statement', 'Dec 2025 paper + predicted', 6, 6],
+  ['accounting-standards-1-inventory-and-ppe', AS, 'Inventory &amp;<br>Machinery', 'AS 2 · AS 10', 'Dec 2025 paper + college Qs', 1, 6],
+  ['accounting-standards-2-investments', AS, 'Investments', 'AS 13 · shares and debentures', 'Dec 2025 paper · 10 marks', 2, 6],
+  ['accounting-standards-3-borrowing-costs', AS, 'Borrowing<br>Costs', 'AS 16 · interest to capitalise', 'Dec 2025 paper · 10 marks', 3, 6],
+  ['accounting-standards-4-revaluation-and-impairment', AS, 'Revaluation &amp;<br>Impairment', 'AS 10 · AS 28', 'Dec 2025 paper · 5 marks', 4, 6],
+  ['accounting-standards-5-employee-benefits', AS, 'Employee<br>Benefits', 'AS 15 · gratuity · plan assets', 'Dec 2025 paper · 5 &amp; 10 marks', 5, 6],
+  ['accounting-standards-6-construction-and-revenue', AS, 'Contracts &amp;<br>Revenue', 'AS 7 · AS 9', 'Dec 2025 paper · 5 &amp; 10 marks', 6, 6],
 ];
 
 const only = process.argv.slice(2);
@@ -36,7 +42,7 @@ function html([name, subject, title, sub, paper, part, of]) {
   .brand i{width:30px;height:22px;border-left:13px solid #1f3a5f;border-right:13px solid #1f3a5f;transform:skewY(-6deg)}
   .left{position:absolute;left:48px;top:150px;width:560px;height:400px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:22px}
   .chip{background:#1f3a5f;color:#fff;font:800 25px Inter;letter-spacing:2px;padding:9px 16px;border-radius:6px;text-transform:uppercase}
-  h1{width:560px;white-space:nowrap;font:900 112px/1.02 Inter;letter-spacing:-3px;color:#14233a;text-transform:uppercase;margin-left:-4px}
+  h1{width:530px;white-space:nowrap;font:900 112px/1.02 Inter;letter-spacing:-3px;color:#14233a;text-transform:uppercase;margin-left:-4px}
   .sub{max-width:560px;white-space:nowrap;font:800 42px Inter;color:#14233a;
     background:linear-gradient(transparent 55%,#ffd84d 55%,#ffd84d 92%,transparent 92%);padding:0 6px}
   .paper{font:700 30px 'Noto Sans';color:#5a4a32}
