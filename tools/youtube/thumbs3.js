@@ -1,0 +1,77 @@
+// Problem-video thumbnails, style A (his pick, 5 Dec 2026: "classic simple, not flashy", the painted posters were
+// "cringy" and the plain panel "too basic"): grid-paper background, bold title, the method highlighted, the video's own
+// solved answer sheet tilted on the right with a red SOLVED stamp, and "Part N of 6".
+// Art: tools/youtube/thumbs/art/<name>.png is the answer sheet cropped from the video's last frame of that problem
+// (x 690-1830, y 199-905 of the 1920 x 1080 frame). Run: node tools/youtube/thumbs3.js [name-prefix ...]
+const { chromium } = require('playwright');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const out = path.join(__dirname, 'thumbs');
+const CA = 'Corporate Accounting';
+// name, subject, title (<br> for two lines), highlighted line, paper line, part, of
+const thumbs = [
+  ['corporate-accounting-1-underwriting', CA, 'Underwriting', 'Net liability of underwriters', 'Dec 2025 paper · 5 &amp; 10 marks', 1, 6],
+  ['corporate-accounting-2-profit-prior-to-incorporation', CA, 'Profit Prior to<br>Incorporation', 'Time ratio · sales ratio', 'Dec 2025 paper · 5 &amp; 10 marks', 2, 6],
+  ['corporate-accounting-3-goodwill', CA, 'Goodwill', 'Super profit · average profit', 'Dec 2025 paper · 5 marks', 3, 6],
+  ['corporate-accounting-4-valuation-of-shares', CA, 'Valuation<br>of Shares', 'Net assets · yield · fair value', 'Dec 2025 paper · 5 &amp; 10 marks', 4, 6],
+  ['corporate-accounting-5-final-accounts', CA, 'Final Accounts', 'P&amp;L and Balance Sheet', 'Schedule III · Dec 2025 paper', 5, 6],
+  ['corporate-accounting-6-liquidation', CA, 'Liquidation', 'Remuneration · final statement', 'Dec 2025 paper + predicted', 6, 6],
+];
+
+const only = process.argv.slice(2);
+const chosen = thumbs.filter(([name]) => !only.length || only.some(prefix => name.startsWith(prefix)));
+
+function html([name, subject, title, sub, paper, part, of]) {
+  const art = fs.readFileSync(path.join(out, 'art', name + '.png')).toString('base64');
+  return `<!doctype html><meta charset="utf-8"><style>
+  *{box-sizing:border-box;margin:0}
+  body{width:1280px;height:720px;overflow:hidden;font-family:Inter,'Noto Sans',sans-serif}
+  main{position:relative;width:1280px;height:720px;background:#f6f1e7;
+    background-image:linear-gradient(#e9e1d0 1px,transparent 1px),linear-gradient(90deg,#e9e1d0 1px,transparent 1px);background-size:40px 40px}
+  .sheet{position:absolute;left:640px;top:105px;width:610px;transform:rotate(-2deg);border-radius:14px;overflow:hidden;
+    box-shadow:0 30px 60px rgba(30,40,60,.35),0 0 0 6px #fff}
+  .sheet img{display:block;width:100%}
+  .brand{position:absolute;left:48px;top:38px;font:700 26px 'Noto Sans';color:#1f3a5f;display:flex;gap:12px;align-items:center}
+  .brand i{width:30px;height:22px;border-left:13px solid #1f3a5f;border-right:13px solid #1f3a5f;transform:skewY(-6deg)}
+  .left{position:absolute;left:48px;top:150px;width:560px;height:400px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:22px}
+  .chip{background:#1f3a5f;color:#fff;font:800 25px Inter;letter-spacing:2px;padding:9px 16px;border-radius:6px;text-transform:uppercase}
+  h1{width:560px;white-space:nowrap;font:900 112px/1.02 Inter;letter-spacing:-3px;color:#14233a;text-transform:uppercase;margin-left:-4px}
+  .sub{max-width:560px;white-space:nowrap;font:800 42px Inter;color:#14233a;
+    background:linear-gradient(transparent 55%,#ffd84d 55%,#ffd84d 92%,transparent 92%);padding:0 6px}
+  .paper{font:700 30px 'Noto Sans';color:#5a4a32}
+  .stamp{position:absolute;left:930px;top:560px;transform:rotate(-12deg);border:7px solid #c62828;color:#c62828;
+    font:900 64px Inter;letter-spacing:6px;padding:2px 22px;border-radius:12px;background:rgba(255,255,255,.75)}
+  .ep{position:absolute;left:48px;bottom:40px;font:800 26px Inter;color:#fff;background:#c62828;padding:10px 18px;border-radius:6px}
+  .uni{position:absolute;left:250px;bottom:50px;font:700 22px 'Noto Sans';color:#1f3a5f}
+  </style><main>
+  <div class="sheet"><img src="data:image/png;base64,${art}"></div>
+  <div class="brand"><i></i>Easy B.Com Classes</div>
+  <div class="left"><div class="chip">${subject}</div><h1>${title}</h1><div class="sub">${sub}</div><div class="paper">${paper}</div></div>
+  <div class="stamp">SOLVED</div>
+  <div class="ep">Part ${part} of ${of}</div>
+  <div class="uni">Davangere University · B.Com 3rd Sem · SEP</div>
+  </main>`;
+}
+
+(async () => {
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, args: ['--force-color-profile=srgb'] });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+    for (const t of chosen) {
+      await page.setContent(html(t));
+      await page.evaluate(async () => {
+        await document.fonts.ready;
+        await Promise.all([...document.images].map(i => i.decode()));
+        const fit = (el, max) => { let z = parseFloat(getComputedStyle(el).fontSize); while ((el.scrollWidth > el.clientWidth || el.offsetHeight > max) && z > 20) el.style.fontSize = --z + 'px'; };
+        fit(document.querySelector('h1'), 240);
+        fit(document.querySelector('.sub'), 80);
+      });
+      const file = path.join(out, t[0] + '.jpg');
+      await page.screenshot({ path: file, quality: 94 });
+      console.log(file, fs.statSync(file).size);
+    }
+  } finally {
+    await browser.close();
+  }
+})().catch(e => { console.error(e); process.exitCode = 1; });

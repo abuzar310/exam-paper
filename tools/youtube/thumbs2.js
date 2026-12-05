@@ -9,8 +9,7 @@ const palettes = {
   plays: ['Hindi Plays', '#74282b', '#ffab8f'],
   essays: ['Hindi Essays', '#134e41', '#abdf9a'],
   english: ['English Literature', '#203f69', '#a5d5f1'],
-  revision: ['Quick Revision', '#4f3064', '#ecc2ff'],
-  accounts: ['Corporate Accounting', '#2e3a46', '#f0c987']
+  revision: ['Quick Revision', '#4f3064', '#ecc2ff']
 };
 
 const plays = [
@@ -43,16 +42,10 @@ const lessons = [
   ['hindi-08-how-to-write', 'revision', 'व्याख्या और<br>टिप्पणी', 'Exam Writing · 10-Mark Summary', 2],
   ['hindi-09-essays-kar-bima', 'revision', 'कर और बीमा', 'Tax &amp; Insurance', 2],
   ['hindi-10-essays-bank-kutir', 'revision', 'बैंक और<br>कुटीर उद्योग', 'Bank &amp; Cottage Industry', 2],
-  ['hindi-11-anuvad-revision', 'revision', 'अनुवाद अभ्यास', 'Translation &amp; Exam Tips', 2],
-  // Corporate Accounting problem videos (5 Dec 2026): classic look, art from tools/youtube/corporate-accounting-thumbnail-prompts.md.
-  ['corporate-accounting-1-underwriting', 'accounts', 'Underwriting', 'Net liability · firm underwriting'],
-  ['corporate-accounting-2-profit-prior-to-incorporation', 'accounts', 'Profit Prior to<br>Incorporation', 'Time ratio · sales ratio'],
-  ['corporate-accounting-3-goodwill', 'accounts', 'Goodwill', 'Super profit · average profit'],
-  ['corporate-accounting-4-valuation-of-shares', 'accounts', 'Valuation<br>of Shares', 'Net assets · yield · fair value'],
-  ['corporate-accounting-5-final-accounts', 'accounts', 'Final<br>Accounts', 'Profit &amp; Loss · Balance Sheet'],
-  ['corporate-accounting-6-liquidation', 'accounts', 'Liquidation', 'Remuneration · final statement']
+  ['hindi-11-anuvad-revision', 'revision', 'अनुवाद अभ्यास', 'Translation &amp; Exam Tips', 2]
 ];
-// node thumbs2.js corporate-accounting  → draws only the thumbnails whose name starts with an argument (no contact sheet).
+// Problem videos (Corporate Accounting and later) are drawn by thumbs3.js, his style A.
+// node thumbs2.js english-4  → draws only the thumbnails whose name starts with an argument (no contact sheet).
 const only = process.argv.slice(2);
 const chosen = lessons.filter(([name]) => !only.length || only.some(prefix => name.startsWith(prefix)));
 
