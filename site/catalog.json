@@ -1,5 +1,5 @@
 {
- "built": "04 December 2026, 10:01 AM IST",
+ "built": "05 December 2026, 05:23 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -430,7 +430,7 @@
     {
      "title": "Corporate Accounting Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "24 Nov 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -608,7 +608,7 @@
     {
      "title": "Corporate Accounting Theory Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "18 Nov 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -931,6 +931,57 @@
      ]
     },
     {
+     "title": "English Sample Paper",
+     "answered": "",
+     "updated": "5 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/english-sample-paper/output/english-sample-paper.pdf?v=72d85ea8",
+       "pdf_pages": 3,
+       "pdf_size": "70 kB",
+       "images": [
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-1.png?v=4c0eea26",
+         "thumb": "site/thumbs/english-sample-paper/1.webp?v=20d9e93b"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-2.png?v=1be40716",
+         "thumb": "site/thumbs/english-sample-paper/2.webp?v=2fc612ed"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-3.png?v=b2f31d14",
+         "thumb": "site/thumbs/english-sample-paper/3.webp?v=8a17bb7f"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/english-sample-paper/output/english-sample-paper-single.pdf?v=c67339df",
+       "pdf_pages": 4,
+       "pdf_size": "71 kB",
+       "images": [
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-1.png?v=d507d2ff",
+         "thumb": "site/thumbs/english-sample-paper-single/1.webp?v=f8673684"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-2.png?v=e6c1adb0",
+         "thumb": "site/thumbs/english-sample-paper-single/2.webp?v=ee8d9b51"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-3.png?v=66fecebe",
+         "thumb": "site/thumbs/english-sample-paper-single/3.webp?v=33cfd058"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-4.png?v=b0cfe6bb",
+         "thumb": "site/thumbs/english-sample-paper-single/4.webp?v=0321c857"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Q.P. 54302, December 2025 / January 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
      "updated": "3 Dec 2026",
@@ -1166,7 +1217,7 @@
     {
      "title": "Accounting Standards Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "24 Nov 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1249,7 +1300,7 @@
     {
      "title": "Accounting Standards Theory Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "18 Nov 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -1526,7 +1577,7 @@
     {
      "title": "Business Statistics Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "24 Nov 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1841,7 +1892,7 @@
     {
      "title": "Human Resource Development Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "24 Nov 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -1932,7 +1983,7 @@
     {
      "title": "Human Resource Development Theory Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "18 Nov 2026",
      "versions": [
       {
        "label": "Single column, for reading",
@@ -2148,7 +2199,7 @@
     {
      "title": "Personality Development Predicted Questions",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "24 Nov 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
@@ -2238,7 +2289,7 @@
     {
      "title": "Personality Development Theory Bank",
      "answered": "",
-     "updated": "1 Dec 2026",
+     "updated": "18 Nov 2026",
      "versions": [
       {
        "label": "Single column, for reading",
