@@ -1,5 +1,5 @@
 {
- "built": "04 December 2026, 10:29 PM IST",
+ "built": "05 December 2026, 09:27 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -931,6 +931,57 @@
      ]
     },
     {
+     "title": "English Sample Paper",
+     "answered": "Answered: the first four short notes, the first three long answers, the first five terms.",
+     "updated": "5 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/english-sample-paper/output/english-sample-paper.pdf?v=c1085eb3",
+       "pdf_pages": 3,
+       "pdf_size": "52 kB",
+       "images": [
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-1.png?v=953431b3",
+         "thumb": "site/thumbs/english-sample-paper/1.webp?v=fc7344c2"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-2.png?v=52114cc3",
+         "thumb": "site/thumbs/english-sample-paper/2.webp?v=dad5300c"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-page-3.png?v=453a0c53",
+         "thumb": "site/thumbs/english-sample-paper/3.webp?v=b441af40"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/english-sample-paper/output/english-sample-paper-single.pdf?v=3e2bf741",
+       "pdf_pages": 4,
+       "pdf_size": "53 kB",
+       "images": [
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-1.png?v=4ad8845d",
+         "thumb": "site/thumbs/english-sample-paper-single/1.webp?v=024bf553"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-2.png?v=79e4d3e4",
+         "thumb": "site/thumbs/english-sample-paper-single/2.webp?v=241c858a"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-3.png?v=901a257f",
+         "thumb": "site/thumbs/english-sample-paper-single/3.webp?v=895dc0c2"
+        },
+        {
+         "full": "papers/english-sample-paper/output/english-sample-paper-single-page-4.png?v=8805fce4",
+         "thumb": "site/thumbs/english-sample-paper-single/4.webp?v=a114d198"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Q.P. 54302, December 2025 / January 2026",
      "answered": "Answered: first four short notes, first three long answers, and every writing-skills question.",
      "updated": "3 Dec 2026",
@@ -995,6 +1046,21 @@
        "full": "papers/english-model-6-nov-2026/question-paper-2.jpg?v=980ffef3",
        "thumb": "site/thumbs/english-model-6-nov-2026-photos/2.webp?v=7280b6a6",
        "view": "site/thumbs/english-model-6-nov-2026-photos/2-view.webp?v=83c18a26"
+      }
+     ]
+    },
+    {
+     "title": "English Sample Paper (photo)",
+     "photos": [
+      {
+       "full": "papers/english-sample-paper/question-paper-1.jpg?v=b332338d",
+       "thumb": "site/thumbs/english-sample-paper-photos/1.webp?v=6b745452",
+       "view": "site/thumbs/english-sample-paper-photos/1-view.webp?v=f35ecfb4"
+      },
+      {
+       "full": "papers/english-sample-paper/question-paper-2.jpg?v=bcc75b18",
+       "thumb": "site/thumbs/english-sample-paper-photos/2.webp?v=f0df7a3d",
+       "view": "site/thumbs/english-sample-paper-photos/2-view.webp?v=730ce82c"
       }
      ]
     },
