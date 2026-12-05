@@ -190,7 +190,7 @@ S4 = [
 LESSONS = [dict(n=2, id="ca-profit-prior", file="corporate-accounting-2-profit-prior-to-incorporation",
                 title="Corporate Accounting · Profit Prior to Incorporation",
                 map=["Idea", "Bases", "Ratios", "Sources Ltd", "Try it", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="Profit prior to incorporation: 5 and 10 marks", section="Idea", theme="sky", els=[
    dict(id="hd", kind="head", t="Profit Prior to Incorporation", x=640, y=80, size=48),
    dict(id="c1", kind="card", title="5 marks", body="Time ratio + sales ratio<br>(December 2025 paper)", x=420, y=250, w=380, color=BLUE),

@@ -142,7 +142,7 @@ SS4 = [
 LESSONS = [dict(n=4, id="ca-shares", file="corporate-accounting-4-valuation-of-shares",
                 title="Corporate Accounting · Valuation of Shares",
                 map=["Idea", "Net assets", "Spandu Ltd", "Try it", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="Valuation of shares: 5 and 10 marks", section="Idea", theme="sky", els=[
    dict(id="hd", kind="head", t="Valuation of Shares", x=640, y=80, size=50),
    dict(id="m1", kind="card", title="Net asset (intrinsic)", body="what the share OWNS<br>net assets ÷ shares", x=260, y=260, w=340, color=BLUE),

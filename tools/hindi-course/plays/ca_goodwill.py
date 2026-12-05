@@ -64,7 +64,7 @@ S2 = [
 LESSONS = [dict(n=3, id="ca-goodwill", file="corporate-accounting-3-goodwill",
                 title="Corporate Accounting · Valuation of Goodwill",
                 map=["Idea", "Super profit", "Average profit", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="What is goodwill worth?", section="Idea", theme="gold", els=[
    dict(id="hd", kind="head", t="Valuation of Goodwill", x=640, y=80, size=50),
    dict(id="a", kind="card", title="Shop A", body="capital 40 lakh<br>earns 4 lakh (normal 10%)", x=360, y=250, w=380, color=GREY),

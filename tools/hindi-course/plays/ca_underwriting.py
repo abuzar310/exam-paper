@@ -304,7 +304,7 @@ S4 = [
 LESSONS = [dict(n=1, id="ca-underwriting", file="corporate-accounting-1-underwriting",
                 title="Corporate Accounting · Underwriting: Liability of Underwriters",
                 map=["Idea", "Method", "Arun Ltd", "Try it", "Surya Ltd", "Try it", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="Underwriting problems: 5 and 10 marks", section="Idea", theme="sky", els=[
    dict(id="hd", kind="head", t="Liability of Underwriters", x=640, y=80, size=50),
    dict(id="c1", kind="card", title="5 marks", body="Arun Ltd · marked + unmarked<br>(December 2025 paper)", x=420, y=250, w=380, color=BLUE),

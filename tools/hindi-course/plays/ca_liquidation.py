@@ -112,7 +112,7 @@ S3 = [
 LESSONS = [dict(n=6, id="ca-liquidation", file="corporate-accounting-6-liquidation",
                 title="Corporate Accounting · Liquidation",
                 map=["Idea", "Remuneration", "Final statement", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="Liquidation: who gets paid first?", section="Idea", theme="gold", els=[
    dict(id="hd", kind="head", t="Liquidation", x=640, y=70, size=50),
    dict(id="o1", kind="chip", t="1 Liquidator's remuneration + expenses", x=640, y=150, color=GREY),

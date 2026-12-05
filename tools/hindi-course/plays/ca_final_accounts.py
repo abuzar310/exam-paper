@@ -141,7 +141,7 @@ S3 = [
 LESSONS = [dict(n=5, id="ca-final-accounts", file="corporate-accounting-5-final-accounts",
                 title="Corporate Accounting · Company Final Accounts (Schedule III)",
                 map=["Idea", "P&L", "Balance Sheet", "Try it", "Mistakes"],
-                lang="en-IN", pace=1.05, speaker="shreya", temperature=0.8, slides=[
+                lang="en-IN", pace=0.9, slides=[
  dict(kind="scene", title="Company final accounts: 5 and 10 marks", section="Idea", theme="sky", els=[
    dict(id="hd", kind="head", t="Final Accounts · Schedule III", x=640, y=80, size=48),
    dict(id="c1", kind="card", title="5 marks", body="Statement of Profit and Loss<br>ABC Ltd (December 2025)", x=420, y=250, w=380, color=BLUE),
