@@ -25,6 +25,8 @@ TAIL = {  # title endings, best first; the first that keeps the title within 100
                 " | B.Com 3rd Sem English SEP", " | B.Com 3rd Sem English"],
     "Revision": [" | B.Com 3rd Sem Hindi | Davangere University", " | B.Com 3rd Sem Hindi", ""],
     "Overview": [" | Davangere University SEP", " | Davangere University", ""],
+    "Corporate Accounting": [" | B.Com 3rd Sem Corporate Accounting | Davangere University",
+                             " | B.Com 3rd Sem Corporate Accounting", " | B.Com 3rd Sem SEP", " | B.Com 3rd Sem"],
 }
 COMMON = ["Davangere University", "Davangere University B.Com 3rd Sem", "B.Com 3rd Sem SEP syllabus",
           "Davanagere University", "BBA 3rd sem"]
@@ -303,6 +305,69 @@ COURSES = {
                  full="hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4",
                  tags=["Anuvad Hindi", "अनुवाद", "Hindi exam tips"]),
         ]),
+    "papers/corporate-accounting-problems-animated": dict(
+        subject="Corporate Accounting", lang="en", page="corporate-accounting-problems",
+        who="For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).",
+        old_titles=[],
+        playlist="B.Com 3rd Sem Corporate Accounting: Problems Solved Step by Step | Davangere University",
+        playlist_lines=[
+            "Every type of Corporate Accounting problem for B.Com 3rd semester (SEP, Davangere University), solved step "
+            "by step on an answer sheet in simple English: underwriting, profit prior to incorporation, goodwill, "
+            "valuation of shares, company final accounts and liquidation.",
+            "The 2025 paper's problems and predicted ones, with pause-and-try questions and the mistakes that lose "
+            "marks. Chapters in every video."],
+        hashtags="#BCom3rdSem #DavangereUniversity #CorporateAccounting",
+        tags=["B.Com 3rd Sem Corporate Accounting", "Corporate Accounting problems", "Corporate Accounting B.Com",
+              "BCom 3rd semester corporate accounting", "Corporate Accounting SEP"],
+        lessons=[
+            dict(head="Underwriting of Shares Problems: Net Liability Solved",
+                 lines=["Underwriting of shares problems solved step by step for B.Com 3rd Sem Corporate Accounting, "
+                        "SEP, Davangere University.",
+                        "Inside: what underwriting is, the 5-step method with a check, gross liability, marked and "
+                        "unmarked applications, firm underwriting and surplus, then four problems on the answer sheet: "
+                        "Arun Ltd (2025 paper, 5 marks), Q82, Surya Ltd (2025 paper, 10 marks) and Q98."],
+                 tags=["Underwriting of shares problems", "Underwriting problems", "liability of underwriters",
+                       "net liability of underwriters", "firm underwriting", "marked and unmarked applications"]),
+            dict(head="Profit Prior to Incorporation Problems: Time & Sales Ratio",
+                 lines=["Profit prior to incorporation problems solved step by step for B.Com 3rd Sem Corporate "
+                        "Accounting, SEP, Davangere University.",
+                        "Inside: the pre- and post-incorporation periods, which items go by time ratio, sales ratio or "
+                        "post only, then Q55 (2025 paper, 5 marks, with its misprint explained), Q83, Sources Ltd "
+                        "(2025 paper, 10 marks) and Sunrise Ltd, each statement in the exam format."],
+                 tags=["Profit prior to incorporation problems", "profit prior to incorporation", "time ratio sales ratio",
+                       "pre incorporation profit", "post incorporation profit"]),
+            dict(head="Valuation of Goodwill Problems: Super Profit & Average Profit",
+                 lines=["Valuation of goodwill problems solved step by step for B.Com 3rd Sem Corporate Accounting, SEP, "
+                        "Davangere University.",
+                        "Inside: what goodwill is, the super profit method and the average profit method, XYZ Ltd "
+                        "(2025 paper, 5 marks) and Q84, and the mistakes that lose marks."],
+                 tags=["Valuation of goodwill problems", "goodwill super profit method", "goodwill average profit method",
+                       "valuation of goodwill", "years purchase of super profit"]),
+            dict(head="Valuation of Shares Problems: Net Asset, Yield & Fair Value",
+                 lines=["Valuation of shares problems solved step by step for B.Com 3rd Sem Corporate Accounting, SEP, "
+                        "Davangere University.",
+                        "Inside: net asset (intrinsic) value, partly paid shares with a notional call, yield value and "
+                        "fair value: Q53 (2025 paper, 5 marks), Q85, Spandu Ltd (2025 paper, 10 marks, all three "
+                        "methods) and Q100."],
+                 tags=["Valuation of shares problems", "net asset method", "intrinsic value of shares",
+                       "yield method valuation of shares", "fair value of shares"]),
+            dict(head="Company Final Accounts Problems: P&L and Balance Sheet (Schedule III)",
+                 lines=["Company final accounts problems solved step by step for B.Com 3rd Sem Corporate Accounting, "
+                        "SEP, Davangere University.",
+                        "Inside: the Statement of Profit and Loss and the Balance Sheet in the Schedule III vertical "
+                        "form, where each item goes, working notes, ABC Ltd (2025 paper, 5 marks) and Rohit Ltd (2025 "
+                        "paper, 10 marks), plus one more Balance Sheet to try."],
+                 tags=["Company final accounts problems", "Schedule III balance sheet", "statement of profit and loss",
+                       "final accounts of companies", "vertical balance sheet"]),
+            dict(head="Liquidation Problems: Liquidator's Remuneration & Final Statement",
+                 lines=["Liquidation of companies problems solved step by step for B.Com 3rd Sem Corporate Accounting, "
+                        "SEP, Davangere University.",
+                        "Inside: the order of payment, the liquidator's remuneration on assets realised and on "
+                        "unsecured creditors (the 104 trick), Q57 (2025 paper, 5 marks), Q86 and a full Liquidator's "
+                        "Final Statement of Account (Q102, 10 marks)."],
+                 tags=["Liquidation problems", "liquidator's remuneration", "liquidator's final statement of account",
+                       "liquidation of companies", "order of payment in liquidation"]),
+        ]),
 }
 
 
@@ -357,7 +422,7 @@ def main():
             title = title_for(head, TAIL[m.get("tail", cfg["subject"])])
             ch = chapters.get(base, [])
             parts = ["\n".join(x.replace("{minutes}", mins) for x in m["lines"]),
-                     f"Lesson {i + 1} of {n} · {WHO}"]
+                     f"Lesson {i + 1} of {n} · {cfg.get('who', WHO)}"]
             if m.get("full"):
                 parts.append(f"Full animated lesson with every exam answer: {{video:papers/{m['full']}}}")
             if ch:

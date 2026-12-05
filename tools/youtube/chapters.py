@@ -153,6 +153,34 @@ CHAPTERS = {
         (10, "Part 3: the invitation and the train"), (15, "Part 4: Masur station"), (19, "Part 5: no cart for Mahars"),
         (23, "Part 6: the dry river and the night"), (29, "Part 7: the toll hut"), (34, "Part 8: Goregaon at last"),
         (36, "Part 9: an indelible impression"), (42, "Recap and exam answers")]),
+    # Corporate Accounting problem videos (5 Dec 2026): --work /home/user/render (one m-<topic> folder per render)
+    "corporate-accounting-1-underwriting": ("m-underwriting/work/ca-underwriting", [
+        (0, "Underwriting problems: 5 and 10 marks"), (1, "What is underwriting?"), (2, "Five words you must know"),
+        (3, "The method: 5 steps + 1 check"), (4, "Arun Ltd (Dec 2025, 5 marks)"), (5, "Try it: Q82 (5 marks)"),
+        (7, "Firm underwriting and surplus"), (8, "Surya Ltd (Dec 2025, 10 marks)"), (9, "Try it: Q98 (10 marks)"),
+        (11, "Mistakes that lose marks"), (12, "Recap")]),
+    "corporate-accounting-2-profit-prior-to-incorporation": ("m-profit_prior/work/ca-profit-prior", [
+        (0, "Profit prior to incorporation: 5 and 10 marks"), (1, "Pre and post incorporation"),
+        (2, "Which ratio for which item"), (3, "Q55 time ratio (Dec 2025, 5 marks)"),
+        (4, "Q83 time and sales ratio (5 marks)"), (5, "Sources Ltd (Dec 2025, 10 marks)"),
+        (7, "Try it: Sunrise Ltd (10 marks)"), (9, "Mistakes that lose marks"), (10, "Recap")]),
+    "corporate-accounting-3-goodwill": ("m-goodwill/work/ca-goodwill", [
+        (0, "What is goodwill?"), (1, "Two methods, two formulas"), (2, "XYZ Ltd super profit (Dec 2025, 5 marks)"),
+        (3, "Try it: average profit method (Q84)"), (5, "Mistakes that lose marks")]),
+    "corporate-accounting-4-valuation-of-shares": ("m-shares/work/ca-shares", [
+        (0, "Valuation of shares: 5 and 10 marks"), (1, "Net asset method in 4 steps"),
+        (2, "Q53 partly paid shares (Dec 2025, 5 marks)"), (3, "Q85 net asset method (5 marks)"), (4, "The yield method"),
+        (5, "Spandu Ltd: three methods (Dec 2025, 10 marks)"), (6, "Try it: Q100 (10 marks)"),
+        (8, "Mistakes that lose marks")]),
+    "corporate-accounting-5-final-accounts": ("m-final_accounts/work/ca-final-accounts", [
+        (0, "Company final accounts: 5 and 10 marks"), (1, "Statement of P&L: the order"),
+        (2, "ABC Ltd P&L (Dec 2025, 5 marks)"), (3, "Balance Sheet: where each item goes"),
+        (4, "Rohit Ltd Balance Sheet (Dec 2025, 10 marks)"), (5, "Try it: Q101 Balance Sheet (10 marks)"),
+        (7, "Mistakes that lose marks")]),
+    "corporate-accounting-6-liquidation": ("m-liquidation/work/ca-liquidation", [
+        (0, "Who gets paid first?"), (1, "Liquidator's remuneration: the 104 trick"),
+        (2, "Q57 remuneration (Dec 2025, 5 marks)"), (3, "Try it: Q86 (5 marks)"),
+        (5, "Q102 Liquidator's Final Statement (10 marks)"), (6, "Mistakes that lose marks")]),
     "english-6-commercial-terms": ("eng/work/eng-terms", [
         (0, "Commercial terms: the easy 5 marks"), (1, "Selling and buying: catalogue, quotation, invoice…"),
         (3, "Office: agenda, dunning letters, warranty…"), (5, "Shipping: bill of lading, FOB, FOR, demurrage, tariff"),

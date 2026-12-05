@@ -5,6 +5,7 @@ python3 tools/youtube/upload.py --whoami                        (checks the toke
 python3 tools/youtube/upload.py --dry-run                       (prints what it would do; touches no network)
 python3 tools/youtube/upload.py --privacy unlisted              (or public / private)
 python3 tools/youtube/upload.py --only hindi-plays,hindi-essays (just these playlists, by course id)
+python3 tools/youtube/upload.py --publish-at 2026-12-06T04:30:00Z (new uploads stay private and go public then)
 python3 tools/youtube/upload.py --channel channel.json          (also sets the channel description and keywords)
 python3 tools/youtube/upload.py --prune-playlists               (also removes playlist items that are not this
                                                                  manifest's uploads, e.g. the old 720p copies)
@@ -187,8 +188,9 @@ def snippet(v, pid, st):
             "categoryId": CATEGORY, "defaultLanguage": v.get("lang", "en"), "defaultAudioLanguage": v.get("lang", "en")}
 
 
-def upload_video(v, sn, privacy):
-    meta = {"snippet": sn, "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "embeddable": True}}
+def upload_video(v, sn, privacy, publish_at=None):
+    status = {"privacyStatus": "private", "publishAt": publish_at} if publish_at else {"privacyStatus": privacy}
+    meta = {"snippet": sn, "status": status | {"selfDeclaredMadeForKids": False, "embeddable": True}}
     blob = open(video(v["file"]), "rb").read()
     size = len(blob)
     _, h, _ = call("POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", meta,
@@ -351,6 +353,7 @@ def main():
     ap.add_argument("--channel", help="channel.json: set the channel description and keywords (brandingSettings)")
     ap.add_argument("--prune-playlists", action="store_true", help="remove playlist items that are not manifest videos")
     ap.add_argument("--video-dir", help="folder with the video files to upload, matched by file name (e.g. the 1080p renders)")
+    ap.add_argument("--publish-at", help="schedule new uploads: private until this UTC time (RFC 3339), then public")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--whoami", action="store_true")
     ap.add_argument("--login", metavar="CLIENT_SECRET_JSON", help="one-time sign-in on your own PC; later runs need no token")
@@ -400,9 +403,9 @@ def main():
                 if not long_ok and seconds(video(f)) > LONG:
                     skipped.append(v["title"]); continue
                 t = time.time()
-                vid, priv = upload_video(v, sn, a.privacy)
+                vid, priv = upload_video(v, sn, a.privacy, a.publish_at)
                 st["videos"][f], st["meta"][f] = vid, digest(sn); save()
-                print(f"uploaded ({priv}, {time.time() - t:.0f}s)  https://youtu.be/{vid}  {v['title'][:60]}", flush=True)
+                print(f"uploaded ({priv}{', public at ' + a.publish_at if a.publish_at else ''}, {time.time() - t:.0f}s)  https://youtu.be/{vid}  {v['title'][:60]}", flush=True)
             elif st["meta"].get(f) != digest(sn):
                 update_video(st["videos"][f], sn)
                 st["meta"][f] = digest(sn); save()
