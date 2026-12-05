@@ -33,7 +33,13 @@
   "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "Hi5uYI7NiV4",
   "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "_LPaCfSYOsQ",
   "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "XFwbzeGugWo",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4B55NKeqQkI"
+  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4B55NKeqQkI",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-1-underwriting.mp4": "y36fQVcKHPA",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-2-profit-prior-to-incorporation.mp4": "Nd-skKVM8w0",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "WgRZGE-B9Mc",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "MXtlvdHqFwA",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "Ur6uYjPLUU0",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "H7y529pICy4"
  },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
@@ -43,7 +49,8 @@
   "B.Com 3rd Sem Hindi: Ekanki Kunj (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) All 6 Plays Summary | Davangere University SEP": "PLajwz14fLJ_8",
   "B.Com 3rd Sem Hindi Nibandh & Anuvad: Bank, Kar, Bima, Kutir Udyog, NEP | Davangere University SEP": "PLPgTB3Je8Knc",
   "B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University": "PLcdgGwMwNPqE",
-  "B.Com 3rd Sem Hindi Quick Revision: 11 Short Lessons | Davangere University SEP": "PLcvZMDZIgs7o"
+  "B.Com 3rd Sem Hindi Quick Revision: 11 Short Lessons | Davangere University SEP": "PLcvZMDZIgs7o",
+  "B.Com 3rd Sem Corporate Accounting: Problems Solved Step by Step | Davangere University": "PLKAzmq0Srtcc"
  },
  "added": [
   "PLajwz14fLJ_8:O7vFNItVgXw",
@@ -80,19 +87,27 @@
   "PLcdgGwMwNPqE:c0V6oJVmApM",
   "PLcdgGwMwNPqE:_LPaCfSYOsQ",
   "PLcdgGwMwNPqE:XFwbzeGugWo",
-  "PLcdgGwMwNPqE:4B55NKeqQkI"
+  "PLcdgGwMwNPqE:4B55NKeqQkI",
+  "PLKAzmq0Srtcc:y36fQVcKHPA",
+  "PLKAzmq0Srtcc:Nd-skKVM8w0",
+  "PLKAzmq0Srtcc:WgRZGE-B9Mc",
+  "PLKAzmq0Srtcc:MXtlvdHqFwA",
+  "PLKAzmq0Srtcc:Ur6uYjPLUU0",
+  "PLKAzmq0Srtcc:H7y529pICy4"
  ],
  "playlist_ids": {
   "hindi-plays": "PLajwz14fLJ_8",
   "hindi-essays": "PLPgTB3Je8Knc",
   "english-lessons": "PLcdgGwMwNPqE",
-  "hindi-preparation": "PLcvZMDZIgs7o"
+  "hindi-preparation": "PLcvZMDZIgs7o",
+  "corporate-accounting-problems": "PLKAzmq0Srtcc"
  },
  "playlist_meta": {
   "hindi-plays": "15c851e21abd60ab",
   "hindi-essays": "0537f271b718ded2",
   "english-lessons": "4ea572788930f0ea",
-  "hindi-preparation": "69a41054ea94d975"
+  "hindi-preparation": "69a41054ea94d975",
+  "corporate-accounting-problems": "18359430a2395713"
  },
  "meta": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "205922c0235eff50",
@@ -128,7 +143,13 @@
   "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "b110678f46d89f71",
   "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "de8b3285072b7f91",
   "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "3e5fd8672e6ac261",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "44046f5e189be1f1"
+  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "44046f5e189be1f1",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-1-underwriting.mp4": "61facef608808032",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-2-profit-prior-to-incorporation.mp4": "e9b86f56b6cfab15",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "ae18e17d67e22a5e",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "46bb4f4c01bc78ca",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "b033cc47c12773ca",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "160625e86704f01d"
  },
  "thumbs": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "671b209e252de398",
@@ -164,7 +185,13 @@
   "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4": "0ed51f07da5bd9eb",
   "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4": "ea9c0acff73922c1",
   "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4": "900db87e695546c4",
-  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4919ee29daa3ed2e"
+  "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4": "4919ee29daa3ed2e",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-1-underwriting.mp4": "13620e02c8d451f4",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-2-profit-prior-to-incorporation.mp4": "e0ab9508779faf80",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "437667b2eaa518b3",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "82af732058956eaf",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "00d7206d89cb99b5",
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "db64811ab52630f5"
  },
  "retired": {
   "c0V6oJVmApM": {
