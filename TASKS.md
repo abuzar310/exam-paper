@@ -40,6 +40,7 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## To solve
 
+- **Problem-solving videos, in progress (5 Dec 2026):** his choices: Corporate Accounting first, 6 videos (one per topic), every problem of the topic solved, simple English. Video 1 Underwriting: script `tools/hindi-course/plays/ca_underwriting.py` (Q58 Arun, Q82, Q90 Surya, Q98; numbers computed and asserted in the script); course `papers/corporate-accounting-problems-animated/`. Next: profit prior to incorporation, goodwill, shares, final accounts, liquidation.
 - **Problem-solving videos** (his request, 4 Dec 2026): Business Statistics, Corporate Accounting, Accounting Standards, problems only (no theory). 18 videos planned with the exact questions in `HANDOFF.md`; not started, waits for his go and more Sarvam keys. Suggested first: Statistics 1 (mean, median, mode).
 - सूखी डाली: the retaken photos (`notes/hindi/ekanki-kunj-retake.pdf`) are sharper; re-reading its left-hand pages 130–150 would clear most `[?]` marks. Optional: every exam line was already read clearly.
 - Predicted papers made for all subjects (HRD, Corporate Accounting, Personality Development, English, Business Statistics, Accounting Standards, Hindi).
