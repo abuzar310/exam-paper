@@ -46,6 +46,8 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## Done
 
+- 2026-12-05 (IST): Owner dashboard reorganised (his request: research how dashboards are made and organise it properly) and deployed untested, at his choice (the browser test with stand-in data was blocked here); he checks it on his phone. Tabs Overview · Students · Content · Visitors · Live · Settings; ranges Today/7/30/90 days; headline numbers with a comparison to the period before; visits per day, busiest hours (new: `dim:<day>:hour`), new students per day; students counted once per name + course, searchable, filterable, sortable, CSV, tap for details and what they opened (new: `act:<visitor>` keeps the last 40 opens for 90 days, action `member`). If it breaks, promote the previous deployment dpl_2dXowZBPBRcp7outWe6mZ2vgAPXn (the last good one).
+
 - 2026-12-05 (IST): The 4 Dec night deploy was made from `main`, which did not have the last session's work (branch `claude/stoic-newton-wbb6b2`: owner dashboard at #/admin, uncensored Kirubunkal full story, Kirubunkal in 20 minutes), so it took them off bcom3 for a few hours. Merged that branch into `claude/inspiring-brown-95x7a0` and redeployed: dashboard and both Kirubunkal videos back. Visit counts live in Upstash Redis and were kept; visits during the gap were not counted (Discord alerts still went). Lesson: before any deploy, check the live deployment's branch (Vercel API, meta.githubCommitRef) and merge it first.
 
 - 2026-12-04 (IST, night): bcom3.vercel.app deployed (his word): the three English full-story videos and their YouTube buttons are live (deployment READY, all three files in it).
