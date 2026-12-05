@@ -145,7 +145,7 @@ svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:vi
 .sheet .sln.b{{font-weight:700}} .sheet .sln.c{{text-align:center}} .sheet .sln.r{{text-align:right}}
 .sheet .tx{{display:inline-block}} .sheet .tx.two{{display:flex;justify-content:space-between;width:100%}}
 .sheet .tx.row{{display:grid;grid-template-columns:58% 22% 20%;width:100%}} .sheet .tx.row span{{overflow:hidden;text-overflow:clip}}
-.sheet .tx.row.row4{{grid-template-columns:40% 20% 20% 20%}} .sheet .tx.row.row4 span+span{{text-align:right;padding-right:16px}}
+.sheet .tx.row.row2{{grid-template-columns:68% 32%}} .sheet .tx.row.row2 span+span{{text-align:right;padding-right:16px}} .sheet .tx.row.row4{{grid-template-columns:40% 20% 20% 20%}} .sheet .tx.row.row4 span+span{{text-align:right;padding-right:16px}}
 .sheet .sln.tot .tx{{border-top:2px solid #1b2f7a;border-bottom:4px double #1b2f7a}} .sheet .sln.box .tx{{border:2.5px solid #c0392b;border-radius:6px;padding:0 10px;color:#9b1c1c}}
 .sheet .sln.i{{padding-left:26px}} .sheet .sln.u .tx{{text-decoration:underline}}
 .sheet .pen{{position:absolute;font-size:30px;opacity:0;z-index:4;pointer-events:none;transform:translate(-4px,-6px)}}

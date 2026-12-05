@@ -50,7 +50,7 @@ window.buildScene = async function (tl) {
         const o = typeof L === 'string' ? { t: L } : L;
         const halves = String(o.t).split(' || ');
         const cells = String(o.t).split(' ¦ ');
-        const body = cells.length > 1 ? `<span class="tx row${cells.length > 3 ? ' row4' : ''}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
+        const body = cells.length > 1 ? `<span class="tx row${cells.length > 3 ? ' row4' : cells.length === 2 ? ' row2' : ''}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
           : halves.length > 1 ? `<span class="tx two"><span>${halves[0]}</span><span>${halves[1]}</span></span>` : `<span class="tx">${o.t}</span>`;
         return `<div class="sln ${o.a || ''} ${o.b ? 'b' : ''}" style="height:${rh}px;line-height:${rh}px">${body}</div>`;
       }).join('');
