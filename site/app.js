@@ -734,66 +734,114 @@
     renderDashboard();
   }
 
-  // ---- Owner dashboard (#/admin, signed in): counts kept by api/visit.mjs in Upstash Redis (his request, 4 Dec 2026).
-  let dashDays = 7;
+  // ---- Owner dashboard (#/admin, signed in): counts kept by api/visit.mjs in Upstash Redis (his request, 4 Dec 2026;
+  // reorganised 5 Dec 2026 after reading how analytics dashboards are laid out: the headline numbers first, each with
+  // its period and a comparison; then the trend; then the detail. Tabs, so a phone never scrolls through everything).
+  let dashDays = 7, dashTab = "overview", dash = null, dashAt = 0;
+  const DASH_TABS = [["overview", "Overview"], ["students", "Students"], ["content", "Content"], ["visitors", "Visitors"], ["live", "Live"], ["settings", "Settings"]];
+  const RANGES = [[1, "Today"], [7, "7 days"], [30, "30 days"], [90, "90 days"]];
   const fmtN = (n) => Number(n || 0).toLocaleString("en-IN");
   const ist = (ms, o) => new Date(ms).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", ...o });
+  const dayIST = (ms) => new Date(ms + 5.5 * 3600e3).toISOString().slice(0, 10);
   const ago = (ms) => {
     const m = Math.round((Date.now() - ms) / 60000);
-    return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : ist(ms, { day: "numeric", month: "short" });
+    return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : m < 2880 ? "yesterday" : ist(ms, { day: "numeric", month: "short" });
   };
+  const rangeName = (d) => (d === 1 ? "today" : `the last ${d} days`);
+  const pct = (a, b) => (b ? Math.round((a * 100) / b) : 0);
   const DIM_NAMES = { kind: "Device", os: "System", browser: "Browser", city: "City", ref: "Came from", page: "First page opened", app: "Opened as", net: "Network" };
 
-  function tile(label, value, sub = "") {
-    return `<div class="dash-tile"><p class="dash-tile__label">${esc(label)}</p><p class="dash-tile__value">${esc(value)}</p>${sub ? `<p class="dash-tile__sub">${esc(sub)}</p>` : ""}</div>`;
+  // Change against the period before: an arrow and words, never colour alone.
+  function delta(cur, prev) {
+    const span = dashDays === 1 ? "yesterday" : `the ${dashDays} days before`;
+    if (!prev) return cur ? `new since ${span}` : "";
+    const p = Math.round(((cur - prev) * 100) / prev);
+    return `${p > 0 ? "▲" : p < 0 ? "▼" : "="} ${Math.abs(p)}% vs ${span}`;
+  }
+  function tile(label, value, sub = "", change = "", help = "") {
+    const dir = /^▲/.test(change) ? " is-up" : /^▼/.test(change) ? " is-down" : "";
+    return `<div class="dash-tile"${help ? ` title="${esc(help)}"` : ""}><p class="dash-tile__label">${esc(label)}</p>
+      <p class="dash-tile__value">${esc(value)}</p>${sub ? `<p class="dash-tile__sub">${esc(sub)}</p>` : ""}
+      ${change ? `<p class="dash-tile__delta${dir}">${esc(change)}</p>` : ""}</div>`;
   }
 
-  // Visits per day: one series, bars from the baseline, a tooltip per bar.
-  function dayChart(perDay) {
-    const W = Math.round(Math.max(300, Math.min(720, view.clientWidth || 720))), H = W < 500 ? 180 : 200, pad = { l: 34, r: 8, t: 12, b: 26 };
-    const max = Math.max(4, ...perDay.map((d) => d.visits));
+  // Column chart, one series in the brand colour. Tap or point at a column: its numbers show in the line under the chart
+  // (phones have no hover). A "Numbers" table under every chart gives the same data without the picture.
+  function columns(items, aria, opts = {}) {
+    const W = Math.round(Math.max(300, Math.min(720, view.clientWidth || 720))), H = W < 500 ? 170 : 190, pad = { l: 34, r: 6, t: 10, b: 24 };
+    const max = Math.max(4, ...items.map((d) => d.value));
     const step = Math.pow(10, Math.floor(Math.log10(max)));
-    const top = Math.ceil(max / step) * step;
+    const topV = Math.ceil(max / step) * step;
     const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
-    const bw = iw / perDay.length, gap = Math.min(6, bw * 0.25);
-    const y = (v) => pad.t + ih - (v / top) * ih;
-    const every = Math.ceil(perDay.length / Math.max(3, Math.floor(W / 80)));
-    const grid = [0, top / 2, top].map((v) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}" class="dash-grid"/>
+    const bw = iw / items.length, gap = Math.max(1, Math.min(6, bw * 0.25));
+    const y = (v) => pad.t + ih - (v / topV) * ih;
+    const every = opts.every || Math.ceil(items.length / Math.max(3, Math.floor(W / 70)));
+    const grid = [0, topV / 2, topV].map((v) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}" class="dash-grid"/>
       <text x="${pad.l - 6}" y="${y(v) + 4}" text-anchor="end" class="dash-axis">${fmtN(v)}</text>`).join("");
-    const bars = perDay.map((d, i) => {
-      const x = pad.l + i * bw + gap / 2, h = Math.max(0, pad.t + ih - y(d.visits));
-      const label = ist(new Date(`${d.day}T12:00:00+05:30`).getTime(), { day: "numeric", month: "short" });
-      const tip = `${label}: ${d.visits} visits, ${d.unique} people, ${d.new} new${d.hellos ? `, ${d.hellos} student cards` : ""}`;
-      const r = Math.min(4, (bw - gap) / 2, h);
-      const path = h > 0 ? `M${x},${pad.t + ih} v${-(h - r)} q0,${-r} ${r},${-r} h${bw - gap - 2 * r} q${r},0 ${r},${r} v${h - r} z` : "";
-      return `<g class="dash-bar"><title>${esc(tip)}</title>
+    const bars = items.map((d, i) => {
+      const x = pad.l + i * bw + gap / 2, w = Math.max(1, bw - gap), h = Math.max(0, pad.t + ih - y(d.value));
+      const r = Math.min(4, w / 2, h);
+      const path = h > 0 ? `M${x},${pad.t + ih} v${-(h - r)} q0,${-r} ${r},${-r} h${w - 2 * r} q${r},0 ${r},${r} v${h - r} z` : "";
+      return `<g class="dash-bar" data-tip="${esc(d.tip)}" tabindex="-1">
         <rect x="${pad.l + i * bw}" y="${pad.t}" width="${bw}" height="${ih}" fill="transparent"/>
         ${path ? `<path d="${path}"/>` : ""}
-        ${i % every === 0 || i === perDay.length - 1 ? `<text x="${x + (bw - gap) / 2}" y="${H - 8}" text-anchor="middle" class="dash-axis">${esc(label)}</text>` : ""}</g>`;
+        ${i % every === 0 || i === items.length - 1 ? `<text x="${x + w / 2}" y="${H - 7}" text-anchor="middle" class="dash-axis">${esc(d.label)}</text>` : ""}</g>`;
     }).join("");
-    return `<svg class="dash-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Visits per day">${grid}${bars}</svg>`;
+    const table = `<details class="dash-numbers"><summary>Numbers</summary><div class="dash-table-wrap"><table class="dash-table">
+      <tbody>${items.map((d) => `<tr><td>${esc(d.tip.split(":")[0])}</td><td>${esc(d.tip.split(": ").slice(1).join(": "))}</td></tr>`).join("")}</tbody></table></div></details>`;
+    return `<figure class="dash-fig"><svg class="dash-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">${grid}${bars}</svg>
+      <figcaption class="dash-cap" aria-live="polite">${esc(opts.hint || "Tap a column for its numbers.")}</figcaption>${table}</figure>`;
   }
 
-  function barList(rows, unit = "") {
+  function barList(rows, more = 0) {
     if (!rows.length) return '<p class="empty">Nothing yet.</p>';
-    const max = rows[0][1] || 1;
+    const max = Math.max(...rows.map((r) => r[1])) || 1;
     return `<ol class="dash-list">${rows.map(([k, n]) => `<li>
-      <span class="dash-list__name">${esc(k)}</span><span class="dash-list__n">${fmtN(n)}${unit}</span>
-      <span class="dash-list__bar" style="width:${Math.max(2, (n / max) * 100)}%"></span></li>`).join("")}</ol>`;
+      <span class="dash-list__name">${esc(k)}</span><span class="dash-list__n">${fmtN(n)}</span>
+      <span class="dash-list__bar" style="width:${Math.max(2, (n / max) * 100)}%"></span></li>`).join("")}</ol>
+      ${more ? `<p class="dash-more">and ${fmtN(more)} more</p>` : ""}`;
+  }
+  const ranked = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]);
+
+  // One student can use the site on two devices (two visitor ids): the same name and course is one student.
+  function students(members) {
+    const g = new Map();
+    for (const m of members) {
+      const k = `${String(m.name).trim().toLowerCase().replace(/\s+/g, " ")}|${m.course}`;
+      let s = g.get(k);
+      if (!s) g.set(k, (s = { name: m.name, course: m.course, college: m.college, place: m.place, device: m.device, visits: 0, last: 0, first: 0, ids: [] }));
+      s.visits += Number(m.visits) || 0;
+      if (m.last > s.last) { s.last = m.last; s.place = m.place; s.device = m.device; if (m.college) s.college = m.college; }
+      if (m.first && (!s.first || m.first < s.first)) s.first = m.first;
+      s.ids.push(m.id);
+    }
+    return [...g.values()];
   }
 
-  function membersTable(list, q) {
-    const f = q.trim().toLowerCase();
-    const rows = f ? list.filter((m) => `${m.name} ${m.course} ${m.college} ${m.place}`.toLowerCase().includes(f)) : list;
+  let stuFilter = "all", stuSort = "last", stuQuery = "";
+  function studentRows(list) {
+    const f = stuQuery.trim().toLowerCase(), week = Date.now() - 7 * 86400e3;
+    let rows = list.filter((s) => (stuFilter === "all" || (stuFilter === "week" ? s.last >= week : s.course === stuFilter))
+      && (!f || `${s.name} ${s.course} ${s.college} ${s.place}`.toLowerCase().includes(f)));
+    const by = { last: (a, b) => b.last - a.last, visits: (a, b) => b.visits - a.visits, new: (a, b) => b.first - a.first,
+      name: (a, b) => a.name.localeCompare(b.name) }[stuSort];
+    rows = rows.sort(by);
     if (!rows.length) return '<p class="empty">No student matches.</p>';
-    return `<div class="dash-table-wrap"><table class="dash-table">
-      <thead><tr><th>Name</th><th>Course</th><th>College</th><th>Place</th><th>Visits</th><th>Last seen</th><th>Joined</th></tr></thead>
-      <tbody>${rows.map((m) => `<tr><td>${esc(m.name)}</td><td>${esc(m.course)}</td><td>${esc(m.college || "–")}</td><td>${esc(m.place || "–")}</td>
-        <td class="num">${fmtN(m.visits)}</td><td>${esc(ago(m.last))}</td><td>${m.first ? esc(ist(m.first, { day: "numeric", month: "short" })) : "–"}</td></tr>`).join("")}</tbody>
-    </table></div>`;
+    return `<p class="dash-more">${fmtN(rows.length)} shown</p><ul class="dash-people">${rows.map((s) => `<li><details class="dash-person" data-ids="${esc(s.ids.join(","))}">
+      <summary><span class="dash-person__dot" aria-hidden="true">${esc([...s.name.trim()][0] || "?").toUpperCase()}</span>
+        <span class="dash-person__main"><strong>${esc(s.name)}</strong><span>${esc([s.course, s.college || "College not given"].join(" · "))}</span></span>
+        <span class="dash-person__side"><span>${fmtN(s.visits)} visit${s.visits === 1 ? "" : "s"}</span><span>${esc(ago(s.last))}</span></span></summary>
+      <dl class="dash-facts">
+        <div><dt>Place</dt><dd>${esc(s.place || "Unknown")}</dd></div>
+        <div><dt>Device</dt><dd>${esc(s.device || "Unknown")}${s.ids.length > 1 ? ` (and ${s.ids.length - 1} more device${s.ids.length > 2 ? "s" : ""})` : ""}</dd></div>
+        <div><dt>Joined</dt><dd>${s.first ? esc(ist(s.first, { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" })) : "Unknown"}</dd></div>
+        <div><dt>Last seen</dt><dd>${esc(ist(s.last, { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }))}</dd></div>
+      </dl>
+      <div class="dash-act"><p class="loading">Loading what they opened…</p></div>
+    </details></li>`).join("")}</ul>`;
   }
 
-  function membersCsv(list) {
+  function studentsCsv(list) {
     const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
     const lines = [["Name", "Course", "College", "Place", "Device", "Visits", "Last seen", "Joined"].map(cell).join(",")]
       .concat(list.map((m) => [m.name, m.course, m.college, m.place, m.device, m.visits, ist(m.last), m.first ? ist(m.first) : ""].map(cell).join(",")));
@@ -804,77 +852,251 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
 
-  async function renderDashboard() {
+  function recentList(rows) {
+    if (!rows.length) return '<p class="empty">No visits in this list.</p>';
+    return `<ol class="dash-recent">${rows.map((r) => `<li>
+      <span class="dash-recent__when">${esc(ist(r.t, { hour: "numeric", minute: "2-digit" }))}<small>${esc(ago(r.t))}</small></span>
+      <span class="dash-recent__who">${esc(r.who || `Visitor ${r.id}`)}${r.hello ? "" : r.visit > 1 ? ` · visit ${fmtN(r.visit)}` : " · first visit"}</span>
+      <span class="dash-recent__what">${esc([r.page, r.place, r.device, r.ref].filter(Boolean).join(" · "))}</span></li>`).join("")}</ol>`;
+  }
+
+  // Everything the tabs need, worked out once per load.
+  function dashModel(d) {
+    const sum = (k) => d.perDay.reduce((n, x) => n + x[k], 0);
+    const all = students(d.members);
+    const start = new Date(`${d.perDay[0].day}T00:00:00+05:30`).getTime();
+    const week = Date.now() - 7 * 86400e3;
+    const joinedPerDay = Object.fromEntries(d.perDay.map((p) => [p.day, 0]));
+    all.forEach((s) => { if (s.first) { const k = dayIST(s.first); if (k in joinedPerDay) joinedPerDay[k]++; } });
+    const courses = {}, colleges = {};
+    all.forEach((s) => {
+      courses[s.course] = (courses[s.course] || 0) + 1;
+      const c = (s.college || "Not given").trim().replace(/\s+/g, " ");
+      const key = Object.keys(colleges).find((x) => x.toLowerCase() === c.toLowerCase()) || c;
+      colleges[key] = (colleges[key] || 0) + 1;
+    });
+    const live = d.recent.filter((r) => !r.hello && Date.now() - r.t < 30 * 60e3);
+    return {
+      visits: sum("visits"), newPeople: sum("new"), all, courses, colleges, joinedPerDay,
+      joined: all.filter((s) => s.first >= start).length, activeWeek: all.filter((s) => s.last >= week).length,
+      today: d.perDay[d.perDay.length - 1], live, liveIds: new Set(live.map((r) => r.id)),
+      todayStudents: new Set(d.recent.filter((r) => r.who && dayIST(r.t) === dayIST(Date.now())).map((r) => r.who)).size,
+    };
+  }
+
+  const dayLabel = (day) => ist(new Date(`${day}T12:00:00+05:30`).getTime(), { day: "numeric", month: "short" });
+  const hourLabel = (h) => `${h % 12 || 12}${h < 12 ? "am" : "pm"}`;
+
+  function tabOverview(d, m) {
+    const rate = pct(m.all.length, d.uniqueAll);
+    const busiest = d.hours.indexOf(Math.max(...d.hours));
+    return `
+      <div class="dash-tiles">
+        ${tile("People", fmtN(d.uniqueRange), rangeName(d.days), delta(d.uniqueRange, d.before.unique), "Different devices that opened the site. One person on a phone and a laptop counts twice.")}
+        ${tile("Visits", fmtN(m.visits), rangeName(d.days), delta(m.visits, d.before.visits), "One visit is one browser session; a reload within 10 minutes is not counted again.")}
+        ${tile("Students with a name", fmtN(m.all.length), `${fmtN(m.joined)} new in ${rangeName(d.days)}`, "", "Everyone who filled in the Who's studying today? card, counted once per name and course.")}
+        ${tile("Gave their name", `${rate}%`, `${fmtN(m.all.length)} of ${fmtN(d.uniqueAll)} people ever`, "", "Students with a name, out of every device that has ever opened the site.")}
+      </div>
+      <p class="dash-today"><strong>Today</strong> ${fmtN(m.today.visits)} visits · ${fmtN(m.today.unique)} people · ${fmtN(m.todayStudents)} named students ·
+        <button type="button" class="linkish" data-tab="live">${fmtN(m.live.length)} in the last 30 min</button></p>
+
+      <section class="section" aria-labelledby="h-trend">
+        <h2 id="h-trend">Visits per day</h2>
+        ${columns(d.perDay.map((p) => ({ value: p.visits, label: dayLabel(p.day),
+          tip: `${dayLabel(p.day)}: ${fmtN(p.visits)} visits, ${fmtN(p.unique)} people, ${fmtN(p.new)} new${p.hellos ? `, ${fmtN(p.hellos)} student cards` : ""}` })), "Visits per day")}
+      </section>
+
+      <section class="section" aria-labelledby="h-hours">
+        <h2 id="h-hours">Busiest hours</h2>
+        <p class="section__hint">${d.hours.some(Boolean) ? `Visits by hour of the day, India time, ${rangeName(d.days)}. Busiest: ${hourLabel(busiest)} to ${hourLabel((busiest + 1) % 24)}. A good time to post a new paper or video.` : "Counted from 5 December 2026; the first visits will show here."}</p>
+        ${columns(d.hours.map((v, h) => ({ value: v, label: hourLabel(h), tip: `${hourLabel(h)} to ${hourLabel((h + 1) % 24)}: ${fmtN(v)} visits` })), "Visits by hour of the day", { every: 6 })}
+      </section>
+
+      <div class="dash-grid2">
+        <section class="dash-card"><h3>Most opened</h3>${barList(d.popular.slice(0, 5))}
+          <button type="button" class="btn btn--small" data-tab="content">All content</button></section>
+        <section class="dash-card"><h3>Newest students</h3>${m.all.length ? `<ol class="dash-list">${[...m.all].sort((a, b) => b.first - a.first).slice(0, 5).map((s) => `<li>
+          <span class="dash-list__name">${esc(s.name)} <span class="dash-list__n">${esc([s.course, s.college].filter(Boolean).join(" · "))}</span></span>
+          <span class="dash-list__n">${s.first ? esc(ago(s.first)) : ""}</span></li>`).join("")}</ol>` : '<p class="empty">Nobody has filled in the card yet.</p>'}
+          <button type="button" class="btn btn--small" data-tab="students">All students</button></section>
+      </div>`;
+  }
+
+  function tabStudents(d, m) {
+    const chips = [["all", "All"], ["B.Com", "B.Com"], ["BBA", "BBA"], ["week", "Came this week"]];
+    return `
+      <div class="dash-tiles">
+        ${tile("Students", fmtN(m.all.length), "gave their name")}
+        ${tile("New", fmtN(m.joined), rangeName(d.days))}
+        ${tile("Came back this week", fmtN(m.activeWeek), `${pct(m.activeWeek, m.all.length)}% of students`)}
+        ${tile("Without a name", fmtN(Math.max(0, d.uniqueAll - m.all.length)), "people who skipped the card")}
+      </div>
+      <div class="dash-grid2">
+        <section class="dash-card"><h3>Course</h3>${barList(ranked(m.courses))}</section>
+        <section class="dash-card"><h3>College</h3>${barList(ranked(m.colleges).slice(0, 8), Math.max(0, Object.keys(m.colleges).length - 8))}</section>
+      </div>
+      <section class="section" aria-labelledby="h-joined">
+        <h2 id="h-joined">New students per day</h2>
+        ${columns(d.perDay.map((p) => ({ value: m.joinedPerDay[p.day] || 0, label: dayLabel(p.day), tip: `${dayLabel(p.day)}: ${fmtN(m.joinedPerDay[p.day] || 0)} new students` })), "New students per day")}
+      </section>
+      <section class="section" aria-labelledby="h-list">
+        <h2 id="h-list">Every student</h2>
+        <p class="section__hint">Tap a name for their details and what they opened lately.</p>
+        <div class="dash-tools">
+          <input type="search" id="stu-q" class="dash-search" placeholder="Search name, college or place" aria-label="Search students" value="${esc(stuQuery)}">
+          <label class="dash-sort"><span class="sr-only">Sort by</span><select id="stu-sort">
+            ${[["last", "Last seen"], ["visits", "Most visits"], ["new", "Newest"], ["name", "Name A–Z"]].map(([v, t]) => `<option value="${v}"${v === stuSort ? " selected" : ""}>${t}</option>`).join("")}
+          </select></label>
+          <button type="button" class="btn btn--small" id="stu-csv"${m.all.length ? "" : " disabled"}>${icon.download}Download (CSV)</button>
+        </div>
+        <div class="dash-chips" role="group" aria-label="Show">${chips.map(([v, t]) => `<button type="button" class="dash-chip${v === stuFilter ? " is-on" : ""}" data-stu="${v}" aria-pressed="${v === stuFilter}">${t}</button>`).join("")}</div>
+        <div id="stu-list">${studentRows(m.all)}</div>
+      </section>`;
+  }
+
+  let contentKind = "all";
+  function tabContent(d) {
+    const kinds = [["all", "All"], ["Paper", "Papers"], ["PDF", "PDFs"], ["Video", "Videos"], ["Page", "Pages"]];
+    const rows = d.popular.filter(([k]) => contentKind === "all" || k.startsWith(`${contentKind} · `))
+      .map(([k, n]) => [contentKind === "all" ? k : k.slice(contentKind.length + 3), n]);
+    const bySubject = {};
+    d.popular.forEach(([k, n]) => { const [kind, where] = k.split(" · "); if (kind !== "PDF" && where) bySubject[where] = (bySubject[where] || 0) + n; });
+    const total = (kind) => d.popular.filter(([k]) => k.startsWith(`${kind} · `)).reduce((s, [, n]) => s + n, 0);
+    return `
+      <div class="dash-tiles">
+        ${tile("Answer sheets opened", fmtN(total("Paper")), rangeName(d.days))}
+        ${tile("PDFs opened", fmtN(total("PDF")), rangeName(d.days))}
+        ${tile("Videos played", fmtN(total("Video")), rangeName(d.days))}
+        ${tile("Pages viewed", fmtN(total("Page")), rangeName(d.days))}
+      </div>
+      <section class="dash-card"><h3>By subject or course</h3>${barList(ranked(bySubject).slice(0, 10))}</section>
+      <section class="section" aria-labelledby="h-pop">
+        <h2 id="h-pop">Most opened</h2>
+        <p class="section__hint">Each person counted once per visit, ${rangeName(d.days)}.</p>
+        <div class="dash-chips" role="group" aria-label="Show">${kinds.map(([v, t]) => `<button type="button" class="dash-chip${v === contentKind ? " is-on" : ""}" data-kind="${v}" aria-pressed="${v === contentKind}">${t}</button>`).join("")}</div>
+        <div class="dash-card">${barList(rows.slice(0, 40), Math.max(0, rows.length - 40))}</div>
+      </section>`;
+  }
+
+  function tabVisitors(d, m) {
+    const returning = Math.max(0, m.visits - m.newPeople);
+    const app = Object.fromEntries(d.dims.app || []);
+    return `
+      <div class="dash-tiles">
+        ${tile("First-time visitors", fmtN(m.newPeople), rangeName(d.days), delta(m.newPeople, d.before.new))}
+        ${tile("Returning visits", fmtN(returning), `${pct(returning, m.visits)}% of visits`)}
+        ${tile("Installed app", fmtN(app["Installed app"] || 0), `${pct(app["Installed app"] || 0, m.visits)}% of visits`)}
+        ${tile("People ever", fmtN(d.uniqueAll), "since counting began")}
+      </div>
+      <div class="dash-grid2">${Object.keys(DIM_NAMES).map((k) => {
+        const rows = d.dims[k] || [];
+        return `<section class="dash-card"><h3>${esc(DIM_NAMES[k])}</h3>${barList(rows.slice(0, 6), 0)}</section>`;
+      }).join("")}</div>`;
+  }
+
+  let liveOnlyStudents = false;
+  function tabLive(d, m) {
+    const rows = d.recent.filter((r) => !liveOnlyStudents || r.who).slice(0, 100);
+    return `
+      <div class="dash-tiles">
+        ${tile("Last 30 minutes", fmtN(m.live.length), "visits started")}
+        ${tile("Today", fmtN(m.today.visits), `${fmtN(m.today.unique)} people`)}
+      </div>
+      <div class="dash-tools">
+        <button type="button" class="btn btn--small" data-refresh>Refresh</button>
+        <div class="dash-chips" role="group" aria-label="Show">
+          <button type="button" class="dash-chip${liveOnlyStudents ? "" : " is-on"}" data-live="all" aria-pressed="${!liveOnlyStudents}">Everyone</button>
+          <button type="button" class="dash-chip${liveOnlyStudents ? " is-on" : ""}" data-live="students" aria-pressed="${liveOnlyStudents}">Named students</button>
+        </div>
+      </div>
+      ${recentList(rows)}`;
+  }
+
+  async function renderDashboard(reload = true) {
     const until = new Date(admin.exp).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
     view.innerHTML = `
       <a class="crumb" href="#/">${icon.back}All subjects</a>
-      <header class="page-head dash-head"><div><h1 tabindex="-1">Dashboard</h1><p>Signed in on this device until ${esc(until)}.</p></div>
-        <div class="dash-range" role="group" aria-label="Time range">${[7, 30, 90].map((d) => `<button type="button" class="btn btn--small${d === dashDays ? " is-on" : ""}" data-days="${d}" aria-pressed="${d === dashDays}">${d} days</button>`).join("")}</div>
+      <header class="page-head dash-head"><div><h1 tabindex="-1">Dashboard</h1>
+        <p id="dash-fresh">${dash && !reload ? `Updated ${esc(ist(dashAt, { hour: "numeric", minute: "2-digit" }))}` : "Loading…"} · signed in until ${esc(until)}</p></div>
+        <div class="dash-range" role="group" aria-label="Time range">${RANGES.map(([v, t]) => `<button type="button" class="btn btn--small${v === dashDays ? " is-on" : ""}" data-days="${v}" aria-pressed="${v === dashDays}">${t}</button>`).join("")}
+          <button type="button" class="btn btn--small" data-refresh aria-label="Refresh the numbers">↻</button></div>
       </header>
-      <div id="dash"><p class="loading">Loading the numbers…</p></div>
-      <button type="button" class="btn" id="ad-out">Sign out on this device</button>`;
-    document.getElementById("ad-out").addEventListener("click", () => { signOut(); route(); toast("Signed out.", false); });
-    view.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => { dashDays = Number(b.dataset.days); renderDashboard(); }));
-    const box = document.getElementById("dash");
-    let d;
-    try { d = await adminCall({ action: "stats", days: dashDays }); }
-    catch (err) { box.innerHTML = `<p class="notice">${esc(err.message)}</p>${controlsHtml(siteCtl)}`; wireControls(box); return; }
-    if (location.hash.replace(/^#\/?/, "") !== "admin" || !admin) return;
-    siteCtl = d.controls;
-    const sum = (k) => d.perDay.reduce((n, x) => n + x[k], 0);
-    const today = d.perDay[d.perDay.length - 1];
-    const courses = {};
-    d.members.forEach((m) => { courses[m.course] = (courses[m.course] || 0) + 1; });
-    const colleges = {};
-    d.members.forEach((m) => { const c = (m.college || "Not given").trim(); colleges[c] = (colleges[c] || 0) + 1; });
-    const active = d.members.filter((m) => Date.now() - m.last < 7 * 86400e3).length;
-    box.innerHTML = `
-      <div class="dash-tiles">
-        ${tile("Visits today", fmtN(today.visits), `${fmtN(today.unique)} people`)}
-        ${tile(`Visits, last ${d.days} days`, fmtN(sum("visits")), `${fmtN(d.uniqueRange)} different people`)}
-        ${tile("New visitors", fmtN(sum("new")), `last ${d.days} days`)}
-        ${tile("Students", fmtN(d.members.length), `${fmtN(active)} came this week`)}
-        ${tile("People ever", fmtN(d.uniqueAll), "since counting began")}
-      </div>
-
-      <section class="section" aria-labelledby="h-traffic">
-        <h2 id="h-traffic">Traffic</h2>
-        <p class="section__hint">Visits per day (India time). One visit is one browser session; a reload within 10 minutes is not counted again. On a computer, point at a bar for the details.</p>
-        ${dayChart(d.perDay)}
-        <div class="dash-grid2">${Object.keys(DIM_NAMES).map((k) => `<div class="dash-card"><h3>${esc(DIM_NAMES[k])}</h3>${barList(d.dims[k] || [])}</div>`).join("")}</div>
-      </section>
-
-      <section class="section" aria-labelledby="h-pop">
-        <h2 id="h-pop">Popular content</h2>
-        <p class="section__hint">How many times each paper, PDF, video and page was opened in the last ${d.days} days (each person counted once per visit).</p>
-        <div class="dash-card">${barList(d.popular.slice(0, 30))}</div>
-      </section>
-
-      <section class="section" aria-labelledby="h-mem">
-        <h2 id="h-mem">Members</h2>
-        <p class="section__hint">Everyone who filled in the "Who's studying today?" card: ${Object.entries(courses).map(([c, n]) => `${fmtN(n)} ${esc(c)}`).join(", ") || "none yet"}.</p>
-        <div class="dash-grid2"><div class="dash-card"><h3>Colleges</h3>${barList(Object.entries(colleges).sort((a, b) => b[1] - a[1]).slice(0, 10))}</div></div>
-        <div class="dash-tools">
-          <input type="search" id="mem-q" class="dash-search" placeholder="Search name, college or place" aria-label="Search students">
-          <button type="button" class="btn btn--small" id="mem-csv"${d.members.length ? "" : " disabled"}>${icon.download}Download list (CSV)</button>
-        </div>
-        <div id="mem-list">${membersTable(d.members, "")}</div>
-      </section>
-
-      <section class="section" aria-labelledby="h-recent">
-        <h2 id="h-recent">Latest visits</h2>
-        ${d.recent.length ? `<ol class="dash-recent">${d.recent.slice(0, 50).map((r) => `<li>
-          <span class="dash-recent__when">${esc(ago(r.t))}</span>
-          <span class="dash-recent__who">${esc(r.who || `Visitor ${r.id}`)}${r.visit > 1 ? ` · visit ${fmtN(r.visit)}` : " · first visit"}</span>
-          <span class="dash-recent__what">${esc([r.page, r.place, r.device, r.ref].filter(Boolean).join(" · "))}</span></li>`).join("")}</ol>`
-          : '<p class="empty">No visits counted yet.</p>'}
-      </section>
-      ${controlsHtml(d.controls)}`;
-    const q = document.getElementById("mem-q");
-    q.addEventListener("input", () => { document.getElementById("mem-list").innerHTML = membersTable(d.members, q.value); });
-    document.getElementById("mem-csv").addEventListener("click", () => membersCsv(d.members));
-    wireControls(box);
+      <nav class="dash-tabs" role="tablist" aria-label="Dashboard sections">${DASH_TABS.map(([v, t]) => `<button type="button" role="tab" class="dash-tab${v === dashTab ? " is-on" : ""}" data-tab="${v}" aria-selected="${v === dashTab}">${t}</button>`).join("")}</nav>
+      <div id="dash" role="tabpanel"><p class="loading">Loading the numbers…</p></div>`;
+    if (reload || !dash) {
+      try { dash = await adminCall({ action: "stats", days: dashDays }); dashAt = Date.now(); }
+      catch (err) {
+        if (location.hash.replace(/^#\/?/, "") !== "admin" || !admin) return;
+        const box = document.getElementById("dash");
+        box.innerHTML = `<p class="notice">${esc(err.message)}</p>${controlsHtml(siteCtl)}`;
+        wireControls(box);
+        return;
+      }
+      if (location.hash.replace(/^#\/?/, "") !== "admin" || !admin) return;
+      siteCtl = dash.controls;
+      document.getElementById("dash-fresh").firstChild.textContent = `Updated ${ist(dashAt, { hour: "numeric", minute: "2-digit" })} · signed in until ${until}`;
+    }
+    drawTab();
   }
+
+  function drawTab() {
+    const box = document.getElementById("dash");
+    if (!box || !dash) return;
+    const m = dashModel(dash);
+    box.innerHTML = dashTab === "students" ? tabStudents(dash, m) : dashTab === "content" ? tabContent(dash)
+      : dashTab === "visitors" ? tabVisitors(dash, m) : dashTab === "live" ? tabLive(dash, m)
+      : dashTab === "settings" ? `${controlsHtml(dash.controls)}<button type="button" class="btn" id="ad-out">Sign out on this device</button>`
+      : tabOverview(dash, m);
+    view.querySelectorAll(".dash-tab").forEach((b) => { const on = b.dataset.tab === dashTab; b.classList.toggle("is-on", on); b.setAttribute("aria-selected", on); });
+    if (dashTab === "settings") {
+      wireControls(box);
+      document.getElementById("ad-out").addEventListener("click", () => { signOut(); route(); toast("Signed out.", false); });
+    }
+    if (dashTab === "students") {
+      const redrawList = () => { document.getElementById("stu-list").innerHTML = studentRows(m.all); };
+      document.getElementById("stu-q").addEventListener("input", (e) => { stuQuery = e.target.value; redrawList(); });
+      document.getElementById("stu-sort").addEventListener("change", (e) => { stuSort = e.target.value; redrawList(); });
+      document.getElementById("stu-csv").addEventListener("click", () => studentsCsv(m.all));
+    }
+  }
+
+  // One listener for the whole dashboard: tabs, ranges, refresh, chips, chart columns and student details.
+  view.addEventListener("click", (e) => {
+    if (!document.getElementById("dash")) return;
+    const t = e.target.closest("[data-tab],[data-days],[data-refresh],[data-stu],[data-kind],[data-live],.dash-bar");
+    if (!t) return;
+    if (t.dataset.tab) { dashTab = t.dataset.tab; drawTab(); window.scrollTo({ top: view.querySelector(".dash-tabs").offsetTop - 70, behavior: "smooth" }); }
+    else if (t.dataset.days) { dashDays = Number(t.dataset.days); renderDashboard(); }
+    else if ("refresh" in t.dataset) renderDashboard();
+    else if (t.dataset.stu) {
+      stuFilter = t.dataset.stu;
+      t.parentElement.querySelectorAll(".dash-chip").forEach((c) => { c.classList.toggle("is-on", c === t); c.setAttribute("aria-pressed", c === t); });
+      document.getElementById("stu-list").innerHTML = studentRows(dashModel(dash).all);
+    } else if (t.dataset.kind) { contentKind = t.dataset.kind; drawTab(); }
+    else if (t.dataset.live) { liveOnlyStudents = t.dataset.live === "students"; drawTab(); }
+    else if (t.classList.contains("dash-bar")) showTip(t);
+  });
+  view.addEventListener("pointerover", (e) => { const b = e.target.closest?.(".dash-bar"); if (b && e.pointerType === "mouse") showTip(b); });
+  function showTip(bar) {
+    const fig = bar.closest(".dash-fig");
+    fig.querySelectorAll(".dash-bar.is-on").forEach((x) => x.classList.remove("is-on"));
+    bar.classList.add("is-on");
+    fig.querySelector(".dash-cap").textContent = bar.dataset.tip;
+  }
+  view.addEventListener("toggle", async (e) => {
+    const p = e.target;
+    if (!p.classList?.contains("dash-person") || !p.open || p.dataset.loaded) return;
+    p.dataset.loaded = "1";
+    const box = p.querySelector(".dash-act");
+    try {
+      const r = await adminCall({ action: "member", ids: p.dataset.ids.split(",") });
+      const items = r.members.flatMap((x) => x.activity).sort((a, b) => b.t - a.t).slice(0, 30);
+      box.innerHTML = items.length ? `<h4>Lately opened</h4><ol class="dash-recent dash-recent--small">${items.map((a) => `<li>
+          <span class="dash-recent__when">${esc(ist(a.t, { day: "numeric", month: "short" }))}<small>${esc(ist(a.t, { hour: "numeric", minute: "2-digit" }))}</small></span>
+          <span class="dash-recent__who">${esc(a.k)}</span><span class="dash-recent__what">${esc(a.l)}</span></li>`).join("")}</ol>`
+        : '<p class="empty">Nothing recorded yet. What students open is kept from 5 December 2026.</p>';
+    } catch (err) { box.innerHTML = `<p class="notice">${esc(err.message)}</p>`; p.dataset.loaded = ""; }
+  }, true);
 
   function controlsHtml(ctl) {
     const off = hiddenList();

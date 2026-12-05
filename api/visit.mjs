@@ -186,8 +186,18 @@ async function record({ hello, who, id, now, visits, d, place, city, page, ref, 
       ["city", city], ["place", place], ["ref", ref], ["page", page], ["app", app ? "Installed app" : "Browser tab"], ["net", net || "Unknown"]]) {
       bump(`dim:${day}:${dim}`, val || "Unknown");
     }
+    // Hour of the visit in India time ("07"), for the dashboard's busiest-hours chart (since 5 Dec 2026).
+    bump(`dim:${day}:hour`, new Date(now + 5.5 * 3600e3).toISOString().slice(11, 13));
+    act(c, id, { t: now, k: "Visit", l: page });
   }
   try { await pipe(c); } catch { /* Redis down: the visit just isn't counted */ }
+}
+
+// What one visitor opened, newest first (the last 40 things, kept 90 days): the dashboard shows it when the owner taps a
+// student. Since 5 Dec 2026.
+function act(c, id, item) {
+  if (!/^[\w-]{1,12}$/.test(id) || id === "unknown") return;
+  c.push(["LPUSH", `act:${id}`, JSON.stringify(item)], ["LTRIM", `act:${id}`, 0, 39], ["EXPIRE", `act:${id}`, 90 * 86400]);
 }
 
 // kind "hit": {hits: [{t: "paper"|"pdf"|"video"|"page", label}]}; the site sends each item once per browser session.
@@ -198,7 +208,9 @@ async function countHits(v, id, now) {
   const c = [];
   for (const h of hits) {
     const kind = HIT_KINDS[h?.t], label = clean(h?.label, 100);
-    if (kind && label) c.push(["HINCRBY", key, `${kind} · ${label}`, 1]);
+    if (!kind || !label) continue;
+    c.push(["HINCRBY", key, `${kind} · ${label}`, 1]);
+    act(c, id, { t: now, k: kind, l: label });
   }
   if (c.length) {
     c.push(["EXPIRE", key, TTL]);
