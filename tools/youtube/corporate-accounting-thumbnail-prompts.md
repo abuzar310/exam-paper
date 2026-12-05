@@ -1,64 +1,66 @@
-# Corporate Accounting thumbnails: six prompts (task for Codex, 5 Dec 2026)
+# Corporate Accounting thumbnails: six art prompts (task for Codex, 5 Dec 2026)
 
-Six YouTube thumbnails for the Corporate Accounting problem videos
-(`papers/corporate-accounting-problems-animated/videos/`). Same series look as the
-full-story thumbnails in `tools/youtube/thumbs/*-full-story.jpg`.
+The first set (PR #25, flashy painted posters with text) was rejected: he wants **classic and simple, not flashy**,
+like the Business Letters thumbnail (`tools/youtube/thumbs/english-4-business-letters-6-types.jpg`, art in
+`tools/youtube/thumbs/art/english-4-business-letters-6-types.png`). So this time Codex makes **only the pictures,
+with no text in them**; the title panel is added afterwards by `tools/youtube/thumbs2.js`.
 
 ## What to do
 
 1. Work on branch `claude/inspiring-brown-95x7a0` (not `main`).
-2. Generate one image per prompt below with your image tool, using the prompt text as it is.
-3. Look at every image. Every word must be spelt exactly as in the prompt. If a word is wrong,
-   generate again (or fix only that word); keep the picture.
-4. Save each as **JPG, exactly 1280 × 720, under 2 MB** (YouTube's limit), with these names:
+2. Look at `tools/youtube/thumbs/art/english-4-business-letters-6-types.png` first: match its calm, classic look.
+3. Generate one image per prompt below with your image tool, using the prompt text as it is.
+4. Look at every image. There must be **no text, letters or numbers anywhere** in it (not on papers, signs, books
+   or certificates). If there is, generate again.
+5. Save each as **PNG, 1024 × 1024**, with these names:
 
    | # | File |
    |---|---|
-   | 1 | `tools/youtube/thumbs/corporate-accounting-1-underwriting.jpg` |
-   | 2 | `tools/youtube/thumbs/corporate-accounting-2-profit-prior-to-incorporation.jpg` |
-   | 3 | `tools/youtube/thumbs/corporate-accounting-3-goodwill.jpg` |
-   | 4 | `tools/youtube/thumbs/corporate-accounting-4-valuation-of-shares.jpg` |
-   | 5 | `tools/youtube/thumbs/corporate-accounting-5-final-accounts.jpg` |
-   | 6 | `tools/youtube/thumbs/corporate-accounting-6-liquidation.jpg` |
+   | 1 | `tools/youtube/thumbs/art/corporate-accounting-1-underwriting.png` |
+   | 2 | `tools/youtube/thumbs/art/corporate-accounting-2-profit-prior-to-incorporation.png` |
+   | 3 | `tools/youtube/thumbs/art/corporate-accounting-3-goodwill.png` |
+   | 4 | `tools/youtube/thumbs/art/corporate-accounting-4-valuation-of-shares.png` |
+   | 5 | `tools/youtube/thumbs/art/corporate-accounting-5-final-accounts.png` |
+   | 6 | `tools/youtube/thumbs/art/corporate-accounting-6-liquidation.png` |
 
-5. Add only these six files. Do not change any other file.
-6. Open one pull request **into `claude/inspiring-brown-95x7a0`**, titled
-   "Corporate Accounting thumbnails (6)".
+6. Add only these six files. Do not change any other file (do not touch the JPGs in `tools/youtube/thumbs/`).
+7. Open one pull request **into `claude/inspiring-brown-95x7a0`**, titled
+   "Corporate Accounting thumbnail art (classic, 6)".
 
 ## The prompts
 
 ### 1 · Underwriting
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, rich saturated colours, dramatic golden-hour light, high contrast. Scene on the right: a storm of thousands of paper share certificates pouring down from a dark sky onto a busy Mumbai stock-exchange street, and three heroic underwriters in sharp suits standing in front of a small company building, holding up a giant glowing golden umbrella that shields the building from the falling shares; one of them is leaping to catch a bundle mid-air. Left side: big chunky serif title "UNDERWRITING" in gold gradient with a dark outline and a red brush stroke under it. Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Net Liability", "Firm Underwriting", "Dec 2025 Solved". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, warm muted colours (cream, ochre, deep blue, brick red), soft daylight, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: an underwriter in a white shirt and blue waistcoat sits at a wooden desk and calmly signs a large blank share certificate with a fountain pen; a neat stack of blank certificates and an inkpot beside him; through the window behind, an old Bombay stone building. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
 
 ### 2 · Profit prior to incorporation
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, rich saturated colours, dramatic lighting, high contrast. Scene on the right: one image split down the middle by a crackling bolt of lightning. Left half in old sepia tones: a small dusty family shop with a tired owner at the counter. Right half bright and glowing: a gleaming new company tower with a ribbon-cutting crowd and fireworks. A giant golden hourglass floats on the split line, and a heap of coins pours through it, dividing between the two sides. Left side: huge chunky serif text "PRE vs POST" in gold gradient with a dark outline, and under it smaller white bold text "Profit Prior to Incorporation". Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Time Ratio", "Sales Ratio", "10 Marks". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, warm muted colours (cream, ochre, deep blue, brick red), soft daylight, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: an accountant at a wooden desk draws one straight line with a ruler across an open ledger, dividing the page into two parts; a plain wall calendar without numbers and a small brass table clock on the desk; a window with soft morning light. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
 
 ### 3 · Goodwill
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, rich saturated colours, magical warm lighting, high contrast. Scene on the right: two identical shops side by side on an Indian street at dusk. The left shop is dull and empty. The right shop glows with a golden aura, a long excited queue of customers outside, and glowing rupee coins floating out of its door like sparks. A rich buyer in a suit holds out an open briefcase full of cash toward the glow itself, amazed. Left side: big chunky serif title "GOODWILL" in gold gradient with a dark outline and a red brush stroke under it. Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Super Profit", "Average Profit", "Dec 2025 Solved". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, warm muted colours (cream, ochre, deep blue, brick red), soft evening light, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: a small, well-kept Indian shop with a striped awning; a smiling shopkeeper greets a regular customer at the counter while a few loyal customers wait politely; a blank signboard. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
 
 ### 4 · Valuation of shares
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, rich saturated colours, dramatic spotlight, high contrast. Scene on the right: a giant antique brass weighing scale in an old Indian jeweller's shop. One pan holds a single glowing share certificate; the other pan overflows with gold coins and sparkling gems. A wise old jeweller with a magnifying loupe leans in close to examine the certificate, his face lit by its glow. Left side: big chunky serif title "VALUATION OF SHARES" in gold gradient with a dark outline. Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Net Assets", "Yield", "Fair Value". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, warm muted colours (cream, ochre, deep blue, brick red), soft daylight, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: an elderly accountant with round spectacles weighs a single blank share certificate on a brass balance scale at his desk, a small pile of plain coins on the other pan, an open ledger beside him. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
 
 ### 5 · Final accounts
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, rich saturated colours, heroic backlight, high contrast. Scene on the right: a young Indian accountant standing triumphantly on top of a mountain of old ledgers and files, raising a glowing golden scroll high like a sword, with beams of light bursting from it. Below him, two perfectly balanced golden pans of a giant scale shine. Stormy sky breaking into sunlight behind him. Left side: big chunky serif title "FINAL ACCOUNTS" in gold gradient with a dark outline, and under it smaller white bold text "Schedule III". Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Profit & Loss", "Balance Sheet", "10 Marks". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, warm muted colours (cream, ochre, deep blue, brick red), soft lamp light, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: an accountant writes carefully at a tidy desk with two large ledgers open side by side, a small brass balance scale standing perfectly level between them, a fountain pen, a blotter and a desk lamp. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
 
 ### 6 · Liquidation
 
 ```
-YouTube thumbnail, 16:9, 1280x720. Epic cinematic painted illustration, moody saturated colours, dramatic stormy lighting, high contrast. Scene on the right: a shut-down factory at dusk, a huge rusty padlock and chain on its gates, rain and lightning overhead. A mysterious liquidator in a long dark coat holds up a lantern in one hand and a heavy sack of money in the other, while a long line of anxious people in raincoats waits in front of him in strict order. Left side: big chunky serif title "LIQUIDATION" in gold gradient with a dark outline and a red brush stroke under it. Small parchment tag at top left: "Corporate Accounting". Three torn-parchment ribbons at bottom left, each with a green tick: "Remuneration", "Final Statement", "Who Gets Paid First". Spell every word exactly as written; no other text, no logos, no watermark.
+Square 1024x1024 illustration in a classic mid-century Indian style: gouache and ink, muted colours (grey-blue, ochre, cream, brick red), soft overcast light, calm and simple, clean shapes, gentle shading, like an old Indian textbook or vintage poster. Scene: a quiet closed factory gate with a padlock; in front of it a calm official in a long coat sits at a small table with a cash box and a file, paying a short, orderly line of people one by one. Keep the main subject in the centre and right; the left fifth is plain background. No text, letters or numbers anywhere, no logos, no watermark.
 ```
