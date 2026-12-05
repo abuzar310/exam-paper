@@ -57,6 +57,12 @@ and saved beside faithful text copies (every Illustration with its Solution; eac
 `module-1-icai-ch1-introduction-to-accounting-standards.pdf`, `module-1-icai-ch3-applicability-of-accounting-standards.pdf`,
 `module-1-icai-2023-ch3-applicability-levels-I-IV.pdf` (April 2023 edition), `as-2-inventories.pdf`,
 `as-10-property-plant-equipment.pdf`, `as-13-investments.pdf`, `as-19-leases.pdf`.
+The ICAI units for the standards the teacher's notes cover are here too, as PDFs only: `as-7-construction-contracts-icai.pdf`,
+`as-9-revenue-recognition-icai.pdf`, `as-15-employee-benefits-icai.pdf`, `as-16-borrowing-costs-icai.pdf`,
+`as-26-intangible-assets-icai.pdf`, `as-28-impairment-icai.pdf`, `as-29-provisions-icai.pdf`.
+
+The December 2025 paper took 8 of its 9 problems from these ICAI units, with new names: AS 2 Illustration 4 (Q5),
+AS 10 Test Your Knowledge Q16 (Q6), AS 28 (Q7), AS 15 (Q8 and Q13), AS 9 (Q9), AS 13 Illustration 6 (Q11), AS 7 (Q14).
 
 | Module | Notes in this folder | Solved / practice |
 | --- | --- | --- |
