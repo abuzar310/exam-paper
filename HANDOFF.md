@@ -34,7 +34,10 @@ bcom3.vercel.app needs its own deploy; last deployed 4 Dec 2026 night with the t
 5. **Sarvam voice keys:** checked 4 Dec 2026: keys 1-4 answer "No credits available"; keys 5-12 work (5 ...ulvZ, 6 ...IrNh, 7-12 ...TAVN ...Fg07 ...GEpg ...Cd0s ...JZlI ...rqVy, all added and tested the same night). He keeps the keys; they go
    only in the `SARVAM_KEYS` environment variable (comma-separated), never in a file or commit.
 
-## Next job: problem-solving videos (planned, not started)
+## Next job: problem-solving videos (Corporate Accounting rendering 5 Dec 2026)
+
+His rule (5 Dec 2026): keep full quality, 1080p and every frame at 25 fps; do not drop frames to render faster. Render several videos side by side instead (one render uses about one core).
+
 
 His request (4 Dec 2026): videos for **Business Statistics, Corporate Accounting and Accounting Standards**, **problems
 only, no theory lectures**: "most people don't know how to solve the questions, like me; explain how to solve them".
