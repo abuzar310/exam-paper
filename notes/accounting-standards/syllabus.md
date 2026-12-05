@@ -52,8 +52,11 @@ Note: the latest edition of reference books may be used.
 ## What the repo has for each module (5 December 2026)
 
 Teacher's notes where he gave them; the rest from the ICAI Study Material (Intermediate Paper 1 Advanced Accounting,
-July 2026 edition), saved as faithful text copies with every Illustration and its Solution. The ICAI PDFs themselves
-are blocked from cloud sessions, so only the text copies are here (each file names its source URL).
+July 2026 edition), downloaded from icai.org (https://www.icai.org/post/bos-int-p1-may2027-exam) as the original PDFs
+and saved beside faithful text copies (every Illustration with its Solution; each text file names its source URL):
+`module-1-icai-ch1-introduction-to-accounting-standards.pdf`, `module-1-icai-ch3-applicability-of-accounting-standards.pdf`,
+`module-1-icai-2023-ch3-applicability-levels-I-IV.pdf` (April 2023 edition), `as-2-inventories.pdf`,
+`as-10-property-plant-equipment.pdf`, `as-13-investments.pdf`, `as-19-leases.pdf`.
 
 | Module | Notes in this folder | Solved / practice |
 | --- | --- | --- |
