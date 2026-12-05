@@ -59,7 +59,7 @@ def finalize(src, out, audio=None):
                     "-loop", "1", "-framerate", "25", "-t", str(CARD_SECS), "-i", card,
                     "-f", "lavfi", "-t", str(CARD_SECS), "-i", "anullsrc=r=48000:cl=mono",
                     "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-shortest",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if width > 1280 else "26", "-c:a", "aac", "-b:a", "64k",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20" if width > 1280 else "26", "-c:a", "aac", "-b:a", "128k",
                     "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, out)
 

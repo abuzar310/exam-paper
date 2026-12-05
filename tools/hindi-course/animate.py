@@ -43,7 +43,7 @@ def install_fonts():
 
 
 install_fonts()
-W, H, FPS, SR = 1280, 720, 25, 24000          # layout size; frames are captured at SCALE x this
+W, H, FPS, SR = 1280, 720, 25, 48000          # layout size; frames are captured at SCALE x this. Audio 48 kHz (5 Dec 2026; was 24 kHz)
 SCALE = float(os.environ.get("RENDER_SCALE", "1.5"))  # 1.5 = 1920x1080 (Full HD, his rule since 1 Dec 2026)
 INTRO, GAP, TAIL = 0.5, 0.35, 0.9
 SLOTS = {1: [640], 2: [430, 850], 3: [300, 640, 980], 4: [220, 500, 780, 1060], 5: [170, 400, 630, 860, 1090],
@@ -429,6 +429,7 @@ def build_lesson(lesson, out):
     lang = lesson.get("lang", "hi-IN")  # "en-IN" for the English lessons: English voice, English labels
     pace = lesson.get("pace")
     speaker, temp = lesson.get("speaker"), lesson.get("temperature")   # e.g. "shreya", 0.8 (English videos from 3 Dec 2026)
+    model = lesson.get("model")   # "bulbul:v4-flash" with speaker "shubh_en_numbers" (his pick, 5 Dec 2026); None = bulbul:v3
     pop, whoosh = pcm(os.path.join(HERE, "sfx/pop.wav")), pcm(os.path.join(HERE, "sfx/whoosh.wav"))
     chime = pcm(os.path.join(HERE, "sfx/chime.wav"))
     tick = pcm(os.path.join(HERE, "sfx/tick.wav"))
@@ -440,9 +441,9 @@ def build_lesson(lesson, out):
             wv = os.path.join(d, f"v{k:02d}_{bi:02d}.wav")
             key = b["say"] if lang == "hi-IN" else f"[{lang} {pace}] " + b["say"]
             if speaker:  # a voice choice is part of the cache key, so lines made with another voice are re-made
-                key = f"[{speaker} {temp}] " + key
+                key = f"[{speaker} {temp}{' ' + model if model else ''}] " + key
             if not os.path.exists(wv) or open(wv + ".say", encoding="utf-8").read() != key:
-                tts(b["say"], wv, lang, pace, speaker, temp)
+                tts(b["say"], wv, lang, pace, speaker, temp, model)
                 open(wv + ".say", "w", encoding="utf-8").write(key)
             voices.append(pcm(wv))
         starts, ends, t = [], [], INTRO
@@ -521,7 +522,7 @@ def build_lesson(lesson, out):
     outp = os.path.join(out, f"{lesson['file']}.mp4")
     raw = os.path.join(d, "final_raw.mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-i", wav, "-af", "loudnorm=I=-16:TP=-1.5",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "64k", "-ar", "48000", "-shortest", "-movflags", "+faststart", raw], check=True)
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest", "-movflags", "+faststart", raw], check=True)
     finalize(raw, outp)  # small "Made by Abuzar" label + the end card
     return outp
 

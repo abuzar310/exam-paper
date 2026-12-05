@@ -113,7 +113,7 @@ def sarvam_call(body):
             time.sleep(4 * (attempt + 1))
 
 
-def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None):
+def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None, model=None):
     """Sarvam bulbul:v3 Hindi voice (key added by the network proxy). Long text is split at sentence ends."""
     import base64, urllib.request
     parts, cur = [], ""
@@ -125,7 +125,11 @@ def tts(text, path, lang="hi-IN", pace=None, speaker=None, temperature=None):
         parts.append(cur)
     wavs = []
     for k, chunk in enumerate(parts):
-        req_body = {"inputs": [chunk], "target_language_code": lang, "model": "bulbul:v3", "pace": pace or PACE}
+        if model and model.startswith("bulbul:v4"):  # v4 Flash (his pick, 5 Dec 2026: shubh_en_numbers): "text", 48 kHz WAV
+            req_body = {"text": chunk, "target_language_code": lang, "model": model, "pace": pace or PACE,
+                        "speech_sample_rate": 48000, "output_audio_codec": "wav", "enable_preprocessing": True}
+        else:
+            req_body = {"inputs": [chunk], "target_language_code": lang, "model": "bulbul:v3", "pace": pace or PACE}
         if speaker:  # a named Sarvam voice, e.g. "shreya" (his pick for the English videos, 3 Dec 2026)
             req_body["speaker"] = speaker
         if temperature is not None:
