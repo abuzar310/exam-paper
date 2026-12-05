@@ -9,7 +9,7 @@ For any AI agent (ChatGPT, Codex, Cursor, a new Claude session) that continues t
 
 `main` has everything (fast-forwarded to `claude/hindi-detailed-lessons` on 4 Dec 2026, at the user's request). Start new
 work on your own branch from `main`; merge into `main` only when the user says so. GitHub Pages serves `main`;
-bcom3.vercel.app needs its own deploy; last deployed 4 Dec 2026 night with the three full-story videos.
+bcom3.vercel.app needs its own deploy; last deployed 5 Dec 2026 afternoon (the Corporate Accounting problem videos course, from `claude/inspiring-brown-95x7a0`).
 
 ## Done and live
 
