@@ -140,6 +140,9 @@ COURSES = {
         ]),
     "papers/english-animated": dict(
         subject="English", lang="en", page="english-lessons",
+        # On YouTube and in the playlist, but no longer lessons on the site: --prune-playlists must not remove them.
+        keep=["papers/english-animated/videos/english-4-letters-layout-enquiry-quotation.mp4",
+              "papers/english-animated/videos/english-5-letters-order-complaint-circular.mp4"],
         old_titles=["B.Com 3rd Sem English — Stories, Business Letters & Commercial Terms, Animated"],
         playlist="B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University",
         playlist_lines=[
@@ -177,13 +180,25 @@ COURSES = {
                         "of telling tales (2025), the attack on Mudli, Seena's obsession, Sahukar Chandranna."],
                  tags=["Kirubunkal summary", "Kirubunkal", "Kirubankal", "Kirabunkal", "Ravikumar Neha",
                        "Kirubunkal short notes"]),
+            dict(head="Kirubunkal by Ravikumar Neha: Story in 20 Minutes",
+                 lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: the whole story in 20 minutes, in the "
+                        "textbook's own words, for B.Com 3rd Sem English, SEP, Davangere University.",
+                        "Inside: who's who, Eeri and Seena, Mudli's family and the new-moon night, the fort of tales, "
+                        "Hirikateyajji's meeting and the Three Night Tale, Seena and Vimli, the attack on Mudli, the "
+                        "secret burial, the three rumours, Kirubunkal's sorrow and the themes. Hard words from the book "
+                        "are explained in plain English on screen.",
+                        "The complete 39-minute lesson with every exam answer: {video:papers/english-animated/videos/english-2-kirubunkal-full-story.mp4}"],
+                 tags=["Kirubunkal full story", "Kirubunkal summary", "Kirubunkal", "Kirubankal", "Ravikumar Neha",
+                       "Kirubunkal in 20 minutes"]),
             dict(head="Kirubunkal by Ravikumar Neha: Full Story Explained",
-                 lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: the whole story, part by part, from the "
-                        "textbook, for B.Com 3rd Sem English, SEP, Davangere University.",
-                        "Inside: Eeri and Seena, Mudli's family and the new-moon night, the fort of tales, "
+                 lines=["Kirubunkal (also spelt Kirubankal) by Ravikumar Neha: the whole story, part by part, in the "
+                        "textbook's own words, for B.Com 3rd Sem English, SEP, Davangere University.",
+                        "Inside: who's who, Eeri and Seena, Mudli's family and the new-moon night, the fort of tales, "
                         "Hirikateyajji's meeting and the Three Night Tale, the attack on Mudli, the secret burial, the "
-                        "three rumours, Hirikateyajji at Kirubunkal, is it a folktale, and which part answers which "
-                        "exam question.",
+                        "three rumours, Hirikateyajji at Kirubunkal, the hard words from the book and the themes, is it "
+                        "a folktale, and which part answers which exam question. Every hard word is explained in plain "
+                        "English on screen.",
+                        "The same story in 20 minutes: {video:papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4}\n"
                         "Short 15-minute version for quick revision: {video:papers/english-animated/videos/english-2-kirubunkal.mp4}"],
                  tags=["Kirubunkal full story", "Kirubunkal summary", "Kirubunkal", "Kirubankal", "Ravikumar Neha",
                        "Kirubunkal explained"]),
@@ -333,7 +348,7 @@ def main():
         assert n == len(cfg["lessons"]), f"{folder}: {n} lessons in course.json, {len(cfg['lessons'])} here"
         links = f"Notes, solved papers and all video lessons: {SITE}\nThis course on the website: {page}"
         pl = {"id": c["id"], "title": cfg["playlist"][:150], "old_titles": cfg["old_titles"],
-              "description": "\n".join(cfg["playlist_lines"]) + f"\n\n{links}\n\n{SIGN}\n{cfg['hashtags']}", "videos": []}
+              "description": "\n".join(cfg["playlist_lines"]) + f"\n\n{links}\n\n{SIGN}\n{cfg['hashtags']}", "videos": []} | ({"keep": cfg["keep"]} if cfg.get("keep") else {})
         check(pl["title"] + pl["description"], eng, f"{c['id']} playlist")
         for i, (l, m) in enumerate(zip(c["lessons"], cfg["lessons"])):
             base = os.path.splitext(os.path.basename(l["file"]))[0]

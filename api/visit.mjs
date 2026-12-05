@@ -4,6 +4,10 @@
 // Place comes from Vercel's own IP lookup (city level, approximate). The IP address itself is not sent.
 // Since 3 Dec 2026 a classmate can tell the site their name, course and college (the "Who's studying today?" card):
 // the card's first send is kind "hello" ("New student: ..."), and later visit alerts carry the same details.
+// Since 4 Dec 2026 the same visits are also counted in Upstash Redis for the owner's dashboard (api/admin.mjs):
+// counts per day, unique visitors, devices, places, where people came from, the students who filled in the card,
+// and (kind "hit") which papers, PDFs and videos are opened. No IP address is stored.
+import { dayOf, KEEP_DAYS, pipe } from "./_redis.mjs";
 
 const SITES = new Set(["https://bcom3.vercel.app", "https://exam-paper-bcom.vercel.app"]);
 const recent = new Map(); // visitor id -> last post time, so a burst of reloads posts once (best effort)
@@ -78,12 +82,12 @@ export async function POST(request) {
   const origin = request.headers.get("origin") || "";
   if (!SITES.has(origin)) return new Response(null, { status: 403 });
   const hook = process.env.DISCORD_VISIT_WEBHOOK;
-  if (!hook) return new Response(null, { status: 204 });
 
   let v = {};
   try { v = JSON.parse((await request.text()).slice(0, 4000)); } catch { return new Response(null, { status: 400 }); }
   const id = clean(v.visitor, 12) || "unknown";
   const now = Date.now();
+  if (v.kind === "hit") return countHits(v, id, now);
   const hello = v.kind === "hello";
   const who = student(v);
   if (hello) {
@@ -130,6 +134,10 @@ export async function POST(request) {
     ["📶 Network", clean(v.net, 20) || "?"],
     visitorRow,
   ];
+  await record({ hello, who, id, now, visits, d, place: clean(place, 90), city: clean(city, 40) || "Unknown",
+    page, ref: cameFrom(clean(v.ref, 300)), app: Boolean(v.app), net: clean(v.net, 20) });
+  if (!hook) return new Response(null, { status: 204 });
+
   const fields = rows.map(([name, value, inline = true]) => ({ name, value: value || "?", inline }));
 
   const title = hello
@@ -152,6 +160,50 @@ export async function POST(request) {
   try {
     await fetch(hook, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
   } catch { /* Discord down: the visit just isn't reported */ }
+  return new Response(null, { status: 204 });
+}
+
+// ---- Dashboard counts (Redis). Every key of a day expires after KEEP_DAYS.
+const TTL = KEEP_DAYS * 86400;
+async function record({ hello, who, id, now, visits, d, place, city, page, ref, app, net }) {
+  const day = dayOf(now);
+  const c = [];
+  const bump = (key, field, by = 1) => { c.push(["HINCRBY", key, field, by]); c.push(["EXPIRE", key, TTL]); };
+  const brief = { t: now, id, who: who ? `${who.raw.split("|")[0]} (${who.raw.split("|")[1]})` : "", place, device: [d.kind, d.model, d.os].filter(Boolean).join(" · "),
+    browser: d.browser, page: hello ? "Filled in the student card" : page, ref: hello ? "" : ref, visit: visits, hello };
+  c.push(["LPUSH", "recent", JSON.stringify(brief)], ["LTRIM", "recent", 0, 299]);
+  if (who) {
+    const [name, course, college] = who.raw.split("|");
+    c.push(["HSETNX", "member-first", id, String(now)]);
+    c.push(["HSET", "members", id, JSON.stringify({ name, course, college, place, device: brief.device, visits, last: now })]);
+  }
+  if (hello) bump(`day:${day}`, "hellos");
+  else {
+    bump(`day:${day}`, "visits");
+    if (visits === 1) bump(`day:${day}`, "new");
+    c.push(["PFADD", `uv:${day}`, id], ["EXPIRE", `uv:${day}`, TTL], ["PFADD", "uv:all", id]);
+    for (const [dim, val] of [["kind", d.kind], ["os", d.os.replace(/ [\d.]+$/, (m) => m.split(".")[0])], ["browser", d.browser.replace(/ \d+.*$/, "")],
+      ["city", city], ["place", place], ["ref", ref], ["page", page], ["app", app ? "Installed app" : "Browser tab"], ["net", net || "Unknown"]]) {
+      bump(`dim:${day}:${dim}`, val || "Unknown");
+    }
+  }
+  try { await pipe(c); } catch { /* Redis down: the visit just isn't counted */ }
+}
+
+// kind "hit": {hits: [{t: "paper"|"pdf"|"video"|"page", label}]}; the site sends each item once per browser session.
+const HIT_KINDS = { paper: "Paper", pdf: "PDF", video: "Video", page: "Page" };
+async function countHits(v, id, now) {
+  const hits = Array.isArray(v.hits) ? v.hits.slice(0, 10) : [];
+  const key = `hits:${dayOf(now)}`;
+  const c = [];
+  for (const h of hits) {
+    const kind = HIT_KINDS[h?.t], label = clean(h?.label, 100);
+    if (kind && label) c.push(["HINCRBY", key, `${kind} · ${label}`, 1]);
+  }
+  if (c.length) {
+    c.push(["EXPIRE", key, TTL]);
+    try { await pipe(c); } catch { /* not counted */ }
+  }
   return new Response(null, { status: 204 });
 }
 

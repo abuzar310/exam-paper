@@ -402,7 +402,7 @@
   // ---- Bottom bar (phones): which tab the current page belongs to; tapping the current tab scrolls to the top.
   const tabbar = document.getElementById("tabbar");
   function markTab(id, s, c) {
-    const tab = id === "videos" || c ? "videos" : id === "search" ? "search" : id === "admin" && UPLOADS ? "" : "papers";
+    const tab = id === "videos" || c ? "videos" : id === "search" ? "search" : id === "admin" ? "" : "papers";
     tabbar.querySelectorAll("a").forEach((a) => {
       if (a.dataset.tab === tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -462,13 +462,14 @@
     const s = [...data.subjects, ...data.earlier].find((x) => x.id === id);
     const c = (data.courses || []).find((x) => x.id === id);
     const draw = () => {
-      id === "admin" && UPLOADS ? renderAdmin() : id === "videos" ? renderVideos() : id === "search" ? renderSearch()
+      id === "admin" ? renderAdmin() : id === "videos" ? renderVideos() : id === "search" ? renderSearch()
         : s ? renderSubject(s) : c ? renderCourse(c) : renderHome();
       view.classList.remove("view-enter");
       void view.offsetWidth;
       view.classList.add("view-enter");
     };
     draw();
+    if (id !== "admin") track("page", document.title.split(" · ")[0]);
     markTab(id, s, c);
     window.scrollTo(0, 0);
     openPending();
@@ -617,7 +618,9 @@
     get() { try { const t = JSON.parse(localStorage.getItem("admin-token") || "null"); return t && t.exp > Date.now() ? t : null; } catch { return null; } },
     set(t) { try { t ? localStorage.setItem("admin-token", JSON.stringify(t)) : localStorage.removeItem("admin-token"); } catch { /* private mode */ } },
   };
-  let admin = UPLOADS ? tokenStore.get() : null;
+  let admin = tokenStore.get();
+  // Sign-in and admin actions: the upload service while uploads were on; this site's own api/admin.mjs since 4 Dec 2026.
+  const ADMIN_API = UPLOADS ? `${UPLOAD_API}/admin` : "api/admin";
   let hidden = new Set((() => { try { return JSON.parse(localStorage.getItem("hidden-items") || "[]"); } catch { return []; } })());
 
   const paperKey = (p) => `p:${(p.versions[0]?.pdf || "").split("/")[1] || ""}`;
@@ -666,7 +669,7 @@
   }
 
   async function adminCall(body) {
-    const r = await fetch(`${UPLOAD_API}/admin`, {
+    const r = await fetch(ADMIN_API, {
       method: "POST",
       headers: { "content-type": "application/json", authorization: `Bearer ${admin?.token || ""}` },
       body: JSON.stringify(body),
@@ -709,8 +712,8 @@
         send.disabled = true;
         st.textContent = "Signing in…";
         try {
-          const r = await fetch(`${UPLOAD_API}/login`, {
-            method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password }),
+          const r = await fetch(UPLOADS ? `${UPLOAD_API}/login` : ADMIN_API, {
+            method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "login", password }),
           });
           const d = await r.json().catch(() => ({}));
           if (!r.ok) throw new Error(d.error || `Sign-in failed (${r.status}).`);
@@ -718,7 +721,7 @@
           tokenStore.set(admin);
           drawPill();
           route();
-          toast("Signed in. Remove and Hide buttons now show on the site.", false);
+          toast("Signed in. Hide buttons now show on every paper.", false);
         } catch (err) {
           st.textContent = err.message;
           send.disabled = false;
@@ -728,31 +731,213 @@
       document.getElementById("ad-pass").focus();
       return;
     }
+    renderDashboard();
+  }
+
+  // ---- Owner dashboard (#/admin, signed in): counts kept by api/visit.mjs in Upstash Redis (his request, 4 Dec 2026).
+  let dashDays = 7;
+  const fmtN = (n) => Number(n || 0).toLocaleString("en-IN");
+  const ist = (ms, o) => new Date(ms).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", ...o });
+  const ago = (ms) => {
+    const m = Math.round((Date.now() - ms) / 60000);
+    return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : ist(ms, { day: "numeric", month: "short" });
+  };
+  const DIM_NAMES = { kind: "Device", os: "System", browser: "Browser", city: "City", ref: "Came from", page: "First page opened", app: "Opened as", net: "Network" };
+
+  function tile(label, value, sub = "") {
+    return `<div class="dash-tile"><p class="dash-tile__label">${esc(label)}</p><p class="dash-tile__value">${esc(value)}</p>${sub ? `<p class="dash-tile__sub">${esc(sub)}</p>` : ""}</div>`;
+  }
+
+  // Visits per day: one series, bars from the baseline, a tooltip per bar.
+  function dayChart(perDay) {
+    const W = Math.round(Math.max(300, Math.min(720, view.clientWidth || 720))), H = W < 500 ? 180 : 200, pad = { l: 34, r: 8, t: 12, b: 26 };
+    const max = Math.max(4, ...perDay.map((d) => d.visits));
+    const step = Math.pow(10, Math.floor(Math.log10(max)));
+    const top = Math.ceil(max / step) * step;
+    const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+    const bw = iw / perDay.length, gap = Math.min(6, bw * 0.25);
+    const y = (v) => pad.t + ih - (v / top) * ih;
+    const every = Math.ceil(perDay.length / Math.max(3, Math.floor(W / 80)));
+    const grid = [0, top / 2, top].map((v) => `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}" class="dash-grid"/>
+      <text x="${pad.l - 6}" y="${y(v) + 4}" text-anchor="end" class="dash-axis">${fmtN(v)}</text>`).join("");
+    const bars = perDay.map((d, i) => {
+      const x = pad.l + i * bw + gap / 2, h = Math.max(0, pad.t + ih - y(d.visits));
+      const label = ist(new Date(`${d.day}T12:00:00+05:30`).getTime(), { day: "numeric", month: "short" });
+      const tip = `${label}: ${d.visits} visits, ${d.unique} people, ${d.new} new${d.hellos ? `, ${d.hellos} student cards` : ""}`;
+      const r = Math.min(4, (bw - gap) / 2, h);
+      const path = h > 0 ? `M${x},${pad.t + ih} v${-(h - r)} q0,${-r} ${r},${-r} h${bw - gap - 2 * r} q${r},0 ${r},${r} v${h - r} z` : "";
+      return `<g class="dash-bar"><title>${esc(tip)}</title>
+        <rect x="${pad.l + i * bw}" y="${pad.t}" width="${bw}" height="${ih}" fill="transparent"/>
+        ${path ? `<path d="${path}"/>` : ""}
+        ${i % every === 0 || i === perDay.length - 1 ? `<text x="${x + (bw - gap) / 2}" y="${H - 8}" text-anchor="middle" class="dash-axis">${esc(label)}</text>` : ""}</g>`;
+    }).join("");
+    return `<svg class="dash-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Visits per day">${grid}${bars}</svg>`;
+  }
+
+  function barList(rows, unit = "") {
+    if (!rows.length) return '<p class="empty">Nothing yet.</p>';
+    const max = rows[0][1] || 1;
+    return `<ol class="dash-list">${rows.map(([k, n]) => `<li>
+      <span class="dash-list__name">${esc(k)}</span><span class="dash-list__n">${fmtN(n)}${unit}</span>
+      <span class="dash-list__bar" style="width:${Math.max(2, (n / max) * 100)}%"></span></li>`).join("")}</ol>`;
+  }
+
+  function membersTable(list, q) {
+    const f = q.trim().toLowerCase();
+    const rows = f ? list.filter((m) => `${m.name} ${m.course} ${m.college} ${m.place}`.toLowerCase().includes(f)) : list;
+    if (!rows.length) return '<p class="empty">No student matches.</p>';
+    return `<div class="dash-table-wrap"><table class="dash-table">
+      <thead><tr><th>Name</th><th>Course</th><th>College</th><th>Place</th><th>Visits</th><th>Last seen</th><th>Joined</th></tr></thead>
+      <tbody>${rows.map((m) => `<tr><td>${esc(m.name)}</td><td>${esc(m.course)}</td><td>${esc(m.college || "–")}</td><td>${esc(m.place || "–")}</td>
+        <td class="num">${fmtN(m.visits)}</td><td>${esc(ago(m.last))}</td><td>${m.first ? esc(ist(m.first, { day: "numeric", month: "short" })) : "–"}</td></tr>`).join("")}</tbody>
+    </table></div>`;
+  }
+
+  function membersCsv(list) {
+    const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const lines = [["Name", "Course", "College", "Place", "Device", "Visits", "Last seen", "Joined"].map(cell).join(",")]
+      .concat(list.map((m) => [m.name, m.course, m.college, m.place, m.device, m.visits, ist(m.last), m.first ? ist(m.first) : ""].map(cell).join(",")));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+    a.download = `bcom3-students-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+
+  async function renderDashboard() {
     const until = new Date(admin.exp).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
-    const off = hiddenList();
     view.innerHTML = `
       <a class="crumb" href="#/">${icon.back}All subjects</a>
-      <header class="page-head"><h1 tabindex="-1">Admin</h1><p>Signed in on this device until ${esc(until)}.</p></header>
-      <section class="section" aria-labelledby="h-can">
-        <h2 id="h-can">What you can do</h2>
-        <ul class="admin-help">
-          <li><strong>Just landed</strong> on the home page: each paper has a Remove button. Removing deletes its photos for good.</li>
-          <li>Inside a subject, every solved paper and question paper has <strong>Hide from the site</strong>. Classmates stop seeing it; you still see it, marked as hidden.</li>
-        </ul>
-      </section>
-      <section class="section" aria-labelledby="h-off">
-        <h2 id="h-off">Hidden from the site</h2>
-        ${off.length ? `<div class="qlist">${off.map((x) => `<div class="qrow">
-            <div><h3>${esc(x.title)}</h3><p class="paper__meta"><span>${esc(x.subject)}</span><span>${esc(x.kind)}</span></p></div>
-            <div class="actions"><button type="button" class="btn btn--small" data-admin="show" data-key="${esc(x.key)}">${icon.eye}Show on the site</button></div>
-          </div>`).join("")}</div>` : '<p class="empty">Nothing is hidden. Every paper is visible to classmates.</p>'}
-      </section>
+      <header class="page-head dash-head"><div><h1 tabindex="-1">Dashboard</h1><p>Signed in on this device until ${esc(until)}.</p></div>
+        <div class="dash-range" role="group" aria-label="Time range">${[7, 30, 90].map((d) => `<button type="button" class="btn btn--small${d === dashDays ? " is-on" : ""}" data-days="${d}" aria-pressed="${d === dashDays}">${d} days</button>`).join("")}</div>
+      </header>
+      <div id="dash"><p class="loading">Loading the numbers…</p></div>
       <button type="button" class="btn" id="ad-out">Sign out on this device</button>`;
-    document.getElementById("ad-out").addEventListener("click", () => {
-      signOut();
-      route();
-      toast("Signed out.", false);
+    document.getElementById("ad-out").addEventListener("click", () => { signOut(); route(); toast("Signed out.", false); });
+    view.querySelectorAll("[data-days]").forEach((b) => b.addEventListener("click", () => { dashDays = Number(b.dataset.days); renderDashboard(); }));
+    const box = document.getElementById("dash");
+    let d;
+    try { d = await adminCall({ action: "stats", days: dashDays }); }
+    catch (err) { box.innerHTML = `<p class="notice">${esc(err.message)}</p>${controlsHtml(siteCtl)}`; wireControls(box); return; }
+    if (location.hash.replace(/^#\/?/, "") !== "admin" || !admin) return;
+    siteCtl = d.controls;
+    const sum = (k) => d.perDay.reduce((n, x) => n + x[k], 0);
+    const today = d.perDay[d.perDay.length - 1];
+    const courses = {};
+    d.members.forEach((m) => { courses[m.course] = (courses[m.course] || 0) + 1; });
+    const colleges = {};
+    d.members.forEach((m) => { const c = (m.college || "Not given").trim(); colleges[c] = (colleges[c] || 0) + 1; });
+    const active = d.members.filter((m) => Date.now() - m.last < 7 * 86400e3).length;
+    box.innerHTML = `
+      <div class="dash-tiles">
+        ${tile("Visits today", fmtN(today.visits), `${fmtN(today.unique)} people`)}
+        ${tile(`Visits, last ${d.days} days`, fmtN(sum("visits")), `${fmtN(d.uniqueRange)} different people`)}
+        ${tile("New visitors", fmtN(sum("new")), `last ${d.days} days`)}
+        ${tile("Students", fmtN(d.members.length), `${fmtN(active)} came this week`)}
+        ${tile("People ever", fmtN(d.uniqueAll), "since counting began")}
+      </div>
+
+      <section class="section" aria-labelledby="h-traffic">
+        <h2 id="h-traffic">Traffic</h2>
+        <p class="section__hint">Visits per day (India time). One visit is one browser session; a reload within 10 minutes is not counted again. On a computer, point at a bar for the details.</p>
+        ${dayChart(d.perDay)}
+        <div class="dash-grid2">${Object.keys(DIM_NAMES).map((k) => `<div class="dash-card"><h3>${esc(DIM_NAMES[k])}</h3>${barList(d.dims[k] || [])}</div>`).join("")}</div>
+      </section>
+
+      <section class="section" aria-labelledby="h-pop">
+        <h2 id="h-pop">Popular content</h2>
+        <p class="section__hint">How many times each paper, PDF, video and page was opened in the last ${d.days} days (each person counted once per visit).</p>
+        <div class="dash-card">${barList(d.popular.slice(0, 30))}</div>
+      </section>
+
+      <section class="section" aria-labelledby="h-mem">
+        <h2 id="h-mem">Members</h2>
+        <p class="section__hint">Everyone who filled in the "Who's studying today?" card: ${Object.entries(courses).map(([c, n]) => `${fmtN(n)} ${esc(c)}`).join(", ") || "none yet"}.</p>
+        <div class="dash-grid2"><div class="dash-card"><h3>Colleges</h3>${barList(Object.entries(colleges).sort((a, b) => b[1] - a[1]).slice(0, 10))}</div></div>
+        <div class="dash-tools">
+          <input type="search" id="mem-q" class="dash-search" placeholder="Search name, college or place" aria-label="Search students">
+          <button type="button" class="btn btn--small" id="mem-csv"${d.members.length ? "" : " disabled"}>${icon.download}Download list (CSV)</button>
+        </div>
+        <div id="mem-list">${membersTable(d.members, "")}</div>
+      </section>
+
+      <section class="section" aria-labelledby="h-recent">
+        <h2 id="h-recent">Latest visits</h2>
+        ${d.recent.length ? `<ol class="dash-recent">${d.recent.slice(0, 50).map((r) => `<li>
+          <span class="dash-recent__when">${esc(ago(r.t))}</span>
+          <span class="dash-recent__who">${esc(r.who || `Visitor ${r.id}`)}${r.visit > 1 ? ` · visit ${fmtN(r.visit)}` : " · first visit"}</span>
+          <span class="dash-recent__what">${esc([r.page, r.place, r.device, r.ref].filter(Boolean).join(" · "))}</span></li>`).join("")}</ol>`
+          : '<p class="empty">No visits counted yet.</p>'}
+      </section>
+      ${controlsHtml(d.controls)}`;
+    const q = document.getElementById("mem-q");
+    q.addEventListener("input", () => { document.getElementById("mem-list").innerHTML = membersTable(d.members, q.value); });
+    document.getElementById("mem-csv").addEventListener("click", () => membersCsv(d.members));
+    wireControls(box);
+  }
+
+  function controlsHtml(ctl) {
+    const off = hiddenList();
+    return `<section class="section" aria-labelledby="h-ctl">
+      <h2 id="h-ctl">Site controls</h2>
+      <form class="dash-notice" id="notice-form">
+        <label for="notice-text"><strong>Notice for everyone</strong> (a line at the top of every page; empty removes it)</label>
+        <div class="dash-tools"><input id="notice-text" class="dash-search" maxlength="200" value="${esc(ctl?.notice || "")}" placeholder="e.g. HRM answers updated. Exam on Monday!">
+          <button type="submit" class="btn btn--small btn--primary">Save notice</button></div>
+      </form>
+      <h3 class="dash-sub">Hidden from classmates</h3>
+      <p class="section__hint">Inside a subject, every paper has <strong>Hide from the site</strong>. Changes reach everyone within about a minute.</p>
+      ${off.length ? `<div class="qlist">${off.map((x) => `<div class="qrow">
+          <div><h3>${esc(x.title)}</h3><p class="paper__meta"><span>${esc(x.subject)}</span><span>${esc(x.kind)}</span></p></div>
+          <div class="actions"><button type="button" class="btn btn--small" data-admin="show" data-key="${esc(x.key)}">${icon.eye}Show on the site</button></div>
+        </div>`).join("")}</div>` : '<p class="empty">Nothing is hidden. Every paper is visible to classmates.</p>'}
+    </section>`;
+  }
+
+  function wireControls(box) {
+    const f = box.querySelector("#notice-form");
+    if (!f) return;
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const text = f.querySelector("#notice-text").value;
+      try {
+        const r = await adminCall({ action: "notice", text });
+        siteCtl = { ...siteCtl, notice: r.notice };
+        drawNotice(r.notice);
+        toast(r.notice ? "Notice saved. Everyone sees it within a minute." : "Notice removed.", false);
+      } catch (err) { toast(err.message, false); }
     });
+  }
+
+  // ---- Live site settings from the dashboard (api/site.mjs): hide/show on top of site/hidden.json, and the notice.
+  let siteCtl = { hide: [], show: [], notice: "" };
+  let builtHidden = [];
+  function applyHidden() {
+    const next = new Set(builtHidden);
+    siteCtl.hide.forEach((k) => next.add(k));
+    siteCtl.show.forEach((k) => next.delete(k));
+    takeHidden([...next]);
+  }
+  function drawNotice(text) {
+    let bar = document.getElementById("site-notice");
+    if (!text) { if (bar) bar.remove(); return; }
+    if (!bar) {
+      bar = document.createElement("p");
+      bar.id = "site-notice";
+      bar.className = "site-notice";
+      bar.setAttribute("role", "status");
+      view.before(bar);
+    }
+    bar.textContent = text;
+  }
+  function loadSiteCtl() {
+    if (!/vercel\.app$/.test(location.hostname)) return;
+    fetch("api/site").then((r) => (r.ok ? r.json() : null)).then((c) => {
+      if (!c) return;
+      siteCtl = { hide: c.hide || [], show: c.show || [], notice: c.notice || "" };
+      applyHidden();
+      drawNotice(siteCtl.notice);
+    }).catch(() => {});
   }
 
   document.addEventListener("click", async (e) => {
@@ -769,6 +954,8 @@
         toast("Removed from Just landed.", false);
       } else {
         if (act === "hide") hidden.add(b.dataset.key); else hidden.delete(b.dataset.key);
+        const k = b.dataset.key, [on, off] = act === "hide" ? ["hide", "show"] : ["show", "hide"];
+        siteCtl = { ...siteCtl, [on]: [...new Set([...siteCtl[on], k])], [off]: siteCtl[off].filter((x) => x !== k) };
         try { localStorage.setItem("hidden-items", JSON.stringify([...hidden])); } catch { /* private mode */ }
         redraw();
         toast(act === "hide" ? "Hidden. Classmates no longer see it." : "Back on the site for everyone.", false);
@@ -1074,6 +1261,40 @@
   }
   const report = (body) => fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true });
 
+  // Popular content for the dashboard: each paper, PDF, video and page counted once per browser session, sent in
+  // small batches. Only a label goes (e.g. "HRM · Q.P. 54323 · Answers"), with the same random visitor id.
+  let hitQueue = [], hitTimer = 0;
+  function track(t, label) {
+    try {
+      if (!canReport() || admin || !label) return;
+      const k = `hit:${t}:${label}`;
+      if (sessionStorage.getItem(k)) return;
+      sessionStorage.setItem(k, "1");
+    } catch { return; }
+    hitQueue.push({ t, label: String(label).slice(0, 100) });
+    clearTimeout(hitTimer);
+    hitTimer = setTimeout(flushHits, hitQueue.length >= 10 ? 0 : 1500);
+  }
+  function flushHits() {
+    while (hitQueue.length) report({ kind: "hit", visitor: visitorId(), hits: hitQueue.splice(0, 10) }).catch(() => {});
+  }
+  window.addEventListener("pagehide", flushHits);
+  const pageName = () => (view.querySelector("h1")?.textContent || "").trim();
+  view.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pick]");
+    if (!b || b.classList.contains("is-on")) return;  // runs before the toggle: is-on means it is being closed
+    const item = b.closest("details.item");
+    track("paper", `${pageName()} · ${item.querySelector(".item__title").textContent} · ${b.dataset.pick === "answers" ? "Answers" : "Question paper"}`);
+  }, true);
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href*=".pdf"]');
+    if (a) track("pdf", fileName(a.getAttribute("href")));
+  });
+  document.addEventListener("play", (e) => {
+    const lesson = e.target.closest?.("details.lesson");
+    if (lesson) track("video", `${pageName()} · ${lesson.querySelector(".lesson__title").firstChild.textContent}`);
+  }, true);
+
   async function sendVisit() {
     try {
       if (!canReport() || sessionStorage.getItem("visit-sent")) return;
@@ -1113,6 +1334,7 @@
     .then((d) => {
       data = d;
       if (!UPLOADS && Array.isArray(d.hidden)) {
+        builtHidden = d.hidden;
         hidden = new Set(d.hidden);
         try { localStorage.setItem("hidden-items", JSON.stringify(d.hidden)); } catch { /* private mode */ }
       }
@@ -1121,6 +1343,7 @@
         navigator.serviceWorker.ready.then((reg) => reg.active && reg.active.postMessage({ type: "keep", urls: keepList(d) })).catch(() => {});
       }
       route();
+      if (!UPLOADS) loadSiteCtl();
       askWho();
       sendVisit();
       sendHello();
