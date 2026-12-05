@@ -46,6 +46,8 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## Done
 
+- 2026-12-05 (IST): The 4 Dec night deploy was made from `main`, which did not have the last session's work (branch `claude/stoic-newton-wbb6b2`: owner dashboard at #/admin, uncensored Kirubunkal full story, Kirubunkal in 20 minutes), so it took them off bcom3 for a few hours. Merged that branch into `claude/inspiring-brown-95x7a0` and redeployed: dashboard and both Kirubunkal videos back. Visit counts live in Upstash Redis and were kept; visits during the gap were not counted (Discord alerts still went). Lesson: before any deploy, check the live deployment's branch (Vercel API, meta.githubCommitRef) and merge it first.
+
 - 2026-12-04 (IST, night): bcom3.vercel.app deployed (his word): the three English full-story videos and their YouTube buttons are live (deployment READY, all three files in it).
 
 - 2026-12-04 (IST): Noted (his word): the old Letters 1 and 2 videos were deleted from YouTube long ago; nothing to unlist.

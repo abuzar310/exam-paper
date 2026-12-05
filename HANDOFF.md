@@ -5,6 +5,8 @@ For any AI agent (ChatGPT, Codex, Cursor, a new Claude session) that continues t
 
 ## The branch
 
+**5 Dec 2026:** the newest work is on `claude/inspiring-brown-95x7a0` (it includes `claude/stoic-newton-wbb6b2`: the owner dashboard at #/admin and the new Kirubunkal videos). Deploy only from a branch that has everything live: check the current production deployment's `meta.githubCommitRef` first.
+
 `main` has everything (fast-forwarded to `claude/hindi-detailed-lessons` on 4 Dec 2026, at the user's request). Start new
 work on your own branch from `main`; merge into `main` only when the user says so. GitHub Pages serves `main`;
 bcom3.vercel.app needs its own deploy; last deployed 4 Dec 2026 night with the three full-story videos.
