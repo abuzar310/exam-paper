@@ -70,7 +70,17 @@ b{{color:#9b2c1d}}
 USED = os.path.expanduser("~/.cache/sarvam-used-keys.json")
 
 
+def _load_env_file():
+    # Keys saved in the gitignored .env.sarvam at the repo root (SARVAM_KEYS=sk_a,sk_b); the repo is public, so never commit them.
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".env.sarvam")
+    if not os.environ.get("SARVAM_KEYS") and os.path.exists(f):
+        for line in open(f, encoding="utf-8"):
+            if line.startswith("SARVAM_KEYS="):
+                os.environ["SARVAM_KEYS"] = line.split("=", 1)[1].strip()
+
+
 def _keys():
+    _load_env_file()
     keys = [k.strip() for k in re.split(r"[,\s]+", os.environ.get("SARVAM_KEYS", "")) if k.strip()]
     try:
         used = set(json.load(open(USED)))

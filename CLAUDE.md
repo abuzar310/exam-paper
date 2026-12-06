@@ -14,6 +14,12 @@ conversation so far to `sessions/live/<date>-<session>-transcript.md`, commits i
 pushes the current branch (log: `.git/autosave.log`; off with `AUTOSAVE=0`). A new session that continues lost work: list the branches
 by last commit, then read the newest `sessions/live/` transcript and TASKS.md on that branch.
 
+## Sarvam voice keys
+
+This repo is public: never commit a key. The working keys are in the private repo `abuzar310/abuzar-video-studio`, branch
+`claude/exam-paper-repo-recovery-jwjvsg`, file `secrets/sarvam-keys.txt`. Attach that repo, copy its `SARVAM_KEYS=` line into
+`.env.sarvam` here (gitignored); `tools/hindi-course/build.py` reads it.
+
 ## The flow, every time
 
 1. **Notes arrive** → save the originals untouched in `notes/<subject>/` (kebab-case
