@@ -7,6 +7,13 @@ answer-file syntax.
 Start every session by reading PROJECT_CONTEXT.md (the standing context) and TASKS.md
 (what is open). Before you finish, update TASKS.md with what you did and what is left.
 
+## Autosave (the user's call, 2026-12-06)
+
+`.claude/settings.json` runs `tools/autosave.py` after every reply. Every 5 replies, or 30 minutes after the last save, it writes the
+conversation so far to `sessions/live/<date>-<session>-transcript.md`, commits it with every changed file and new files under 2 MB, and
+pushes the current branch (log: `.git/autosave.log`; off with `AUTOSAVE=0`). A new session that continues lost work: list the branches
+by last commit, then read the newest `sessions/live/` transcript and TASKS.md on that branch.
+
 ## The flow, every time
 
 1. **Notes arrive** → save the originals untouched in `notes/<subject>/` (kebab-case
