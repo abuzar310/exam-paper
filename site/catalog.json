@@ -1,5 +1,5 @@
 {
- "built": "06 December 2026, 12:38 AM IST",
+ "built": "06 December 2026, 02:03 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -529,6 +529,45 @@
         {
          "full": "papers/corporate-accounting-predicted-questions/output/corporate-accounting-predicted-questions-single-page-12.png?v=78d2c87e",
          "thumb": "site/thumbs/corporate-accounting-predicted-questions-single/12.webp?v=80d998dc"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Q.P. 54321, December 2025",
+     "answered": "",
+     "updated": "6 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory.pdf?v=0ad89130",
+       "pdf_pages": 2,
+       "pdf_size": "46 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory-page-1.png?v=570bba43",
+         "thumb": "site/thumbs/corporate-accounting-pyq-theory/1.webp?v=5b180c58"
+        },
+        {
+         "full": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory-page-2.png?v=5ad59a96",
+         "thumb": "site/thumbs/corporate-accounting-pyq-theory/2.webp?v=530c4eb7"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory-single.pdf?v=a31441b2",
+       "pdf_pages": 2,
+       "pdf_size": "46 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory-single-page-1.png?v=9a66f613",
+         "thumb": "site/thumbs/corporate-accounting-pyq-theory-single/1.webp?v=09206764"
+        },
+        {
+         "full": "papers/corporate-accounting-pyq-theory/output/corporate-accounting-pyq-theory-single-page-2.png?v=a5e5b484",
+         "thumb": "site/thumbs/corporate-accounting-pyq-theory-single/2.webp?v=bce1a167"
         }
        ]
       }
