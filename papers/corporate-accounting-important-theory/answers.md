@@ -3,6 +3,7 @@
   notes/corporate-accounting/important-theory-from-friend-2026-12-07.md), solved on 7 Dec 2026.
   No paper to match, so the question text is printed with each answer, as in the theory bank.
   Answers from the teacher's notes in notes/corporate-accounting/ and the checked theory bank.
+  5- and 10-mark answers made more detailed at his request (7 Dec 2026), so the sheet fills 2 pages.
   Q13 (Schedule III, from the full recording): no class notes on it; built from the theory bank's Schedule III answers and the standard textbook points.
 -->
 
@@ -44,30 +45,40 @@ A **financial statement** is the formal record of a company's financial position
 # 5 MARKS
 
 ## Q11. Explain the types of liquidation.
-1. **Compulsory liquidation:** Closing a company under the order of the National Company Law Tribunal (NCLT) or through the applicable insolvency liquidation process.
-2. **Grounds for compulsory liquidation:** Fraud, breaking the law, failing to meet statutory requirements, or when the Tribunal finds it just and equitable.
-3. **Voluntary liquidation:** Closing a solvent company voluntarily when its members decide to discontinue the business, by following the legal procedure.
-4. **Procedure of voluntary liquidation:** Directors declare solvency, members pass the resolution, an insolvency professional becomes liquidator, assets are sold, creditors paid and the surplus shared.
-5. **Law today:** Compulsory: Sec. 271 of the Companies Act, 2013. Voluntary: Sec. 59 of the Insolvency and Bankruptcy Code, 2016.
+**Liquidation** (winding up) is the process of closing a company: its assets are sold, its liabilities are paid in the legal order and any surplus goes to the shareholders. It is of two main types.
+1. **Compulsory liquidation:** It is the closing of a company under the order of the National Company Law Tribunal (NCLT), or through the applicable insolvency liquidation process. A winding-up petition is filed, the Tribunal examines it and, if satisfied, orders the company to be wound up. The company may be solvent or insolvent, and the main purpose is to settle all claims and close it.
+2. **Grounds for compulsory liquidation (Sec. 271):** The Tribunal may order winding up when the company has passed a special resolution for winding up by the Tribunal, has acted against the sovereignty and integrity of India, has conducted its affairs fraudulently, or has failed to file financial statements or annual returns for five consecutive years, or when the Tribunal considers it just and equitable.
+3. **Procedure of compulsory liquidation:** After the order, a liquidator is appointed. He takes control of the company's assets, gets a statement of affairs prepared, examines the books, collects the debts due to the company, verifies the creditors' claims, sells the assets, pays the liabilities in the legal order, distributes any surplus and finally the company is dissolved by the Tribunal's order.
+4. **Voluntary liquidation:** It is the closing of a solvent company by its own decision, when it has completed its objectives or the members do not want to continue the business. The company must be able to pay all its debts in full, so the directors make a declaration of solvency and the shareholders pass the required resolution. The decision comes from the company itself, not from any outside authority.
+5. **Procedure of voluntary liquidation:** An insolvency professional is appointed as liquidator. He makes a public announcement, invites claims, sells the assets, pays the creditors, distributes the surplus among the shareholders, prepares a final report and applies for dissolution. Today it is governed by Sec. 59 of the Insolvency and Bankruptcy Code, 2016, not the old Companies Act provisions.
+
+| Basis | Compulsory liquidation | Voluntary liquidation |
+|---|---|---|
+| Initiated by | Tribunal (NCLT) or the IBC process | The company itself |
+| Decision | Based on legal grounds | Based on the company's decision |
+| Solvency | May be insolvent | Must be able to pay its debts in full |
+| Liquidator | Appointed under the applicable law | An insolvency professional |
+| Law | Sec. 271, Companies Act, 2013 | Sec. 59, IBC, 2016 |
 
 ## Q12. Explain the advantages of underwriting.
-1. **Assured capital:** The company gets an assurance that the agreed issue will be subscribed.
-2. **Reduces risk:** It reduces the risk of an unsuccessful issue.
-3. **Expert guidance:** The company gets expert advice from underwriters on the issue.
-4. **Investor confidence:** An issue backed by reputed underwriters creates confidence among investors.
-5. **Quick issue and expansion:** The issue is completed smoothly, and funds for expansion are raised.
+**Underwriting** is an agreement in which underwriters, for a commission, guarantee to take up the shares that the public does not subscribe. It benefits the company, the investors and the underwriters.
+1. **Assured capital:** The company is sure that the agreed issue will be subscribed, because the underwriters take up whatever the public does not. It can plan its projects knowing that the money will come. For example, if a company issues 1,00,000 shares and the public applies for only 80,000, the underwriters take the remaining 20,000.
+2. **Reduces risk:** The risk of an unsuccessful issue, where the company fails to get the minimum subscription and has to refund the application money, is shifted to the underwriters. The underwriters bear this risk in return for their commission, and the company is saved from the loss and the bad name of a failed issue.
+3. **Expert guidance:** Underwriters are experts in the capital market. They advise the company on the right time, size, type and price of the issue, so the issue is planned properly. They also use their network of brokers and investors to sell the shares all over the country.
+4. **Investor confidence:** When reputed underwriters back an issue, investors trust that the company is sound, so more people apply. Investors also get better information and guidance through the issue process, so the shares get a good response in the market.
+5. **Quick issue and expansion:** The issue is completed smoothly and quickly, so the company raises funds for expansion and development. The underwriters, in turn, earn commission, build business relationships and gain experience in the securities market.
 
 # 10 MARKS
 
 ## Q13. Explain the features of Schedule III of the Companies Act, 2013.
-**Schedule III** of the Companies Act, 2013 prescribes the form and contents of a company's financial statements.
-1. **Compulsory format:** Under Sec. 129, every company must prepare its financial statements in this form.
-2. **Three divisions:** Division I is for companies that follow Accounting Standards, Division II for companies that follow Ind AS, and Division III for NBFCs that follow Ind AS.
-3. **Vertical form:** Both statements are prepared in vertical form, not in the old T-form.
-4. **Two main heads in the Balance Sheet:** Equity and Liabilities (shareholders' funds, non-current liabilities, current liabilities) and Assets (non-current and current assets).
-5. **Current and non-current classification:** Assets and liabilities are classified by the operating cycle, or by 12 months when the operating cycle cannot be identified.
-6. **Statement of Profit and Loss:** Revenue, other income, expenses, profit before tax, tax, profit for the period and EPS; no dividends or transfers to reserves.
-7. **Notes to accounts:** The main statements show only the main heads with note numbers; the details of every item are given in the notes.
-8. **Previous year figures and rounding off:** Last year's figures are shown beside this year's; amounts are rounded off (thousands, lakhs, crores) in one unit.
-9. **Accounting Standards prevail:** If a Standard requires a different treatment or disclosure, the Standard is followed.
-10. **Modern terms and disclosures:** Terms such as trade receivables and trade payables; disclosures such as promoters' shareholding and the ageing of receivables and payables.
+**Schedule III** of the Companies Act, 2013 prescribes the form and contents of a company's Balance Sheet and Statement of Profit and Loss, with general instructions for preparing them. It replaced the Revised Schedule VI of the Companies Act, 1956.
+1. **Compulsory format:** Under Sec. 129, every company must prepare its financial statements in the form given in Schedule III, so that they give a true and fair view of the state of affairs of the company. The same form is used for the consolidated financial statements of a company that has subsidiaries.
+2. **Three divisions:** Division I applies to companies that follow the Accounting Standards, Division II to companies that follow Ind AS, and Division III to NBFCs that follow Ind AS. Each company uses the division that applies to it; Division II also includes other comprehensive income and a statement of changes in equity.
+3. **Vertical form:** The Balance Sheet and the Statement of Profit and Loss are prepared in vertical form, one item below the other, instead of the old T-form. This makes the statements easy to read and compare. Each statement has columns for particulars, note number, current year figures and previous year figures.
+4. **Two main heads in the Balance Sheet:** Equity and Liabilities covers shareholders' funds, share application money pending allotment, non-current liabilities and current liabilities. Assets covers non-current assets and current assets. Each head is divided into sub-heads, which are explained in the notes, and the totals of both heads must agree. For example, share capital and reserves come under shareholders' funds, long-term borrowings under non-current liabilities, and trade payables under current liabilities.
+5. **Current and non-current classification:** An asset or liability is current if it is expected to be realised or settled within the company's operating cycle or within 12 months; all others are non-current. When the operating cycle cannot be identified, it is taken as 12 months. For example, inventories and trade receivables are current assets, while machinery is a non-current asset.
+6. **Statement of Profit and Loss:** It shows revenue from operations, other income, expenses by nature (materials, purchases, change in inventories, employee benefits, finance costs, depreciation, other expenses), profit before tax, tax expense, profit for the period and earnings per share. Total income minus total expenses gives the profit before exceptional and extraordinary items and tax. Dividends and transfers to reserves are not shown in it; they appear under Reserves and Surplus.
+7. **Notes to accounts:** The face of the statements shows only the main heads and sub-heads, with a note number against each. Details such as the classes of share capital, the break-up of reserves, borrowings and trade receivables are given in the notes, which form part of the financial statements. The significant accounting policies of the company are also given in the notes.
+8. **Previous year figures and rounding off:** The previous year's figures are shown beside the current figures, so the reader can see whether the company has grown or declined. Depending on the company's size, amounts may be rounded off to the nearest hundreds, thousands, lakhs, millions or crores, and one unit is used throughout.
+9. **Accounting Standards prevail:** If an Accounting Standard or the Act requires a change in treatment or disclosure, the change is made and Schedule III stands modified to that extent. Its disclosures are in addition to, not in place of, those required by the Accounting Standards. So a company may add line items or details wherever they are needed for a true and fair view.
+10. **Modern terms and extra disclosures:** It uses modern terms such as trade receivables (for sundry debtors), trade payables (for sundry creditors) and Statement of Profit and Loss (for Profit and Loss Account). Since the 2021 amendment it also requires disclosures such as promoters' shareholding, the ageing of trade receivables and trade payables, and key financial ratios. These make the statements more transparent and useful for investors.

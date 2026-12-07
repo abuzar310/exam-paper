@@ -1,5 +1,5 @@
 {
- "built": "07 December 2026, 11:11 AM IST",
+ "built": "07 December 2026, 11:16 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -383,29 +383,33 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory.pdf?v=1fb7f741",
-       "pdf_pages": 1,
-       "pdf_size": "44 kB",
+       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory.pdf?v=14695187",
+       "pdf_pages": 2,
+       "pdf_size": "48 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-page-1.png?v=3432d2bb",
-         "thumb": "site/thumbs/corporate-accounting-important-theory/1.webp?v=3bea4552"
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-page-1.png?v=cae5f2b8",
+         "thumb": "site/thumbs/corporate-accounting-important-theory/1.webp?v=e42f167d"
+        },
+        {
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-page-2.png?v=47273bd0",
+         "thumb": "site/thumbs/corporate-accounting-important-theory/2.webp?v=4e57d5e1"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single.pdf?v=c3879f94",
+       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single.pdf?v=90828d9b",
        "pdf_pages": 2,
-       "pdf_size": "45 kB",
+       "pdf_size": "48 kB",
        "images": [
         {
-         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single-page-1.png?v=471e4615",
-         "thumb": "site/thumbs/corporate-accounting-important-theory-single/1.webp?v=81490b7b"
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single-page-1.png?v=621e1ec8",
+         "thumb": "site/thumbs/corporate-accounting-important-theory-single/1.webp?v=202f5cb9"
         },
         {
-         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single-page-2.png?v=474b4587",
-         "thumb": "site/thumbs/corporate-accounting-important-theory-single/2.webp?v=ff20bbfb"
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single-page-2.png?v=5b685bea",
+         "thumb": "site/thumbs/corporate-accounting-important-theory-single/2.webp?v=7c4cb2ef"
         }
        ]
       }
