@@ -34,3 +34,7 @@ finance cost 1,000 (note 12), depreciation and amortisation 2,800 (note 13), oth
 **Checked:** the 40,050 leaves out the cost of materials consumed (27,000 + 1,000 + 2,800 + 9,250 = 40,050). With it:
 total expenses 65,050 and profit 34,950 (depreciation 2,800), or 90,250 and profit 9,750 (depreciation 28,000). No tax is
 given, so the last line is the profit for the period (profit before tax), not "profit after tax".
+
+His textbook's format (`../textbook-schedule-iii-profit-and-loss-format.md`, page 158) lists cost of materials consumed
+first under IV Expenses, above Total Expenses, so it is added; then V Profit before tax (III − IV), VI Tax, VII Profit
+after tax (V − VI). With no tax given: profit before tax = profit after tax = 34,950 (depreciation 2,800).
