@@ -1,6 +1,6 @@
-# CT Ltd: liability of underwriters (his notebook, sent 7 Dec 2026, "imp question")
+# Q1. CT Ltd: liability of underwriters (his notebook, sent 7 Dec 2026, "imp question")
 
-Text copy of `ct-ltd-underwriting-1.webp` (question and working) and `ct-ltd-underwriting-2.webp` (statement).
+Text copy of `q1-ct-ltd-underwriting-1.webp` (question and working) and `q1-ct-ltd-underwriting-2.webp` (statement).
 
 **Question.** CT Ltd, incorporated on 1st April 2015, issued a prospectus inviting applications for 5 lakh equity shares
 of Rs. 10 each. The whole issue was underwritten by A, B, C, D as follows: A 2,00,000, B 1,50,000, C 1,00,000, D 50,000.
