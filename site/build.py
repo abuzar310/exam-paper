@@ -191,13 +191,19 @@ def build():
         catalogue[q["subject"]]["questions"].append(
             {"title": q["title"], "pdf": rel(src), "pdf_pages": pdf_pages(src), "pdf_size": size_label(src)})
 
-    courses = []
+    courses, local_videos = [], []
     for c in cfg.get("courses", []):
         folder = ROOT / c
         meta = json.loads((folder / "course.json").read_text(encoding="utf-8"))
-        videos = [{"title": l["title"], "src": ver(folder / l["file"]), "size": size_label(folder / l["file"]),
-                   "minutes": l["minutes"]} | ({"en": l["en"]} if l.get("en") else {}) | ({"youtube": l["youtube"]} if l.get("youtube") else {})
-                  for l in meta["lessons"] if (folder / l["file"]).exists()]
+        # A lesson on YouTube plays from YouTube, and its .mp4 is left out of the site (his call, 7 Dec 2026: the
+        # videos filled Vercel's 10 GB). Only a lesson without a YouTube id keeps its own file, listed in
+        # local-videos.txt so vercel.json's build command keeps it.
+        videos = [{"title": l["title"], "minutes": l["minutes"]} | ({"en": l["en"]} if l.get("en") else {})
+                  | ({"youtube": l["youtube"]} if l.get("youtube")
+                     else {"src": ver(folder / l["file"]), "size": size_label(folder / l["file"])})
+                  for l in meta["lessons"] if l.get("youtube") or (folder / l["file"]).exists()]
+        local_videos += ["dist/" + (folder / l["file"]).relative_to(ROOT).as_posix()
+                         for l in meta["lessons"] if not l.get("youtube") and (folder / l["file"]).exists()]
         guide = []
         for name, label in ((folder.name, "Two columns, for printing"), (f"{folder.name}-single", "Single column, for reading")):
             vpdf = folder / "output" / f"{name}.pdf"
@@ -215,6 +221,7 @@ def build():
             # that used to hold this list was paused on 2 Dec 2026.
             "hidden": json.loads((SITE / "hidden.json").read_text(encoding="utf-8")) if (SITE / "hidden.json").exists() else []}
     (SITE / "catalog.json").write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    (SITE / "local-videos.txt").write_text("".join(f"{p}\n" for p in local_videos), encoding="utf-8")
     solved = sum(len(s["solved"]) for s in data["subjects"] + data["earlier"])
     qs = sum(len(s["questions"]) for s in data["subjects"] + data["earlier"])
     print(f"site/catalog.json: {solved} solved papers, {qs} question papers")

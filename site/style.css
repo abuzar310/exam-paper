@@ -510,7 +510,8 @@ p { margin: 0; text-wrap: pretty; }
 .lesson__hi { display: block; font-weight: 500; font-size: 0.9rem; color: var(--ink-2); margin-top: 2px; }
 .lesson__mins { color: var(--ink-2); font-size: 0.875rem; white-space: nowrap; }
 .lesson__body { display: grid; gap: 10px; padding: 0 14px 14px; justify-items: start; }
-.lesson video { width: 100%; max-width: 760px; aspect-ratio: 16 / 9; border-radius: 8px; background: #000; }
+.lesson video, .lesson iframe.yt { width: 100%; max-width: 760px; aspect-ratio: 16 / 9; border-radius: 8px; background: #000; }
+.lesson iframe.yt { border: 0; display: block; }
 
 /* On a subject page the video row sits right under the heading */
 .page-head + .courses { margin: 20px 0 0; }

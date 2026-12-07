@@ -1,5 +1,5 @@
 {
- "built": "07 December 2026, 11:16 AM IST",
+ "built": "07 December 2026, 12:56 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -2681,64 +2681,46 @@
    "videos": [
     {
      "title": "The Overcoat — Nikolai Gogol",
-     "src": "papers/english-animated/videos/english-1-the-overcoat.mp4?v=b20797bd",
-     "size": "17.1 MB",
      "minutes": 15.1,
      "youtube": "jItjuTLbiDI"
     },
     {
      "title": "The Overcoat: full story (Nikolai Gogol)",
-     "src": "papers/english-animated/videos/english-1b-the-overcoat-full-story.mp4?v=fd07f646",
-     "size": "90.2 MB",
      "minutes": 27.2,
      "youtube": "Hi5uYI7NiV4"
     },
     {
      "title": "Kirubunkal — Ravikumar Neha",
-     "src": "papers/english-animated/videos/english-2-kirubunkal.mp4?v=0565d8c5",
-     "size": "15.3 MB",
      "minutes": 15.4,
      "youtube": "DTkblynnNh4"
     },
     {
      "title": "Kirubunkal: full story in 20 minutes (Ravikumar Neha)",
-     "src": "papers/english-animated/videos/english-2-kirubunkal-20-minutes.mp4?v=9a48b750",
-     "size": "88.6 MB",
      "minutes": 20.7,
      "youtube": "XFwbzeGugWo"
     },
     {
      "title": "Kirubunkal: full story (Ravikumar Neha)",
-     "src": "papers/english-animated/videos/english-2-kirubunkal-full-story.mp4?v=efe96fcd",
-     "size": "89.1 MB",
      "minutes": 39.2,
      "youtube": "4B55NKeqQkI"
     },
     {
      "title": "On the Way to Goregaon — Dr B. R. Ambedkar",
-     "src": "papers/english-animated/videos/english-3-on-the-way-to-goregaon.mp4?v=8009330d",
-     "size": "17.1 MB",
      "minutes": 15.0,
      "youtube": "eRX1Xnl3Cks"
     },
     {
      "title": "On the Way to Goregaon: full story (Dr B. R. Ambedkar)",
-     "src": "papers/english-animated/videos/english-3-on-the-way-to-goregaon-full-story.mp4?v=87114f9f",
-     "size": "94.2 MB",
      "minutes": 23.9,
      "youtube": "_LPaCfSYOsQ"
     },
     {
      "title": "Business Letters — all 6 types, each written out in full",
-     "src": "papers/english-animated/videos/english-4-business-letters-6-types.mp4?v=89eb946a",
-     "size": "43.6 MB",
      "minutes": 12.8,
      "youtube": "aDyvkblDJf8"
     },
     {
      "title": "Commercial Terms — all of them, with memory tricks",
-     "src": "papers/english-animated/videos/english-6-commercial-terms.mp4?v=dc323195",
-     "size": "21.4 MB",
      "minutes": 15.5,
      "youtube": "r2XK3xPMWZI"
     }
@@ -2754,39 +2736,33 @@
    "videos": [
     {
      "title": "Underwriting of shares: net liability, firm underwriting",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-1-underwriting.mp4?v=4d66740a",
-     "size": "35.9 MB",
-     "minutes": 11.9
+     "minutes": 11.9,
+     "youtube": "y36fQVcKHPA"
     },
     {
      "title": "Profit prior to incorporation: time and sales ratios",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-2-profit-prior-to-incorporation.mp4?v=b8895351",
-     "size": "26.8 MB",
-     "minutes": 8.6
+     "minutes": 8.6,
+     "youtube": "Nd-skKVM8w0"
     },
     {
      "title": "Valuation of goodwill: super profit and average profit",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4?v=a4eac864",
-     "size": "9.8 MB",
-     "minutes": 3.3
+     "minutes": 3.3,
+     "youtube": "WgRZGE-B9Mc"
     },
     {
      "title": "Valuation of shares: net assets, yield and fair value",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4?v=ae38e8be",
-     "size": "19.1 MB",
-     "minutes": 6.7
+     "minutes": 6.7,
+     "youtube": "MXtlvdHqFwA"
     },
     {
      "title": "Company final accounts: Statement of P&L and Balance Sheet (Schedule III)",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4?v=bcd2e16c",
-     "size": "19.8 MB",
-     "minutes": 6.5
+     "minutes": 6.5,
+     "youtube": "Ur6uYjPLUU0"
     },
     {
      "title": "Liquidation: liquidator's remuneration and final statement",
-     "src": "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4?v=3b6861ca",
-     "size": "14.3 MB",
-     "minutes": 5.1
+     "minutes": 5.1,
+     "youtube": "H7y529pICy4"
     }
    ],
    "guide": []
@@ -2800,48 +2776,36 @@
    "videos": [
     {
      "title": "दो कलाकार — भगवतीचरण वर्मा",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4?v=41bc1730",
-     "size": "12.7 MB",
      "minutes": 13.6,
      "en": "Do Kalakar (Two Artists) · Bhagwaticharan Verma",
      "youtube": "O7vFNItVgXw"
     },
     {
      "title": "राजरानी सीता — डॉ. रामकुमार वर्मा",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-2-rajrani-sita.mp4?v=53fbfbde",
-     "size": "17.6 MB",
      "minutes": 16.8,
      "en": "Rajrani Sita (Queen Sita) · Dr Ramkumar Verma",
      "youtube": "DL4SGC71EoU"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-3-shivaji.mp4?v=2a1e1046",
-     "size": "13.6 MB",
      "minutes": 14.2,
      "en": "Shivaji ka Saccha Swaroop (The True Shivaji) · Seth Govinddas",
      "youtube": "qUUF-KUDtGA"
     },
     {
      "title": "सूखी डाली — उपेन्द्रनाथ ‘अश्क’",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-4-sukhi-dali.mp4?v=e948ab07",
-     "size": "16.7 MB",
      "minutes": 16.7,
      "en": "Sukhi Dali (The Dry Branch) · Upendranath Ashk",
      "youtube": "7K3_20IuRaU"
     },
     {
      "title": "एक दिन — लक्ष्मीनारायण मिश्र",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-5-ek-din.mp4?v=4ad59fdc",
-     "size": "17.7 MB",
      "minutes": 18.9,
      "en": "Ek Din (One Day) · Lakshminarayan Mishra",
      "youtube": "o5tnZrNqvKI"
     },
     {
      "title": "माँ — विष्णु प्रभाकर",
-     "src": "papers/hindi-plays-animated/videos/hindi-play-6-maa.mp4?v=02c137e8",
-     "size": "15.4 MB",
      "minutes": 16.0,
      "en": "Maa (Mother) · Vishnu Prabhakar",
      "youtube": "ujCT2HBV5V0"
@@ -2858,48 +2822,36 @@
    "videos": [
     {
      "title": "निबन्ध: बैंक",
-     "src": "papers/hindi-essays-animated/videos/hindi-essay-1-bank.mp4?v=76e5525c",
-     "size": "13.4 MB",
      "minutes": 9.8,
      "en": "Essay: Bank",
      "youtube": "kTVavHgIvik"
     },
     {
      "title": "निबन्ध: कर (Tax)",
-     "src": "papers/hindi-essays-animated/videos/hindi-essay-2-kar.mp4?v=1c09b44d",
-     "size": "12.1 MB",
      "minutes": 8.8,
      "en": "Essay: Tax (Kar)",
      "youtube": "z3kd23rtDbI"
     },
     {
      "title": "निबन्ध: बीमा (Insurance)",
-     "src": "papers/hindi-essays-animated/videos/hindi-essay-3-bima.mp4?v=34cd6f0d",
-     "size": "10.6 MB",
      "minutes": 7.6,
      "en": "Essay: Insurance (Bima)",
      "youtube": "ZRt2Z8Fv7kA"
     },
     {
      "title": "निबन्ध: कुटीर तथा लघु उद्योग",
-     "src": "papers/hindi-essays-animated/videos/hindi-essay-4-kutir-laghu-udyog.mp4?v=6816d3c8",
-     "size": "10.2 MB",
      "minutes": 7.3,
      "en": "Essay: Cottage and Small Industries",
      "youtube": "VWs-zKW7sV0"
     },
     {
      "title": "निबन्ध: नई शिक्षा नीति 2020",
-     "src": "papers/hindi-essays-animated/videos/hindi-essay-5-nai-shiksha-niti.mp4?v=6cee76d9",
-     "size": "11.9 MB",
      "minutes": 9.2,
      "en": "Essay: New Education Policy 2020",
      "youtube": "0vWslEFyhhM"
     },
     {
      "title": "अनुवाद (Translation) — नियम और 2025 के दोनों अनुच्छेद",
-     "src": "papers/hindi-essays-animated/videos/hindi-6-anuvad-translation.mp4?v=7e50c5e2",
-     "size": "12.4 MB",
      "minutes": 9.4,
      "en": "Translation (Anuvad): rules and both 2025 passages",
      "youtube": "GIM0Hj64VlU"
@@ -2916,86 +2868,64 @@
    "videos": [
     {
      "title": "What is in the Hindi paper — what to study, what to skip",
-     "src": "papers/hindi-study-guide/videos/hindi-01-paper-overview.mp4?v=4cf2706b",
-     "size": "1.4 MB",
      "minutes": 1.9,
      "youtube": "61Ytv7YkZ48"
     },
     {
      "title": "दो कलाकार (Two Artists) — भगवतीचरण वर्मा",
-     "src": "papers/hindi-study-guide/videos/hindi-02-do-kalakar.mp4?v=5ab4e234",
-     "size": "2.2 MB",
      "minutes": 2.9,
      "en": "Do Kalakar (Two Artists)",
      "youtube": "YAeLXi37yIo"
     },
     {
      "title": "राजरानी सीता (Queen Sita) — डॉ. रामकुमार वर्मा",
-     "src": "papers/hindi-study-guide/videos/hindi-03-rajrani-sita.mp4?v=93ef9a4b",
-     "size": "2.1 MB",
      "minutes": 2.7,
      "en": "Rajrani Sita (Queen Sita)",
      "youtube": "5MEZ8p4MvpE"
     },
     {
      "title": "शिवाजी का सच्चा स्वरूप — सेठ गोविन्ददास",
-     "src": "papers/hindi-study-guide/videos/hindi-04-shivaji.mp4?v=79bc0e32",
-     "size": "1.7 MB",
      "minutes": 2.1,
      "en": "Shivaji ka Saccha Swaroop (The True Shivaji)",
      "youtube": "-iqBrNvG2K4"
     },
     {
      "title": "सूखी डाली (The Dry Branch) — उपेन्द्रनाथ ‘अश्क’",
-     "src": "papers/hindi-study-guide/videos/hindi-05-sukhi-dali.mp4?v=1350afc4",
-     "size": "1.6 MB",
      "minutes": 2.1,
      "en": "Sukhi Dali (The Dry Branch)",
      "youtube": "vXM1op0hIao"
     },
     {
      "title": "एक दिन (One Day) — लक्ष्मीनारायण मिश्र",
-     "src": "papers/hindi-study-guide/videos/hindi-06-ek-din.mp4?v=501fa16f",
-     "size": "1.5 MB",
      "minutes": 1.9,
      "en": "Ek Din (One Day)",
      "youtube": "pn-kCBTGwDA"
     },
     {
      "title": "माँ (Mother) — विष्णु प्रभाकर",
-     "src": "papers/hindi-study-guide/videos/hindi-07-maa.mp4?v=b37277c8",
-     "size": "1.2 MB",
      "minutes": 1.6,
      "en": "Maa (Mother)",
      "youtube": "iskrcx_n0Pg"
     },
     {
      "title": "How to write: summary, सप्रसंग व्याख्या, टिप्पणी",
-     "src": "papers/hindi-study-guide/videos/hindi-08-how-to-write.mp4?v=38e39ac6",
-     "size": "1.6 MB",
      "minutes": 2.1,
      "en": "How to write: summary, explanation with context (vyakhya), short notes (tippani)",
      "youtube": "c_GSktEL4BA"
     },
     {
      "title": "Essays 1: कर (Tax) and बीमा (Insurance)",
-     "src": "papers/hindi-study-guide/videos/hindi-09-essays-kar-bima.mp4?v=84937ac9",
-     "size": "1.5 MB",
      "minutes": 2.0,
      "youtube": "3oEpZGJAI6c"
     },
     {
      "title": "Essays 2: बैंक and कुटीर तथा लघु उद्योग",
-     "src": "papers/hindi-study-guide/videos/hindi-10-essays-bank-kutir.mp4?v=5e5afaff",
-     "size": "1.4 MB",
      "minutes": 1.7,
      "en": "Essays 2: Bank, and Cottage & Small Industries",
      "youtube": "2wX1WKRP5Ys"
     },
     {
      "title": "अनुवाद (Translation), revision and exam tips",
-     "src": "papers/hindi-study-guide/videos/hindi-11-anuvad-revision.mp4?v=1e793ea5",
-     "size": "1.6 MB",
      "minutes": 2.1,
      "en": "Translation (Anuvad), revision and exam tips",
      "youtube": "FUFBg4Iqi_E"

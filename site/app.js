@@ -254,15 +254,17 @@
       </header>
       <section class="section" aria-labelledby="h-videos">
         <h2 id="h-videos">Video lessons</h2>
-        <p class="section__hint">${plural(c.videos.length, "lesson")}, about ${mins} minutes. Tap a lesson to play it. A lesson you have played once also plays without internet.</p>
+        <p class="section__hint">${plural(c.videos.length, "lesson")}, about ${mins} minutes. Tap a lesson to play it. ${c.videos.every((v) => v.youtube) ? "The videos play from YouTube, so they need internet." : "A lesson you have played once also plays without internet."}</p>
         <ol class="lessons">${c.videos.map((v, i) => `
           <li><details class="lesson">
             <summary><span class="lesson__n">${i + 1}</span><span class="lesson__title">${v.en ? `${esc(v.en)}<span class="lesson__hi" lang="hi">${esc(v.title)}</span>` : esc(v.title)}</span><span class="lesson__mins">${v.minutes} min</span></summary>
             <div class="lesson__body">
-              <video controls playsinline preload="none" src="${esc(v.src)}"></video>
+              ${v.youtube
+                ? `<iframe class="yt" data-yt="${esc(v.youtube)}" title="${esc(v.en || v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+                : `<video controls playsinline preload="none" src="${esc(v.src)}"></video>`}
               <div class="actions">
-                <a class="btn btn--small" href="${esc(v.src)}" download="${esc(fileName(v.src))}">${icon.download}Download (${esc(v.size)})</a>
-                ${v.youtube ? `<a class="btn btn--small" href="https://youtu.be/${esc(v.youtube)}" target="_blank" rel="noopener">${icon.open}Watch in HD on YouTube</a>` : ""}
+                ${v.src ? `<a class="btn btn--small" href="${esc(v.src)}" download="${esc(fileName(v.src))}">${icon.download}Download (${esc(v.size)})</a>` : ""}
+                ${v.youtube ? `<a class="btn btn--small" href="https://youtu.be/${esc(v.youtube)}" target="_blank" rel="noopener">${icon.open}Open in YouTube</a>` : ""}
               </div>
             </div>
           </details></li>`).join("")}</ol>
@@ -280,8 +282,15 @@
       more.textContent = open ? "Show less" : "Read more";
     });
     view.querySelectorAll("details.lesson").forEach((d) => d.addEventListener("toggle", () => {
-      const v = d.querySelector("video");
-      if (!d.open) v.pause();
+      const v = d.querySelector("video"), yt = d.querySelector("iframe.yt");
+      if (v && !d.open) v.pause();
+      if (yt) {
+        // The player loads only when its lesson is opened, and closing the lesson stops it.
+        if (d.open) {
+          yt.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt.dataset.yt)}?rel=0&playsinline=1`;
+          track("video", `${pageName()} · ${d.querySelector(".lesson__title").firstChild.textContent}`);
+        } else yt.removeAttribute("src");
+      }
     }));
     view.querySelector("h1").focus({ preventScroll: true });
     markSaved();
@@ -302,7 +311,7 @@
       <a class="crumb crumb--wide" href="#/">${icon.back}All subjects</a>
       <header class="page-head page-head--tab">
         <h1 tabindex="-1">Video lessons</h1>
-        <p>${plural(courses.length, "course")} · ${plural(lessons, "lesson")} · about ${Math.round(hours)} hours. A lesson you have played once also plays without internet.</p>
+        <p>${plural(courses.length, "course")} · ${plural(lessons, "lesson")} · about ${Math.round(hours)} hours. ${courses.every((c) => c.videos.every((v) => v.youtube)) ? "The videos play from YouTube." : "A lesson you have played once also plays without internet."}</p>
       </header>
       ${groups.map((g) => `<section class="section" aria-labelledby="h-v-${esc(g.id)}">
         <h2 id="h-v-${esc(g.id)}">${esc(g.name)}</h2>

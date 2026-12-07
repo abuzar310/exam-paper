@@ -12,3 +12,4 @@ sessions/.redact
 
 # Google OAuth client files for tools/youtube/upload.py --login (never commit)
 client_secret*.json
+dist/

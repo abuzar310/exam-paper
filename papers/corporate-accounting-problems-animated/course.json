@@ -1,39 +1,45 @@
 {
- "id": "corporate-accounting-problems",
- "name": "Corporate Accounting: Problems Solved, Animated",
- "kind": "Video course",
- "subject": "corporate-accounting",
- "about": "Every type of Corporate Accounting problem solved step by step on an answer sheet, the way you write it in the exam, with the reason for each step in simple English: underwriting, profit prior to incorporation, goodwill, valuation of shares, company final accounts and liquidation. The December 2025 paper's problems and the predicted ones, with pause-and-try moments and the mistakes that lose marks.",
- "lessons": [
-  {
-   "title": "Underwriting of shares: net liability, firm underwriting",
-   "file": "videos/corporate-accounting-1-underwriting.mp4",
-   "minutes": 11.9
-  },
-  {
-   "title": "Profit prior to incorporation: time and sales ratios",
-   "file": "videos/corporate-accounting-2-profit-prior-to-incorporation.mp4",
-   "minutes": 8.6
-  },
-  {
-   "title": "Valuation of goodwill: super profit and average profit",
-   "file": "videos/corporate-accounting-3-goodwill.mp4",
-   "minutes": 3.3
-  },
-  {
-   "title": "Valuation of shares: net assets, yield and fair value",
-   "file": "videos/corporate-accounting-4-valuation-of-shares.mp4",
-   "minutes": 6.7
-  },
-  {
-   "title": "Company final accounts: Statement of P&L and Balance Sheet (Schedule III)",
-   "file": "videos/corporate-accounting-5-final-accounts.mp4",
-   "minutes": 6.5
-  },
-  {
-   "title": "Liquidation: liquidator's remuneration and final statement",
-   "file": "videos/corporate-accounting-6-liquidation.mp4",
-   "minutes": 5.1
-  }
- ]
+  "id": "corporate-accounting-problems",
+  "name": "Corporate Accounting: Problems Solved, Animated",
+  "kind": "Video course",
+  "subject": "corporate-accounting",
+  "about": "Every type of Corporate Accounting problem solved step by step on an answer sheet, the way you write it in the exam, with the reason for each step in simple English: underwriting, profit prior to incorporation, goodwill, valuation of shares, company final accounts and liquidation. The December 2025 paper's problems and the predicted ones, with pause-and-try moments and the mistakes that lose marks.",
+  "lessons": [
+    {
+      "title": "Underwriting of shares: net liability, firm underwriting",
+      "file": "videos/corporate-accounting-1-underwriting.mp4",
+      "minutes": 11.9,
+      "youtube": "y36fQVcKHPA"
+    },
+    {
+      "title": "Profit prior to incorporation: time and sales ratios",
+      "file": "videos/corporate-accounting-2-profit-prior-to-incorporation.mp4",
+      "minutes": 8.6,
+      "youtube": "Nd-skKVM8w0"
+    },
+    {
+      "title": "Valuation of goodwill: super profit and average profit",
+      "file": "videos/corporate-accounting-3-goodwill.mp4",
+      "minutes": 3.3,
+      "youtube": "WgRZGE-B9Mc"
+    },
+    {
+      "title": "Valuation of shares: net assets, yield and fair value",
+      "file": "videos/corporate-accounting-4-valuation-of-shares.mp4",
+      "minutes": 6.7,
+      "youtube": "MXtlvdHqFwA"
+    },
+    {
+      "title": "Company final accounts: Statement of P&L and Balance Sheet (Schedule III)",
+      "file": "videos/corporate-accounting-5-final-accounts.mp4",
+      "minutes": 6.5,
+      "youtube": "Ur6uYjPLUU0"
+    },
+    {
+      "title": "Liquidation: liquidator's remuneration and final statement",
+      "file": "videos/corporate-accounting-6-liquidation.mp4",
+      "minutes": 5.1,
+      "youtube": "H7y529pICy4"
+    }
+  ]
 }

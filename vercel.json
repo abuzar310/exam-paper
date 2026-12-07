@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "rm -rf dist && mkdir dist && cp -r index.html sw.js site papers dist/ && rm -f dist/site/build.py dist/site/inbox.py",
+  "buildCommand": "rm -rf dist && mkdir dist && cp -r index.html sw.js site papers dist/ && rm -f dist/site/build.py dist/site/inbox.py && find dist/papers -name '*.mp4' | grep -vxF -f site/local-videos.txt | xargs -r rm -f",
   "outputDirectory": "dist",
   "cleanUrls": false,
   "headers": [
