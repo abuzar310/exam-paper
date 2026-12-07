@@ -148,20 +148,20 @@ No tax is given, so profit for the year is **Rs. 1,85,100**.
 
 ## Q10.
 Gross liability: A 40% = 40,000, B 35% = 35,000, C 25% = 25,000.
-Marked = 60,000; firm = 20,000. Unmarked = 85,000 − 60,000 − 20,000 = 5,000, shared in the gross ratio 40 : 35 : 25 (8 : 7 : 5) → A 2,000, B 1,750, C 1,250.
+The 85,000 applications include the firm shares, so they are counted with the unmarked applications. Unmarked = 85,000 − marked 60,000 = 25,000, shared in the gross ratio 40 : 35 : 25 (8 : 7 : 5) → A 10,000, B 8,750, C 6,250.
 
 | Particulars | A | B | C |
 |---|---|---|---|
 | Gross liability | 40,000 | 35,000 | 25,000 |
+| Less: Unmarked (8:7:5) | 10,000 | 8,750 | 6,250 |
+| Balance | 30,000 | 26,250 | 18,750 |
 | Less: Marked | 25,000 | 22,000 | 13,000 |
-| Less: Firm | 10,000 | 5,000 | 5,000 |
-| Less: Unmarked | 2,000 | 1,750 | 1,250 |
-| Balance (shortfall) | 3,000 | 6,250 | 5,750 |
+| Net liability | 5,000 | 4,250 | 5,750 |
 | Add: Firm underwriting | 10,000 | 5,000 | 5,000 |
-| **Total liability** | **13,000** | **11,250** | **10,750** |
+| **Total liability** | **15,000** | **9,250** | **10,750** |
 
-No underwriter is in surplus, so nothing is reallocated. Firm shares are credited to the underwriter concerned and then added back, as both the shortfall and the firm shares are his liability.
-**Total liability: A 13,000, B 11,250, C 10,750 shares** = 35,000, the shortfall on the issue (1,00,000 − public 65,000).
+No underwriter is in surplus, so nothing is reallocated. Net liability 5,000 + 4,250 + 5,750 = 15,000 = the shortfall on the issue (1,00,000 − 85,000).
+**Total liability: A 15,000, B 9,250, C 10,750 shares** (35,000 in all).
 
 ## Q11.
 Pre-incorporation = 1.4.2023 to 30.6.2023 = 3 months; post = 9 months. **Time ratio = 1 : 3.** **Sales ratio** = 2,00,000 : 8,00,000 = **1 : 4**.

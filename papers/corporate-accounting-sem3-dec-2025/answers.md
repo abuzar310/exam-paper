@@ -218,24 +218,22 @@ Fair value = (Intrinsic value + Yield value) / 2 = (15 + 20) / 2 = **Rs. 17.50**
 ![](output/q11-equity-share-value.png)
 
 ## Q12.
-Firm underwriting is given apart from the marked forms, and the 1,80,000 applications include the firm shares. Unmarked applications = 1,80,000 minus marked 1,30,000 minus firm 40,000 = **10,000**. These are shared in the gross-liability ratio 1,00,000 : 60,000 : 40,000, that is 5 : 3 : 2. A 5,000, B 3,000, C 2,000.
-
-C's surplus is credited to A and B in 5 : 3.
+The 1,80,000 applications include the firm shares, so the firm applications are counted with the unmarked applications. Unmarked applications = 1,80,000 − marked 1,30,000 = **50,000**. They are shared in the gross-liability ratio 1,00,000 : 60,000 : 40,000, that is 5 : 3 : 2: A 25,000, B 15,000, C 10,000.
 
 | Particulars | A | B | C |
 |---|---|---|---|
 | Gross liability | 1,00,000 | 60,000 | 40,000 |
+| Less: Unmarked (5:3:2) | 25,000 | 15,000 | 10,000 |
+| Balance | 75,000 | 45,000 | 30,000 |
 | Less: Marked | 70,000 | 28,000 | 32,000 |
-| Less: Firm | 20,000 | 10,000 | 10,000 |
-| Less: Unmarked | 5,000 | 3,000 | 2,000 |
-| Balance | 5,000 | 19,000 | (4,000) |
-| C's surplus in 5:3 | 2,500 | 1,500 | 4,000 |
-| Net liability | 2,500 | 17,500 | Nil |
+| Balance | 5,000 | 17,000 | (2,000) |
+| C's surplus shared 5:3 | −1,250 | −750 | +2,000 |
+| Net liability | 3,750 | 16,250 | Nil |
 | Add: Firm underwriting | 20,000 | 10,000 | 10,000 |
-| Total liability | 22,500 | 27,500 | 10,000 |
+| Total liability | 23,750 | 26,250 | 10,000 |
 
-Firm underwriting is credited to the underwriter who agreed to it. That is the treatment in S.P. Jain and K.L. Narang, a book named in the Davangere syllabus, when firm applications are given apart from the marked forms. The same statement then adds the firm shares back, because those shares are also part of each underwriter's liability.
+C's surplus of 2,000 is shared by A and B in their gross ratio 5 : 3 (1,250 and 750). The firm underwriting is added at the end, because the firm shares are each underwriter's own liability.
 
-**Total liability: A 22,500 shares, B 27,500 shares, C 10,000 shares.** Of this, the extra shares still to be taken are A 2,500 and B 17,500. C has already covered its firm shares and has no further shortfall. The extra shares total 20,000, which is the shortfall on the issue (2,00,000 minus 1,80,000).
+**Total liability: A 23,750 shares, B 26,250 shares, C 10,000 shares** (60,000 in all). Check: net liability 3,750 + 16,250 = 20,000 = the shortfall on the issue (2,00,000 − 1,80,000).
 
 ![](output/q12-surya-underwriting.png)

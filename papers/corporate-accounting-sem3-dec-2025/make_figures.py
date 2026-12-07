@@ -267,7 +267,7 @@ def q10():
             "Annuity: super profit  x  present value of Re. 1",
         ]),
     ]
-    im, d = canvas(760)
+    im, d = canvas(840)
     header(d, "Q10  ·  Methods in B.Com. 3.1", "Davangere University SEP syllabus")
     y = 160
     for title, lines in blocks:
@@ -303,16 +303,16 @@ def q11():
 def q12():
     table(
         "Q12  ·  Surya Ltd. underwriters",
-        "Firm shares credited to that underwriter, then added back",
+        "Firm shares counted with the unmarked, then added at the end",
         ["Particulars", "A", "B", "C"],
         [
             ["Gross liability", "1,00,000", "60,000", "40,000"],
+            ["Less unmarked 5:3:2", "25,000", "15,000", "10,000"],
             ["Less marked", "70,000", "28,000", "32,000"],
-            ["Less firm", "20,000", "10,000", "10,000"],
-            ["Less unmarked", "5,000", "3,000", "2,000"],
-            ["Net liability", "2,500", "17,500", "Nil"],
+            ["C's surplus 5:3", "−1,250", "−750", "+2,000"],
+            ["Net liability", "3,750", "16,250", "Nil"],
             ["Add firm", "20,000", "10,000", "10,000"],
-            ["Total liability", "22,500", "27,500", "10,000"],
+            ["Total liability", "23,750", "26,250", "10,000"],
         ],
         "q12-surya-underwriting.png",
     )

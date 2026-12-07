@@ -50,7 +50,7 @@ Tags: **Dec 2025 type** = this type or topic appeared in the last university pap
 
 # SECTION C — answer any three (3 × 10 = 30)
 
-**10.** *(M1; Dec 2025 type)* A company issued 1,00,000 equity shares. The issue was underwritten A 40%, B 35%, C 25%, with firm underwriting of A 10,000, B 5,000 and C 5,000 shares. Total applications received (including firm underwriting) were 85,000 shares. Marked applications: A 25,000, B 22,000, C 13,000. Determine the total liability of each underwriter (firm underwriting shares credited to the underwriter concerned).
+**10.** *(M1; Dec 2025 type)* A company issued 1,00,000 equity shares. The issue was underwritten A 40%, B 35%, C 25%, with firm underwriting of A 10,000, B 5,000 and C 5,000 shares. Total applications received (including firm underwriting) were 85,000 shares. Marked applications: A 25,000, B 22,000, C 13,000. Determine the total liability of each underwriter.
 
 **11.** *(M2; Dec 2025 type)* Sunrise Ltd. was incorporated on 1.7.2023 to take over a business from 1.4.2023; accounts closed on 31.3.2024. Gross profit for the year was Rs. 5,00,000. Sales were Rs. 2,00,000 before incorporation and Rs. 8,00,000 after. Other items for the year: Salaries Rs. 48,000; Rent and taxes Rs. 24,000; Office expenses Rs. 12,000; Commission on sales Rs. 20,000; Advertisement Rs. 10,000; Carriage outward Rs. 5,000; Bad debts Rs. 5,000; Director's fees Rs. 6,000; Preliminary expenses written off Rs. 8,000; Interest on debentures Rs. 12,000. Ascertain the profit prior to and after incorporation.
 
