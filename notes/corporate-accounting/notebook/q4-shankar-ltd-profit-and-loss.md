@@ -38,3 +38,5 @@ given, so the last line is the profit for the period (profit before tax), not "p
 His textbook's format (`../textbook-schedule-iii-profit-and-loss-format.md`, page 158) lists cost of materials consumed
 first under IV Expenses, above Total Expenses, so it is added; then V Profit before tax (III − IV), VI Tax, VII Profit
 after tax (V − VI). With no tax given: profit before tax = profit after tax = 34,950 (depreciation 2,800).
+
+**Settled (7 Dec 2026):** he confirmed profit 34,950 (depreciation 2,800); the 40,050 total was his friend's slip. Solved sheet: `papers/corporate-accounting-sample-paper/` Q4.
