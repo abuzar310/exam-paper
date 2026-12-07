@@ -1,5 +1,5 @@
 {
- "built": "06 December 2026, 02:03 PM IST",
+ "built": "07 December 2026, 11:07 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -376,6 +376,37 @@
    "id": "corporate-accounting",
    "name": "Corporate Accounting",
    "solved": [
+    {
+     "title": "Corporate Accounting Important Theory",
+     "answered": "",
+     "updated": "7 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory.pdf?v=2aee1bd3",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-page-1.png?v=afb09af4",
+         "thumb": "site/thumbs/corporate-accounting-important-theory/1.webp?v=63292fc1"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single.pdf?v=bcb917c1",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-important-theory/output/corporate-accounting-important-theory-single-page-1.png?v=a3ca3154",
+         "thumb": "site/thumbs/corporate-accounting-important-theory-single/1.webp?v=6b1db9c9"
+        }
+       ]
+      }
+     ]
+    },
     {
      "title": "Corporate Accounting Predicted Paper",
      "answered": "",
