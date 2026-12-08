@@ -120,7 +120,7 @@ S1 = [
     (11, 12, "G M is the antilog of sigma log x by n. Four point seven zero one zero by five, zero point nine four zero two. In the antilog table: row point nine four, column zero, eight seven one zero. Mean difference two: plus four. Eight seven one four.",
      "Antilog 0.9402 → 8714.", Z),
     (13, 13, "Characteristic zero means one digit before the point. G M: eight point seven one four. Box it!",
-     "GM = 8.714.", dict(zoom=True, ding=True, mark=True)),
+     "GM = 8.714.", dict(zoom=True, ding=True, mark=True, subscribe=True)),
     (14, 15, "H M is n by sigma one by x. The reciprocals are in the last column, and they add to eleven fifty-eight point five five nine four eight four. Five by that: zero point zero zero four three one six. Two answers, five marks!",
      "HM = 5 / 1158.559484 = 0.004316.", dict(zoom=True, ding=True, mark=(15, 15))),
 ]

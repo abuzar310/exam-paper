@@ -506,7 +506,22 @@ def build_lesson(lesson, out):
         offset += total
         print(f"  slide {k + 1}/{n}: {total:.1f}s, {len(times)} frames", flush=True)
     json.dump(shots, open(os.path.join(d, "shots.json"), "w"))
-    subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots.json"), str(W), str(H), str(SCALE)], check=True)
+    # frame cache (8 Dec 2026): a slide whose page and frame times are unchanged since its last capture is not
+    # captured again (its f<k>/done.sha holds the hash), so adding one beat to one slide re-captures only that slide.
+    import hashlib
+    todo = []
+    for sh in shots:
+        h = hashlib.sha1((open(sh["html"], encoding="utf-8").read() + json.dumps(sh["times"]) + str(SCALE)).encode()).hexdigest()
+        hf = os.path.join(sh["dir"], "done.sha")
+        if os.path.exists(hf) and open(hf).read() == h and os.path.exists(os.path.join(sh["dir"], f"{len(sh['times']) - 1:05d}.jpg")):
+            continue
+        todo.append(dict(sh, sha=h))
+    print(f"  capturing {len(todo)} of {len(shots)} slides ({sum(len(x['times']) for x in todo)} frames)", flush=True)
+    if todo:
+        json.dump(todo, open(os.path.join(d, "shots_todo.json"), "w"))
+        subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots_todo.json"), str(W), str(H), str(SCALE)], check=True)
+        for sh in todo:
+            open(os.path.join(sh["dir"], "done.sha"), "w").write(sh["sha"])
     lst = []
     for sh in shots:
         ts = sh["times"] + [sh["total"]]

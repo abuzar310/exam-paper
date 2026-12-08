@@ -98,7 +98,7 @@ S1 = [
     (7, 7, "Totals: one oh four right-handers, forty-three left-handers, one forty-seven in all. That matches the question. Your check!",
      "Totals: 104 + 43 = 147 ✓.", dict(zoom=True, ding=True, mark=True)),
     (8, 8, "And the last part, the source. Here: given data. Title, captions, stub, body, source. Five parts, five marks!",
-     "Part 5: the source.", dict(zoom=True, ding=True, mark=True)),
+     "Part 5: the source.", dict(zoom=True, ding=True, mark=True, subscribe=True)),
 ]
 S2 = [
     (None, None, "Extra practice question two, ten marks. Present the expenditure of two families by a percentage sub-divided bar diagram. Food, clothing, house rent, education, fuel and others.",

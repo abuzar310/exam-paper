@@ -151,7 +151,7 @@ S9 = [
      "Σd = 0 (check!) · Σd² = 688.", dict(zoom=True, mark=(8, 8))),
     (9, 10, "The formula: sigma d square by n, minus sigma d by n, whole square. Sigma d is zero, so the second part is zero. Six eighty-eight by six, one hundred fourteen point six seven.",
      "σ = √(688/6 − 0) = √114.67.", Z),
-    (11, 11, "Square root: ten point seven one. Box it, and the marks are in your pocket!", "σ = 10.71.", dict(zoom=True, ding=True, mark=True)),
+    (11, 11, "Square root: ten point seven one. Box it, and the marks are in your pocket!", "σ = 10.71.", dict(zoom=True, ding=True, mark=True, subscribe=True)),
 ]
 S13 = [
     (None, None, "Extra practice question two, the big one. Standard deviation and coefficient of variation from a frequency table. Classes zero to ten, up to sixty to seventy.",

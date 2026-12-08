@@ -121,7 +121,7 @@ S1 = [
     (11, 13, "r equals sigma x y, by the root of sigma x square into sigma y square. Seven sixty-eight into three thirty-seven point five is two lakh fifty-nine thousand two hundred. Root: five hundred nine point one two.",
      "r = −253 / 509.12.", Z),
     (14, 14, "r equals minus zero point four nine seven. Keep the minus sign! It tells the direction: as x goes up, y goes down.",
-     "r = −0.497: keep the minus sign.", dict(zoom=True, zx=800, ding=True, mark=True)),
+     "r = −0.497: keep the minus sign.", dict(zoom=True, zx=800, ding=True, mark=True, subscribe=True)),
     (15, 17, "Probable error. Zero point six seven four five, into one minus r square, by root n. r square is zero point two four seven. One minus that, zero point seven five three. Root eight is two point eight two eight.",
      "PE = 0.6745 × 0.7530 / 2.828.", Z),
     (18, 18, "P E: zero point one seven nine six. Box it!", "PE = 0.1796.", dict(zoom=True, zx=800, ding=True, mark=True)),

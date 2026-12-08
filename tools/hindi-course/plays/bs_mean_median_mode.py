@@ -167,7 +167,7 @@ S1 = [
     (10, 12, "Mean. x bar equals A, plus sigma f d dash by N, into c. Fifty-five, plus minus twenty-seven by seventy-six, into ten. That's fifty-five minus three point five five.",
      "x̄ = 55 + (−27/76) × 10 = 55 − 3.55.", Z),
     (13, 13, "Mean: fifty-one point four five marks. Box it, and the marks are in your pocket!",
-     "Mean = 51.45 marks.", dict(zoom=True, ding=True, mark=True)),
+     "Mean = 51.45 marks.", dict(zoom=True, ding=True, mark=True, subscribe=True)),
 ]
 S1b = [
     (None, None, "Page two of the same answer. Median next. Same table, so keep it in front of you.",

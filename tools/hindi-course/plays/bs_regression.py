@@ -90,7 +90,7 @@ S1 = [
     (0, 0, "Now listen carefully. This is the trap. We want x, so x must be on the left. That's the regression of x on y. Pick y on x by mistake, and the whole answer goes wrong.",
      "THE TRAP: want x → use x on y.", dict(zoom=True, mark=True)),
     (1, 2, "Step two, the regression coefficient b x y. r into sigma x by sigma y. Zero point seven five into ten point eight, by seventeen point eight. Zero point four five five.",
-     "bxy = r σx / σy = 0.455.", dict(zoom=True, ding=True, mark=(2, 2))),
+     "bxy = r σx / σy = 0.455.", dict(zoom=True, ding=True, mark=(2, 2), subscribe=True)),
     (3, 4, "Step three, the equation. x minus x bar equals b x y into y minus y bar. Put the numbers in.",
      "x − 39.5 = 0.455 (y − 47.5).", Z),
     (5, 6, "Open the bracket. Zero point four five five into forty-seven point five is twenty-one point six one. Then move thirty-nine point five to the right side.",

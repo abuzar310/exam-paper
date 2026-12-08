@@ -135,10 +135,15 @@ def _focus(idx, rh=33, top=50, viewh=466):
     return y
 
 
+SUB_SAY = "If this helped, hit subscribe. The next one is even easier!"
+SUB_EN = "🔔 Found this useful? Subscribe!"
+SUB_EL = dict(id="sub", kind="chip", t="🔔 Subscribe: the next one is even easier!", x=640, y=520, size=26, color=RED)
+
+
 def worked(title, section, cards, sheet, steps, theme="paper"):
     """steps: [(first line, last line or None, say, en, opts)], opts a dict: mark=True|(a,b), zoom=True,
     ding=True (chime: a final answer), do=[extra actions], first=[actions before writing]."""
-    beats, last = [], None
+    beats, last, sub_out = [], None, False
     for i, st in enumerate(steps):
         a, b, say, en = st[:4]
         o = st[4] if len(st) > 4 and st[4] else {}
@@ -163,8 +168,16 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
         if o.get("ding"):
             do.append(("ding",))
         do += o.get("do", [])
+        if sub_out:  # the subscribe nudge leaves when the next step starts
+            do.insert(0, ("out", "sub"))
+            sub_out = False
         beats.append(dict(do=do, say=say, en=en))
+        if o.get("subscribe"):  # one short beat right after the first boxed answer (his order, 8 Dec 2026)
+            beats.append(dict(do=[("cam", 640, 282, 1, 0.8), ("in", "sub", "pop"), ("pulse", "sub")], say=SUB_SAY, en=SUB_EN))
+            sub_out = True
     beats[0]["do"] = [("in", "q", "left"), ("in", "src", "up"), ("in", "sh", "up")] + beats[0]["do"]
+    if any(len(st) > 4 and st[4] and st[4].get("subscribe") for st in steps):
+        cards = cards + [SUB_EL]
     els = [c for c in cards if c.get("kind") != "quiz"] + [sheet] + [c for c in cards if c.get("kind") == "quiz"]  # a pause quiz sits above the sheet
     return dict(kind="scene", title=title, section=section, theme=theme, els=els, beats=beats)
 
