@@ -37,7 +37,10 @@ wants it by morning: then wait for his OK. Answer-sheet tables are written colum
 columns first, then each worked column top to bottom with its total), never row by row.
 For a batch of videos (his call, 2026-12-09): one session writes all the scripts, the storyboard and the trial; after his
 approval, start one render session per video (create_session, same repo and branch), each rendering only its own video, and
-merge their results here. About 40-45 min for 6 videos instead of about 2 hours on one machine.
+merge their results here. About 40-45 min for 6 videos instead of about 2 hours on one machine. The voice is made once, in the
+script session (his idea, 2026-12-09): it voices every line, packs the voice cache (the work/<lesson>/v*.wav files and their .say
+keys, FLAC-compressed) and attaches it as a release asset on the private abuzar-video-studio repo, never in this public repo; each
+render session downloads and unpacks it, so render sessions need no Sarvam keys and every video uses the same audio.
 
 ## The flow, every time
 
