@@ -8,7 +8,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const out = path.join(__dirname, 'thumbs');
-const CA = 'Corporate Accounting', AS = 'Accounting Standards';
+const CA = 'Corporate Accounting', AS = 'Accounting Standards', BS = 'Business Statistics';
 // name, subject, title (<br> for two lines), highlighted line, paper line, part, of
 const thumbs = [
   ['corporate-accounting-1-underwriting', CA, 'Underwriting', 'Net liability of underwriters', 'Dec 2025 paper · 5 &amp; 10 marks', 1, 6],
@@ -23,13 +23,23 @@ const thumbs = [
   ['accounting-standards-4-revaluation-and-impairment', AS, 'Revaluation &amp;<br>Impairment', 'AS 10 · AS 28', 'Dec 2025 paper · 5 marks', 4, 6],
   ['accounting-standards-5-employee-benefits', AS, 'Employee<br>Benefits', 'AS 15 · gratuity · plan assets', 'Dec 2025 paper · 5 &amp; 10 marks', 5, 6],
   ['accounting-standards-6-construction-and-revenue', AS, 'Contracts &amp;<br>Revenue', 'AS 7 · AS 9', 'Dec 2025 paper · 5 &amp; 10 marks', 6, 6],
+  // Business Statistics (8 Dec 2026): extra practice questions + the previous year paper; quick revisions reuse the full
+  // video's sheet (8th field) and say "Quick revision" instead of "Part N of 6".
+  ...[['1-mean-median-mode', 'Mean, Median<br>&amp; Mode', 'One table · three answers'],
+      ['2-standard-deviation-cv', 'SD &amp; CV', 'Which is more consistent?'],
+      ['3-correlation-probable-error', 'Correlation', "Karl Pearson's r · probable error"],
+      ['4-regression-equations', 'Regression', 'Two equations · estimate x or y'],
+      ['5-gm-hm-logs', 'GM &amp; HM', 'Using log tables'],
+      ['6-tables-diagrams', 'Tables &amp;<br>Diagrams', 'Tabulation · bar diagrams']].flatMap(([n, t, s], i) => [
+    ['business-statistics-' + n, BS, t, s, 'Extra practice + previous year paper', i + 1, 6],
+    ['business-statistics-' + n + '-quick-revision', BS, t, s, 'Every answer in 2 minutes', 'Quick revision', 0, 'business-statistics-' + n]]),
 ];
 
 const only = process.argv.slice(2);
 const chosen = thumbs.filter(([name]) => !only.length || only.some(prefix => name.startsWith(prefix)));
 
-function html([name, subject, title, sub, paper, part, of]) {
-  const art = fs.readFileSync(path.join(out, 'art', name + '.png')).toString('base64');
+function html([name, subject, title, sub, paper, part, of, artName]) {
+  const art = fs.readFileSync(path.join(out, 'art', (artName || name) + '.png')).toString('base64');
   return `<!doctype html><meta charset="utf-8"><style>
   *{box-sizing:border-box;margin:0}
   body{width:1280px;height:720px;overflow:hidden;font-family:Inter,'Noto Sans',sans-serif}
@@ -55,8 +65,8 @@ function html([name, subject, title, sub, paper, part, of]) {
   <div class="brand"><i></i>Easy B.Com Classes</div>
   <div class="left"><div class="chip">${subject}</div><h1>${title}</h1><div class="sub">${sub}</div><div class="paper">${paper}</div></div>
   <div class="stamp">SOLVED</div>
-  <div class="ep">Part ${part} of ${of}</div>
-  <div class="uni">Davangere University · B.Com 3rd Sem · SEP</div>
+  <div class="ep">${typeof part === 'string' ? part : `Part ${part} of ${of}`}</div>
+  <div class="uni"${typeof part === 'string' ? ' style="left:310px"' : ''}>Davangere University · B.Com 3rd Sem · SEP</div>
   </main>`;
 }
 

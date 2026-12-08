@@ -148,6 +148,7 @@ svg.arrows{{position:absolute;left:0;top:0;width:1280px;height:564px;overflow:vi
 .sheet .tx.row.row2{{grid-template-columns:68% 32%}} .sheet .tx.row.row2 span+span{{text-align:right;padding-right:16px}} .sheet .tx.row.row4{{grid-template-columns:40% 20% 20% 20%}} .sheet .tx.row.row4 span+span{{text-align:right;padding-right:16px}}
 .sheet .tx.row.row3{{grid-template-columns:56% 22% 22%}} .sheet .tx.row.row3 span+span{{text-align:right;padding-right:16px}} .sheet .tx.row.row5{{grid-template-columns:12% 22% 22% 22% 22%}} .sheet .tx.row.row5 span+span{{text-align:right;padding-right:12px}}
 .sheet .sln.tot .tx{{border-top:2px solid #1b2f7a;border-bottom:4px double #1b2f7a}} .sheet .sln.box .tx{{border:2.5px solid #c0392b;border-radius:6px;padding:0 10px;color:#9b1c1c}}
+.sheet .tx.row.rowx span{{text-align:center}} .sheet .tx.row.rowx span:first-child{{text-align:left}}
 .sheet .sln.i{{padding-left:26px}} .sheet .sln.u .tx{{text-decoration:underline}}
 .sheet .pen{{position:absolute;font-size:30px;opacity:0;z-index:4;pointer-events:none;transform:translate(-4px,-6px)}}
 .raw .in{{border-radius:0}}
@@ -493,6 +494,9 @@ def build_lesson(lesson, out):
             kinds = {a[0] for a in b.get("do", [])}
             if "cam" in kinds:
                 track[i: i + len(whoosh)] += whoosh[: len(track) - i] * 0.12
+            if "ding" in kinds:  # ("ding",): a chime on a final answer (scene.js ignores the action itself)
+                j = i + int(0.25 * SR)
+                track[j: j + len(chime)] += chime[: max(0, len(track) - j)] * 0.14
             if "key" in kinds:
                 j = i + int(0.35 * SR)
                 track[j: j + len(chime)] += chime[: max(0, len(track) - j)] * 0.09
@@ -502,7 +506,22 @@ def build_lesson(lesson, out):
         offset += total
         print(f"  slide {k + 1}/{n}: {total:.1f}s, {len(times)} frames", flush=True)
     json.dump(shots, open(os.path.join(d, "shots.json"), "w"))
-    subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots.json"), str(W), str(H), str(SCALE)], check=True)
+    # frame cache (8 Dec 2026): a slide whose page and frame times are unchanged since its last capture is not
+    # captured again (its f<k>/done.sha holds the hash), so adding one beat to one slide re-captures only that slide.
+    import hashlib
+    todo = []
+    for sh in shots:
+        h = hashlib.sha1((open(sh["html"], encoding="utf-8").read() + json.dumps(sh["times"]) + str(SCALE)).encode()).hexdigest()
+        hf = os.path.join(sh["dir"], "done.sha")
+        if os.path.exists(hf) and open(hf).read() == h and os.path.exists(os.path.join(sh["dir"], f"{len(sh['times']) - 1:05d}.jpg")):
+            continue
+        todo.append(dict(sh, sha=h))
+    print(f"  capturing {len(todo)} of {len(shots)} slides ({sum(len(x['times']) for x in todo)} frames)", flush=True)
+    if todo:
+        json.dump(todo, open(os.path.join(d, "shots_todo.json"), "w"))
+        subprocess.run(["node", os.path.join(HERE, "frames.js"), os.path.join(d, "shots_todo.json"), str(W), str(H), str(SCALE)], check=True)
+        for sh in todo:
+            open(os.path.join(sh["dir"], "done.sha"), "w").write(sh["sha"])
     lst = []
     for sh in shots:
         ts = sh["times"] + [sh["total"]]
