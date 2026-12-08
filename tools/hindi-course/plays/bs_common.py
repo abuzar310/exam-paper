@@ -165,7 +165,7 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
         do += o.get("do", [])
         beats.append(dict(do=do, say=say, en=en))
     beats[0]["do"] = [("in", "q", "left"), ("in", "src", "up"), ("in", "sh", "up")] + beats[0]["do"]
-    els = cards + [sheet]
+    els = [c for c in cards if c.get("kind") != "quiz"] + [sheet] + [c for c in cards if c.get("kind") == "quiz"]  # a pause quiz sits above the sheet
     return dict(kind="scene", title=title, section=section, theme=theme, els=els, beats=beats)
 
 
