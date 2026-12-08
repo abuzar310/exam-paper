@@ -33,6 +33,7 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## To collect
 
+- [ ] **Business Statistics real notes (he will ask friends, 8 Dec 2026):** whole chapters for Module 2 (diagrams and graphs), Module 3 (averages theory), Module 4 (dispersion theory), ideally from the same printed book as the class correlation/regression pages; correlation chapter 7: sections 7.3–7.5 and everything after Karl Pearson's definition (formula and working, merits, demerits, probable error); regression chapter 8: sections 7–10 and 12; teacher's Module 1 PDF: rest of p27 (sources of secondary data) and the worked classification examples; class method for assumed-mean r, two-way-table r and assumed-mean regression; what the teacher means by "Bowley's" in Module 5; college Statistics model/internal papers. When they arrive, compare with `notes/business-statistics/coverage-check.md` and the module-N notes.
 - [ ] Notes for AS 2, AS 10, AS 13, the standard-setting process, and the non-company Levels I to IV.
 - [ ] Hindi textbook: contents page, Do Kalakar, Rajrani Sita, माँ, and the Bank essay. Send as photos in chat (batches of about 6–10 pages), not one giant file. Asked 18 Nov 2026.
 
