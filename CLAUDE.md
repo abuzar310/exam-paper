@@ -20,6 +20,13 @@ This repo is public: never commit a key. The working keys are in the private rep
 `claude/exam-paper-repo-recovery-jwjvsg`, file `secrets/sarvam-keys.txt`. Attach that repo, copy its `SARVAM_KEYS=` line into
 `.env.sarvam` here (gitignored); `tools/hindi-course/build.py` reads it.
 
+## YouTube sign-in (set up 2026-12-08)
+
+Uploads need no token from the user any more. The sign-in (his own OAuth client, app "In production", and a refresh token) is in the
+same private repo and branch as the Sarvam keys, file `secrets/youtube-login.json`. Copy it to `~/.config/exam-paper-youtube/login.json`
+(chmod 600); `tools/youtube/upload.py` then makes fresh access tokens by itself (`--whoami` should print EasyBComClass). Never commit it
+here. Upload only when the user says so. He can cancel it at myaccount.google.com/permissions.
+
 ## The flow, every time
 
 1. **Notes arrive** → save the originals untouched in `notes/<subject>/` (kebab-case

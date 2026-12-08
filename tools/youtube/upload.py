@@ -16,7 +16,8 @@ Every run is a sync, so re-running is safe:
 - videos: uploaded once (resumable, 8 MB chunks). "{playlist}" and "{video:<file>}" in descriptions become links;
   an uploaded video whose title, description or tags differ from the manifest gets videos.update;
 - thumbnails: thumbnails.set with the manifest's PNG, again whenever the PNG changes.
-Sign-in, two ways:
+Sign-in, two ways (since 8 Dec 2026 the saved sign-in works in the cloud too: copy secrets/youtube-login.json from the private
+abuzar-video-studio repo to the login.json path below, and no token is needed):
 - cloud session: the network proxy adds a 1-hour access token (OAuth Playground, saved in the secure form) to every
   request to www.googleapis.com; nothing is on disk.
 - own PC, once: `upload.py --login client_secret.json` (a "Desktop app" OAuth client from Google Cloud > Credentials)
