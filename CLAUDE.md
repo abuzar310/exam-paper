@@ -24,8 +24,9 @@ This repo is public: never commit a key. The working keys are in the private rep
 
 Uploads need no token from the user any more. The sign-in (his own OAuth client, app "In production", and a refresh token) is in the
 same private repo and branch as the Sarvam keys, file `secrets/youtube-login.json`. Copy it to `~/.config/exam-paper-youtube/login.json`
-(chmod 600); `tools/youtube/upload.py` then makes fresh access tokens by itself (`--whoami` should print EasyBComClass). Never commit it
-here. Upload only when the user says so. He can cancel it at myaccount.google.com/permissions.
+(chmod 600); `tools/youtube/upload.py` then makes fresh access tokens by itself (`--whoami` should print EasyBComClass). Permissions:
+`youtube` (uploads, details, playlists), `youtube.force-ssl` (comments, subtitles), `yt-analytics.readonly` (YouTube Analytics API v2).
+Post or delete a comment only with his word on its text. Never commit it here. Upload only when the user says so. He can cancel it at myaccount.google.com/permissions.
 
 ## The flow, every time
 
