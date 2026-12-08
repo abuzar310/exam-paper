@@ -43,7 +43,15 @@
   "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "EVVlyMdjwGA",
   "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "v2CR6yNmRgg",
   "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "Kd7wMN529vU",
-  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "DAwm4y9Bmzs"
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "DAwm4y9Bmzs",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs.mp4": "yIlaMtSUHIM",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams.mp4": "fyTblYMHgXM",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode-quick-revision.mp4": "cTb-RFEZIMc",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv-quick-revision.mp4": "NftsKWGROwU",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error-quick-revision.mp4": "4MMJzHoyfTs",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations-quick-revision.mp4": "kLbZfamA4aw",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs-quick-revision.mp4": "cJM4cwh0ndM",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams-quick-revision.mp4": "Lly4hQje9VU"
  },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
@@ -102,7 +110,15 @@
   "PLDSrepRD_pBs:EVVlyMdjwGA",
   "PLDSrepRD_pBs:v2CR6yNmRgg",
   "PLDSrepRD_pBs:Kd7wMN529vU",
-  "PLDSrepRD_pBs:DAwm4y9Bmzs"
+  "PLDSrepRD_pBs:DAwm4y9Bmzs",
+  "PLDSrepRD_pBs:yIlaMtSUHIM",
+  "PLDSrepRD_pBs:fyTblYMHgXM",
+  "PLDSrepRD_pBs:cTb-RFEZIMc",
+  "PLDSrepRD_pBs:NftsKWGROwU",
+  "PLDSrepRD_pBs:4MMJzHoyfTs",
+  "PLDSrepRD_pBs:kLbZfamA4aw",
+  "PLDSrepRD_pBs:cJM4cwh0ndM",
+  "PLDSrepRD_pBs:Lly4hQje9VU"
  ],
  "playlist_ids": {
   "hindi-plays": "PLajwz14fLJ_8",
@@ -161,10 +177,18 @@
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "46bb4f4c01bc78ca",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "b033cc47c12773ca",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "160625e86704f01d",
-  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "5812701cdda6c816",
-  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "a76001a829008aa8",
-  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "a5f8e1d27bba5de1",
-  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "39294167b02ebf70"
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "6cccd9663ad31407",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "5f8f22c543748d92",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "cedf73c796f888e5",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "de2a4d6c819ec087",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs.mp4": "acce6d3f3eca013c",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams.mp4": "c05435cd8613f7ab",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode-quick-revision.mp4": "bad6bd19db85d815",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv-quick-revision.mp4": "fc4934368379c8bf",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error-quick-revision.mp4": "dd5c012816345ffb",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations-quick-revision.mp4": "720898ddaa80cb51",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs-quick-revision.mp4": "fa284c976355696d",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams-quick-revision.mp4": "6647298cd620367d"
  },
  "thumbs": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "671b209e252de398",
@@ -210,7 +234,15 @@
   "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "0bf506927fa134cb",
   "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "f4757058a772127f",
   "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "0bd86e7ed42a9c87",
-  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "78d88a77358c1af5"
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "78d88a77358c1af5",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs.mp4": "da9a6fc3561de4f6",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams.mp4": "25af06ac3105b8fe",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode-quick-revision.mp4": "15e7a7f35e842a62",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv-quick-revision.mp4": "b0f6ea73ea19a4ac",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error-quick-revision.mp4": "365e354d49daacdc",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations-quick-revision.mp4": "efc4222467a230d7",
+  "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs-quick-revision.mp4": "58a4e31bbe79d799",
+  "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams-quick-revision.mp4": "349235e08d4167e3"
  },
  "retired": {
   "c0V6oJVmApM": {
