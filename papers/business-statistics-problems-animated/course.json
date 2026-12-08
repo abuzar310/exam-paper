@@ -1,0 +1,15 @@
+{
+  "id": "business-statistics-problems",
+  "name": "Business Statistics: Problems Solved, Animated",
+  "kind": "Video course",
+  "subject": "business-statistics",
+  "about": "Every type of Business Statistics problem solved step by step on an answer sheet, the way you write it in the exam, with the reason for each step in simple English: mean, median and mode; standard deviation and CV; correlation and probable error; regression; GM and HM with log tables; tables and diagrams. The extra practice questions first, then the previous year paper (Q.P. 54322), with pause-and-try moments, a quick check and the traps that cost marks.",
+  "lessons": [
+    {"title": "Mean, median and mode: one table, three answers", "file": "videos/business-statistics-1-mean-median-mode.mp4", "minutes": null},
+    {"title": "Standard deviation and CV: which is more consistent", "file": "videos/business-statistics-2-standard-deviation-cv.mp4", "minutes": null},
+    {"title": "Karl Pearson's correlation and probable error", "file": "videos/business-statistics-3-correlation-probable-error.mp4", "minutes": null},
+    {"title": "Regression equations: estimate x or y", "file": "videos/business-statistics-4-regression-equations.mp4", "minutes": null},
+    {"title": "Geometric and harmonic mean using log tables", "file": "videos/business-statistics-5-gm-hm-logs.mp4", "minutes": null},
+    {"title": "Tables and diagrams: tabulation and bar diagrams", "file": "videos/business-statistics-6-tables-diagrams.mp4", "minutes": null}
+  ]
+}
