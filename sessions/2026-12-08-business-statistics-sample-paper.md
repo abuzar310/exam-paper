@@ -24,4 +24,11 @@ B 35/20/15/12/10/8. Q12 ("Marks (Above) 20" = class 20–30, his notebook's "> 4
 **Rendering note:** a bar over a log characteristic (1̄.9525) prints off-centre with render.py's fonts, so the negative logs are
 written −1 + 0.9525 and −4 + 0.9365.
 
-Not on the website (sample paper; asked him). Blank pages: asked.
+**Then (his call, for this paper only):** "add question and resend it with question only single side", then "solve all the question
+only for this time". The question text is now printed with every answer (data tables under the question line for Q5, Q11, Q12,
+Q13), all 25 questions are answered, and only the single-column version was sent (5 pages; the two-column copy in `output/` was
+re-rendered to match, 3 pages, not sent). Added: 1(k) PE = 0.6745 (1 − r²) / √N; 1(l) mode; Q8 bxy = 0.455, x = 0.455y + 17.89,
+x (y = 50) = 40.64; Q9 x̄ 23, Σd² 688, σ = √114.67 = 10.71; Q13 A = 35, Σfd' 5, Σfd'² 273, x̄ 35.5, σ 16.52, CV 46.54%; Q14 x̄ 35,
+ȳ 19.75, Σxy −253, Σx² 768, Σy² 337.5, r = −0.497, PE 0.1796 (r < 6 PE, not significant).
+
+Not on the website (sample paper; asked him). Blank pages: asked, no answer yet.
