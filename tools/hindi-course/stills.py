@@ -5,7 +5,8 @@ HC = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HC); os.chdir(HC)
 import animate as A
 out, mod, ks = sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3].split(",")]
-L = importlib.import_module(mod).LESSONS[0]
+LS = importlib.import_module(mod).LESSONS
+L = next(x for x in LS if x["id"] == sys.argv[4]) if len(sys.argv) > 4 else LS[0]
 os.makedirs(out, exist_ok=True)
 shots = []
 for k in ks:
