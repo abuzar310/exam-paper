@@ -28,6 +28,14 @@ same private repo and branch as the Sarvam keys, file `secrets/youtube-login.jso
 `youtube` (uploads, details, playlists), `youtube.force-ssl` (comments, subtitles), `yt-analytics.readonly` (YouTube Analytics API v2).
 Post or delete a comment only with his word on its text. Never commit it here. Upload only when the user says so. He can cancel it at myaccount.google.com/permissions.
 
+## Videos: storyboard and trial before any render (the user's rule, 2026-12-09)
+
+Before rendering any video, show him (1) a **storyboard**: every scene in order with its time, the exact voice words, what is on screen,
+and how each answer-sheet table is written, and (2) a **trial**: a short sample render (about 30-60 s) of the opening and one
+answer-sheet table, with the real voice. Render the full video only after he approves both. This holds even when he is asleep or
+wants it by morning: then wait for his OK. Answer-sheet tables are written column by column, as in the exam (the whole given
+columns first, then each worked column top to bottom with its total), never row by row.
+
 ## The flow, every time
 
 1. **Notes arrive** → save the originals untouched in `notes/<subject>/` (kebab-case
