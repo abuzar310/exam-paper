@@ -249,3 +249,56 @@ def histogram_layers(classes, freqs, mode=None, xlabel="Marks", ylabel="No. of s
                 f'<text x="{X(xm)}" y="{Y(0) - 21}" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">Mode = {f(mode)}</text>')
         layers += [svg(cross), svg(drop)]
     return layers, geo
+
+
+SEG = ["#4e79a7", "#f28e2b", "#59a14f", "#e15759", "#b07aa1", "#edc948"]
+
+
+def bar_layers(items, bars, percent=False, W=620, H=440, ymax=None, ystep=None, ylabel=None):
+    """Sub-divided bar diagram as stacked transparent SVG layers: [axes, bar 1, bar 2, ..., index].
+    items = segment names (bottom to top); bars = [(label, [values])]. percent=True: each bar is 100 tall."""
+    ml, mr, mt, mb = 70, 190, 24, 50
+    pw, ph = W - ml - mr, H - mt - mb
+    tops = [100 if percent else sum(v) for _, v in bars]
+    ymax = ymax or (100 if percent else max(tops))
+    ystep = ystep or (10 if percent else 1000)
+    Y = lambda v: mt + ph - v / ymax * ph
+
+    def svg(inner):
+        return f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" style="display:block;overflow:visible;font-family:Noto Sans,sans-serif">{inner}</svg>'
+    ax = [f'<rect x="0" y="0" width="{W}" height="{H}" rx="12" fill="#ffffff"/>',
+          f'<line x1="{ml}" y1="{mt + ph}" x2="{ml + pw}" y2="{mt + ph}" stroke="#1d2433" stroke-width="2"/>',
+          f'<line x1="{ml}" y1="{mt}" x2="{ml}" y2="{mt + ph}" stroke="#1d2433" stroke-width="2"/>']
+    for v in range(0, ymax + 1, ystep):
+        ax.append(f'<text x="{ml - 8}" y="{Y(v) + 5}" font-size="14" text-anchor="end" fill="#33405a">{v:,}</text>')
+        ax.append(f'<line x1="{ml - 4}" y1="{Y(v)}" x2="{ml}" y2="{Y(v)}" stroke="#1d2433"/>')
+    yl = ylabel or ("Percentage" if percent else "Rs.")
+    ax.append(f'<text x="16" y="{mt + ph / 2}" font-size="16" text-anchor="middle" font-weight="700" fill="#1d2433" transform="rotate(-90 16 {mt + ph / 2})">{yl}</text>')
+    n = len(bars)
+    slot = pw / n
+    bw = min(110, slot * 0.5)
+    layers = [None]
+    for i, (lab, vals) in enumerate(bars):
+        x0 = ml + slot * i + (slot - bw) / 2
+        tot = sum(vals)
+        parts, run = [], 0
+        for j, v in enumerate(vals):
+            h = (v / tot * 100) if percent else v
+            y1, y2 = Y(run + h), Y(run)
+            parts.append(f'<rect x="{x0}" y="{y1}" width="{bw}" height="{y2 - y1}" fill="{SEG[j % 6]}" stroke="#1d2433" stroke-width="1.5"/>')
+            txt = f"{round(v / tot * 100)}%" if percent else f"{v:,}"
+            if y2 - y1 >= 16:
+                parts.append(f'<text x="{x0 + bw / 2}" y="{(y1 + y2) / 2 + 5}" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">{txt}</text>')
+            run += h
+        parts.append(f'<text x="{x0 + bw / 2}" y="{mt + ph + 22}" font-size="16" font-weight="700" text-anchor="middle" fill="#1d2433">{lab}</text>')
+        layers.append(svg("".join(parts)))
+    ax.append(f'<text x="{ml + pw / 2}" y="{H - 6}" font-size="16" text-anchor="middle" font-weight="700" fill="#1d2433">Families</text>')
+    layers[0] = svg("".join(ax))
+    leg = [f'<text x="{ml + pw + 24}" y="{mt + 12}" font-size="16" font-weight="800" fill="#1d2433">Index</text>']
+    for j, it in enumerate(reversed(items)):
+        k = len(items) - 1 - j
+        yy = mt + 30 + j * 30
+        leg.append(f'<rect x="{ml + pw + 24}" y="{yy}" width="22" height="20" fill="{SEG[k % 6]}" stroke="#1d2433"/>'
+                   f'<text x="{ml + pw + 54}" y="{yy + 15}" font-size="15" fill="#1d2433">{it}</text>')
+    layers.append(svg("".join(leg)))
+    return layers
