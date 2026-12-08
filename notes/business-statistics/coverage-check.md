@@ -118,3 +118,27 @@ Two small corrections to the notebook:
 
 Sources differ on two small points: some books (ICAI) multiply the coefficients of range and QD by 100; the notebook does not.
 The cut-offs for "high / moderate / low" correlation differ from book to book (see Module 5 §2 and `correlation.md` 7.7).
+
+## Do the new notes agree with his class notes? (checked 8 December 2026)
+
+His class notes are: the teacher's two Module 1 PDFs, "Module 5 – Correlation and Regression" and "5th module – Regression
+theory notes" (`correlation.md`, `regression-theory.md`), and his formula notebook. Rule: where they differ, **his class notes win**;
+the new notes only fill what the class notes do not have.
+
+| Topic | His class notes | New notes | Same? |
+|---|---|---|---|
+| Methods of collecting primary data | Teacher: 5 (direct personal, indirect oral, local correspondents, mailed questionnaire, schedules through enumerators); second set: 6 (adds telephone) | ICAI: 4 (interview: personal, indirect, telephone; mailed questionnaire; observation; enumerators) | Same methods, grouped differently. ICAI adds observation and has no local correspondents. Write the teacher's list |
+| Types of classification | Geographical, chronological, qualitative, quantitative | ICAI: the same four (time series, spatial, ordinal, cardinal); IGNOU: attributes and variables | Same |
+| Parts of a table | 7: number, title, captions and stubs, head note, body, foot note, source note | IGNOU: 9 (the same, with stub and caption counted apart, plus totals) | Same, IGNOU adds totals |
+| Types of tables | Simple; complex (double, treble, manifold) | IGNOU adds general-purpose and special-purpose tables | Same, IGNOU adds two |
+| Definitions, functions, scope, limitations | Teacher's notes | Not rewritten | Teacher only |
+| Types of correlation | Positive/negative, simple/multiple/partial, linear/non-linear | Not rewritten | Class notes only |
+| Degree of correlation (values of r) | Chart: 0.2 weak, 0.4 moderate, 0.6 strong, 0.8 high, 1 perfect | DEI: 0.25 / 0.75; IGNOU: a finer scale | **Different cut-offs.** Use the class chart |
+| Karl Pearson's r | Characteristics (ideal measure, direction, degree, based on mean and SD); formula Σxy/√(Σx²·Σy²) | Properties, merits, demerits; the same formula plus the assumed-mean and two-way-table forms | Same; new adds more |
+| Probable error | Formula only (notebook) | Meaning, conditions (r < PE, r > 6 PE), uses | Same formula |
+| Regression | Meaning, uses, limits, types, lines, differences from correlation; bxy, byx from actual means | Properties of regression coefficients, estimation; the same formulas | Same; new adds more |
+| Modules 2, 3, 4 theory | None (formulas only) | Full notes from ICAI and IGNOU | Nothing to compare with; formulas match the notebook apart from the points listed above |
+
+**Real notes still to collect** (to replace or check the outside material): the teacher's notes for Module 2 (diagrams and graphs),
+Module 3 (averages theory), Module 4 (dispersion theory); and the missing pages of the Module 1 PDF (the rest of p27, sources of
+secondary data; the book's worked examples on classification, book pp. 5.7–5.8 and 5.11–5.17).
