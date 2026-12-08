@@ -197,7 +197,7 @@ LESSONS = [dict(n=4, id="bs-regression", file="business-statistics-4-regression-
  worked("Previous year paper · two equations, 10 marks", "Previous year",
         [dict(id="q", kind="raw", html=table_html([["x", "y"]] + [[str(a), str(b)] for a, b in zip(X, Y)], size=16), x=170, y=240),
          dict(id="src", kind="text", t="Q.P. 54322<br>10 marks", x=170, y=505, w=300, size=20, color=GREY), QZ],
-        sheet_el(L3, "Answer sheet · Previous year paper (Q.P. 54322)", x=820, w=860, size=19), S3),
+        sheet_el(L3, "Answer sheet · Previous year paper (Q.P. 54322)", x=820, w=860, size=19, rh=30), S3),
  quiz("Quick check", "Traps", "You must estimate y when x = 10.<br>Which equation do you use?", "y on x: y − ȳ = byx (x − x̄)",
       "Quick check! You must estimate y when x is ten. Pause: which equation?", "Quick check: which equation?",
       "Y on x. You want y, so y goes on the left. The one-second rule!", "y on x."),

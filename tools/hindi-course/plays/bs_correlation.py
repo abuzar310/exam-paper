@@ -49,6 +49,8 @@ assert 6 * 0.05 < 0.6
 
 
 def num(v, dp):
+    if abs(v) < 1e-9:   # 0 × −4.75 is 0, not "−0.00"
+        return "0"
     s = f(v, dp)
     if "." in s:
         s = s.rstrip("0").rstrip(".") if dp > 2 else s
@@ -65,7 +67,7 @@ def tl(cells, **kw):
 def rows(X, Y, p, dpx, dpy):
     out = []
     for i in range(len(X)):
-        out.append(tl([X[i], Y[i], num(p["dx"][i], dpx), num(p["dy"][i], dpy), f(p["xy"][i]), num(p["x2"][i], 2 if dpx else 0),
+        out.append(tl([X[i], Y[i], num(p["dx"][i], dpx), num(p["dy"][i], dpy), num(p["xy"][i], 2), num(p["x2"][i], 2 if dpx else 0),
                        num(p["y2"][i], 4 if dpy == 2 else 2)]))
     return out
 

@@ -118,8 +118,8 @@ def steps_scene(section, title, steps, formula_lines, say_beats):
     return dict(kind="scene", title=title, section=section, theme="sky", els=els, beats=beats)
 
 
-def sheet_el(lines, label, x=840, w=760, h=500, size=20):
-    return dict(id="sh", kind="sheet", label=label, x=x, y=300, w=w, h=h, rh=33, size=size, lines=lines)
+def sheet_el(lines, label, x=840, w=760, h=500, size=20, rh=33):
+    return dict(id="sh", kind="sheet", label=label, x=x, y=300, w=w, h=h, rh=rh, size=size, lines=lines)
 
 
 def qcard(title, body, src, color, extra=None):
@@ -128,7 +128,7 @@ def qcard(title, body, src, color, extra=None):
     return els + (extra or [])
 
 
-def _focus(idx, rh=33, top=50, viewh=466):
+def _focus(idx, rh=33, top=50, viewh=466):  # rh: the sheet's row height
     """Where line idx of the sheet sits on the stage while it is being written (the page scrolls at the bottom)."""
     scroll = max(0, (idx + 3) * rh + 10 - viewh)
     y = top + 34 + 6 + idx * rh - scroll + rh / 2
@@ -166,9 +166,10 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
             do.append(("mark", "sh", m[0], m[1]))
             last = m
         if o.get("zoom") and a is not None:
-            y = _focus(b if b is not None else a)
+            rh = sheet.get("rh", 33)
+            y = _focus(b if b is not None else a, rh)
             if o.get("col") is not None:   # a column: keep the whole table in view, centred on its middle
-                y = (_focus(a) + _focus(b)) / 2 + 40
+                y = (_focus(a, rh) + _focus(b, rh)) / 2 + 40
             z = o.get("z", 1.25 if o.get("col") is not None else 1.4)
             half = 282 / z
             do.append(("cam", o.get("zx", 860), max(half, min(564 - half, y - 40)), z, 0.9))
