@@ -324,7 +324,7 @@ COURSES = {
         lessons=[
             dict(head='Mean, Median and Mode Problems Solved Step by Step',
                  lines=['Mean, median and mode from a frequency table, solved step by step on an answer sheet for B.Com 3rd Sem Business Statistics, SEP, Davangere University.',
-                        "Inside: the 5 steps and 3 formulas (step deviation mean, median formula, mode formula and Z = 3M - 2x), two extra practice questions (mean, median and mode from 'marks above' classes; a histogram with the mode located graphically and checked by formula), then the previous year question paper (Q.P. 54322, 10 marks), with pause-and-try moments and the traps that lose marks.",
+                        "Inside: the 5 steps and 3 formulas (step deviation mean, median formula, mode formula and Z = 3M − 2x̄), two extra practice questions (mean, median and mode from 'marks above' classes; a histogram with the mode located graphically and checked by formula), then the previous year question paper (Q.P. 54322, 10 marks), with pause-and-try moments and the traps that lose marks.",
                         "2-minute quick revision of this video: {video:papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode-quick-revision.mp4}"],
                  tags=['mean median mode', 'mean median mode problems', 'mean median mode continuous series', 'histogram mode', 'step deviation method', 'empirical formula mode']),
             dict(head='Standard Deviation and Coefficient of Variation Problems Solved',

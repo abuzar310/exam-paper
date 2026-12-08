@@ -1399,19 +1399,19 @@
    "Extra practice question: r and probable error (10 marks)"
   ],
   [
-   263,
+   278,
    "Previous year paper Q.P. 54322 Q12: r and PE"
   ],
   [
-   400,
+   433,
    "Quick check: is it significant?"
   ],
   [
-   424,
+   457,
    "Traps that lose marks"
   ],
   [
-   464,
+   497,
    "Recap in 15 seconds"
   ]
  ],
@@ -1441,15 +1441,15 @@
    "Previous year paper Q.P. 54322 Q13: two equations (10 marks)"
   ],
   [
-   436,
+   468,
    "Quick check"
   ],
   [
-   457,
+   490,
    "Traps that lose marks"
   ],
   [
-   500,
+   533,
    "Recap in 15 seconds"
   ]
  ],
@@ -1471,19 +1471,19 @@
    "Extra practice question: GM and HM (5 marks)"
   ],
   [
-   281,
+   308,
    "Previous year paper Q.P. 54322 Q5: GM by logs"
   ],
   [
-   388,
+   428,
    "Quick check"
   ],
   [
-   408,
+   448,
    "Traps that lose marks"
   ],
   [
-   452,
+   492,
    "Recap in 15 seconds"
   ]
  ],
@@ -1501,35 +1501,115 @@
    "Extra practice question 1: tabulation (5 marks)"
   ],
   [
-   168,
+   172,
    "Extra practice question 2: percentages (10 marks)"
   ],
   [
-   232,
+   266,
    "Extra practice question 2: the percentage bar diagram"
   ],
   [
-   288,
+   322,
    "Previous year paper Q.P. 54322 Q9: frequency distribution"
   ],
   [
-   356,
+   387,
    "Previous year paper Q.P. 54322 Q8: sub-divided bars"
   ],
   [
-   402,
+   433,
    "Previous year paper Q.P. 54322 Q6: blank table"
   ],
   [
-   439,
+   478,
    "Quick check"
   ],
   [
-   458,
+   497,
    "Traps that lose marks"
   ],
   [
-   494,
+   533,
+   "Recap in 15 seconds"
+  ]
+ ],
+ "business-statistics-1-mean-median-mode": [
+  [
+   0,
+   "Mean, median and mode: one table, 10 marks"
+  ],
+  [
+   53,
+   "The 5 steps and 3 formulas"
+  ],
+  [
+   99,
+   "Extra practice question 1: the table and the mean (10 marks)"
+  ],
+  [
+   255,
+   "Extra practice question 1: median, mode and the trap"
+  ],
+  [
+   358,
+   "Extra practice question 2: histogram and mode (5 marks)"
+  ],
+  [
+   471,
+   "Previous year paper Q.P. 54322 Q10: mean, median, mode"
+  ],
+  [
+   619,
+   "Quick check"
+  ],
+  [
+   643,
+   "Traps that lose marks"
+  ],
+  [
+   696,
+   "Recap in 15 seconds"
+  ]
+ ],
+ "business-statistics-2-standard-deviation-cv": [
+  [
+   0,
+   "Standard deviation and CV: 10 marks"
+  ],
+  [
+   50,
+   "The 5 steps and 3 formulas"
+  ],
+  [
+   87,
+   "Extra practice question 1: SD of a simple series (5 marks)"
+  ],
+  [
+   177,
+   "Extra practice question 2: SD and CV (10 marks)"
+  ],
+  [
+   317,
+   "Extra practice question 3: range and its coefficient"
+  ],
+  [
+   398,
+   "Previous year paper Q.P. 54322 Q11: SD and CV"
+  ],
+  [
+   531,
+   "Previous year paper Q.P. 54322 Q4: quartile deviation"
+  ],
+  [
+   604,
+   "Quick check: which is more consistent?"
+  ],
+  [
+   629,
+   "Traps that lose marks"
+  ],
+  [
+   674,
    "Recap in 15 seconds"
   ]
  ]
