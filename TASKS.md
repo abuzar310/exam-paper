@@ -55,6 +55,8 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## Done
 
+- 2026-12-08 (IST): **BCA Java Programming Q.P. 55322 (Dec 2025/Jan 2026, SEP) solved** in `papers/bca-java-programming-55322/`: Section A all 10, Section B first six (Q2–Q7), Section C first three (Q10–Q12); Q8, Q9, Q13 left out under the first-N rule. Every program compiled and run, outputs checked. JSP life-cycle diagram drawn (`jsp-life-cycle.png`). Both layouts (two columns 3 pages, single 5 pages). `render.py` now prints ``` code blocks (monospace, light background, blue left bar; shrinks a block when a line is too wide) and inline `code`; old papers render pixel-identical. Not on the website (ask first). Waiting: his word on blank pages and on answering Q8, Q9, Q13 too.
+
 - 2026-12-08 (IST): **BCA Java notes saved** (BCA work runs in its own session): units 1–4 and the unit 3 2-mark question bank in `notes/bca-java/` (original PDFs, text copies with the diagrams and picture-tables typed out, README). Branch `claude/bca-java-notes-1796742897`. Next: the Java question paper; `render.py` has no code-block support yet, so show him a sample before the first program answer.
 
 - [x] **Log and antilog images checked against the PDF (8 Dec 2026):** 198 differences (131 log, 67 antilog incl. the row label .39 printed as .29), all fixed in `notes/business-statistics/log-table-corrected.png` and `antilog-table-corrected.png`. The PDF itself has 84 misprinted entries; the images copied 65; the corrected images have the true values. Full list: `notes/business-statistics/log-antilog-image-check.md`.

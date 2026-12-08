@@ -19,7 +19,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Frame, HRFlowable, Image, PageTemplate,
-                                Paragraph, Table, TableStyle)
+                                Paragraph, Preformatted, Table, TableStyle)
 
 # Colours and sizes measured from the reference pages (samples/hrm-question-bank/reference).
 NAVY = HexColor("#1F4E79")   # "2 MARKS" titles, their thick rule, table header row
@@ -27,11 +27,13 @@ QBLUE = HexColor("#2B5683")  # question lines and sub-headings
 GREY = HexColor("#B5B8B7")   # thin rule under each question
 ALT = HexColor("#EAF1FA")    # every second table row
 GRID = HexColor("#C3CCD6")   # table lines
+CODEBG = HexColor("#F2F5F9") # behind program code and output (BCA papers, added 8 Dec 2026)
 
 MARGIN_X, MARGIN_TOP, MARGIN_BOTTOM, GUTTER = 11, 11, 12, 10.5  # pt
 # Answer text: 10 pt, the user's choice (reference 8.5 pt / 10.25 leading / 10.9 indent,
 # all three raised by the same 10/8.5). Everything else keeps its reference size.
 BODY, LEADING, INDENT = 10, 12.05, 12.8                         # pt
+CODE, CODE_MIN = 9, 6.5  # pt; program code in a monospace font, shrunk (not below 6.5) if a line is too wide
 PAPERS = {"a4": A4, "letter": LETTER}
 KEEP_TABLE = 300  # pt; tables up to this tall never split across columns
 
@@ -60,6 +62,16 @@ def linux_hindi_fonts():
         cache.mkdir(parents=True, exist_ok=True)
         Merger().merge([str(s) for s in srcs]).save(str(out))
     return cache / "HindiLatin-Regular.ttf"
+
+
+def register_mono():
+    """A monospace font for program code: Consolas on Windows, Liberation Mono on Linux, else Courier."""
+    for path in (Path("C:/Windows/Fonts/consola.ttf"),
+                 Path("/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf")):
+        if path.exists():
+            pdfmetrics.registerFont(TTFont("Mono", str(path)))
+            return "Mono"
+    return "Courier"
 
 
 def register_fonts(hindi=False):
@@ -92,9 +104,10 @@ def register_fonts(hindi=False):
     return "Body", "Body-Bold"
 
 
-def make_styles(font, bold):
+def make_styles(font, bold, mono="Courier"):
     body = ParagraphStyle("body", fontName=font, fontSize=BODY, leading=LEADING, textColor=black, allowWidows=0)
     return {
+        "code": ParagraphStyle("code", fontName=mono, fontSize=CODE, leading=CODE * 1.17, textColor=black),
         "h1": ParagraphStyle("h1", fontName=bold, fontSize=9.3, leading=11, textColor=NAVY, spaceBefore=1.5),
         # 8.5 pt, not the reference 7 pt: the line holds only "Q3." now, the user's way to find answers
         "q": ParagraphStyle("q", fontName=bold, fontSize=8.5, leading=9.6, textColor=QBLUE, spaceBefore=3.15),
@@ -112,16 +125,30 @@ def make_styles(font, bold):
 def inline(s):
     """Escape for ReportLab and turn **bold** / *italic* into tags."""
     s = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    s = re.sub(r"`([^`]+)`", lambda m: '<font face="%s">%s</font>' % (MONO, m[1].replace("*", "&#42;")), s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"~~(.+?)~~", r"<strike>\1</strike>", s)
     return re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])", r"<i>\1</i>", s)
 
 
 def parse(text):
-    """Split the .md into blocks: h1, q, sub, para, item, table."""
-    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)  # comments = private notes, never printed
+    """Split the .md into blocks: h1, q, sub, para, item, table, code (``` fences, kept line for line)."""
+    # comments = private notes, never printed (but `<!-- -->` written as inline code is printed)
+    text = re.sub(r"(?<!`)<!--.*?-->", "", text, flags=re.S)
     blocks, cont = [], None  # cont = block that a following line continues
+    code = None  # the open ``` block's lines
     for raw in text.splitlines():
+        if code is not None:
+            if raw.strip().startswith("```"):
+                code = None
+            else:
+                code.append(raw.rstrip().expandtabs(4))
+            continue
+        if raw.strip().startswith("```"):
+            code = []
+            blocks.append(["code", code])
+            cont = None
+            continue
         s = raw.strip()
         if not s:
             cont = None
@@ -183,6 +210,32 @@ def make_table(rows, st, col_w):
     return t
 
 
+def make_code(lines, st, col_w):
+    """Program code or output: one table row per line, so a long program can continue in the next
+    column; the font shrinks (not below CODE_MIN) when the widest line would not fit."""
+    lines = lines or [""]
+    while len(lines) > 1 and not lines[-1].strip():
+        lines = lines[:-1]
+    s = st["code"]
+    pad = 4
+    widest = max(pdfmetrics.stringWidth(l, s.fontName, s.fontSize) for l in lines)
+    if widest > col_w - 2 * pad - 1:
+        size = max(CODE_MIN, s.fontSize * (col_w - 2 * pad - 1) / widest)
+        s = ParagraphStyle("codefit", parent=s, fontSize=size, leading=size * 1.17)
+    t = Table([[Preformatted(l or " ", s)] for l in lines], colWidths=[col_w], spaceBefore=2, spaceAfter=2)
+    t.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), CODEBG),
+        ("LINEBEFORE", (0, 0), (0, -1), 1.2, QBLUE),
+        ("LEFTPADDING", (0, 0), (-1, -1), pad),
+        ("RIGHTPADDING", (0, 0), (-1, -1), pad),
+        ("TOPPADDING", (0, 0), (-1, -1), 0),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
+        ("TOPPADDING", (0, 0), (-1, 0), 2),
+        ("BOTTOMPADDING", (0, -1), (-1, -1), 2),
+    ]))
+    return t
+
+
 def heading(*flowables):
     for f in flowables:
         f.heading = True
@@ -213,6 +266,9 @@ def make_image(path, caption, st, col_w, max_h):
     if caption:
         flow.append(Paragraph(inline(caption), st["body"]))
     return flow
+
+
+MONO = "Courier"  # set by render() once the monospace font is registered
 
 
 SHORT_TITLE = 12  # in the Hindi look, a section title this short ("I", "VI") shares a line with what follows
@@ -270,7 +326,7 @@ def build(blocks, st, col_w, image_base=None, max_h=700, compact=False):
                 path = Path(image_base) / path
             out.extend(make_image(path, rest[1], st, col_w, max_h))
         else:
-            t = make_table(rest[0], st, col_w)
+            t = make_code(rest[0], st, col_w) if kind == "code" else make_table(rest[0], st, col_w)
             h = t.wrap(col_w, 1e6)[1]
             if h <= KEEP_TABLE and prev not in heads:
                 # keep a short table in one piece, together with a one- or two-line lead-in
@@ -314,7 +370,9 @@ def render(md, paper="a4", dpi=300, out_dir=None, scale=SCALE, columns=COLUMNS, 
     doc = BaseDocTemplate(small, pagesize=(w, h), pageTemplates=[PageTemplate(frames=frames)])
     text = md.read_text(encoding="utf-8")
     hindi = bool(re.search("[ऀ-ॿ]", text))
-    st = make_styles(*register_fonts(hindi))
+    global MONO
+    MONO = register_mono()
+    st = make_styles(*register_fonts(hindi), MONO)
     for style in st.values():
         style.shaping = int(hindi)  # HarfBuzz puts Hindi vowel signs and joined letters in place
     frame_h = h - mt - mb - 8
