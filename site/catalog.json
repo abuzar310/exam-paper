@@ -1,5 +1,5 @@
 {
- "built": "07 December 2026, 01:29 PM IST",
+ "built": "08 December 2026, 09:14 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -613,6 +613,96 @@
      ]
     },
     {
+     "title": "Corporate Accounting Sample Nov Dec 2026",
+     "answered": "",
+     "updated": "8 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026.pdf?v=0b2e3b9e",
+       "pdf_pages": 4,
+       "pdf_size": "58 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-page-1.png?v=b8069e1c",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026/1.webp?v=7366c808"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-page-2.png?v=39a3fb0f",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026/2.webp?v=5c35b5ff"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-page-3.png?v=6fa34c63",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026/3.webp?v=53d66962"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-page-4.png?v=8532ca85",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026/4.webp?v=abe076ce"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single.pdf?v=6f768f26",
+       "pdf_pages": 5,
+       "pdf_size": "58 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single-page-1.png?v=33583b1f",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-single/1.webp?v=0dad49ec"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single-page-2.png?v=58a15df8",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-single/2.webp?v=8c83ac3d"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single-page-3.png?v=fc38f4b6",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-single/3.webp?v=6512a61f"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single-page-4.png?v=c62f1f60",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-single/4.webp?v=6cd6b317"
+        },
+        {
+         "full": "papers/corporate-accounting-sample-nov-dec-2026/output/corporate-accounting-sample-nov-dec-2026-single-page-5.png?v=94eec881",
+         "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-single/5.webp?v=4892f90c"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Corporate Accounting Sample Paper",
+     "answered": "",
+     "updated": "7 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/corporate-accounting-sample-paper/output/corporate-accounting-sample-paper.pdf?v=b9eab082",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-sample-paper/output/corporate-accounting-sample-paper-page-1.png?v=a8db7b63",
+         "thumb": "site/thumbs/corporate-accounting-sample-paper/1.webp?v=303bd33c"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/corporate-accounting-sample-paper/output/corporate-accounting-sample-paper-single.pdf?v=61f4ee6e",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/corporate-accounting-sample-paper/output/corporate-accounting-sample-paper-single-page-1.png?v=e45fc1fb",
+         "thumb": "site/thumbs/corporate-accounting-sample-paper-single/1.webp?v=f1021916"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Q.P. 54321, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
      "updated": "2 Dec 2026",
@@ -732,6 +822,31 @@
     }
    ],
    "questions": [
+    {
+     "title": "Corporate Accounting Sample Nov Dec 2026 (photo)",
+     "photos": [
+      {
+       "full": "papers/corporate-accounting-sample-nov-dec-2026/question-paper-1.jpg?v=24ae859a",
+       "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/1.webp?v=e9af94ac",
+       "view": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/1-view.webp?v=73429f7b"
+      },
+      {
+       "full": "papers/corporate-accounting-sample-nov-dec-2026/question-paper-2.jpg?v=eb8ce1be",
+       "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/2.webp?v=fb5e5682",
+       "view": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/2-view.webp?v=5e7989c2"
+      },
+      {
+       "full": "papers/corporate-accounting-sample-nov-dec-2026/question-paper-3.jpg?v=4efd330d",
+       "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/3.webp?v=1485935d",
+       "view": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/3-view.webp?v=66d57f44"
+      },
+      {
+       "full": "papers/corporate-accounting-sample-nov-dec-2026/question-paper-4.jpg?v=3ef44ea7",
+       "thumb": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/4.webp?v=bc1d7e0b",
+       "view": "site/thumbs/corporate-accounting-sample-nov-dec-2026-photos/4-view.webp?v=7ef4715e"
+      }
+     ]
+    },
     {
      "title": "Q.P. 54321, December 2025 / January 2026",
      "pdf": "site/question-papers/q-p-54321-december-2025-january-2026.pdf",
@@ -1858,9 +1973,89 @@
        ]
       }
      ]
+    },
+    {
+     "title": "Ma'am's question paper, December 2026",
+     "answered": "Answered: every question, with the question printed above each answer.",
+     "updated": "8 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026.pdf?v=4511bf33",
+       "pdf_pages": 3,
+       "pdf_size": "149 kB",
+       "images": [
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-page-1.png?v=2303203e",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026/1.webp?v=bc8d9148"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-page-2.png?v=3066076c",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026/2.webp?v=bad34357"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-page-3.png?v=ef1eb0c5",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026/3.webp?v=a47ece3b"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single.pdf?v=3a62176a",
+       "pdf_pages": 5,
+       "pdf_size": "151 kB",
+       "images": [
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-1.png?v=6b8c80e6",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/1.webp?v=583a37c6"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-2.png?v=21e94ae9",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/2.webp?v=705be872"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-3.png?v=9bb3ef3f",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/3.webp?v=6a50f3fb"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-4.png?v=c7889f6a",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/4.webp?v=ee24a69d"
+        },
+        {
+         "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-5.png?v=2aa9fb05",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/5.webp?v=3218772d"
+        }
+       ]
+      }
+     ]
     }
    ],
    "questions": [
+    {
+     "title": "Ma'am's question paper, December 2026 (photo)",
+     "photos": [
+      {
+       "full": "papers/business-statistics-sample-dec-2026/question-paper-1.jpg?v=42321837",
+       "thumb": "site/thumbs/business-statistics-sample-dec-2026-photos/1.webp?v=cd95c23f",
+       "view": "site/thumbs/business-statistics-sample-dec-2026-photos/1-view.webp?v=41c5a2b5"
+      },
+      {
+       "full": "papers/business-statistics-sample-dec-2026/question-paper-2.jpg?v=9bf4834e",
+       "thumb": "site/thumbs/business-statistics-sample-dec-2026-photos/2.webp?v=e9fe2e36",
+       "view": "site/thumbs/business-statistics-sample-dec-2026-photos/2-view.webp?v=ebe7d5dc"
+      },
+      {
+       "full": "papers/business-statistics-sample-dec-2026/question-paper-3.jpg?v=eb9cef18",
+       "thumb": "site/thumbs/business-statistics-sample-dec-2026-photos/3.webp?v=72c1e0c6",
+       "view": "site/thumbs/business-statistics-sample-dec-2026-photos/3-view.webp?v=6a6abbf0"
+      },
+      {
+       "full": "papers/business-statistics-sample-dec-2026/question-paper-4.jpg?v=51156d52",
+       "thumb": "site/thumbs/business-statistics-sample-dec-2026-photos/4.webp?v=77d22ccc",
+       "view": "site/thumbs/business-statistics-sample-dec-2026-photos/4-view.webp?v=57cfb61f"
+      }
+     ]
+    },
     {
      "title": "Q.P. 54322, December 2025 / January 2026",
      "pdf": "site/question-papers/q-p-54322-december-2025-january-2026.pdf",
@@ -3024,6 +3219,9 @@
   }
  ],
  "hidden": [
-  "p:personality-development-theory-bank"
+  "p:personality-development-theory-bank",
+  "p:corporate-accounting-sample-nov-dec-2026",
+  "p:corporate-accounting-sample-paper",
+  "q:papers/corporate-accounting-sample-nov-dec-2026/question-paper-1.jpg"
  ]
 }

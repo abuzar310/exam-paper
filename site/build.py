@@ -7,7 +7,8 @@ Run it after a paper is solved and rendered, then commit and push: GitHub Pages
 serves index.html from the repo root, and the page reads site/catalog.json.
 
 - Solved papers: every papers/<folder>/output/<folder>.pdf. The subject comes from the
-  folder name (see the prefixes in site/subjects.json); the title from answers.md.
+  folder name (see the prefixes in site/subjects.json); the title from answers.md (its Q.P. code
+  and exam, or a line Site title: "..." in its top comment).
 - Question papers: listed in site/subjects.json. A page range is cut out of the
   combined PDF into site/question-papers/. Photos of a paper (question-paper-*.jpg)
   inside a solved folder are listed too.
@@ -69,6 +70,9 @@ def title_of(folder):
     head = md.read_text(encoding="utf-8")[:1500] if md.exists() else ""
     m = re.search(r"<!--(.*?)-->", head, re.S)
     note = " ".join(m[1].split()) if m else ""
+    own = re.search(r'Site title:\s*"([^"]+)"', note)  # a title of the paper's own, e.g. Ma'am's question paper
+    if own:
+        return own[1], answered(note)
     code = re.search(r"Q\.P\.?\s*(?:code\s*)?:?\s*([0-9]{5})", note, re.I)
     if "model" in note.lower():
         date = re.search(rf"(\d{{1,2}} )?({MONTHS}) (\d{{4}})", note)

@@ -31,4 +31,11 @@ re-rendered to match, 3 pages, not sent). Added: 1(k) PE = 0.6745 (1 − r²) / 
 x (y = 50) = 40.64; Q9 x̄ 23, Σd² 688, σ = √114.67 = 10.71; Q13 A = 35, Σfd' 5, Σfd'² 273, x̄ 35.5, σ 16.52, CV 46.54%; Q14 x̄ 35,
 ȳ 19.75, Σxy −253, Σx² 768, Σy² 337.5, r = −0.497, PE 0.1796 (r < 6 PE, not significant).
 
-Not on the website (sample paper; asked him). Blank pages: asked, no answer yet.
+**Website (his request: "update this paper on website as ma'am's question paper, and add both versions"):** `site/build.py` now
+takes a title from a `Site title: "..."` line in the answers.md comment; this paper is "Ma'am's question paper, December 2026",
+with the 4 photos as the question paper and both versions (two columns 3 pages, single 5 pages; Q11's separate data table was
+dropped because it broke words in the narrow column, the working table holds the same figures). The rebuild also listed the two
+Corporate Accounting sample papers, which he had kept off the site, so they went into `site/hidden.json` (admin still sees them).
+This clone is shallow, so build.py's "updated" dates came out wrong for 37 older papers; their old dates were put back by hand.
+Production (bcom3) deploys from `main` through Vercel's Git integration (the live deployment was `main` at d260d7c, which this
+branch contained), so `main` was fast-forwarded to this branch. Blank pages: asked, no answer yet.

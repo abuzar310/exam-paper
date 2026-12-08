@@ -1,10 +1,12 @@
 <!--
   Business Statistics (3rd Sem B.Com), handwritten sample paper sent 8 Dec 2026 ("solve this paper").
+  Site title: "Ma'am's question paper, December 2026". Put on the site at his request (8-12-2026).
   Every question answered (his call for this paper, 8-12-2026: "solve all the question only for this time"), not only the first N.
   Q2 and Q10 follow the teacher's notes (components of a table; the 11 functions, 10 and 11 joined). Q12: "Marks (Above) 20"
   read as the class 20-30, his notebook's rule ("> 40 = 40-50"); two classes share the highest frequency, so Z = 3M - 2x̄.
   Q6 logs from the four-figure tables (GM 8.714). Every figure checked by script in the session.
-  Question text printed with each answer (his call for this paper, 8-12-2026: "add question", single column only).
+  Question text printed with each answer (his call for this paper, 8-12-2026: "add question").
+  Choice rule: every question, with the question printed above each answer.
 -->
 
 # SECTION – A
@@ -161,10 +163,7 @@ x̄ = Σx / n = 138 / 6 = 23; d = x − x̄
 10. **To test hypotheses and help decisions under uncertainty:** Statistical methods test statements about a population (for example whether the average height of students is 5.8 feet) and help a businessman choose among alternatives, such as an investment plan or the price of a new product, when the future is uncertain.
 
 ## Q11. Present the following data by a percentage sub-divided bar diagram.
-| Expenditure (Rs.) | Food | Clothing | House rent | Education | Fuel | Others | Total |
-|---|---|---|---|---|---|---|---|
-| Family A | 1,500 | 750 | 600 | 700 | 800 | 650 | 5,000 |
-| Family B | 2,100 | 1,200 | 900 | 720 | 600 | 480 | 6,000 |
+The given expenditure (Rs.) is in the Family A and Family B columns of the table.
 
 | Items | Family A (Rs.) | % | Cum. % | Family B (Rs.) | % | Cum. % |
 |---|---|---|---|---|---|---|
