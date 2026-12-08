@@ -39,7 +39,11 @@
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "WgRZGE-B9Mc",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "MXtlvdHqFwA",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "Ur6uYjPLUU0",
-  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "H7y529pICy4"
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "H7y529pICy4",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "EVVlyMdjwGA",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "v2CR6yNmRgg",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "Kd7wMN529vU",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "DAwm4y9Bmzs"
  },
  "playlists": {
   "B.Com 3rd Sem Hindi \u2014 All 6 Plays (\u090f\u0915\u093e\u0902\u0915\u0940 \u0915\u0941\u0902\u091c) Explained, Animated": "PLajwz14fLJ_8",
@@ -50,7 +54,8 @@
   "B.Com 3rd Sem Hindi Nibandh & Anuvad: Bank, Kar, Bima, Kutir Udyog, NEP | Davangere University SEP": "PLPgTB3Je8Knc",
   "B.Com 3rd Sem English: The Overcoat, Kirubunkal, Goregaon, Letters, Commercial Terms | Davangere University": "PLcdgGwMwNPqE",
   "B.Com 3rd Sem Hindi Quick Revision: 11 Short Lessons | Davangere University SEP": "PLcvZMDZIgs7o",
-  "B.Com 3rd Sem Corporate Accounting: Problems Solved Step by Step | Davangere University": "PLKAzmq0Srtcc"
+  "B.Com 3rd Sem Corporate Accounting: Problems Solved Step by Step | Davangere University": "PLKAzmq0Srtcc",
+  "B.Com 3rd Sem Business Statistics: Problems Solved Step by Step | Davangere University": "PLDSrepRD_pBs"
  },
  "added": [
   "PLajwz14fLJ_8:O7vFNItVgXw",
@@ -93,21 +98,27 @@
   "PLKAzmq0Srtcc:WgRZGE-B9Mc",
   "PLKAzmq0Srtcc:MXtlvdHqFwA",
   "PLKAzmq0Srtcc:Ur6uYjPLUU0",
-  "PLKAzmq0Srtcc:H7y529pICy4"
+  "PLKAzmq0Srtcc:H7y529pICy4",
+  "PLDSrepRD_pBs:EVVlyMdjwGA",
+  "PLDSrepRD_pBs:v2CR6yNmRgg",
+  "PLDSrepRD_pBs:Kd7wMN529vU",
+  "PLDSrepRD_pBs:DAwm4y9Bmzs"
  ],
  "playlist_ids": {
   "hindi-plays": "PLajwz14fLJ_8",
   "hindi-essays": "PLPgTB3Je8Knc",
   "english-lessons": "PLcdgGwMwNPqE",
   "hindi-preparation": "PLcvZMDZIgs7o",
-  "corporate-accounting-problems": "PLKAzmq0Srtcc"
+  "corporate-accounting-problems": "PLKAzmq0Srtcc",
+  "business-statistics-problems": "PLDSrepRD_pBs"
  },
  "playlist_meta": {
   "hindi-plays": "15c851e21abd60ab",
   "hindi-essays": "0537f271b718ded2",
   "english-lessons": "4ea572788930f0ea",
   "hindi-preparation": "69a41054ea94d975",
-  "corporate-accounting-problems": "18359430a2395713"
+  "corporate-accounting-problems": "18359430a2395713",
+  "business-statistics-problems": "e7496e53846a6cd7"
  },
  "meta": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "205922c0235eff50",
@@ -149,7 +160,11 @@
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "ae18e17d67e22a5e",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "46bb4f4c01bc78ca",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "b033cc47c12773ca",
-  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "160625e86704f01d"
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "160625e86704f01d",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "5812701cdda6c816",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "a76001a829008aa8",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "a5f8e1d27bba5de1",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "39294167b02ebf70"
  },
  "thumbs": {
   "papers/hindi-plays-animated/videos/hindi-play-1-do-kalakar.mp4": "671b209e252de398",
@@ -191,7 +206,11 @@
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-3-goodwill.mp4": "437667b2eaa518b3",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-4-valuation-of-shares.mp4": "82af732058956eaf",
   "papers/corporate-accounting-problems-animated/videos/corporate-accounting-5-final-accounts.mp4": "00d7206d89cb99b5",
-  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "db64811ab52630f5"
+  "papers/corporate-accounting-problems-animated/videos/corporate-accounting-6-liquidation.mp4": "db64811ab52630f5",
+  "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4": "0bf506927fa134cb",
+  "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4": "f4757058a772127f",
+  "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4": "0bd86e7ed42a9c87",
+  "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4": "78d88a77358c1af5"
  },
  "retired": {
   "c0V6oJVmApM": {
