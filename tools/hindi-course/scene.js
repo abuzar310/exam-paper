@@ -50,7 +50,9 @@ window.buildScene = async function (tl) {
         const o = typeof L === 'string' ? { t: L } : L;
         const halves = String(o.t).split(' || ');
         const cells = String(o.t).split(' ¦ ');
-        const body = cells.length > 1 ? `<span class="tx row${cells.length > 4 ? ' row5' : cells.length > 3 ? ' row4' : cells.length === 3 ? ' row3' : cells.length === 2 ? ' row2' : ''}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
+        // six or more columns (statistics tables): an even grid, or the line's own "cols" (a CSS grid-template-columns)
+        const body = cells.length > 5 ? `<span class="tx row rowx" style="grid-template-columns:${o.cols || `repeat(${cells.length},1fr)`}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
+          : cells.length > 1 ? `<span class="tx row${cells.length > 4 ? ' row5' : cells.length > 3 ? ' row4' : cells.length === 3 ? ' row3' : cells.length === 2 ? ' row2' : ''}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
           : halves.length > 1 ? `<span class="tx two"><span>${halves[0]}</span><span>${halves[1]}</span></span>` : `<span class="tx">${o.t}</span>`;
         return `<div class="sln ${o.a || ''} ${o.b ? 'b' : ''}" style="height:${rh}px;line-height:${rh}px">${body}</div>`;
       }).join('');
@@ -179,7 +181,7 @@ window.buildScene = async function (tl) {
         // depth layers: nearer things (depth > 1) slide further than the camera, far things less
         deep.forEach((e) => tl.to(E[e.id], { x: (wx + (a[3] - 1) * a[1] * 0) * (e.depth - 1), y: wy * (e.depth - 1) * 0.5, duration: dur, ease: 'power2.inOut', ...IR }, t));
       }
-      else if (k === 'mark') tl.fromTo(d.querySelector('.mk'), { backgroundSize: '0% 72%' }, { backgroundSize: '100% 72%', duration: a[2] || 1.4, ease: 'power1.inOut', ...IR }, t + 0.2);
+      else if (k === 'mark' && d.querySelector('.mk')) tl.fromTo(d.querySelector('.mk'), { backgroundSize: '0% 72%' }, { backgroundSize: '100% 72%', duration: a[2] || 1.4, ease: 'power1.inOut', ...IR }, t + 0.2);
       else if (k === 'quiz') {
         IN.pop(d, t); vis[a[1]] = true;
         const secs = a[2] || 5, ring = d.querySelector('.rfg'), num = d.querySelector('.qn'), end = beat.end;
