@@ -35,6 +35,9 @@ and how each answer-sheet table is written, and (2) a **trial**: a short sample 
 answer-sheet table, with the real voice. Render the full video only after he approves both. This holds even when he is asleep or
 wants it by morning: then wait for his OK. Answer-sheet tables are written column by column, as in the exam (the whole given
 columns first, then each worked column top to bottom with its total), never row by row.
+For a batch of videos (his call, 2026-12-09): one session writes all the scripts, the storyboard and the trial; after his
+approval, start one render session per video (create_session, same repo and branch), each rendering only its own video, and
+merge their results here. About 40-45 min for 6 videos instead of about 2 hours on one machine.
 
 ## The flow, every time
 
