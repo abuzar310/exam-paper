@@ -4,6 +4,8 @@ The page is headed **LOGARITHMS**. The mantissas are in two side-by-side tables,
 
 Source: Internet
 
+The PDF itself has printing mistakes in 84 table entries (for example log 41, column 7 is printed 6301 for 6201, and antilog .68 to .99 repeat column 1 in column 0). The values in this file are the correct ones. The full list, and the check of the two generated table images, is in `log-antilog-image-check.md`.
+
 ## 10 to 49
 
 |  | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
