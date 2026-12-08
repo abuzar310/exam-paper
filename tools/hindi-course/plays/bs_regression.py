@@ -2,7 +2,7 @@
 # question (Q8: x on y from means, standard deviations and r; estimate x when y = 50), then the previous year paper
 # (Q.P. 54322: Q7 from totals, 5 marks; Q13 two equations from raw data, 10 marks, solved in the predicted-questions
 # sheet as Q42). Every figure computed and asserted below against the solved answer sheets.
-from plays.bs_common import (BLUE, GREEN, RED, GOLD, PURPLE, TEAL, GREY, VOICE, r, f, hook, table_html, marks_scene,
+from plays.bs_common import (col, BLUE, GREEN, RED, GOLD, PURPLE, TEAL, GREY, VOICE, r, f, hook, table_html, marks_scene,
                              steps_scene, sheet_el, worked, quiz, win, recap)
 
 M = lambda v: str(v).replace("-", "−")
@@ -120,12 +120,13 @@ S3 = [
      "Previous year paper (Q.P. 54322): two equations, 10 marks.", {}),
     (0, 0, "Means first. Sigma x is three twenty, by ten, thirty-two. Sigma y is three seventy, by ten, thirty-seven. Whole numbers, lucky us!",
      "x̄ = 32, ȳ = 37.", dict(mark=True)),
-    (1, 5, "Seven columns: x, y, d x, d y, d x square, d y square, and d x d y. d x is x minus thirty-two. d y is y minus thirty-seven.",
-     "dx = x − 32 · dy = y − 37.", dict(zoom=True, zx=820)),
-    (6, 11, "Keep going. Careful with the signs in d x d y: plus into minus is minus.",
-     "Signs in dxdy!", dict(zoom=True, zx=820)),
-    (12, 12, "Totals. Sigma d x and sigma d y are both zero: that's your check. Sigma d x square one forty, sigma d y square four sixty-eight, and sigma d x d y, minus ninety-three.",
-     "Σdx = Σdy = 0 ✓ · 140 · 468 · −93.", dict(zoom=True, zx=820, mark=True)),
+    col(1, 12, 0, "Seven columns, one at a time. Copy x from the question: twenty-five, twenty-eight, up to thirty-two. Total three twenty.", "Column 1: copy x.", zx=820),
+    col(1, 12, 1, "Copy y: forty-three, forty-six, up to twenty-nine. Total three seventy.", "Column 2: copy y.", zx=820),
+    col(1, 12, 2, "d x is x minus thirty-two: minus seven, minus four, three, zero, minus one, four, minus three, six, two, zero. The total is zero: that's your check.", "Column 3: dx = x − 32; Σdx = 0 ✓.", zx=820),
+    col(1, 12, 3, "d y is y minus thirty-seven: six, nine, twelve, four, minus one, minus five, minus six, minus seven, minus four, minus eight. Total zero again.", "Column 4: dy = y − 37; Σdy = 0 ✓.", zx=820),
+    col(1, 12, 4, "d x square: forty-nine, sixteen, nine, and so on. Total one forty.", "Column 5: dx²; Σ = 140.", zx=820),
+    col(1, 12, 5, "d y square: thirty-six, eighty-one, and so on. Total four sixty-eight.", "Column 6: dy²; Σ = 468.", zx=820),
+    col(1, 12, 6, "d x d y. Careful with the signs: plus into minus is minus. Total: minus ninety-three.", "Column 7: dxdy; Σ = −93.", zx=820, mark=(12, 12)),
     (None, None, "Your turn. Pause, and find b y x.", "Pause: find byx.", dict(do=[("in", "qz", "pop"), ("quiz", "qz", 6)])),
     (None, None, "Minus ninety-three by one forty: minus zero point six six four three. The minus sign stays!", "byx = −0.6643.", dict(do=[("reveal", "qz"), ("ding",)])),
     (13, 14, "Write both coefficients. b y x, minus zero point six six four three. b x y, minus ninety-three by four sixty-eight, minus zero point one nine eight seven.",

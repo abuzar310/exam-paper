@@ -54,7 +54,7 @@ window.buildScene = async function (tl) {
         const body = cells.length > 5 ? `<span class="tx row rowx" style="grid-template-columns:${o.cols || `repeat(${cells.length},1fr)`}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
           : cells.length > 1 ? `<span class="tx row${cells.length > 4 ? ' row5' : cells.length > 3 ? ' row4' : cells.length === 3 ? ' row3' : cells.length === 2 ? ' row2' : ''}">${cells.map((c) => `<span>${c}</span>`).join('')}</span>`
           : halves.length > 1 ? `<span class="tx two"><span>${halves[0]}</span><span>${halves[1]}</span></span>` : `<span class="tx">${o.t}</span>`;
-        return `<div class="sln ${o.a || ''} ${o.b ? 'b' : ''}" style="height:${rh}px;line-height:${rh}px">${body}</div>`;
+        return `<div class="sln ${o.a || ''} ${o.b ? 'b' : ''}${cells.length > 1 ? ' tbl' : ''}" style="height:${rh}px;line-height:${rh}px">${body}</div>`;
       }).join('');
       inn.innerHTML = (e.label ? `<div class="sl">${e.label}</div>` : '')
         + `<div class="pg" style="background-size:100% ${rh}px">${rows}</div><div class="pen">✍️</div>`;
@@ -79,7 +79,11 @@ window.buildScene = async function (tl) {
     gsap.set(d, { left: P[e.id].x, top: P[e.id].y, xPercent: -50, yPercent: -50, opacity: e.show ? 1 : 0 });
     if (e.idle) tl.to(inn, { y: -8, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil(S.total / 1.6) + 1, ...IR }, (e.id.length % 5) * 0.2);
     if (e.kind === 'count') inn.textContent = (e.pre || '') + fmt(e.from || 0) + (e.suf || '');
-    if (e.kind === 'sheet') gsap.set(inn.querySelectorAll('.sln'), { clipPath: 'inset(0 100% 0 0)' });
+    if (e.kind === 'sheet') {
+      gsap.set(inn.querySelectorAll('.sln'), { clipPath: 'inset(0 100% 0 0)' });
+      // table rows: each cell is hidden on its own, so a table can be written column by column ("col")
+      gsap.set(inn.querySelectorAll('.sln.tbl .tx > span'), { clipPath: 'inset(0 100% 0 0)' });
+    }
   };
   S.els.forEach(make);
   await Promise.all([...stage.querySelectorAll('img')].map((i) => i.decode().catch(() => 0)));
@@ -277,9 +281,39 @@ window.buildScene = async function (tl) {
           const need = Math.max(0, (idx + 3) * rh + 10 - viewH);  // keep two empty lines below the pen
           if (need > (SCROLL[a[1]] || 0)) { SCROLL[a[1]] = need; tl.to(pg, { y: -need, duration: 0.35, ease: 'power1.inOut', ...IR }, tt); }
           tl.fromTo(l, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: dur, ease: 'none', ...IR }, tt);
+          if (l.classList.contains('tbl')) tl.set(l.querySelectorAll('.tx > span'), { clipPath: 'inset(0 0% 0 0)' }, tt);
           const tx = l.querySelector('.tx'), x0 = pg.offsetLeft + l.offsetLeft + tx.offsetLeft, y0 = pg.offsetTop + l.offsetTop - (SCROLL[a[1]] || 0);
           tl.set(pen, { opacity: 1, left: x0, top: y0 - rh * 0.55 }, tt);
           tl.to(pen, { left: x0 + tx.offsetWidth, duration: dur, ease: 'none', ...IR }, tt);
+          tt += dur;
+        });
+        tl.to(pen, { opacity: 0, duration: 0.2, ...IR }, tt);
+      }
+      else if (k === 'col') {
+        // ("col", sheet, from, to, c): column c of table rows from..to, written top to bottom (his rule, 9 Dec 2026:
+        // copy the given columns first, then each worked column, its total at the bottom, before the next one)
+        const inn = d.firstChild, pg = inn.querySelector('.pg'), pen = inn.querySelector('.pen');
+        const lines = [...pg.querySelectorAll('.sln')], from = a[2], to = a[3], c = a[4];
+        const rh = +d.dataset.rh, viewH = inn.clientHeight - pg.offsetTop;
+        const rows = lines.slice(from, to + 1);
+        const cells = rows.map((l) => l.querySelectorAll('.tx > span')[c]);
+        const lens = cells.map((x) => Math.max(3, x ? x.textContent.length : 0));
+        const total = lens.reduce((x, y) => x + y, 0), span = Math.max(0.6, beat.end - t - 0.15);
+        let tt = t;
+        rows.forEach((l, i) => {
+          const idx = from + i, x = cells[i], dur = Math.max(0.12, span * lens[i] / total);
+          if (!x) { tt += dur; return; }
+          const need = Math.max(0, (idx + 3) * rh + 10 - viewH);
+          if (need > (SCROLL[a[1]] || 0)) { SCROLL[a[1]] = need; tl.to(pg, { y: -need, duration: 0.35, ease: 'power1.inOut', ...IR }, tt); }
+          tl.set(l, { clipPath: 'inset(0 0% 0 0)' }, tt);  // the row itself (its rule lines); its other cells stay hidden
+          tl.fromTo(x, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: dur, ease: 'none', ...IR }, tt);
+          // the text inside the cell (cells are centred or right-aligned): measure it with a range
+          const rg = document.createRange(); rg.selectNodeContents(x);
+          const tr = rg.getBoundingClientRect(), ir = inn.getBoundingClientRect();
+          const x0 = tr.width ? tr.left - ir.left : x.getBoundingClientRect().left - ir.left, w0 = tr.width || 8;
+          const y0 = pg.offsetTop + l.offsetTop - (SCROLL[a[1]] || 0);
+          tl.set(pen, { opacity: 1, left: x0, top: y0 - rh * 0.55 }, tt);
+          tl.to(pen, { left: x0 + w0, duration: dur, ease: 'none', ...IR }, tt);
           tt += dur;
         });
         tl.to(pen, { opacity: 0, duration: 0.2, ...IR }, tt);

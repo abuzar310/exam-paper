@@ -140,8 +140,13 @@ SUB_EN = "🔔 Found this useful? Subscribe!"
 SUB_EL = dict(id="sub", kind="chip", t="🔔 Subscribe: the next one is even easier!", x=640, y=520, size=26, color=RED)
 
 
+def col(a, b, c, say, en, **o):
+    """A table column step: column c of rows a..b, written top to bottom, the camera on the whole table."""
+    return (a, b, say, en, dict(col=c, zoom=o.pop("zoom", True), **o))
+
+
 def worked(title, section, cards, sheet, steps, theme="paper"):
-    """steps: [(first line, last line or None, say, en, opts)], opts a dict: mark=True|(a,b), zoom=True,
+    """steps: [(first line, last line or None, say, en, opts)], opts a dict: mark=True|(a,b), zoom=True, col=c (a column),
     ding=True (chime: a final answer), do=[extra actions], first=[actions before writing]."""
     beats, last, sub_out = [], None, False
     for i, st in enumerate(steps):
@@ -151,7 +156,9 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
         if last:
             do.append(("unmark", "sh", last[0], last[1]))
             last = None
-        if a is not None:
+        if a is not None and o.get("col") is not None:   # write column o["col"] of table rows a..b, top to bottom
+            do.append(("col", "sh", a, b, o["col"]))
+        elif a is not None:
             do.append(("write", "sh", a, b if b is not None else a))
         mark = o.get("mark")
         if mark:
@@ -160,7 +167,9 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
             last = m
         if o.get("zoom") and a is not None:
             y = _focus(b if b is not None else a)
-            z = o.get("z", 1.4)
+            if o.get("col") is not None:   # a column: keep the whole table in view, centred on its middle
+                y = (_focus(a) + _focus(b)) / 2 + 40
+            z = o.get("z", 1.25 if o.get("col") is not None else 1.4)
             half = 282 / z
             do.append(("cam", o.get("zx", 860), max(half, min(564 - half, y - 40)), z, 0.9))
         elif o.get("unzoom", True):
