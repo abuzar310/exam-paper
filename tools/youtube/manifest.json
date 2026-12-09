@@ -2352,7 +2352,7 @@
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode-quick-revision.mp4",
      "title": "Mean, Median and Mode in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "Mean, median and mode revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 7 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "Mean, median and mode revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 7 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-1-mean-median-mode.mp4}\n\nChapters\n0:00 Mean, median and mode in 2 minutes\n0:10 The 3 formulas\n0:24 Extra practice question 1: mean, median and mode (10 marks)\n0:52 Extra practice question 2: histogram and mode (5 marks)\n1:06 Previous year paper Q.P. 54322 Q10: mean, median, mode (10 marks)\n1:28 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "mean median mode",
       "mean median mode problems",
@@ -2370,12 +2370,38 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "Mean, median and mode in 2 minutes"
+      },
+      {
+       "t": 10,
+       "title": "The 3 formulas"
+      },
+      {
+       "t": 24,
+       "title": "Extra practice question 1: mean, median and mode (10 marks)"
+      },
+      {
+       "t": 52,
+       "title": "Extra practice question 2: histogram and mode (5 marks)"
+      },
+      {
+       "t": 66,
+       "title": "Previous year paper Q.P. 54322 Q10: mean, median, mode (10 marks)"
+      },
+      {
+       "t": 88,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-1-mean-median-mode-quick-revision.jpg"
     },
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv-quick-revision.mp4",
      "title": "Standard Deviation and CV in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "Standard deviation and CV revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 8 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "Standard deviation and CV revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 8 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-2-standard-deviation-cv.mp4}\n\nChapters\n0:00 Standard deviation and CV in 2 minutes\n0:11 The formulas\n0:24 Extra practice questions 1 and 3: SD and range (5 marks each)\n0:47 Extra practice question 2: SD and CV (10 marks)\n1:05 Previous year paper Q.P. 54322 Q11 and Q4: SD, CV and QD\n1:23 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "standard deviation",
       "coefficient of variation",
@@ -2393,12 +2419,38 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "Standard deviation and CV in 2 minutes"
+      },
+      {
+       "t": 11,
+       "title": "The formulas"
+      },
+      {
+       "t": 24,
+       "title": "Extra practice questions 1 and 3: SD and range (5 marks each)"
+      },
+      {
+       "t": 47,
+       "title": "Extra practice question 2: SD and CV (10 marks)"
+      },
+      {
+       "t": 65,
+       "title": "Previous year paper Q.P. 54322 Q11 and Q4: SD, CV and QD"
+      },
+      {
+       "t": 83,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-2-standard-deviation-cv-quick-revision.jpg"
     },
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error-quick-revision.mp4",
      "title": "Correlation and Probable Error in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "Karl Pearson's correlation and probable error revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 9 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "Karl Pearson's correlation and probable error revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 9 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-3-correlation-probable-error.mp4}\n\nChapters\n0:00 Correlation and probable error in 2 minutes\n0:12 The formulas\n0:31 Extra practice question: r and probable error (10 marks)\n0:49 Previous year paper Q.P. 54322 Q12: r and PE (10 marks)\n1:04 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "Karl Pearson coefficient of correlation",
       "probable error",
@@ -2416,12 +2468,34 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "Correlation and probable error in 2 minutes"
+      },
+      {
+       "t": 12,
+       "title": "The formulas"
+      },
+      {
+       "t": 31,
+       "title": "Extra practice question: r and probable error (10 marks)"
+      },
+      {
+       "t": 49,
+       "title": "Previous year paper Q.P. 54322 Q12: r and PE (10 marks)"
+      },
+      {
+       "t": 64,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-3-correlation-probable-error-quick-revision.jpg"
     },
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations-quick-revision.mp4",
      "title": "Regression Equations in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "Regression equations revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 10 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "Regression equations revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 10 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-4-regression-equations.mp4}\n\nChapters\n0:00 Regression in 2 minutes: the formulas\n0:21 Extra practice question: estimate x when y = 50 (5 marks)\n0:42 Previous year paper Q.P. 54322 Q7 and Q13 (5 and 10 marks)\n1:10 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "regression equations",
       "regression problems",
@@ -2439,12 +2513,30 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "Regression in 2 minutes: the formulas"
+      },
+      {
+       "t": 21,
+       "title": "Extra practice question: estimate x when y = 50 (5 marks)"
+      },
+      {
+       "t": 42,
+       "title": "Previous year paper Q.P. 54322 Q7 and Q13 (5 and 10 marks)"
+      },
+      {
+       "t": 70,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-4-regression-equations-quick-revision.jpg"
     },
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs-quick-revision.mp4",
      "title": "GM and HM with Logs in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "GM and HM with log tables revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 11 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "GM and HM with log tables revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the formulas, every answer of the extra practice question and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 11 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-5-gm-hm-logs.mp4}\n\nChapters\n0:00 GM and HM with logs in 2 minutes\n0:12 The formulas\n0:25 Extra practice question: GM and HM (5 marks)\n0:45 Previous year paper Q.P. 54322 Q5: GM by logs (5 marks)\n0:58 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "geometric mean",
       "harmonic mean",
@@ -2462,12 +2554,34 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "GM and HM with logs in 2 minutes"
+      },
+      {
+       "t": 12,
+       "title": "The formulas"
+      },
+      {
+       "t": 25,
+       "title": "Extra practice question: GM and HM (5 marks)"
+      },
+      {
+       "t": 45,
+       "title": "Previous year paper Q.P. 54322 Q5: GM by logs (5 marks)"
+      },
+      {
+       "t": 58,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-5-gm-hm-logs-quick-revision.jpg"
     },
     {
      "file": "papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams-quick-revision.mp4",
      "title": "Tables and Diagrams in 2 Minutes: Quick Revision | B.Com 3rd Sem Business Statistics",
-     "description": "Tables and diagrams revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the rules, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 12 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams.mp4}\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
+     "description": "Tables and diagrams revised in 2 minutes for B.Com 3rd Sem Business Statistics (SEP, Davangere University): the rules, every answer of the extra practice questions and the previous year question paper (Q.P. 54322), and the biggest trap.\n\nLesson 12 of 12 · For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).\n\nFull animated lesson with every exam answer: {video:papers/business-statistics-problems-animated/videos/business-statistics-6-tables-diagrams.mp4}\n\nChapters\n0:00 Tables and diagrams in 2 minutes\n0:10 The rules\n0:23 Extra practice questions 1 and 2: table and percentage bars (5 and 10 marks)\n0:47 Previous year paper Q.P. 54322 Q9, Q8 and Q6 (5 marks each)\n1:09 The biggest trap\n\nAll 12 lessons in order (playlist): {playlist}\n\nNotes, solved papers and all video lessons: https://bcom3.vercel.app/\nThis course on the website: https://bcom3.vercel.app/#/business-statistics-problems\n\nMade by Abuzar\n#BCom3rdSem #DavangereUniversity #BusinessStatistics",
      "tags": [
       "tabulation",
       "sub divided bar diagram",
@@ -2485,6 +2599,28 @@
       "BBA 3rd sem"
      ],
      "lang": "en",
+     "chapters": [
+      {
+       "t": 0,
+       "title": "Tables and diagrams in 2 minutes"
+      },
+      {
+       "t": 10,
+       "title": "The rules"
+      },
+      {
+       "t": 23,
+       "title": "Extra practice questions 1 and 2: table and percentage bars (5 and 10 marks)"
+      },
+      {
+       "t": 47,
+       "title": "Previous year paper Q.P. 54322 Q9, Q8 and Q6 (5 marks each)"
+      },
+      {
+       "t": 69,
+       "title": "The biggest trap"
+      }
+     ],
      "thumbnail": "tools/youtube/thumbs/business-statistics-6-tables-diagrams-quick-revision.jpg"
     }
    ]

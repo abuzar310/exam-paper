@@ -1612,5 +1612,141 @@
    674,
    "Recap in 15 seconds"
   ]
+ ],
+ "business-statistics-1-mean-median-mode-quick-revision": [
+  [
+   0,
+   "Mean, median and mode in 2 minutes"
+  ],
+  [
+   10,
+   "The 3 formulas"
+  ],
+  [
+   24,
+   "Extra practice question 1: mean, median and mode (10 marks)"
+  ],
+  [
+   52,
+   "Extra practice question 2: histogram and mode (5 marks)"
+  ],
+  [
+   66,
+   "Previous year paper Q.P. 54322 Q10: mean, median, mode (10 marks)"
+  ],
+  [
+   88,
+   "The biggest trap"
+  ]
+ ],
+ "business-statistics-2-standard-deviation-cv-quick-revision": [
+  [
+   0,
+   "Standard deviation and CV in 2 minutes"
+  ],
+  [
+   11,
+   "The formulas"
+  ],
+  [
+   24,
+   "Extra practice questions 1 and 3: SD and range (5 marks each)"
+  ],
+  [
+   47,
+   "Extra practice question 2: SD and CV (10 marks)"
+  ],
+  [
+   65,
+   "Previous year paper Q.P. 54322 Q11 and Q4: SD, CV and QD"
+  ],
+  [
+   83,
+   "The biggest trap"
+  ]
+ ],
+ "business-statistics-3-correlation-probable-error-quick-revision": [
+  [
+   0,
+   "Correlation and probable error in 2 minutes"
+  ],
+  [
+   12,
+   "The formulas"
+  ],
+  [
+   31,
+   "Extra practice question: r and probable error (10 marks)"
+  ],
+  [
+   49,
+   "Previous year paper Q.P. 54322 Q12: r and PE (10 marks)"
+  ],
+  [
+   64,
+   "The biggest trap"
+  ]
+ ],
+ "business-statistics-4-regression-equations-quick-revision": [
+  [
+   0,
+   "Regression in 2 minutes: the formulas"
+  ],
+  [
+   21,
+   "Extra practice question: estimate x when y = 50 (5 marks)"
+  ],
+  [
+   42,
+   "Previous year paper Q.P. 54322 Q7 and Q13 (5 and 10 marks)"
+  ],
+  [
+   70,
+   "The biggest trap"
+  ]
+ ],
+ "business-statistics-5-gm-hm-logs-quick-revision": [
+  [
+   0,
+   "GM and HM with logs in 2 minutes"
+  ],
+  [
+   12,
+   "The formulas"
+  ],
+  [
+   25,
+   "Extra practice question: GM and HM (5 marks)"
+  ],
+  [
+   45,
+   "Previous year paper Q.P. 54322 Q5: GM by logs (5 marks)"
+  ],
+  [
+   58,
+   "The biggest trap"
+  ]
+ ],
+ "business-statistics-6-tables-diagrams-quick-revision": [
+  [
+   0,
+   "Tables and diagrams in 2 minutes"
+  ],
+  [
+   10,
+   "The rules"
+  ],
+  [
+   23,
+   "Extra practice questions 1 and 2: table and percentage bars (5 and 10 marks)"
+  ],
+  [
+   47,
+   "Previous year paper Q.P. 54322 Q9, Q8 and Q6 (5 marks each)"
+  ],
+  [
+   69,
+   "The biggest trap"
+  ]
  ]
 }
