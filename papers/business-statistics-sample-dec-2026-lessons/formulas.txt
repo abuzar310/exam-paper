@@ -1,0 +1,36 @@
+# Formulas of answers.md (the lessons), drawn as the exam writes them. Remake the pictures in f/ with:
+#   python tools/formulas.py papers/business-statistics-sample-dec-2026-lessons/formulas.txt
+mode     = Z = L_1 + \dfrac{f_1 - f_0}{2f_1 - f_0 - f_2} \times i
+mode5    = Z = 40 + \dfrac{20 - 16}{2(20) - 16 - 15} \times 10 = 40 + \dfrac{4}{9} \times 10 = 44.44
+gm       = GM = Antilog\left(\dfrac{\Sigma \log x}{n}\right)
+gm6      = GM = Antilog\left(\dfrac{4.7010}{5}\right) = Antilog\ 0.9402 = 8.714
+hm       = HM = \dfrac{n}{\Sigma\left(\dfrac{1}{x}\right)}
+hm6      = HM = \dfrac{5}{1158.559484} = 0.004316
+corange  = Coefficient\ of\ range = \dfrac{L - S}{L + S}
+cr1      = \dfrac{100 - 10}{100 + 10} = \dfrac{90}{110} = 0.818
+cr2      = \dfrac{100 - 91}{100 + 91} = \dfrac{9}{191} = 0.047
+bxy      = b_{xy} = r \times \dfrac{\sigma_x}{\sigma_y}
+bxy8     = b_{xy} = 0.75 \times \dfrac{10.8}{17.8} = 0.455
+xony     = x - \bar{x} = b_{xy}\,(y - \bar{y})
+smean9   = \bar{x} = \dfrac{\Sigma x}{n} = \dfrac{138}{6} = 23
+sdsimple = \sigma = \sqrt{\dfrac{\Sigma d^2}{n} - \left(\dfrac{\Sigma d}{n}\right)^2}
+sd9      = \sigma = \sqrt{\dfrac{688}{6} - 0} = \sqrt{114.67} = 10.71
+pct      = \% = \dfrac{item}{total} \times 100
+food11   = \dfrac{1500}{5000} \times 100 = 30\%
+step     = d' = \dfrac{x - A}{c}
+step12   = d' = \dfrac{25 - 55}{10} = -3
+mean     = \bar{x} = A + \dfrac{\Sigma fd'}{N} \times c
+mean12   = \bar{x} = 55 + \dfrac{-27}{76} \times 10 = 55 - 3.55 = 51.45
+medpos12 = m = \dfrac{N}{2} = \dfrac{76}{2} = 38
+median   = M = L_1 + \dfrac{L_2 - L_1}{f} \times (m - c)
+median12 = M = 50 + \dfrac{60 - 50}{13} \times (38 - 37) = 50 + 0.77 = 50.77
+mean13   = \bar{x} = 35 + \dfrac{5}{100} \times 10 = 35 + 0.5 = 35.5
+sdtable  = \sigma = \sqrt{\dfrac{\Sigma fd'^2}{N} - \left(\dfrac{\Sigma fd'}{N}\right)^2} \times c
+sd13     = \sigma = \sqrt{\dfrac{273}{100} - \left(\dfrac{5}{100}\right)^2} \times 10 = \sqrt{2.7275} \times 10 = 16.52
+cv       = CV = \dfrac{\sigma}{\bar{x}} \times 100
+cv13     = CV = \dfrac{16.52}{35.5} \times 100 = 46.54\%
+means14  = \bar{x} = \dfrac{\Sigma X}{n} = \dfrac{280}{8} = 35,\quad \bar{y} = \dfrac{\Sigma Y}{n} = \dfrac{158}{8} = 19.75
+r        = r = \dfrac{\Sigma xy}{\sqrt{\Sigma x^2 \times \Sigma y^2}}
+r14      = r = \dfrac{-253}{\sqrt{768 \times 337.5}} = \dfrac{-253}{509.12} = -0.497
+pe       = PE = 0.6745 \times \dfrac{1 - r^2}{\sqrt{n}}
+pe14     = PE = 0.6745 \times \dfrac{1 - 0.247}{\sqrt{8}} = \dfrac{0.5079}{2.828} = 0.1796

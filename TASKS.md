@@ -4,6 +4,7 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## Waiting for Abuzar
 
+- [ ] **Now (9 Dec 2026): Kannada audio on the 6 full Business Statistics videos, from a local desktop session (his word).** Steps, Studio links, files and rules: `sessions/2026-12-09-handover-kannada-upload.md`. Also paused there: the lessons for Ma'am's paper (5 and 10 marks), started in `papers/business-statistics-sample-dec-2026-lessons/` (formulas drawn, lesson text not written).
 - [ ] **YouTube, by hand in Studio:** link bcom3.vercel.app under Customization > Links, end screens (`tools/youtube/CHANNEL.md`); delete the 4 "Upload failed" leftovers (the API can't). Thumbnail art from an image model later (the Google AI Studio key needs billing). Rotate the Google key he pasted in chat.
 
 - [ ] **Accounting Standards model paper, Section B:** Q5 (borrowing cost, Rs. 50,00,000 at 10%) and Q6 (lawsuit, AS 29) were left out under the first-four rule. Answer them too?
