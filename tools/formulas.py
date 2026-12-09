@@ -31,13 +31,13 @@ DPI, SIZE = 600, 10  # 10 pt = the answer text (render.py BODY)
 rcParams.update({"mathtext.fontset": "stixsans", "mathtext.default": "regular", "font.family": "Liberation Sans"})
 
 
-def draw(math, out):
+def draw(math, out, size=SIZE):
     """Draw on a big canvas with the baseline on a known pixel row, then crop to the ink (matplotlib's own
     crop cuts off the bottom of tall brackets and root signs)."""
     fig = Figure(figsize=(8, 2), dpi=DPI)
     FigureCanvasAgg(fig)
     base_row = DPI  # the baseline sits half-way down the 2-inch canvas
-    fig.text(0.02, 0.5, f"${math}$", fontsize=SIZE, va="baseline")
+    fig.text(0.02, 0.5, f"${math}$", fontsize=size, va="baseline")
     fig.canvas.draw()
     grey = np.asarray(fig.canvas.buffer_rgba())[:, :, :3].min(axis=2)
     rows, cols = np.nonzero(grey < 250)

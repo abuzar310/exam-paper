@@ -22,3 +22,13 @@ measured such lines wrongly (a wrapped picture line kept the text's height, and 
 down whatever the line holds), so a PictureParagraph measures each line itself. Only paragraphs holding a picture
 use it: the HRM samples and the other Business Statistics papers render pixel-identical to the old render.py.
 Both layouts still 1 page each.
+
+Then: "now make paper like now we have images of question paper the mam's question paper make a proper paper". The
+typed copy (`papers/business-statistics-sample-dec-2026/question-paper.md`) was checked against the four photos, then
+printed in the layout of the university's Q.P. 54322 by the new `tools/question_paper.py`: "Third Semester B.Com." and
+"BUSINESS STATISTICS" centred, Time : 3 Hrs (the university paper's; her sheet gives no time) and Max. Marks : 80,
+centred section titles, instructions in bold with the marks on the right, a)–l) parts, data rows lined up in columns,
+Q11's table with a grid and "Expenditure" over both families as on her sheet, Q8's given values with x̄, ȳ, σx, σy,
+"* * *" at the end and page numbers. Small fixes to the typed copy: j) ends with "?", Q9's x values on their own line.
+Output: `question-paper.pdf` (2 pages) and `output/business-statistics-sample-dec-2026-question-paper-page-1/2.png`.
+Added to the site's question papers (not deployed).
