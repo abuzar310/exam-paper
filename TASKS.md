@@ -55,6 +55,8 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 
 ## Done
 
+- 2026-12-09 (IST): **BCA Java 5-mark question bank** (his request: only the 5-mark questions of `notes/bca-java/davangere-java-all-units-answers.pdf`, in the two-column format): `papers/bca-java-5-marks-question-bank/`, all 44 five-mark questions (Unit I 11, II 13, III 12, IV 8) with question text, 5 points each or a Basis table for differences, wording from his teacher's notes where they cover it; code snippets compiled and run. Two columns 5 pages, single 7 pages. Not on the website.
+
 - 2026-12-08 (IST): **BCA Java Programming Q.P. 55322 (Dec 2025/Jan 2026, SEP) solved** in `papers/bca-java-programming-55322/`: Section A all 10, Section B first six (Q2–Q7), Section C first three (Q10–Q12); Q8, Q9, Q13 left out under the first-N rule. Every program compiled and run, outputs checked. JSP life-cycle diagram drawn (`jsp-life-cycle.png`). Both layouts (two columns 3 pages, single 5 pages). `render.py` now prints ``` code blocks (monospace, light background, blue left bar; shrinks a block when a line is too wide) and inline `code`; old papers render pixel-identical. Not on the website. **Closed (his call, 8 Dec 2026): do not bring this paper up again** (no follow-ups on blank pages or Q8, Q9, Q13) unless he raises it himself.
 
 - 2026-12-08 (IST): **BCA Java notes saved** (BCA work runs in its own session): units 1–4 and the unit 3 2-mark question bank in `notes/bca-java/` (original PDFs, text copies with the diagrams and picture-tables typed out, README). Branch `claude/bca-java-notes-1796742897`. Next: the Java question paper; `render.py` has no code-block support yet, so show him a sample before the first program answer.
