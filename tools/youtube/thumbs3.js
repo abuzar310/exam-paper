@@ -35,6 +35,11 @@ const thumbs = [
     ['business-statistics-' + n + '-quick-revision', BS, t, s, 'Every answer in 2 minutes', 'Quick revision', 0, 'business-statistics-' + n]]),
 ];
 
+// Business Statistics full videos with a Kannada audio track (his word, 9 Dec 2026: "mention in the title and thumbnail
+// Kannada explanation is also there"): a green badge at the top right. The quick revisions have no Kannada track.
+const KANNADA = new Set(['1-mean-median-mode', '2-standard-deviation-cv', '3-correlation-probable-error',
+  '4-regression-equations', '5-gm-hm-logs', '6-tables-diagrams'].map(n => 'business-statistics-' + n));
+
 const only = process.argv.slice(2);
 const chosen = thumbs.filter(([name]) => !only.length || only.some(prefix => name.startsWith(prefix)));
 
@@ -66,11 +71,16 @@ function html([name, subject, title, sub, paper, part, of, artName]) {
   .subj{position:absolute;left:48px;top:30px;max-width:575px;white-space:nowrap;overflow:hidden;background:#1f3a5f;color:#fff;
     font:900 52px/1.15 Inter;letter-spacing:1px;padding:8px 20px;border-radius:8px;text-transform:uppercase}
   .big .left{top:135px;height:430px}
+  .kn{position:absolute;right:26px;top:18px;background:#2e7d32;color:#fff;border-radius:12px;padding:8px 22px 10px;
+    box-shadow:0 10px 24px rgba(20,40,20,.35),0 0 0 4px #fff;text-align:center;transform:rotate(2deg)}
+  .kn b{display:block;font:800 44px/1.25 'Noto Sans Kannada','Nirmala UI',sans-serif}
+  .kn span{display:block;font:800 21px Inter;letter-spacing:2px}
   </style><main${big ? ' class="big"' : ''}>
   <div class="sheet"><img src="data:image/png;base64,${art}"></div>
   ${big ? `<div class="subj">${subject}</div>` : `<div class="brand"><i></i>Easy B.Com Classes</div>`}
   <div class="left">${big ? '' : `<div class="chip">${subject}</div>`}<h1>${title}</h1><div class="sub">${sub}</div><div class="paper">${paper}</div></div>
   <div class="stamp">SOLVED</div>
+  ${KANNADA.has(name) ? '<div class="kn"><b>ಕನ್ನಡ ವಿವರಣೆಯೂ ಇದೆ</b><span>KANNADA AUDIO TOO</span></div>' : ''}
   <div class="ep">${typeof part === 'string' ? part : `Part ${part} of ${of}`}</div>
   <div class="uni"${typeof part === 'string' ? ' style="left:310px"' : ''}>${big ? 'Easy B.Com Classes · Davangere University' + (typeof part === 'string' ? '' : ' · B.Com 3rd Sem') : 'Davangere University · B.Com 3rd Sem · SEP'}</div>
   </main>`;
