@@ -436,6 +436,16 @@ def build_lesson(lesson, out):
     tick = pcm(os.path.join(HERE, "sfx/tick.wav"))
     n = len(lesson["slides"])
     audio, shots, offset = [], [], 0.0
+    # every voice line ever made in this work folder, kept by its key (text + voice) in work/<id>/_voice/, so a line that
+    # moved (a scene was inserted before it) is copied, not voiced and paid for again
+    import glob, hashlib, shutil
+    vc = os.path.join(d, "_voice")
+    os.makedirs(vc, exist_ok=True)
+    kh = lambda key: os.path.join(vc, hashlib.sha1(key.encode("utf-8")).hexdigest() + ".wav")
+    for f in glob.glob(os.path.join(d, "v*_*.wav.say")):
+        w = f[:-4]
+        if os.path.exists(w) and not os.path.exists(kh(open(f, encoding="utf-8").read())):
+            shutil.copy(w, kh(open(f, encoding="utf-8").read()))
     for k, sl in enumerate(lesson["slides"]):
         voices = []
         for bi, b in enumerate(sl["beats"]):
@@ -444,9 +454,15 @@ def build_lesson(lesson, out):
             if speaker:  # a voice choice is part of the cache key, so lines made with another voice are re-made
                 key = f"[{speaker} {temp}{' ' + model if model else ''}] " + key
             if not os.path.exists(wv) or open(wv + ".say", encoding="utf-8").read() != key:
-                tts(b["say"], wv, lang, pace, speaker, temp, model)
+                if os.path.exists(kh(key)):
+                    shutil.copy(kh(key), wv)
+                else:
+                    tts(b["say"], wv, lang, pace, speaker, temp, model)
+                    shutil.copy(wv, kh(key))
                 open(wv + ".say", "w", encoding="utf-8").write(key)
             voices.append(pcm(wv))
+        if os.environ.get("VOICE_ONLY"):  # make (or reuse) every voice line, render nothing (batch rule, 9 Dec 2026)
+            continue
         starts, ends, t = [], [], INTRO
         for v, b in zip(voices, sl["beats"]):
             starts.append(t)
@@ -505,6 +521,9 @@ def build_lesson(lesson, out):
         audio.append(track)
         offset += total
         print(f"  slide {k + 1}/{n}: {total:.1f}s, {len(times)} frames", flush=True)
+    if os.environ.get("VOICE_ONLY"):
+        print(f"  voice ready: {sum(len(sl['beats']) for sl in lesson['slides'])} lines in {d}", flush=True)
+        return None
     json.dump(shots, open(os.path.join(d, "shots.json"), "w"))
     # frame cache (8 Dec 2026): a slide whose page and frame times are unchanged since its last capture is not
     # captured again (its f<k>/done.sha holds the hash), so adding one beat to one slide re-captures only that slide.
@@ -553,5 +572,7 @@ if __name__ == "__main__":
         if only and L["id"] not in only:
             continue
         p = build_lesson(L, out)
+        if p is None:
+            continue
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
         print(f"{L['id']}: {p}  {dur / 60:.1f} min  {os.path.getsize(p) / 1e6:.1f} MB", flush=True)

@@ -289,6 +289,28 @@ window.buildScene = async function (tl) {
         });
         tl.to(pen, { opacity: 0, duration: 0.2, ...IR }, tt);
       }
+      else if (k === 'cells') {
+        // ("cells", sheet, row, c0, c1): cells c0..c1 of one table row, left to right (a row that depends on the row above)
+        const inn = d.firstChild, pg = inn.querySelector('.pg'), pen = inn.querySelector('.pen');
+        const l = [...pg.querySelectorAll('.sln')][a[2]], rh = +d.dataset.rh;
+        const cs = [...l.querySelectorAll('.tx > span')].slice(a[3], a[4] + 1);
+        const lens = cs.map((x) => Math.max(3, x.textContent.length)), total = lens.reduce((x, y) => x + y, 0);
+        const span = Math.max(0.6, beat.end - t - 0.15);
+        let tt = t;
+        tl.set(l, { clipPath: 'inset(0 0% 0 0)' }, tt);
+        cs.forEach((x, i) => {
+          const dur = Math.max(0.12, span * lens[i] / total);
+          tl.fromTo(x, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: dur, ease: 'none', ...IR }, tt);
+          const rg = document.createRange(); rg.selectNodeContents(x);
+          const tr = rg.getBoundingClientRect(), ir = inn.getBoundingClientRect();
+          const x0 = tr.width ? tr.left - ir.left : x.getBoundingClientRect().left - ir.left;
+          const y0 = pg.offsetTop + l.offsetTop - (SCROLL[a[1]] || 0);
+          tl.set(pen, { opacity: 1, left: x0, top: y0 - rh * 0.55 }, tt);
+          tl.to(pen, { left: x0 + (tr.width || 8), duration: dur, ease: 'none', ...IR }, tt);
+          tt += dur;
+        });
+        tl.to(pen, { opacity: 0, duration: 0.2, ...IR }, tt);
+      }
       else if (k === 'col') {
         // ("col", sheet, from, to, c): column c of table rows from..to, written top to bottom (his rule, 9 Dec 2026:
         // copy the given columns first, then each worked column, its total at the bottom, before the next one)

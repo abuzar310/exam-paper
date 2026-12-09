@@ -1,9 +1,9 @@
 # Storyboard: Accounting Standards · Inventory, Revaluation and Impairment
 
-Voice: Sarvam bulbul:v4-flash, speaker shubh_en_numbers, pace 0.9. 1080p, 25 fps. Times are estimates.
-Estimated length: about 10.2 minutes (+ 3 s end card).
+Voice: Sarvam bulbul:v4-flash, speaker shubh_en_numbers, pace 0.9. 1080p, 25 fps. Times are from the recorded voice.
+Length: about 10.5 minutes (+ 3 s end card).
 
-## 0:00–0:39 · Scene 1: Accounting Standards: previous year problems  (Welcome)
+## 0:00–0:37 · Scene 1: Accounting Standards: previous year problems  (Welcome)
 On screen: Accounting Standards | B.Com 3rd Sem · previous year paper Q.P. 54323 | Q5 · AS 2 Value of inventory per kg | Q6 · AS 10 Revaluation of machinery | Q7 · AS 28 Impairment: value in use | 5 marks each · solved line by line
 
 - **Voice:** Hello friends, welcome! This is Accounting Standards, for B.Com third semester.
@@ -13,7 +13,7 @@ On screen: Accounting Standards | B.Com 3rd Sem · previous year paper Q.P. 5432
 - **Voice:** Each one is five marks. We will write every line on the answer sheet, and I will tell you where each number comes from. Let's start with question five.
   - Caption: Each 5 marks. Every number explained.
 
-## 0:39–1:17 · Scene 2: AS 2: what goes into the cost of inventory  (Q5 Inventory)
+## 0:37–1:12 · Scene 2: AS 2: what goes into the cost of inventory  (Q5 Inventory)
 On screen: Cost of purchase material cost | Cost of conversion direct labour + variable overhead + fixed overhead | Fixed overhead on NORMAL capacity, not actual production | Cost of inventory = cost of purchase + cost of conversion
 
 - **Voice:** Before the problem, one rule from AS 2. The cost of inventory has two parts. First, the cost of purchase: here, the material cost.
@@ -25,7 +25,7 @@ On screen: Cost of purchase material cost | Cost of conversion direct labour + v
 - **Voice:** So, cost of inventory equals cost of purchase plus cost of conversion. Now the problem.
   - Caption: Cost = purchase + conversion.
 
-## 1:17–3:20 · Scene 3: Q5 · Value of inventory per kg (AS 2)  (Q5 Inventory)
+## 1:12–3:11 · Scene 3: Q5 · Value of inventory per kg (AS 2)  (Q5 Inventory)
 On screen: Q5 · Inventory per kg Material 200, labour 40, variable overhead 20 (Rs. per kg). Fixed Rs. 20 lakhs on normal capacity 2 lakh kg. Stock 4,000 kg. | Q.P. 54323 · 5 marks
 
 - **Voice:** Here is question five. Material cost is two hundred rupees per kg. Direct labour, forty rupees. Direct variable overhead, twenty rupees. Then fixed production charges of twenty lakh rupees for the year, on a normal capacity of two lakh kg. And four thousand kg of finished goods are in stock. We must find the value of this stock.
@@ -55,7 +55,7 @@ On screen: Q5 · Inventory per kg Material 200, labour 40, variable overhead 20 
   - Caption: 4,000 × 270 = Rs. 10,80,000.
   - Screen: writes: Value of closing inventory = 4,000 kg × Rs. 270 / Ans: Closing inventory = Rs. 10,80,000; highlights the line; zooms in; chime on the boxed answer
 
-## 3:20–3:42 · Scene 4: Pause and try  (Q5 Inventory)
+## 3:11–3:34 · Scene 4: Pause and try  (Q5 Inventory)
 On screen: Fixed production charges Rs. 30 lakhs, normal capacity 2 lakh kg. Fixed overhead per kg?
 
 - **Voice:** Pause and try this. If the fixed charges were thirty lakhs on the same normal capacity, what is the fixed overhead per kg?
@@ -65,7 +65,7 @@ On screen: Fixed production charges Rs. 30 lakhs, normal capacity 2 lakh kg. Fix
   - Caption: Rs. 15 per kg.
   - Screen: chime on the boxed answer
 
-## 3:42–6:00 · Scene 5: Q6 · Janatha Ltd: revaluation (AS 10)  (Q6 Revaluation)
+## 3:34–5:40 · Scene 5: Q6 · Janatha Ltd: revaluation (AS 10)  (Q6 Revaluation)
 On screen: Q6 · Janatha Ltd Machinery Rs. 3,000 lakhs; 10% SLM, life 10 years. Revalued to Rs. 2,700 lakhs at the end of year 4. Carrying amount at the end of years 5 and 6? | Q.P. 54323 · 5 marks
 
 - **Voice:** Question six, Janatha Limited. Machinery bought for three thousand lakh rupees. Depreciation is ten percent a year on the straight-line method, for a useful life of ten years. At the end of year four, the machinery is revalued to two thousand seven hundred lakhs. We need the carrying amount at the end of year five and year six.
@@ -101,7 +101,17 @@ On screen: Q6 · Janatha Ltd Machinery Rs. 3,000 lakhs; 10% SLM, life 10 years. 
   - Caption: Year 5 Rs. 2,250 lakhs; Year 6 Rs. 1,800 lakhs.
   - Screen: writes: Ans: Year 5 Rs. 2,250 lakhs; Year 6 Rs. 1,800 lakhs; highlights the line; zooms in; chime on the boxed answer
 
-## 6:00–8:25 · Scene 6: Q7 · S.S. Ltd: value in use (AS 28)  (Q7 Impairment)
+## 5:40–6:08 · Scene 6: Pause and try  (Q6 Revaluation)
+On screen: Machine Rs. 1,000 · 10% SLM (10 years) revalued to Rs. 1,200 at the end of year 2. New yearly depreciation?
+
+- **Voice:** Your turn. A machine of one thousand, ten percent straight-line, ten years. At the end of year two it is revalued to twelve hundred. Pause: what is the new yearly depreciation?
+  - Caption: Pause: new depreciation?
+  - Screen: pause-and-try countdown (6 s)
+- **Voice:** Eight years are left. Twelve hundred by eight: one hundred fifty a year. Revalued amount over the remaining life!
+  - Caption: Rs. 150 a year.
+  - Screen: chime on the boxed answer
+
+## 6:08–8:24 · Scene 7: Q7 · S.S. Ltd: value in use (AS 28)  (Q7 Impairment)
 On screen: Q7 · S.S. Ltd Carrying amount Rs. 100 lakhs; 5 years left; residual value Rs. 5 lakhs. Cash flows 50, 30, 30, 20, 20 at 10%. NSP Rs. 60 lakhs. | Q.P. 54323 · 5 marks
 
 - **Voice:** Question seven, S S Limited. A plant has a carrying amount of one hundred lakhs. Remaining life, five years. Residual value, five lakhs. The question gives five years of cash flows with discount factors at ten percent. Find the value in use, and the recoverable amount if the net selling price is sixty lakhs.
@@ -131,7 +141,17 @@ On screen: Q7 · S.S. Ltd Carrying amount Rs. 100 lakhs; 5 years left; residual 
   - Caption: Carrying 100 < recoverable 121.92 → no impairment loss.
   - Screen: writes: Ans: VIU Rs. 121.92 lakhs; recoverable Rs. 121.92 lakhs; no impairment loss; highlights the line; zooms in; chime on the boxed answer
 
-## 8:25–8:51 · Scene 7: Quick check  (Revision)
+## 8:24–8:48 · Scene 8: Pause and try  (Q7 Impairment)
+On screen: A cash flow of Rs. 100 lakhs at the end of year 1 factor at 10% = 0.909. Present value?
+
+- **Voice:** One more. A cash flow of one hundred lakhs at the end of year one, and the factor is zero point nine zero nine. Pause: what is its present value?
+  - Caption: Pause: present value?
+  - Screen: pause-and-try countdown (6 s)
+- **Voice:** One hundred into zero point nine zero nine: ninety point nine lakhs.
+  - Caption: Rs. 90.90 lakhs.
+  - Screen: chime on the boxed answer
+
+## 8:48–9:13 · Scene 9: Quick check  (Revision)
 On screen: Carrying amount 100 · NSP 60 · value in use 90. Is there an impairment loss?
 
 - **Voice:** Quick check. Carrying amount one hundred, net selling price sixty, value in use ninety. Pause: is there an impairment loss?
@@ -141,7 +161,7 @@ On screen: Carrying amount 100 · NSP 60 · value in use 90. Is there an impairm
   - Caption: Loss = 100 − 90 = 10.
   - Screen: chime on the boxed answer
 
-## 8:51–9:28 · Scene 8: Mistakes that lose marks  (Revision)
+## 9:13–9:53 · Scene 10: Mistakes that lose marks  (Revision)
 On screen: ✗ Fixed overhead on actual production → use normal capacity / ✗ Forgetting the working note for fixed overhead per kg / ✗ Revaluation surplus shown as profit → it goes to revaluation surplus / ✗ After revaluation, depreciating the old cost → depreciate the revalued amount over the remaining life / ✗ Leaving out the residual value in value in use / ✗ Recoverable amount = the lower ✗ → it is the higher of NSP and value in use
 
 - **Voice:** The mistakes that lose marks. One: fixed overhead on actual production. Use normal capacity.
@@ -163,7 +183,7 @@ On screen: ✗ Fixed overhead on actual production → use normal capacity / ✗
   - Caption: Recoverable = the higher.
   - Screen: shows: ✗ Recoverable amount = the lower ✗ → it is the higher of NSP and value in use
 
-## 9:28–10:12 · Scene 9: Revision in one screen  (Revision)
+## 9:53–10:31 · Scene 11: Revision in one screen  (Revision)
 On screen: Q5 · AS 2 cost + fixed OH on normal capacity = 270 × 4,000 = 10,80,000 | Q6 · AS 10 1,800 → revalued 2,700 ÷ 6 years = 450 · 2,250 / 1,800 | Q7 · AS 28 VIU 121.92 · NSP 60 recoverable 121.92 > 100 · no loss | Next video Employee benefits (AS 15): Q8 and Q13
 
 - **Voice:** Let's revise. Question five: cost per kg with fixed overhead on normal capacity, two seventy, into four thousand kg, ten lakh eighty thousand. Question six: carrying amount eighteen hundred, revalued to twenty-seven hundred, four fifty a year, so twenty-two fifty and eighteen hundred. Question seven: value in use one twenty-one point nine two, more than the carrying amount, so no impairment loss.

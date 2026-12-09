@@ -31,6 +31,7 @@ assert [float(x) for x in PV] == [45.45, 24.78, 22.53, 13.66, 12.40] and RES == 
 assert VIU == Fr("121.92") and max(VIU, 60) == VIU and 100 < VIU          # recoverable 121.92 > carrying 100: no loss
 assert abs(1 / 1.1 - 0.909) < 0.001                                      # what 0.909 means
 assert 100 - max(60, 90) == 10                                           # the quick check
+assert Fr(1200, 10 - 2) == 150 and 100 * Fr("0.909") == Fr("90.9")        # the two pause-and-try questions
 
 
 def m(x):
@@ -190,9 +191,15 @@ SLIDES = [
     worked("Q6 · Janatha Ltd: revaluation (AS 10)", "Q6 Revaluation",
            QCARD("Q6 · Janatha Ltd", "Machinery Rs. 3,000 lakhs; 10% SLM, life 10 years. Revalued to Rs. 2,700 lakhs at the end of year 4. Carrying amount at the end of years 5 and 6?", GREEN),
            sheet_el(L6, "Answer sheet · Q6 (Q.P. 54323)", x=870, w=740, size=19), S6),
+    quiz("Pause and try", "Q6 Revaluation", "Machine Rs. 1,000 · 10% SLM (10 years)<br>revalued to Rs. 1,200 at the end of year 2.<br>New yearly depreciation?", "8 years left · 1,200 / 8 = Rs. 150",
+         "Your turn. A machine of one thousand, ten percent straight-line, ten years. At the end of year two it is revalued to twelve hundred. Pause: what is the new yearly depreciation?",
+         "Pause: new depreciation?", "Eight years are left. Twelve hundred by eight: one hundred fifty a year. Revalued amount over the remaining life!", "Rs. 150 a year."),
     worked("Q7 · S.S. Ltd: value in use (AS 28)", "Q7 Impairment",
            QCARD("Q7 · S.S. Ltd", "Carrying amount Rs. 100 lakhs; 5 years left; residual value Rs. 5 lakhs. Cash flows 50, 30, 30, 20, 20 at 10%. NSP Rs. 60 lakhs.", RED),
            sheet_el(L7, "Answer sheet · Q7 (Q.P. 54323)", x=880, w=760, size=19), S7),
+    quiz("Pause and try", "Q7 Impairment", "A cash flow of Rs. 100 lakhs at the end of year 1<br>factor at 10% = 0.909.<br>Present value?", "100 × 0.909 = Rs. 90.90 lakhs",
+         "One more. A cash flow of one hundred lakhs at the end of year one, and the factor is zero point nine zero nine. Pause: what is its present value?",
+         "Pause: present value?", "One hundred into zero point nine zero nine: ninety point nine lakhs.", "Rs. 90.90 lakhs."),
     quiz("Quick check", "Revision", "Carrying amount 100 · NSP 60 · value in use 90.<br>Is there an impairment loss?", "Yes: recoverable = 90; loss = 100 − 90 = 10",
          "Quick check. Carrying amount one hundred, net selling price sixty, value in use ninety. Pause: is there an impairment loss?",
          "Quick check: impairment loss?", "Recoverable amount is the higher one, ninety. Carrying amount one hundred is more, so yes: an impairment loss of ten.",

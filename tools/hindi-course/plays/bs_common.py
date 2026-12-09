@@ -156,7 +156,9 @@ def worked(title, section, cards, sheet, steps, theme="paper"):
         if last:
             do.append(("unmark", "sh", last[0], last[1]))
             last = None
-        if a is not None and o.get("col") is not None:   # write column o["col"] of table rows a..b, top to bottom
+        if a is not None and o.get("cells") is not None:   # cells o["cells"] = (c0, c1) of row a, left to right
+            do.append(("cells", "sh", a, o["cells"][0], o["cells"][1]))
+        elif a is not None and o.get("col") is not None:   # write column o["col"] of table rows a..b, top to bottom
             do.append(("col", "sh", a, b, o["col"]))
         elif a is not None:
             do.append(("write", "sh", a, b if b is not None else a))
