@@ -1,5 +1,5 @@
 {
- "built": "09 December 2026, 10:20 AM IST",
+ "built": "09 December 2026, 04:06 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -2024,6 +2024,37 @@
         {
          "full": "papers/business-statistics-sample-dec-2026/output/business-statistics-sample-dec-2026-single-page-5.png?v=2aa9fb05",
          "thumb": "site/thumbs/business-statistics-sample-dec-2026-single/5.webp?v=3218772d"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ma'am's question paper, December 2026: all formulas",
+     "answered": "",
+     "updated": "9 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas.pdf?v=3f643d64",
+       "pdf_pages": 1,
+       "pdf_size": "44 kB",
+       "images": [
+        {
+         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-page-1.png?v=4753547b",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas/1.webp?v=8d942f14"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single.pdf?v=3fca6681",
+       "pdf_pages": 1,
+       "pdf_size": "43 kB",
+       "images": [
+        {
+         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single-page-1.png?v=01dc360f",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas-single/1.webp?v=003fed06"
         }
        ]
       }
