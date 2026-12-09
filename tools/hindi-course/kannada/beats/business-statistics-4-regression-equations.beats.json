@@ -1,0 +1,863 @@
+{
+ "base": "business-statistics-4-regression-equations",
+ "module": "bs_regression",
+ "duration": 554.701,
+ "main_end": 551.5,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Five numbers. One question: estimate x when y is fifty. That's a regression problem.",
+   "caption": "Estimate x when y = 50.",
+   "hold": null,
+   "do": [
+    "in",
+    "cam"
+   ],
+   "next": 7.77,
+   "slot": 7.27
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 7.77,
+   "slide_start": 0.0,
+   "en": "By the end of this video, you'll do it in five lines. No tension, only steps!",
+   "caption": "Five lines. No tension, only steps!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 14.21,
+   "slot": 6.44
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 14.21,
+   "slide_start": 0.0,
+   "en": "But first you must choose the right equation. Choose wrong, and every line after it is wrong. I'll show you the one-second rule.",
+   "caption": "The right equation: a one-second rule.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 23.48,
+   "slot": 9.27
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 23.98,
+   "slide_start": 23.48,
+   "en": "Here's how it comes. Five marks: means, standard deviations and r are given. Find the equation and estimate a value.",
+   "caption": "5 marks: from means, σ and r.",
+   "hold": null,
+   "do": [
+    "in",
+    "hl"
+   ],
+   "next": 33.53,
+   "slot": 9.55
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 33.53,
+   "slide_start": 23.48,
+   "en": "Five marks: only totals are given. Your previous year paper asked this one.",
+   "caption": "5 marks: from totals (previous year).",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 39.69,
+   "slot": 6.16
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 39.69,
+   "slide_start": 23.48,
+   "en": "Ten marks: raw x and y values, both equations. Also in your previous year paper.",
+   "caption": "10 marks: from raw data (previous year).",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 46.13,
+   "slot": 6.44
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 46.13,
+   "slide_start": 23.48,
+   "en": "Extra practice question first, slowly. Then both previous year questions.",
+   "caption": "Extra practice first, then the previous year.",
+   "hold": null,
+   "do": [
+    "unhl"
+   ],
+   "next": 52.12,
+   "slot": 5.99
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 52.62,
+   "slide_start": 52.12,
+   "en": "Five steps. One: the means. Two: the regression coefficients, b x y and b y x. Three: the equation.",
+   "caption": "Means · coefficients · equation.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 61.05,
+   "slot": 8.43
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 61.05,
+   "slide_start": 52.12,
+   "en": "Four: simplify it to x equals something plus something y. Five: put in the value and estimate.",
+   "caption": "Simplify · estimate.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 69.45,
+   "slot": 8.4
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 69.45,
+   "slide_start": 52.12,
+   "en": "The coefficients, when sigma and r are given: b x y is r into sigma x by sigma y. b y x is r into sigma y by sigma x.",
+   "caption": "From σ and r.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 83.85,
+   "slot": 14.4
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 83.85,
+   "slide_start": 52.12,
+   "en": "When sums are given: b x y is sigma d x d y by sigma d y square. b y x is sigma d x d y by sigma d x square.",
+   "caption": "From sums.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 96.17,
+   "slot": 12.32
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 96.17,
+   "slide_start": 52.12,
+   "en": "And the two equations. Screenshot this card!",
+   "caption": "The two equations.",
+   "hold": null,
+   "do": [
+    "in",
+    "key"
+   ],
+   "next": 99.88,
+   "slot": 3.71
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 100.38,
+   "slide_start": 99.88,
+   "en": "Here's the one-second rule. Want x? Use x on y. Want y? Use y on x.",
+   "caption": "Want x → x on y. Want y → y on x.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 108.17,
+   "slot": 7.79
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 108.17,
+   "slide_start": 99.88,
+   "en": "The one you want sits on the left side of the equation. That's it. One second, no confusion.",
+   "caption": "What you want goes on the left.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 115.32,
+   "slot": 7.15
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 115.82,
+   "slide_start": 115.32,
+   "en": "Here's the extra practice question. No table at all. Just five numbers: x bar thirty-nine point five, y bar forty-seven point five, sigma x ten point eight, sigma y seventeen point eight, and r zero point seven five. Estimate x when y is fifty.",
+   "caption": "Extra practice question: estimate x when y = 50.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 134.53,
+   "slot": 18.71
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 134.53,
+   "slide_start": 115.32,
+   "en": "Now listen carefully. This is the trap. We want x, so x must be on the left. That's the regression of x on y. Pick y on x by mistake, and the whole answer goes wrong.",
+   "caption": "THE TRAP: want x → use x on y.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 147.33,
+   "slot": 12.8
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 147.33,
+   "slide_start": 115.32,
+   "en": "Step two, the regression coefficient b x y. r into sigma x by sigma y. Zero point seven five into ten point eight, by seventeen point eight. Zero point four five five.",
+   "caption": "bxy = r σx / σy = 0.455.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 159.73,
+   "slot": 12.4
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 159.73,
+   "slide_start": 115.32,
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 164.61,
+   "slot": 4.88
+  },
+  {
+   "slide": 4,
+   "line": 4,
+   "start": 164.61,
+   "slide_start": 115.32,
+   "en": "Step three, the equation. x minus x bar equals b x y into y minus y bar. Put the numbers in.",
+   "caption": "x − 39.5 = 0.455 (y − 47.5).",
+   "hold": null,
+   "do": [
+    "out",
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 173.25,
+   "slot": 8.64
+  },
+  {
+   "slide": 4,
+   "line": 5,
+   "start": 173.25,
+   "slide_start": 115.32,
+   "en": "Open the bracket. Zero point four five five into forty-seven point five is twenty-one point six one. Then move thirty-nine point five to the right side.",
+   "caption": "0.455 × 47.5 = 21.61.",
+   "hold": null,
+   "do": [
+    "write",
+    "cam"
+   ],
+   "next": 184.41,
+   "slot": 11.16
+  },
+  {
+   "slide": 4,
+   "line": 6,
+   "start": 184.41,
+   "slide_start": 115.32,
+   "en": "x equals zero point four five five y, plus seventeen point eight nine. That's the regression equation. Box it!",
+   "caption": "x = 0.455y + 17.89.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 194.09,
+   "slot": 9.68
+  },
+  {
+   "slide": 4,
+   "line": 7,
+   "start": 194.09,
+   "slide_start": 115.32,
+   "en": "Last step, the estimate. Put y equals fifty. Zero point four five five into fifty, twenty-two point seven five. Plus seventeen point eight nine.",
+   "caption": "x = 22.75 + 17.89.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 205.37,
+   "slot": 11.28
+  },
+  {
+   "slide": 4,
+   "line": 8,
+   "start": 205.37,
+   "slide_start": 115.32,
+   "en": "x equals forty point six four. Five marks, in five lines. Box it, and the marks are in your pocket!",
+   "caption": "x = 40.64.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 213.96,
+   "slot": 8.59
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 214.46,
+   "slide_start": 213.96,
+   "en": "Extra practice question, done! Now two questions from the previous year paper.",
+   "caption": "Now the previous year paper.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 220.0,
+   "slot": 5.54
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 220.5,
+   "slide_start": 220.0,
+   "en": "Warm-up. b x y is one point five, x bar four, y bar two. Pause and write the equation of x on y.",
+   "caption": "Pause: x on y?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 236.33,
+   "slot": 15.83
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 236.33,
+   "slide_start": 220.0,
+   "en": "x minus four equals one point five into y minus two. So x equals one point five y plus one. Now the full question.",
+   "caption": "x = 1.5y + 1.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 249.0,
+   "slot": 12.67
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 249.5,
+   "slide_start": 249.0,
+   "en": "Previous year paper, Q P five four three two two, five marks. Here they give totals instead of the data: N twenty, the two means, sigma d x square, sigma d y square, and sigma d x d y. Find both equations, and x when y is seven.",
+   "caption": "Previous year paper (Q.P. 54322): from totals, 5 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 269.37,
+   "slot": 19.87
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 269.37,
+   "slide_start": 249.0,
+   "en": "With totals, the coefficients come from sums. b x y is sigma d x d y by sigma d y square: four eighty by three twenty, one point five. b y x is four eighty by sixteen eighty: zero point two nine.",
+   "caption": "bxy = 1.5 · byx = 0.29.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 287.77,
+   "slot": 18.4
+  },
+  {
+   "slide": 7,
+   "line": 2,
+   "start": 287.77,
+   "slide_start": 249.0,
+   "en": "x on y: x minus four equals one point five into y minus two. That's one point five y minus three. So x equals one point five y plus one.",
+   "caption": "x = 1.5y + 1.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 300.25,
+   "slot": 12.48
+  },
+  {
+   "slide": 7,
+   "line": 3,
+   "start": 300.25,
+   "slide_start": 249.0,
+   "en": "y on x: y minus two equals zero point two nine into x minus four. So y equals zero point two nine x plus zero point eight four.",
+   "caption": "y = 0.29x + 0.84.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 312.69,
+   "slot": 12.44
+  },
+  {
+   "slide": 7,
+   "line": 4,
+   "start": 312.69,
+   "slide_start": 249.0,
+   "en": "And x when y is seven? We want x, so the x on y equation. One point five into seven plus one: eleven point five. Done!",
+   "caption": "x = 11.5.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 324.52,
+   "slot": 11.83
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 325.02,
+   "slide_start": 324.52,
+   "en": "And the ten-mark question from the previous year paper. Ten pairs of x and y. Obtain the two regression equations.",
+   "caption": "Previous year paper (Q.P. 54322): two equations, 10 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 332.29,
+   "slot": 7.27
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 332.29,
+   "slide_start": 324.52,
+   "en": "Means first. Sigma x is three twenty, by ten, thirty-two. Sigma y is three seventy, by ten, thirty-seven. Whole numbers, lucky us!",
+   "caption": "x̄ = 32, ȳ = 37.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 343.53,
+   "slot": 11.24
+  },
+  {
+   "slide": 8,
+   "line": 2,
+   "start": 343.53,
+   "slide_start": 324.52,
+   "en": "Seven columns, one at a time. Copy x from the question: twenty-five, twenty-eight, up to thirty-two. Total three twenty.",
+   "caption": "Column 1: copy x.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 353.21,
+   "slot": 9.68
+  },
+  {
+   "slide": 8,
+   "line": 3,
+   "start": 353.21,
+   "slide_start": 324.52,
+   "en": "Copy y: forty-three, forty-six, up to twenty-nine. Total three seventy.",
+   "caption": "Column 2: copy y.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 359.41,
+   "slot": 6.2
+  },
+  {
+   "slide": 8,
+   "line": 4,
+   "start": 359.41,
+   "slide_start": 324.52,
+   "en": "d x is x minus thirty-two: minus seven, minus four, three, zero, minus one, four, minus three, six, two, zero. The total is zero: that's your check.",
+   "caption": "Column 3: dx = x − 32; Σdx = 0 ✓.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 372.45,
+   "slot": 13.04
+  },
+  {
+   "slide": 8,
+   "line": 5,
+   "start": 372.45,
+   "slide_start": 324.52,
+   "en": "d y is y minus thirty-seven: six, nine, twelve, four, minus one, minus five, minus six, minus seven, minus four, minus eight. Total zero again.",
+   "caption": "Column 4: dy = y − 37; Σdy = 0 ✓.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 385.09,
+   "slot": 12.64
+  },
+  {
+   "slide": 8,
+   "line": 6,
+   "start": 385.09,
+   "slide_start": 324.52,
+   "en": "d x square: forty-nine, sixteen, nine, and so on. Total one forty.",
+   "caption": "Column 5: dx²; Σ = 140.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 391.53,
+   "slot": 6.44
+  },
+  {
+   "slide": 8,
+   "line": 7,
+   "start": 391.53,
+   "slide_start": 324.52,
+   "en": "d y square: thirty-six, eighty-one, and so on. Total four sixty-eight.",
+   "caption": "Column 6: dy²; Σ = 468.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 398.61,
+   "slot": 7.08
+  },
+  {
+   "slide": 8,
+   "line": 8,
+   "start": 398.61,
+   "slide_start": 324.52,
+   "en": "d x d y. Careful with the signs: plus into minus is minus. Total: minus ninety-three.",
+   "caption": "Column 7: dxdy; Σ = −93.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 406.61,
+   "slot": 8.0
+  },
+  {
+   "slide": 8,
+   "line": 9,
+   "start": 406.61,
+   "slide_start": 324.52,
+   "en": "Your turn. Pause, and find b y x.",
+   "caption": "Pause: find byx.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam",
+    "in",
+    "quiz"
+   ],
+   "next": 417.73,
+   "slot": 11.12
+  },
+  {
+   "slide": 8,
+   "line": 10,
+   "start": 417.73,
+   "slide_start": 324.52,
+   "en": "Minus ninety-three by one forty: minus zero point six six four three. The minus sign stays!",
+   "caption": "byx = −0.6643.",
+   "hold": null,
+   "do": [
+    "cam",
+    "reveal",
+    "ding"
+   ],
+   "next": 424.57,
+   "slot": 6.84
+  },
+  {
+   "slide": 8,
+   "line": 11,
+   "start": 424.57,
+   "slide_start": 324.52,
+   "en": "Write both coefficients. b y x, minus zero point six six four three. b x y, minus ninety-three by four sixty-eight, minus zero point one nine eight seven.",
+   "caption": "byx = −0.6643 · bxy = −0.1987.",
+   "hold": null,
+   "do": [
+    "out",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 439.17,
+   "slot": 14.6
+  },
+  {
+   "slide": 8,
+   "line": 12,
+   "start": 439.17,
+   "slide_start": 324.52,
+   "en": "y on x: y minus thirty-seven equals minus zero point six six four three into x minus thirty-two. Open the bracket and move thirty-seven across. y equals minus zero point six six x, plus fifty-eight point two six.",
+   "caption": "y = −0.66x + 58.26.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 457.29,
+   "slot": 18.12
+  },
+  {
+   "slide": 8,
+   "line": 13,
+   "start": 457.29,
+   "slide_start": 324.52,
+   "en": "x on y, the same way. x equals minus zero point two zero y, plus thirty-nine point three five. Both equations, boxed. Ten marks!",
+   "caption": "x = −0.20y + 39.35.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 468.52,
+   "slot": 11.23
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 469.02,
+   "slide_start": 468.52,
+   "en": "Quick check! You must estimate y when x is ten. Pause: which equation?",
+   "caption": "Quick check: which equation?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 482.01,
+   "slot": 12.99
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 482.01,
+   "slide_start": 468.52,
+   "en": "Y on x. You want y, so y goes on the left. The one-second rule!",
+   "caption": "y on x.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 490.0,
+   "slot": 7.99
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 490.5,
+   "slide_start": 490.0,
+   "en": "The traps. One, the big one: the wrong equation. Want x, x on y. Want y, y on x.",
+   "caption": "Want x: x on y.",
+   "hold": null,
+   "do": [],
+   "next": 499.81,
+   "slot": 9.31
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 499.81,
+   "slide_start": 490.0,
+   "en": "Two: in b x y, sigma x goes on top. r into sigma x by sigma y.",
+   "caption": "bxy = r σx / σy.",
+   "hold": null,
+   "do": [],
+   "next": 507.53,
+   "slot": 7.72
+  },
+  {
+   "slide": 10,
+   "line": 2,
+   "start": 507.53,
+   "slide_start": 490.0,
+   "en": "Three: from sums, b x y divides by sigma d y square.",
+   "caption": "bxy = Σdxdy / Σdy².",
+   "hold": null,
+   "do": [],
+   "next": 516.57,
+   "slot": 9.04
+  },
+  {
+   "slide": 10,
+   "line": 3,
+   "start": 516.57,
+   "slide_start": 490.0,
+   "en": "Four: minus signs when you open the bracket.",
+   "caption": "Signs in the bracket.",
+   "hold": null,
+   "do": [],
+   "next": 520.57,
+   "slot": 4.0
+  },
+  {
+   "slide": 10,
+   "line": 4,
+   "start": 520.57,
+   "slide_start": 490.0,
+   "en": "Five: if they ask for an estimate, finish it. The equation alone is not the answer.",
+   "caption": "Finish the estimate.",
+   "hold": null,
+   "do": [],
+   "next": 526.77,
+   "slot": 6.2
+  },
+  {
+   "slide": 10,
+   "line": 5,
+   "start": 526.77,
+   "slide_start": 490.0,
+   "en": "Checklist: means, coefficients, equation, simplify, estimate, and box it.",
+   "caption": "Means · b · equation · simplify · estimate.",
+   "hold": null,
+   "do": [],
+   "next": 533.04,
+   "slot": 6.27
+  },
+  {
+   "slide": 11,
+   "line": 0,
+   "start": 533.54,
+   "slide_start": 533.04,
+   "en": "Fifteen-second recap. Means, coefficients, equation, simplify, estimate. And the one-second rule: what you want goes on the left.",
+   "caption": "Five steps + the one-second rule.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 543.65,
+   "slot": 10.11
+  },
+  {
+   "slide": 11,
+   "line": 1,
+   "start": 543.65,
+   "slide_start": 533.04,
+   "en": "Next video: geometric mean and harmonic mean, using log tables. See you there!",
+   "caption": "Next: GM and HM with logs.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 551.5,
+   "slot": 7.85
+  }
+ ]
+}

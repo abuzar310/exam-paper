@@ -1,0 +1,681 @@
+{
+ "video": "business-statistics-2-standard-deviation-cv",
+ "lesson_title": "Business Statistics · Standard Deviation and CV",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Standard deviation and CV, step by step",
+   "caption": "SD and CV: one table, ten marks.",
+   "en": "Standard deviation and coefficient of variation. One table, ten marks. Looks scary?",
+   "limit_s": 6.41,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್, ಕೋಎಫಿಶಿಯಂಟ್ ಆಫ್ ವೇರಿಯೇಶನ್. ಒಂದೇ ಟೇಬಲ್, 10 ಮಾರ್ಕ್ಸ್. ಭಯ ಆಯ್ತಾ?"
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Standard deviation and CV, step by step",
+   "caption": "A few columns. No tension, only steps!",
+   "en": "It's just a few columns, and I'll fill every single one with you. No tension, only steps!",
+   "limit_s": 7.42,
+   "quiz_pause_after": null,
+   "kn": "ಬರೀ ಕೆಲವು ಕಾಲಮ್ ಅಷ್ಟೇ, ಪ್ರತಿಯೊಂದೂ ನಿಮ್ಜೊತೆನೇ ತುಂಬ್ತೀನಿ. ಟೆನ್ಷನ್ ಬೇಡ, ಬರೀ ಸ್ಟೆಪ್ಸ್!"
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Standard deviation and CV, step by step",
+   "caption": "Watch for the tiny square.",
+   "en": "And watch closely: there's one tiny square in the formula that many students forget. I'll show you exactly where.",
+   "limit_s": 8.97,
+   "quiz_pause_after": null,
+   "kn": "ಚೆನ್ನಾಗಿ ನೋಡಿ: ಫಾರ್ಮುಲಾದಲ್ಲಿ ಒಂದು ಸಣ್ಣ ಸ್ಕ್ವೇರ್ ಇದೆ, ತುಂಬಾ ಸ್ಟೂಡೆಂಟ್ಸ್ ಅದನ್ನ ಮರೆತುಬಿಡ್ತಾರೆ. ಅದು ಎಲ್ಲಿದೆ ಅಂತ ಕರೆಕ್ಟಾಗಿ ತೋರಿಸ್ತೀನಿ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: simple SD, or range.",
+   "en": "Here's how it comes. Five marks: the standard deviation of a few numbers, or the range and its coefficient.",
+   "limit_s": 7.89,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸಾಮ್‌ನಲ್ಲಿ ಹೀಗೆ ಬರುತ್ತೆ. 5 ಮಾರ್ಕ್ಸ್: ಕೆಲವು ನಂಬರ್ಸ್‌ನ ಎಸ್ ಡಿ, ಇಲ್ಲಾಂದ್ರೆ ರೇಂಜ್ ಮತ್ತು ಅದರ ಕೋಎಫಿಶಿಯಂಟ್."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "How it comes in the exam",
+   "caption": "10 marks: SD and CV from a table.",
+   "en": "Ten marks: standard deviation and C V from a frequency table.",
+   "limit_s": 4.1,
+   "quiz_pause_after": null,
+   "kn": "10 ಮಾರ್ಕ್ಸ್: ಫ್ರೀಕ್ವೆನ್ಸಿ ಟೇಬಲ್‌ನ ಎಸ್ ಡಿ, ಸಿ ವಿ."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "How it comes in the exam",
+   "caption": "The previous year paper asked SD, CV and QD.",
+   "en": "Your previous year paper asked both: S D and C V for ten marks, and quartile deviation for five.",
+   "limit_s": 6.26,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್: ಎಸ್ ಡಿ, ಸಿ ವಿ 10 ಕ್ಕೆ, ಕ್ವಾರ್ಟೈಲ್ ಡೀವಿಯೇಶನ್ 5 ಕ್ಕೆ."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "How it comes in the exam",
+   "caption": "Extra practice first, then the previous year.",
+   "en": "Extra practice questions first, slowly. Then the previous year questions, faster.",
+   "limit_s": 6.53,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ಸ್, ನಿಧಾನವಾಗಿ. ಆಮೇಲೆ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಫಾಸ್ಟ್ ಆಗಿ."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Mean · deviations · squares.",
+   "en": "Five steps. One: the mean, or an assumed mean. Two: deviations. Three: square them.",
+   "limit_s": 7.93,
+   "quiz_pause_after": null,
+   "kn": "5 ಸ್ಟೆಪ್ಸ್. 1: ಮೀನ್, ಇಲ್ಲಾಂದ್ರೆ ಅಸ್ಯೂಮ್ಡ್ ಮೀನ್. 2: ಡೀವಿಯೇಶನ್ಸ್. 3: ಸ್ಕ್ವೇರ್ ಮಾಡಿ."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "σ · CV.",
+   "en": "Four: put them in the sigma formula and take the root. Five: C V, sigma by x bar into hundred.",
+   "limit_s": 8.14,
+   "quiz_pause_after": null,
+   "kn": "4: ಸಿಗ್ಮಾ ಫಾರ್ಮುಲಾಗೆ ಹಾಕಿ, ರೂಟ್ ತಗೊಳ್ಳಿ. 5: ಸಿ ವಿ, ಸಿಗ್ಮಾ ಬೈ ಎಕ್ಸ್ ಬಾರ್, ಇಂಟು 100."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Simple series formula.",
+   "en": "For a simple series: root of sigma d square by n, minus sigma d by n, whole square.",
+   "limit_s": 6.86,
+   "quiz_pause_after": null,
+   "kn": "ಸಿಂಪಲ್ ಸೀರೀಸ್‌ಗೆ: ರೂಟ್ ಆಫ್ ಸಿಗ್ಮಾ ಡಿ ಸ್ಕ್ವೇರ್ ಬೈ ಎನ್, ಮೈನಸ್ ಸಿಗ್ಮಾ ಡಿ ಬೈ ಎನ್, ಹೋಲ್ ಸ್ಕ್ವೇರ್."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Table formula: × c.",
+   "en": "For a table: the same with f, and into c at the end.",
+   "limit_s": 4.58,
+   "quiz_pause_after": null,
+   "kn": "ಟೇಬಲ್‌ಗೆ: ಇದೇ, ಎಫ್ ಜೊತೆ. ಕೊನೆಗೆ ಇಂಟು ಸಿ."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Lower CV = more consistent.",
+   "en": "And C V. Remember: the series with the lower C V is the more consistent one. Screenshot this card!",
+   "limit_s": 7.77,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಸಿ ವಿ. ನೆನಪಿಡಿ: ಯಾವ ಸೀರೀಸ್‌ಗೆ ಸಿ ವಿ ಕಮ್ಮಿನೋ, ಅದೇ ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್. ಈ ಕಾರ್ಡ್‌ನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಗೊಳ್ಳಿ!"
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "Extra practice question 1: SD of a simple series.",
+   "en": "Extra practice question one. Find the standard deviation of eight, fifteen, seventeen, twenty-eight, thirty and forty. A simple series: no frequencies.",
+   "limit_s": 8.81,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 1. ಎಸ್ ಡಿ: 8, 15, 17, 28, 30, 40. ಸಿಂಪಲ್ ಸೀರೀಸ್."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "x̄ = 138 / 6 = 23.",
+   "en": "Step one, the mean. Add them up: one hundred thirty-eight. Six items. One thirty-eight by six is twenty-three. Nice round number, the examiner is being kind!",
+   "limit_s": 10.7,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 1, ಮೀನ್ ಎಕ್ಸ್ ಬಾರ್. ಕೂಡಿಸಿ: 138. 6 ಐಟಮ್ಸ್. 138 ಬೈ 6, 23. ರೌಂಡ್ ನಂಬರ್, ಎಕ್ಸಾಮಿನರ್ ಒಳ್ಳೆ ಮೂಡ್‌ನಲ್ಲಿದ್ದಾರೆ!"
+  },
+  {
+   "id": "3-2",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "Column 1: copy x.",
+   "en": "Now three columns, one at a time. First copy x from the question: eight, fifteen, seventeen, twenty-eight, thirty, forty. Total, one thirty-eight.",
+   "limit_s": 10.1,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ 3 ಕಾಲಮ್, ಒಂದೊಂದೇ. ಮೊದಲು ಪ್ರಶ್ನೆಯಿಂದ ಎಕ್ಸ್ ಕಾಪಿ ಮಾಡಿ: 8, 15, 17, 28, 30, 40. ಟೋಟಲ್ 138."
+  },
+  {
+   "id": "3-3",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "Column 2: d = x − 23; Σd = 0 ✓.",
+   "en": "Then d, the deviation from the mean: x minus twenty-three. Minus fifteen, minus eight, minus six, five, seven, seventeen. The d column must add up to zero. That's your free check!",
+   "limit_s": 13.1,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಡಿ, ಮೀನ್‌ನಿಂದ ಡೀವಿಯೇಶನ್: ಎಕ್ಸ್ ಮೈನಸ್ 23. ಮೈನಸ್ 15, ಮೈನಸ್ 8, ಮೈನಸ್ 6, 5, 7, 17. ಡಿ ಕಾಲಮ್ ಟೋಟಲ್ 0 ಬರಲೇಬೇಕು. ಇದೇ ಫ್ರೀ ಚೆಕ್!"
+  },
+  {
+   "id": "3-4",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "Column 3: d²; Σd² = 688.",
+   "en": "Then d square. Squares are always positive: two twenty-five, sixty-four, thirty-six, twenty-five, forty-nine, two eighty-nine. Sigma d square: six eighty-eight.",
+   "limit_s": 13.38,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಡಿ ಸ್ಕ್ವೇರ್. ಸ್ಕ್ವೇರ್ ಯಾವಾಗ್ಲೂ ಪಾಸಿಟಿವ್: ಮೈನಸ್ 15 ಸ್ಕ್ವೇರ್, 225. ಆಮೇಲೆ 64, 36, 25, 49, 289. ಸಿಗ್ಮಾ ಡಿ ಸ್ಕ್ವೇರ್, ಅಂದ್ರೆ ಟೋಟಲ್: 688."
+  },
+  {
+   "id": "3-5",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "σ = √(688/6 − 0) = √114.67.",
+   "en": "The formula: sigma d square by n, minus sigma d by n, whole square. Sigma d is zero, so the second part is zero. Six eighty-eight by six, one hundred fourteen point six seven.",
+   "limit_s": 12.38,
+   "quiz_pause_after": null,
+   "kn": "ಫಾರ್ಮುಲಾ: ಸಿಗ್ಮಾ ಡಿ ಸ್ಕ್ವೇರ್ ಬೈ ಎನ್, ಮೈನಸ್ ಸಿಗ್ಮಾ ಡಿ ಬೈ ಎನ್, ಹೋಲ್ ಸ್ಕ್ವೇರ್. ಸಿಗ್ಮಾ ಡಿ 0, ಎರಡನೇ ಭಾಗ 0. 688 ಬೈ 6, 114 ಪಾಯಿಂಟ್ 6 7."
+  },
+  {
+   "id": "3-6",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "σ = 10.71.",
+   "en": "Square root: ten point seven one. Box it, and the marks are in your pocket!",
+   "limit_s": 5.18,
+   "quiz_pause_after": null,
+   "kn": "ರೂಟ್: 10 ಪಾಯಿಂಟ್ 7 1. ಬಾಕ್ಸ್ ಮಾಡಿ, ಮಾರ್ಕ್ಸ್ ಜೇಬಲ್ಲಿ!"
+  },
+  {
+   "id": "3-7",
+   "slide_title": "Extra practice question 1 · SD of a simple series",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "limit_s": 4.61,
+   "quiz_pause_after": null,
+   "kn": "ಉಪಯೋಗ ಆಯ್ತಾ? ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಮುಂದಿನದು ಇನ್ನೂ ಈಸಿ!"
+  },
+  {
+   "id": "4-0",
+   "slide_title": "SD done!",
+   "caption": "First SD done!",
+   "en": "First standard deviation, done! Now the ten-mark version with a table. Same idea, more columns.",
+   "limit_s": 7.8,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲ ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್ ಮುಗೀತು! ಈಗ ಟೇಬಲ್ ಇರೋ 10 ಮಾರ್ಕ್ಸ್ ವರ್ಶನ್. ಐಡಿಯಾ ಅದೇ, ಕಾಲಮ್ ಜಾಸ್ತಿ."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Extra practice question 2: SD and CV, 10 marks.",
+   "en": "Extra practice question two, the big one. Standard deviation and coefficient of variation from a frequency table. Classes zero to ten, up to sixty to seventy.",
+   "limit_s": 10.33,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 2. ಫ್ರೀಕ್ವೆನ್ಸಿ ಟೇಬಲ್‌ನಿಂದ ಎಸ್ ಡಿ, ಸಿ ವಿ. ಕ್ಲಾಸ್ 0 ರಿಂದ 10, ಹೀಗೇ 60 ರಿಂದ 70."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "A = 35, c = 10.",
+   "en": "Assumed mean A: thirty-five, the middle class with the biggest frequency. c is ten. d dash is x minus thirty-five, by ten.",
+   "limit_s": 11.7,
+   "quiz_pause_after": null,
+   "kn": "ಅಸ್ಯೂಮ್ಡ್ ಮೀನ್ ಎ: 35, ಮಧ್ಯದ ಕ್ಲಾಸ್‌ನ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ, ಅಲ್ಲೇ ಫ್ರೀಕ್ವೆನ್ಸಿ ಜಾಸ್ತಿ. ಸಿ ಅಂದ್ರೆ ಕ್ಲಾಸ್ ವಿಡ್ತ್, 10. ಡಿ ಡ್ಯಾಶ್, ಎಕ್ಸ್ ಮೈನಸ್ 35, ಬೈ 10."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 1: copy the classes.",
+   "en": "Column by column. First copy the classes from the question: zero to ten, up to sixty to seventy.",
+   "limit_s": 7.42,
+   "quiz_pause_after": null,
+   "kn": "ಒಂದೊಂದೇ ಕಾಲಮ್. ಮೊದಲು ಪ್ರಶ್ನೆಯಿಂದ ಕ್ಲಾಸ್ ಕಾಪಿ ಮಾಡಿ: 0 ರಿಂದ 10, ಹೀಗೇ 60 ರಿಂದ 70."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 2: f, then N = 100.",
+   "en": "Then f: seven, twelve, eighteen, twenty-five, sixteen, fourteen, eight. N, one hundred.",
+   "limit_s": 7.26,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್: 7, 12, 18, 25, 16, 14, 8. ಟೋಟಲ್ ಎನ್, 100."
+  },
+  {
+   "id": "5-4",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 3: mid-values.",
+   "en": "Mid-values: five, fifteen, twenty-five, up to sixty-five.",
+   "limit_s": 4.62,
+   "quiz_pause_after": null,
+   "kn": "ಮಿಡ್ ವ್ಯಾಲ್ಯೂ: 5, 15, 25, ಹೀಗೇ 65."
+  },
+  {
+   "id": "5-5",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 4: d' = (x − 35) / 10.",
+   "en": "d dash, x minus thirty-five by ten: minus three, minus two, minus one, zero, one, two, three.",
+   "limit_s": 8.22,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ಡ್ಯಾಶ್: ಮೈನಸ್ 3, ಮೈನಸ್ 2, ಮೈನಸ್ 1, 0, 1, 2, 3."
+  },
+  {
+   "id": "5-6",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 5: fd'; Σfd' = 5.",
+   "en": "f d dash: minus twenty-one, minus twenty-four, minus eighteen, zero, sixteen, twenty-eight, twenty-four. Total: five.",
+   "limit_s": 9.62,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ ಇಂಟು ಡಿ ಡ್ಯಾಶ್: ಮೈನಸ್ 21, ಮೈನಸ್ 24, ಮೈನಸ್ 18, 0, 16, 28, 24. ಟೋಟಲ್ 5."
+  },
+  {
+   "id": "5-7",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "Column 6: fd'² = fd' × d'; Σ = 273.",
+   "en": "And one new column, f d dash square. Shortcut: f d dash into d dash again. Minus twenty-one into minus three, sixty-three. Minus into minus is plus, so this column is never negative. Total: two seventy-three.",
+   "limit_s": 15.86,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಒಂದು ಹೊಸ ಕಾಲಮ್, ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್. ಶಾರ್ಟ್‌ಕಟ್: ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಇಂಟು ಮತ್ತೆ ಡಿ ಡ್ಯಾಶ್. ಮೈನಸ್ 21 ಇಂಟು ಮೈನಸ್ 3, 63. ಮೈನಸ್ ಇಂಟು ಮೈನಸ್, ಪ್ಲಸ್. ಅದಕ್ಕೇ ಈ ಕಾಲಮ್ ಯಾವತ್ತೂ ನೆಗೆಟಿವ್ ಆಗಲ್ಲ. ಟೋಟಲ್: 273."
+  },
+  {
+   "id": "5-8",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "x̄ = 35.5.",
+   "en": "The mean first, because C V needs it. Thirty-five plus five by hundred, into ten. Thirty-five point five.",
+   "limit_s": 7.42,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಮೀನ್, ಸಿ ವಿಗೆ ಬೇಕು. 35 ಪ್ಲಸ್ 5 ಬೈ 100, ಇಂಟು 10: 35 ಪಾಯಿಂಟ್ 5"
+  },
+  {
+   "id": "5-9",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "σ = √(Σfd'²/N − (Σfd'/N)²) × c.",
+   "en": "Now the standard deviation. Root of: sigma f d dash square by N, minus sigma f d dash by N, the whole square. Then into c. Two seventy-three by hundred, minus five by hundred, squared.",
+   "limit_s": 14.1,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್. ರೂಟ್ ಆಫ್: ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್ ಬೈ ಎನ್, ಮೈನಸ್ ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಬೈ ಎನ್, ಹೋಲ್ ಸ್ಕ್ವೇರ್. ಆಮೇಲೆ ಇಂಟು ಸಿ. 273 ಬೈ 100, ಮೈನಸ್ 5 ಬೈ 100, ಸ್ಕ್ವೇರ್."
+  },
+  {
+   "id": "5-10",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "THE TRAP: square (Σfd'/N) → 0.0025.",
+   "en": "Now listen carefully. This little square on the second part is the trap I mentioned. Five by hundred is zero point zero five. Squared, it's zero point zero zero two five. Forget the square and your answer is wrong. Two point seven three minus zero point zero zero two five is two point seven two seven five. Root, one point six five one five.",
+   "limit_s": 22.98,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಗಮನ ಕೊಡಿ. ಸೆಕೆಂಡ್ ಪಾರ್ಟ್‌ನ ಈ ಸಣ್ಣ ಸ್ಕ್ವೇರ್ ಅದೇ ಟ್ರ್ಯಾಪ್! 5 ಬೈ 100, 0 ಪಾಯಿಂಟ್ 0 5. ಸ್ಕ್ವೇರ್ ಮಾಡಿದ್ರೆ 0 ಪಾಯಿಂಟ್ 0 0 2 5. ಸ್ಕ್ವೇರ್ ಮರೆತ್ರೆ ಆನ್ಸರ್ ತಪ್ಪು. 2 ಪಾಯಿಂಟ್ 7 3 ಮೈನಸ್ 0 ಪಾಯಿಂಟ್ 0 0 2 5, 2 ಪಾಯಿಂಟ್ 7 2 7 5. ರೂಟ್ 1 ಪಾಯಿಂಟ್ 6 5 1 5."
+  },
+  {
+   "id": "5-11",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "σ = 16.52.",
+   "en": "Into ten. Standard deviation: sixteen point five two.",
+   "limit_s": 3.94,
+   "quiz_pause_after": null,
+   "kn": "ಇಂಟು 10: 16 ಪಾಯಿಂಟ್ 5 2."
+  },
+  {
+   "id": "5-12",
+   "slide_title": "Extra practice question 2 · SD and CV",
+   "caption": "CV = 46.54%.",
+   "en": "C V: sigma by x bar, into hundred. Sixteen point five two by thirty-five point five, into hundred. Forty-six point five four percent. Don't forget the percent sign!",
+   "limit_s": 11.73,
+   "quiz_pause_after": null,
+   "kn": "ಸಿಗ್ಮಾ ಬೈ ಎಕ್ಸ್ ಬಾರ್ ಇಂಟು 100: 16 ಪಾಯಿಂಟ್ 5 2 ಬೈ 35 ಪಾಯಿಂಟ್ 5, 46 ಪಾಯಿಂಟ್ 5 4 ಪರ್ಸೆಂಟ್. ಪರ್ಸೆಂಟ್ ಮರೀಬೇಡಿ!"
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: coefficient of range?",
+   "en": "Quick one. Largest hundred, smallest ten. Pause and find the coefficient of range.",
+   "limit_s": 5.84,
+   "quiz_pause_after": 6,
+   "kn": "ದೊಡ್ಡದು 100, ಚಿಕ್ಕದು 10. ಪಾಸ್ ಮಾಡಿ, ಕೋಎಫಿಶಿಯಂಟ್ ಆಫ್ ರೇಂಜ್?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "0.818.",
+   "en": "Ninety by one hundred ten: zero point eight one eight. Let's see it in the full question.",
+   "limit_s": 6.45,
+   "quiz_pause_after": null,
+   "kn": "90 ಬೈ 110: 0 ಪಾಯಿಂಟ್ 8 1 8. ಫುಲ್ ಪ್ರಶ್ನೆ ನೋಡೋಣ."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Extra practice question 3 · range and its coefficient",
+   "caption": "Extra practice question 3: range and its coefficient.",
+   "en": "Extra practice question three. Range and coefficient of range of two series. Series one: ten, twenty, up to hundred. Series two: ninety-one, ninety-two, up to hundred.",
+   "limit_s": 12.29,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 3. ರೇಂಜ್, ಅದರ ಕೋಎಫಿಶಿಯಂಟ್. ಸೀರೀಸ್ 1: 10, 20, ಹೀಗೇ 100. ಸೀರೀಸ್ 2: 91, 92, ಹೀಗೇ 100."
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Extra practice question 3 · range and its coefficient",
+   "caption": "Range = L − S · Coeff. = (L − S)/(L + S).",
+   "en": "Two formulas. Range is L minus S, largest minus smallest. Coefficient of range is L minus S, by L plus S.",
+   "limit_s": 10.02,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡು ಫಾರ್ಮುಲಾ. ರೇಂಜ್ ಅಂದ್ರೆ ಎಲ್ ಮೈನಸ್ ಎಸ್, ಅಂದ್ರೆ ದೊಡ್ಡದು ಮೈನಸ್ ಚಿಕ್ಕದು. ಕೋಎಫಿಶಿಯಂಟ್ ಆಫ್ ರೇಂಜ್: ಎಲ್ ಮೈನಸ್ ಎಸ್, ಬೈ ಎಲ್ ಪ್ಲಸ್ ಎಸ್."
+  },
+  {
+   "id": "7-2",
+   "slide_title": "Extra practice question 3 · range and its coefficient",
+   "caption": "Series I: 90 and 0.818.",
+   "en": "Series one: largest hundred, smallest ten. Range ninety. Coefficient: ninety by one hundred ten, zero point eight one eight.",
+   "limit_s": 10.42,
+   "quiz_pause_after": null,
+   "kn": "ಸೀರೀಸ್ 1: ಎಲ್ 100, ಎಸ್ 10. ರೇಂಜ್ 90. ಕೋಎಫಿಶಿಯಂಟ್: 90 ಬೈ 110, 0 ಪಾಯಿಂಟ್ 8 1 8."
+  },
+  {
+   "id": "7-3",
+   "slide_title": "Extra practice question 3 · range and its coefficient",
+   "caption": "Series II: 9 and 0.047.",
+   "en": "Series two: hundred and ninety-one. Range nine. Coefficient: nine by one ninety-one, zero point zero four seven.",
+   "limit_s": 8.66,
+   "quiz_pause_after": null,
+   "kn": "ಸೀರೀಸ್ 2: 100, 91. ರೇಂಜ್ 9. 9 ಬೈ 191, 0 ಪಾಯಿಂಟ್ 0 4 7"
+  },
+  {
+   "id": "7-4",
+   "slide_title": "Extra practice question 3 · range and its coefficient",
+   "caption": "Series II is more uniform.",
+   "en": "So series two is far more uniform. Smaller range, smaller coefficient, less spread. Two minutes, five marks!",
+   "limit_s": 10.01,
+   "quiz_pause_after": null,
+   "kn": "ಅಂದ್ರೆ ಸೀರೀಸ್ 2 ತುಂಬಾ ಜಾಸ್ತಿ ಯೂನಿಫಾರ್ಮ್. ರೇಂಜ್ ಕಮ್ಮಿ, ಕೋಎಫಿಶಿಯಂಟ್ ಕಮ್ಮಿ, ಸ್ಪ್ರೆಡ್ ಕಮ್ಮಿ. 2 ನಿಮಿಷ, 5 ಮಾರ್ಕ್ಸ್!"
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Extra practice done",
+   "caption": "Now the previous year paper.",
+   "en": "All three extra practice questions, done! Now the previous year paper. You already know the method.",
+   "limit_s": 6.92,
+   "quiz_pause_after": null,
+   "kn": "ಮೂರೂ ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ಸ್ ಮುಗೀತು! ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್. ಮೆಥಡ್ ನಿಮಗೆ ಆಗ್ಲೇ ಗೊತ್ತು."
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Previous year paper (Q.P. 54322), 10 marks.",
+   "en": "Now the previous year paper, Q P five four three two two. Ten marks: standard deviation and coefficient of variation. Same method, faster.",
+   "limit_s": 10.41,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 2. 10 ಮಾರ್ಕ್ಸ್: ಎಸ್ ಡಿ ಮತ್ತು ಸಿ ವಿ. ಅದೇ ಮೆಥಡ್, ಸ್ವಲ್ಪ ಫಾಸ್ಟ್."
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "A = 15 → d' = 0 to 5.",
+   "en": "Here A is fifteen, the first mid-value, so d dash is zero, one, two, up to five. No minus signs at all!",
+   "limit_s": 10.34,
+   "quiz_pause_after": null,
+   "kn": "ಇಲ್ಲಿ ಎ, 15, ಅಂದ್ರೆ ಮೊದಲನೇ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ. ಅದಕ್ಕೇ ಡಿ ಡ್ಯಾಶ್ 0, 1, 2, ಹೀಗೇ 5 ವರೆಗೆ. ಮೈನಸ್ ಸೈನ್ ಒಂದೂ ಇಲ್ಲ!"
+  },
+  {
+   "id": "9-2",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 1: copy the classes.",
+   "en": "Column by column again. Copy the classes.",
+   "limit_s": 3.34,
+   "quiz_pause_after": null,
+   "kn": "ಮತ್ತೆ ಒಂದೊಂದೇ ಕಾಲಮ್. ಕ್ಲಾಸ್ ಕಾಪಿ ಮಾಡಿ."
+  },
+  {
+   "id": "9-3",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 2: f, then N = 60.",
+   "en": "Then f: ten, eighteen, twenty, six, four, two. N, sixty.",
+   "limit_s": 8.74,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಎಫ್: 10, 18, 20, 6, 4, 2. ಎನ್, ಅಂದ್ರೆ ಎಫ್ ಟೋಟಲ್, 60."
+  },
+  {
+   "id": "9-4",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 3: mid-values.",
+   "en": "Mid-values: fifteen up to sixty-five.",
+   "limit_s": 3.78,
+   "quiz_pause_after": null,
+   "kn": "ಮಿಡ್ ವ್ಯಾಲ್ಯೂ: 15 ಇಂದ 65 ವರೆಗೆ."
+  },
+  {
+   "id": "9-5",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 4: d' = 0 to 5.",
+   "en": "Here A is fifteen, the first mid-value, so d dash is zero to five. No minus signs at all!",
+   "limit_s": 7.94,
+   "quiz_pause_after": null,
+   "kn": "ಇಲ್ಲಿ ಎ, 15, ಮೊದಲನೇ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ. ಅದಕ್ಕೇ ಡಿ ಡ್ಯಾಶ್ 0 ಇಂದ 5. ಮೈನಸ್ ಸೈನ್ ಒಂದೂ ಇಲ್ಲ!"
+  },
+  {
+   "id": "9-6",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 5: fd'; Σ = 102.",
+   "en": "f d dash: zero, eighteen, forty, eighteen, sixteen, ten. Total one hundred two.",
+   "limit_s": 6.26,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ ಡಿ ಡ್ಯಾಶ್: 0, 18, 40, 18, 16, 10, ಟೋಟಲ್ 102."
+  },
+  {
+   "id": "9-7",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 6: d'².",
+   "en": "This sheet also writes d dash square: zero, one, four, nine, sixteen, twenty-five.",
+   "limit_s": 8.3,
+   "quiz_pause_after": null,
+   "kn": "ಈ ಶೀಟ್ ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್ ಕೂಡ ಬರೆಯುತ್ತೆ: 0, 1, 4, 9, 16, 25."
+  },
+  {
+   "id": "9-8",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 7: fd'²; Σ = 266.",
+   "en": "f d dash square, f into d dash square: zero, eighteen, eighty, fifty-four, sixty-four, fifty. Total two sixty-six.",
+   "limit_s": 10.7,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್, ಅಂದ್ರೆ ಎಫ್ ಇಂಟು ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್: 0, 18, 80, 54, 64, 50. ಟೋಟಲ್ 266."
+  },
+  {
+   "id": "9-9",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 8: fx; Σ = 1,920.",
+   "en": "And f x, for the mean: one fifty, four fifty, seven hundred, two seventy, two twenty, one thirty. Total nineteen twenty.",
+   "limit_s": 8.66,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಎಫ್ ಇಂಟು ಎಕ್ಸ್, ಮೀನ್‌ಗೋಸ್ಕರ: 150, 450, 700, 270, 220, 130. ಟೋಟಲ್ 1920."
+  },
+  {
+   "id": "9-10",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "√(4.4333 − 2.89) = √1.5433.",
+   "en": "Into the formula. Two sixty-six by sixty is four point four three three three. One oh two by sixty is one point seven, squared two point eight nine. The difference, one point five four three three.",
+   "limit_s": 15.26,
+   "quiz_pause_after": null,
+   "kn": "266 ಬೈ 60, 4 ಪಾಯಿಂಟ್ 4 3 3 3. 102 ಬೈ 60, 1 ಪಾಯಿಂಟ್ 7, ಸ್ಕ್ವೇರ್ 2 ಪಾಯಿಂಟ್ 8 9. ವ್ಯತ್ಯಾಸ 1 ಪಾಯಿಂಟ್ 5 4 3 3."
+  },
+  {
+   "id": "9-11",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Pause: find σ.",
+   "en": "Your turn! The root of one point five four three three is one point two four two three. Pause, and finish the standard deviation.",
+   "limit_s": 8.53,
+   "quiz_pause_after": 6,
+   "kn": "ನಿಮ್ಮ ಸರದಿ! 1 ಪಾಯಿಂಟ್ 5 4 3 3 ರ ರೂಟ್, 1 ಪಾಯಿಂಟ್ 2 4 2 3. ವಿಡಿಯೋ ಪಾಸ್ ಮಾಡಿ, ಸಿಗ್ಮಾ ಮುಗಿಸಿ."
+  },
+  {
+   "id": "9-12",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "σ = 12.42.",
+   "en": "Into ten. Twelve point four two. Did you get it?",
+   "limit_s": 3.14,
+   "quiz_pause_after": null,
+   "kn": "12 ಪಾಯಿಂಟ್ 4 2. ಬಂತಾ?"
+  },
+  {
+   "id": "9-13",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "σ = 12.42.",
+   "en": "Write it and box it. Sigma: twelve point four two.",
+   "limit_s": 4.22,
+   "quiz_pause_after": null,
+   "kn": "ಬಾಕ್ಸ್ ಮಾಡಿ. ಸಿಗ್ಮಾ: 12 ಪಾಯಿಂಟ್ 4 2."
+  },
+  {
+   "id": "9-14",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "x̄ = 32 · CV = 38.82%.",
+   "en": "Mean: nineteen twenty by sixty, thirty-two. C V: twelve point four two three one by thirty-two, into hundred. Thirty-eight point eight two percent.",
+   "limit_s": 11.97,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್ 1920 ಬೈ 60, 32. 12 ಪಾಯಿಂಟ್ 4 2 3 1 ಬೈ 32, ಇಂಟು 100, 38 ಪಾಯಿಂಟ್ 8 2 ಪರ್ಸೆಂಟ್."
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Previous year paper: quartile deviation, 5 marks.",
+   "en": "One more from the previous year paper, five marks: the quartile deviation and its coefficient. x and f, a discrete series.",
+   "limit_s": 8.73,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನಿಂದ ಇನ್ನೊಂದು, 5 ಮಾರ್ಕ್ಸ್: ಕ್ವಾರ್ಟೈಲ್ ಡೀವಿಯೇಶನ್, ಅದರ ಕೋಎಫಿಶಿಯಂಟ್. ಎಕ್ಸ್, ಎಫ್: ಡಿಸ್ಕ್ರೀಟ್ ಸೀರೀಸ್."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Column 1: copy x.",
+   "en": "Copy x first: twenty, sixty, eighty, up to two hundred.",
+   "limit_s": 5.02,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಎಕ್ಸ್: 20, 60, 80, ಹೀಗೇ 200."
+  },
+  {
+   "id": "10-2",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Column 2: f, then N = 239.",
+   "en": "Then f: twenty-five, forty-eight, sixty, fifty-seven, twenty-nine, ten, eight, two. N, two thirty-nine.",
+   "limit_s": 10.26,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಎಫ್: 25, 48, 60, 57, 29, 10, 8, 2. ಎನ್ 239."
+  },
+  {
+   "id": "10-3",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Column 3: cf.",
+   "en": "Then c f, the running total: twenty-five, seventy-three, one thirty-three, one ninety, two nineteen, two twenty-nine, two thirty-seven, two thirty-nine.",
+   "limit_s": 9.46,
+   "quiz_pause_after": null,
+   "kn": "ಸಿ ಎಫ್, ರನ್ನಿಂಗ್ ಟೋಟಲ್: 25, 73, 133, 190, 219, 229, 237, 239."
+  },
+  {
+   "id": "10-4",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Q1 = 60th item → 60.",
+   "en": "Q one is the N plus one by four th item: two forty by four, the sixtieth item. Look down the c f: seventy-three is the first to cross sixty. So Q one is sixty.",
+   "limit_s": 13.26,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯೂ 1 ಅಂದ್ರೆ ಎನ್ ಪ್ಲಸ್ 1 ಬೈ 4 ನೇ ಐಟಮ್: 240 ಬೈ 4, 60 ನೇ ಐಟಮ್. ಸಿ ಎಫ್ ಕೆಳಗೆ ನೋಡಿ: 73 ಮೊದಲು 60 ದಾಟುತ್ತೆ. ಅದಕ್ಕೇ ಕ್ಯೂ 1, 60."
+  },
+  {
+   "id": "10-5",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Q3 = 180th item → 100.",
+   "en": "Q three: three times that, the one hundred eightieth item. The first c f to cross it is one ninety. So Q three is one hundred.",
+   "limit_s": 9.02,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯೂ 3: ಅದರ 3 ಪಟ್ಟು, 180 ನೇ ಐಟಮ್. ಅದನ್ನ ಮೊದಲು ದಾಟೋ ಸಿ ಎಫ್ 190. ಅದಕ್ಕೇ ಕ್ಯೂ 3, 100."
+  },
+  {
+   "id": "10-6",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "QD = 20.",
+   "en": "Quartile deviation: Q three minus Q one, by two. Forty by two, twenty.",
+   "limit_s": 5.02,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯೂ 3 ಮೈನಸ್ ಕ್ಯೂ 1, 40. ಬೈ 2, 20."
+  },
+  {
+   "id": "10-7",
+   "slide_title": "Previous year paper · quartile deviation, 5 marks",
+   "caption": "Coeff. of QD = 0.25.",
+   "en": "Coefficient: Q three minus Q one, by Q three plus Q one. Forty by one sixty, zero point two five. Done!",
+   "limit_s": 9.57,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯೂ 3 ಮೈನಸ್ ಕ್ಯೂ 1, ಬೈ ಕ್ಯೂ 3 ಪ್ಲಸ್ ಕ್ಯೂ 1: 40 ಬೈ 160, 0 ಪಾಯಿಂಟ್ 2 5."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: which is more consistent?",
+   "en": "Quick check! Series A has a C V of twenty percent, series B thirty-five percent. Pause: which is more consistent?",
+   "limit_s": 7.8,
+   "quiz_pause_after": 6,
+   "kn": "ಎ ಸಿ ವಿ 20 ಪರ್ಸೆಂಟ್, ಬಿ 35 ಪರ್ಸೆಂಟ್. ಪಾಸ್ ಮಾಡಿ: ಯಾವುದು ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್?"
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Quick check",
+   "caption": "Series A: lower CV.",
+   "en": "Series A. Lower C V means less variation, so more consistent. If you got that, you've got this chapter!",
+   "limit_s": 9.13,
+   "quiz_pause_after": null,
+   "kn": "ಸೀರೀಸ್ ಎ. ಸಿ ವಿ ಕಮ್ಮಿ ಅಂದ್ರೆ ವೇರಿಯೇಶನ್ ಕಮ್ಮಿ, ಅದಕ್ಕೇ ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್. ಇದು ಬಂದ್ರೆ, ಈ ಚಾಪ್ಟರ್ ನಿಮ್ದೇ!"
+  },
+  {
+   "id": "12-0",
+   "slide_title": "The traps that cost marks",
+   "caption": "Square (Σfd'/N).",
+   "en": "The traps. One, the one I promised: square sigma f d dash by N. Zero point zero five becomes zero point zero zero two five.",
+   "limit_s": 10.69,
+   "quiz_pause_after": null,
+   "kn": "ಟ್ರ್ಯಾಪ್ 1: ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಬೈ ಎನ್, ಸ್ಕ್ವೇರ್: 0 ಪಾಯಿಂಟ್ 0 5, 0 ಪಾಯಿಂಟ್ 0 0 2 5."
+  },
+  {
+   "id": "12-1",
+   "slide_title": "The traps that cost marks",
+   "caption": "× c at the end.",
+   "en": "Two: in the table formula, multiply by c at the very end.",
+   "limit_s": 5.02,
+   "quiz_pause_after": null,
+   "kn": "2: ಟೇಬಲ್ ಫಾರ್ಮುಲಾದಲ್ಲಿ, ಎಲ್ಲಾ ಮುಗಿದ ಮೇಲೆ, ಕೊನೆಗೆ ಇಂಟು ಸಿ."
+  },
+  {
+   "id": "12-2",
+   "slide_title": "The traps that cost marks",
+   "caption": "fd'² = fd' × d', never negative.",
+   "en": "Three: f d dash square is f d dash into d dash. It can never be negative.",
+   "limit_s": 7.14,
+   "quiz_pause_after": null,
+   "kn": "3: ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಸ್ಕ್ವೇರ್ ಅಂದ್ರೆ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಇಂಟು ಡಿ ಡ್ಯಾಶ್. ಅದು ಯಾವತ್ತೂ ನೆಗೆಟಿವ್ ಆಗಲ್ಲ."
+  },
+  {
+   "id": "12-3",
+   "slide_title": "The traps that cost marks",
+   "caption": "CV: × 100 and %.",
+   "en": "Four: C V needs into hundred, and the percent sign.",
+   "limit_s": 4.78,
+   "quiz_pause_after": null,
+   "kn": "4: ಸಿ ವಿ ಗೆ ಇಂಟು 100, ಮತ್ತೆ ಪರ್ಸೆಂಟ್ ಸೈನ್ ಬೇಕು."
+  },
+  {
+   "id": "12-4",
+   "slide_title": "The traps that cost marks",
+   "caption": "Lower CV = more consistent.",
+   "en": "Five: the lower C V is the more consistent series. Not the higher one.",
+   "limit_s": 6.26,
+   "quiz_pause_after": null,
+   "kn": "5: ಸಿ ವಿ ಕಮ್ಮಿ ಇರೋ ಸೀರೀಸೇ ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್. ಜಾಸ್ತಿ ಇರೋದಲ್ಲ."
+  },
+  {
+   "id": "12-5",
+   "slide_title": "The traps that cost marks",
+   "caption": "Mean · deviations · squares · σ · CV · box.",
+   "en": "Checklist: mean, deviations, squares, sigma, C V, and box each answer.",
+   "limit_s": 8.45,
+   "quiz_pause_after": null,
+   "kn": "ಚೆಕ್‌ಲಿಸ್ಟ್: ಮೀನ್, ಡೀವಿಯೇಶನ್ಸ್, ಸ್ಕ್ವೇರ್ಸ್, ಸಿಗ್ಮಾ, ಸಿ ವಿ, ಮತ್ತೆ ಪ್ರತಿಯೊಂದು ಆನ್ಸರ್‌ಗೂ ಬಾಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "13-0",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Five steps. Lower CV = more consistent.",
+   "en": "Fifteen-second recap. Mean, deviations, squares, sigma, C V. Lower C V, more consistent.",
+   "limit_s": 7.77,
+   "quiz_pause_after": null,
+   "kn": "ರೀಕ್ಯಾಪ್: ಮೀನ್, ಡೀವಿಯೇಶನ್, ಸ್ಕ್ವೇರ್, ಸಿಗ್ಮಾ, ಸಿ ವಿ. ಸಿ ವಿ ಕಮ್ಮಿ ಅಂದ್ರೆ ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್."
+  },
+  {
+   "id": "13-1",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Next: correlation and probable error.",
+   "en": "Next video: Karl Pearson's coefficient of correlation and probable error. See you there!",
+   "limit_s": 7.13,
+   "quiz_pause_after": null,
+   "kn": "ಮುಂದಿನ ವಿಡಿಯೋ: ಕಾರ್ಲ್ ಪಿಯರ್ಸನ್ಸ್ ಕೋಎಫಿಶಿಯಂಟ್ ಆಫ್ ಕೊರಿಲೇಶನ್ ಮತ್ತು ಪ್ರಾಬಬಲ್ ಎರರ್. ಅಲ್ಲಿ ಸಿಗೋಣ!"
+  }
+ ]
+}

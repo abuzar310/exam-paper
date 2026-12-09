@@ -1,0 +1,501 @@
+{
+ "video": "business-statistics-4-regression-equations",
+ "lesson_title": "Business Statistics · Regression Equations",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Regression: predict x in 5 lines",
+   "caption": "Estimate x when y = 50.",
+   "en": "Five numbers. One question: estimate x when y is fifty. That's a regression problem.",
+   "limit_s": 6.97,
+   "quiz_pause_after": null,
+   "kn": "5 ನಂಬರ್ಸ್. ಒಂದೇ ಪ್ರಶ್ನೆ: ವೈ 50 ಆದಾಗ ಎಕ್ಸ್ ಎಸ್ಟಿಮೇಟ್ ಮಾಡಿ. ಇದು ರಿಗ್ರೆಶನ್ ಪ್ರಾಬ್ಲಮ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Regression: predict x in 5 lines",
+   "caption": "Five lines. No tension, only steps!",
+   "en": "By the end of this video, you'll do it in five lines. No tension, only steps!",
+   "limit_s": 6.14,
+   "quiz_pause_after": null,
+   "kn": "ವಿಡಿಯೋ ಮುಗಿಯೋಷ್ಟರಲ್ಲಿ, ಇದನ್ನ 5 ಲೈನ್‌ನಲ್ಲಿ ಮಾಡ್ತೀರ. ಟೆನ್ಷನ್ ಬೇಡ, ಬರೀ ಸ್ಟೆಪ್ಸ್!"
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Regression: predict x in 5 lines",
+   "caption": "The right equation: a one-second rule.",
+   "en": "But first you must choose the right equation. Choose wrong, and every line after it is wrong. I'll show you the one-second rule.",
+   "limit_s": 8.97,
+   "quiz_pause_after": null,
+   "kn": "ಆದ್ರೆ ಮೊದಲು ಸರಿಯಾದ ಈಕ್ವೇಶನ್ ಆರಿಸಬೇಕು. ತಪ್ಪು ಆರಿಸಿದ್ರೆ, ಆಮೇಲಿನ ಪ್ರತಿ ಲೈನ್ ತಪ್ಪು. ಅದಕ್ಕೆ ಒನ್ ಸೆಕೆಂಡ್ ರೂಲ್ ತೋರಿಸ್ತೀನಿ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: from means, σ and r.",
+   "en": "Here's how it comes. Five marks: means, standard deviations and r are given. Find the equation and estimate a value.",
+   "limit_s": 9.25,
+   "quiz_pause_after": null,
+   "kn": "ಹೀಗೆ ಬರುತ್ತೆ. 5 ಮಾರ್ಕ್ಸ್: ಮೀನ್ಸ್, ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್ಸ್, ಆರ್ ಕೊಟ್ಟಿರ್ತಾರೆ. ಈಕ್ವೇಶನ್ ಬರೆದು, ಒಂದು ವ್ಯಾಲ್ಯೂ ಎಸ್ಟಿಮೇಟ್ ಮಾಡಿ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: from totals (previous year).",
+   "en": "Five marks: only totals are given. Your previous year paper asked this one.",
+   "limit_s": 5.86,
+   "quiz_pause_after": null,
+   "kn": "5 ಮಾರ್ಕ್ಸ್: ಬರೀ ಟೋಟಲ್ಸ್ ಕೊಡ್ತಾರೆ. ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನಲ್ಲಿ ಇದೇ ಬಂತು."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "How it comes in the exam",
+   "caption": "10 marks: from raw data (previous year).",
+   "en": "Ten marks: raw x and y values, both equations. Also in your previous year paper.",
+   "limit_s": 6.14,
+   "quiz_pause_after": null,
+   "kn": "10 ಮಾರ್ಕ್ಸ್: ಎಕ್ಸ್, ವೈ ರಾ ಡೇಟಾ, ಎರಡೂ ಈಕ್ವೇಶನ್. ಇದೂ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನಲ್ಲಿ."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "How it comes in the exam",
+   "caption": "Extra practice first, then the previous year.",
+   "en": "Extra practice question first, slowly. Then both previous year questions.",
+   "limit_s": 5.69,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ ಮೊದಲು, ನಿಧಾನಕ್ಕೆ. ಆಮೇಲೆ ಪ್ರೀವಿಯಸ್ ಇಯರ್‌ನ ಎರಡೂ."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Means · coefficients · equation.",
+   "en": "Five steps. One: the means. Two: the regression coefficients, b x y and b y x. Three: the equation.",
+   "limit_s": 8.13,
+   "quiz_pause_after": null,
+   "kn": "5 ಸ್ಟೆಪ್ಸ್. 1: ಮೀನ್ಸ್. 2: ಕೋಎಫಿಶಿಯಂಟ್ಸ್, ಬಿ ಎಕ್ಸ್ ವೈ ಮತ್ತೆ ಬಿ ವೈ ಎಕ್ಸ್. 3: ಈಕ್ವೇಶನ್."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Simplify · estimate.",
+   "en": "Four: simplify it to x equals something plus something y. Five: put in the value and estimate.",
+   "limit_s": 8.1,
+   "quiz_pause_after": null,
+   "kn": "4: ಅದನ್ನ ಸಿಂಪ್ಲಿಫೈ ಮಾಡಿ, ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ ಏನೋ ಪ್ಲಸ್ ಏನೋ ವೈ ಅಂತ. 5: ವ್ಯಾಲ್ಯೂ ಹಾಕಿ, ಎಸ್ಟಿಮೇಟ್ ಮಾಡಿ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "From σ and r.",
+   "en": "The coefficients, when sigma and r are given: b x y is r into sigma x by sigma y. b y x is r into sigma y by sigma x.",
+   "limit_s": 14.1,
+   "quiz_pause_after": null,
+   "kn": "ಕೋಎಫಿಶಿಯಂಟ್ಸ್, ಸಿಗ್ಮಾ ಮತ್ತೆ ಆರ್ ಕೊಟ್ಟಾಗ. ಇಲ್ಲಿ ಸಿಗ್ಮಾ ಅಂದ್ರೆ ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್. ಬಿ ಎಕ್ಸ್ ವೈ ಈಕ್ವಲ್ಸ್ ಆರ್ ಇಂಟು ಸಿಗ್ಮಾ ಎಕ್ಸ್ ಬೈ ಸಿಗ್ಮಾ ವೈ. ಬಿ ವೈ ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ ಆರ್ ಇಂಟು ಸಿಗ್ಮಾ ವೈ ಬೈ ಸಿಗ್ಮಾ ಎಕ್ಸ್."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "From sums.",
+   "en": "When sums are given: b x y is sigma d x d y by sigma d y square. b y x is sigma d x d y by sigma d x square.",
+   "limit_s": 12.02,
+   "quiz_pause_after": null,
+   "kn": "ಸಮ್ಸ್ ಕೊಟ್ಟಾಗ. ಇಲ್ಲಿ ಸಿಗ್ಮಾ ಅಂದ್ರೆ ಟೋಟಲ್. ಬಿ ಎಕ್ಸ್ ವೈ, ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಡಿ ವೈ ಬೈ ಸಿಗ್ಮಾ ಡಿ ವೈ ಸ್ಕ್ವೇರ್. ಬಿ ವೈ ಎಕ್ಸ್, ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಡಿ ವೈ ಬೈ ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಸ್ಕ್ವೇರ್."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "The two equations.",
+   "en": "And the two equations. Screenshot this card!",
+   "limit_s": 3.41,
+   "quiz_pause_after": null,
+   "kn": "ಮತ್ತೆ ಎರಡು ಈಕ್ವೇಶನ್ಸ್. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಗೊಳ್ಳಿ!"
+  },
+  {
+   "id": "3-0",
+   "slide_title": "The one-second rule",
+   "caption": "Want x → x on y. Want y → y on x.",
+   "en": "Here's the one-second rule. Want x? Use x on y. Want y? Use y on x.",
+   "limit_s": 7.49,
+   "quiz_pause_after": null,
+   "kn": "ಇದೇ ಒನ್ ಸೆಕೆಂಡ್ ರೂಲ್. ಎಕ್ಸ್ ಬೇಕಾ? ಎಕ್ಸ್ ಆನ್ ವೈ ಯೂಸ್ ಮಾಡಿ. ವೈ ಬೇಕಾ? ವೈ ಆನ್ ಎಕ್ಸ್ ಯೂಸ್ ಮಾಡಿ."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "The one-second rule",
+   "caption": "What you want goes on the left.",
+   "en": "The one you want sits on the left side of the equation. That's it. One second, no confusion.",
+   "limit_s": 6.85,
+   "quiz_pause_after": null,
+   "kn": "ನಿಮಗೆ ಯಾವುದು ಬೇಕೋ, ಅದು ಈಕ್ವೇಶನ್‌ನ ಎಡಗಡೆ ಇರುತ್ತೆ. ಅಷ್ಟೇ. ಒಂದೇ ಸೆಕೆಂಡ್, ಕನ್ಫ್ಯೂಷನ್ ಇಲ್ಲ."
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "Extra practice question: estimate x when y = 50.",
+   "en": "Here's the extra practice question. No table at all. Just five numbers: x bar thirty-nine point five, y bar forty-seven point five, sigma x ten point eight, sigma y seventeen point eight, and r zero point seven five. Estimate x when y is fifty.",
+   "limit_s": 18.41,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್. ಟೇಬಲ್ ಇಲ್ಲ: ಎಕ್ಸ್ ಬಾರ್ 39 ಪಾಯಿಂಟ್ 5, ವೈ ಬಾರ್ 47 ಪಾಯಿಂಟ್ 5, ಸಿಗ್ಮಾ ಎಕ್ಸ್ 10 ಪಾಯಿಂಟ್ 8, ಸಿಗ್ಮಾ ವೈ 17 ಪಾಯಿಂಟ್ 8, ಆರ್ ಪಾಯಿಂಟ್ 7 5. ವೈ 50 ಆದ್ರೆ ಎಕ್ಸ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "4-1",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "THE TRAP: want x → use x on y.",
+   "en": "Now listen carefully. This is the trap. We want x, so x must be on the left. That's the regression of x on y. Pick y on x by mistake, and the whole answer goes wrong.",
+   "limit_s": 12.5,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಗಮನವಿಟ್ಟು ಕೇಳಿ. ಇದೇ ಟ್ರ್ಯಾಪ್. ನಮಗೆ ಎಕ್ಸ್ ಬೇಕು, ಅದಕ್ಕೆ ಎಕ್ಸ್ ಎಡಗಡೆ ಇರಬೇಕು. ಅಂದ್ರೆ ರಿಗ್ರೆಶನ್ ಆಫ್ ಎಕ್ಸ್ ಆನ್ ವೈ. ತಪ್ಪಾಗಿ ವೈ ಆನ್ ಎಕ್ಸ್ ತಗೊಂಡ್ರೆ, ಇಡೀ ಆನ್ಸರ್ ತಪ್ಪಾಗುತ್ತೆ."
+  },
+  {
+   "id": "4-2",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "bxy = r σx / σy = 0.455.",
+   "en": "Step two, the regression coefficient b x y. r into sigma x by sigma y. Zero point seven five into ten point eight, by seventeen point eight. Zero point four five five.",
+   "limit_s": 12.1,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 2, ಬಿ ಎಕ್ಸ್ ವೈ: ಆರ್ ಇಂಟು ಸಿಗ್ಮಾ ಎಕ್ಸ್ ಬೈ ಸಿಗ್ಮಾ ವೈ. ಪಾಯಿಂಟ್ 7 5 ಇಂಟು 10 ಪಾಯಿಂಟ್ 8, ಬೈ 17 ಪಾಯಿಂಟ್ 8. ಪಾಯಿಂಟ್ 4 5 5."
+  },
+  {
+   "id": "4-3",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "limit_s": 4.58,
+   "quiz_pause_after": null,
+   "kn": "ಇದು ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ, ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಮುಂದಿನದು ಇನ್ನೂ ಈಸಿ!"
+  },
+  {
+   "id": "4-4",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "x − 39.5 = 0.455 (y − 47.5).",
+   "en": "Step three, the equation. x minus x bar equals b x y into y minus y bar. Put the numbers in.",
+   "limit_s": 8.34,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 3, ಈಕ್ವೇಶನ್. ಎಕ್ಸ್ ಮೈನಸ್ ಎಕ್ಸ್ ಬಾರ್ ಈಕ್ವಲ್ಸ್ ಬಿ ಎಕ್ಸ್ ವೈ ಇಂಟು ವೈ ಮೈನಸ್ ವೈ ಬಾರ್. ಈಗ ನಂಬರ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "4-5",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "0.455 × 47.5 = 21.61.",
+   "en": "Open the bracket. Zero point four five five into forty-seven point five is twenty-one point six one. Then move thirty-nine point five to the right side.",
+   "limit_s": 10.86,
+   "quiz_pause_after": null,
+   "kn": "ಬ್ರಾಕೆಟ್ ಓಪನ್: ಪಾಯಿಂಟ್ 4 5 5 ಇಂಟು 47 ಪಾಯಿಂಟ್ 5, 21 ಪಾಯಿಂಟ್ 6 1. 39 ಪಾಯಿಂಟ್ 5 ಆ ಕಡೆ."
+  },
+  {
+   "id": "4-6",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "x = 0.455y + 17.89.",
+   "en": "x equals zero point four five five y, plus seventeen point eight nine. That's the regression equation. Box it!",
+   "limit_s": 9.38,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ ಪಾಯಿಂಟ್ 4 5 5 ವೈ ಪ್ಲಸ್ 17 ಪಾಯಿಂಟ್ 8 9. ಇದೇ ರಿಗ್ರೆಶನ್ ಈಕ್ವೇಶನ್. ಬಾಕ್ಸ್ ಮಾಡಿ!"
+  },
+  {
+   "id": "4-7",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "x = 22.75 + 17.89.",
+   "en": "Last step, the estimate. Put y equals fifty. Zero point four five five into fifty, twenty-two point seven five. Plus seventeen point eight nine.",
+   "limit_s": 10.98,
+   "quiz_pause_after": null,
+   "kn": "ಎಸ್ಟಿಮೇಟ್, ವೈ 50: ಪಾಯಿಂಟ್ 4 5 5 ಇಂಟು 50, 22 ಪಾಯಿಂಟ್ 7 5, ಪ್ಲಸ್ 17 ಪಾಯಿಂಟ್ 8 9."
+  },
+  {
+   "id": "4-8",
+   "slide_title": "Extra practice question · estimate x when y = 50",
+   "caption": "x = 40.64.",
+   "en": "x equals forty point six four. Five marks, in five lines. Box it, and the marks are in your pocket!",
+   "limit_s": 8.29,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ 40 ಪಾಯಿಂಟ್ 6 4. 5 ಮಾರ್ಕ್ಸ್, 5 ಲೈನ್. ಬಾಕ್ಸ್ ಮಾಡಿ, ಮಾರ್ಕ್ಸ್ ಜೇಬಲ್ಲಿ!"
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Done!",
+   "caption": "Now the previous year paper.",
+   "en": "Extra practice question, done! Now two questions from the previous year paper.",
+   "limit_s": 5.24,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ ಮುಗೀತು! ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನ ಎರಡು."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: x on y?",
+   "en": "Warm-up. b x y is one point five, x bar four, y bar two. Pause and write the equation of x on y.",
+   "limit_s": 8.88,
+   "quiz_pause_after": 6,
+   "kn": "ವಾರ್ಮಪ್: ಬಿ ಎಕ್ಸ್ ವೈ 1 ಪಾಯಿಂಟ್ 5, ಎಕ್ಸ್ ಬಾರ್ 4, ವೈ ಬಾರ್ 2. ಪಾಸ್ ಮಾಡಿ: ಎಕ್ಸ್ ಆನ್ ವೈ?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "x = 1.5y + 1.",
+   "en": "x minus four equals one point five into y minus two. So x equals one point five y plus one. Now the full question.",
+   "limit_s": 12.37,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್ ಮೈನಸ್ 4 ಈಕ್ವಲ್ಸ್ 1 ಪಾಯಿಂಟ್ 5 ಇಂಟು ವೈ ಮೈನಸ್ 2. ಅಂದ್ರೆ ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ 1 ಪಾಯಿಂಟ್ 5 ವೈ ಪ್ಲಸ್ 1. ಈಗ ಫುಲ್ ಪ್ರಶ್ನೆ."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Previous year paper · from totals, 5 marks",
+   "caption": "Previous year paper (Q.P. 54322): from totals, 5 marks.",
+   "en": "Previous year paper, Q P five four three two two, five marks. Here they give totals instead of the data: N twenty, the two means, sigma d x square, sigma d y square, and sigma d x d y. Find both equations, and x when y is seven.",
+   "limit_s": 19.57,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 2, 5 ಮಾರ್ಕ್ಸ್. ಇಲ್ಲಿ ಡೇಟಾ ಬದಲು ಟೋಟಲ್ಸ್: ಎನ್ 20, ಎರಡು ಮೀನ್ಸ್, ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಸ್ಕ್ವೇರ್, ಸಿಗ್ಮಾ ಡಿ ವೈ ಸ್ಕ್ವೇರ್, ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಡಿ ವೈ. ಎರಡೂ ಈಕ್ವೇಶನ್, ಮತ್ತೆ ವೈ 7 ಆದಾಗ ಎಕ್ಸ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Previous year paper · from totals, 5 marks",
+   "caption": "bxy = 1.5 · byx = 0.29.",
+   "en": "With totals, the coefficients come from sums. b x y is sigma d x d y by sigma d y square: four eighty by three twenty, one point five. b y x is four eighty by sixteen eighty: zero point two nine.",
+   "limit_s": 18.1,
+   "quiz_pause_after": null,
+   "kn": "ಟೋಟಲ್ಸ್ ಇದ್ದಾಗ, ಕೋಎಫಿಶಿಯಂಟ್ಸ್ ಸಮ್ಸ್ ಇಂದಾನೇ ಬರುತ್ತೆ. ಬಿ ಎಕ್ಸ್ ವೈ ಈಕ್ವಲ್ಸ್ ಸಿಗ್ಮಾ ಡಿ ಎಕ್ಸ್ ಡಿ ವೈ ಬೈ ಸಿಗ್ಮಾ ಡಿ ವೈ ಸ್ಕ್ವೇರ್: 480 ಬೈ 320, 1 ಪಾಯಿಂಟ್ 5. ಬಿ ವೈ ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ 480 ಬೈ 1680: ಪಾಯಿಂಟ್ 2 9."
+  },
+  {
+   "id": "7-2",
+   "slide_title": "Previous year paper · from totals, 5 marks",
+   "caption": "x = 1.5y + 1.",
+   "en": "x on y: x minus four equals one point five into y minus two. That's one point five y minus three. So x equals one point five y plus one.",
+   "limit_s": 12.18,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್ ಆನ್ ವೈ: ಎಕ್ಸ್ ಮೈನಸ್ 4 ಈಕ್ವಲ್ಸ್ 1 ಪಾಯಿಂಟ್ 5 ಇಂಟು ವೈ ಮೈನಸ್ 2. ಅಂದ್ರೆ 1 ಪಾಯಿಂಟ್ 5 ವೈ ಮೈನಸ್ 3. ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ 1 ಪಾಯಿಂಟ್ 5 ವೈ ಪ್ಲಸ್ 1."
+  },
+  {
+   "id": "7-3",
+   "slide_title": "Previous year paper · from totals, 5 marks",
+   "caption": "y = 0.29x + 0.84.",
+   "en": "y on x: y minus two equals zero point two nine into x minus four. So y equals zero point two nine x plus zero point eight four.",
+   "limit_s": 12.14,
+   "quiz_pause_after": null,
+   "kn": "ವೈ ಆನ್ ಎಕ್ಸ್: ವೈ ಮೈನಸ್ 2 ಈಕ್ವಲ್ಸ್ ಪಾಯಿಂಟ್ 2 9 ಇಂಟು ಎಕ್ಸ್ ಮೈನಸ್ 4. ವೈ ಈಕ್ವಲ್ಸ್ ಪಾಯಿಂಟ್ 2 9 ಎಕ್ಸ್ ಪ್ಲಸ್ ಪಾಯಿಂಟ್ 8 4."
+  },
+  {
+   "id": "7-4",
+   "slide_title": "Previous year paper · from totals, 5 marks",
+   "caption": "x = 11.5.",
+   "en": "And x when y is seven? We want x, so the x on y equation. One point five into seven plus one: eleven point five. Done!",
+   "limit_s": 11.53,
+   "quiz_pause_after": null,
+   "kn": "ವೈ 7 ಆದಾಗ ಎಕ್ಸ್? ನಮಗೆ ಎಕ್ಸ್ ಬೇಕು, ಅದಕ್ಕೆ ಎಕ್ಸ್ ಆನ್ ವೈ ಈಕ್ವೇಶನ್. 1 ಪಾಯಿಂಟ್ 5 ಇಂಟು 7 ಪ್ಲಸ್ 1: 11 ಪಾಯಿಂಟ್ 5. ಮುಗೀತು!"
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Previous year paper (Q.P. 54322): two equations, 10 marks.",
+   "en": "And the ten-mark question from the previous year paper. Ten pairs of x and y. Obtain the two regression equations.",
+   "limit_s": 6.97,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನ 10 ಮಾರ್ಕ್ಸ್ ಪ್ರಶ್ನೆ. 10 ಜೋಡಿ ಎಕ್ಸ್, ವೈ. ಎರಡು ರಿಗ್ರೆಶನ್ ಈಕ್ವೇಶನ್."
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "x̄ = 32, ȳ = 37.",
+   "en": "Means first. Sigma x is three twenty, by ten, thirty-two. Sigma y is three seventy, by ten, thirty-seven. Whole numbers, lucky us!",
+   "limit_s": 10.94,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಮೀನ್ಸ್. ಸಿಗ್ಮಾ ಎಕ್ಸ್ 320, ಬೈ 10, 32. ಸಿಗ್ಮಾ ವೈ 370, ಬೈ 10, 37. ಡೆಸಿಮಲ್ ಇಲ್ಲ!"
+  },
+  {
+   "id": "8-2",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 1: copy x.",
+   "en": "Seven columns, one at a time. Copy x from the question: twenty-five, twenty-eight, up to thirty-two. Total three twenty.",
+   "limit_s": 9.38,
+   "quiz_pause_after": null,
+   "kn": "7 ಕಾಲಮ್, ಒಂದೊಂದೇ. ಪ್ರಶ್ನೆಯಿಂದ ಎಕ್ಸ್ ಕಾಪಿ ಮಾಡಿ: 25, 28, ಹೀಗೇ 32 ವರೆಗೆ. ಟೋಟಲ್ 320."
+  },
+  {
+   "id": "8-3",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 2: copy y.",
+   "en": "Copy y: forty-three, forty-six, up to twenty-nine. Total three seventy.",
+   "limit_s": 5.9,
+   "quiz_pause_after": null,
+   "kn": "ವೈ ಕಾಪಿ ಮಾಡಿ: 43, 46, ಹೀಗೇ 29 ವರೆಗೆ. ಟೋಟಲ್ 370."
+  },
+  {
+   "id": "8-4",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 3: dx = x − 32; Σdx = 0 ✓.",
+   "en": "d x is x minus thirty-two: minus seven, minus four, three, zero, minus one, four, minus three, six, two, zero. The total is zero: that's your check.",
+   "limit_s": 12.74,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ಎಕ್ಸ್, ಎಕ್ಸ್ ಮೈನಸ್ 32: ಮೈನಸ್ 7, ಮೈನಸ್ 4, 3, 0, ಮೈನಸ್ 1, 4, ಮೈನಸ್ 3, 6, 2, 0. ಟೋಟಲ್ 0, ಸರಿ."
+  },
+  {
+   "id": "8-5",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 4: dy = y − 37; Σdy = 0 ✓.",
+   "en": "d y is y minus thirty-seven: six, nine, twelve, four, minus one, minus five, minus six, minus seven, minus four, minus eight. Total zero again.",
+   "limit_s": 12.34,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ವೈ, ವೈ ಮೈನಸ್ 37: 6, 9, 12, 4, ಆಮೇಲೆ ಎಲ್ಲಾ ಮೈನಸ್: 1, 5, 6, 7, 4, 8. ಟೋಟಲ್ ಮತ್ತೆ 0."
+  },
+  {
+   "id": "8-6",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 5: dx²; Σ = 140.",
+   "en": "d x square: forty-nine, sixteen, nine, and so on. Total one forty.",
+   "limit_s": 6.14,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ಎಕ್ಸ್ ಸ್ಕ್ವೇರ್ 49, 16, 9, ಟೋಟಲ್ 140."
+  },
+  {
+   "id": "8-7",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 6: dy²; Σ = 468.",
+   "en": "d y square: thirty-six, eighty-one, and so on. Total four sixty-eight.",
+   "limit_s": 6.78,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ವೈ ಸ್ಕ್ವೇರ್: 6 ಸ್ಕ್ವೇರ್ 36, 9 ಸ್ಕ್ವೇರ್ 81, ಹೀಗೇ. ಟೋಟಲ್ 468."
+  },
+  {
+   "id": "8-8",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Column 7: dxdy; Σ = −93.",
+   "en": "d x d y. Careful with the signs: plus into minus is minus. Total: minus ninety-three.",
+   "limit_s": 7.7,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ಎಕ್ಸ್ ಡಿ ವೈ. ಸೈನ್ ಹುಷಾರು: ಪ್ಲಸ್ ಇಂಟು ಮೈನಸ್, ಮೈನಸ್. ಟೋಟಲ್ ಮೈನಸ್ 93."
+  },
+  {
+   "id": "8-9",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "Pause: find byx.",
+   "en": "Your turn. Pause, and find b y x.",
+   "limit_s": 4.17,
+   "quiz_pause_after": 6,
+   "kn": "ನಿಮ್ಮ ಸರದಿ. ವಿಡಿಯೋ ಪಾಸ್ ಮಾಡಿ: ಬಿ ವೈ ಎಕ್ಸ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "8-10",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "byx = −0.6643.",
+   "en": "Minus ninety-three by one forty: minus zero point six six four three. The minus sign stays!",
+   "limit_s": 6.54,
+   "quiz_pause_after": null,
+   "kn": "ಮೈನಸ್ 93 ಬೈ 140: ಮೈನಸ್ ಪಾಯಿಂಟ್ 6 6 4 3. ಮೈನಸ್ ಇರಲಿ!"
+  },
+  {
+   "id": "8-11",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "byx = −0.6643 · bxy = −0.1987.",
+   "en": "Write both coefficients. b y x, minus zero point six six four three. b x y, minus ninety-three by four sixty-eight, minus zero point one nine eight seven.",
+   "limit_s": 14.3,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡೂ ಕೋಎಫಿಶಿಯಂಟ್ಸ್ ಬರೀರಿ. ಬಿ ವೈ ಎಕ್ಸ್, ಮೈನಸ್ ಪಾಯಿಂಟ್ 6 6 4 3. ಬಿ ಎಕ್ಸ್ ವೈ, ಮೈನಸ್ 93 ಬೈ 468, ಅಂದ್ರೆ ಮೈನಸ್ ಪಾಯಿಂಟ್ 1 9 8 7."
+  },
+  {
+   "id": "8-12",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "y = −0.66x + 58.26.",
+   "en": "y on x: y minus thirty-seven equals minus zero point six six four three into x minus thirty-two. Open the bracket and move thirty-seven across. y equals minus zero point six six x, plus fifty-eight point two six.",
+   "limit_s": 17.82,
+   "quiz_pause_after": null,
+   "kn": "ವೈ ಆನ್ ಎಕ್ಸ್: ವೈ ಮೈನಸ್ 37 ಈಕ್ವಲ್ಸ್ ಮೈನಸ್ ಪಾಯಿಂಟ್ 6 6 4 3 ಇಂಟು ಎಕ್ಸ್ ಮೈನಸ್ 32. ಬ್ರಾಕೆಟ್ ಓಪನ್ ಮಾಡಿ, 37 ಆ ಕಡೆ. ವೈ ಈಕ್ವಲ್ಸ್ ಮೈನಸ್ ಪಾಯಿಂಟ್ 6 6 ಎಕ್ಸ್, ಪ್ಲಸ್ 58 ಪಾಯಿಂಟ್ 2 6."
+  },
+  {
+   "id": "8-13",
+   "slide_title": "Previous year paper · two equations, 10 marks",
+   "caption": "x = −0.20y + 39.35.",
+   "en": "x on y, the same way. x equals minus zero point two zero y, plus thirty-nine point three five. Both equations, boxed. Ten marks!",
+   "limit_s": 10.93,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್ ಆನ್ ವೈ, ಹಾಗೇ. ಎಕ್ಸ್ ಈಕ್ವಲ್ಸ್ ಮೈನಸ್ ಪಾಯಿಂಟ್ 2 0 ವೈ, ಪ್ಲಸ್ 39 ಪಾಯಿಂಟ್ 3 5. ಎರಡೂ ಈಕ್ವೇಶನ್ ಬಾಕ್ಸ್. 10 ಮಾರ್ಕ್ಸ್!"
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: which equation?",
+   "en": "Quick check! You must estimate y when x is ten. Pause: which equation?",
+   "limit_s": 6.04,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್! ಎಕ್ಸ್ 10 ಆದಾಗ ವೈ ಎಸ್ಟಿಮೇಟ್ ಬೇಕು. ಪಾಸ್ ಮಾಡಿ: ಯಾವ ಈಕ್ವೇಶನ್?"
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Quick check",
+   "caption": "y on x.",
+   "en": "Y on x. You want y, so y goes on the left. The one-second rule!",
+   "limit_s": 7.69,
+   "quiz_pause_after": null,
+   "kn": "ವೈ ಆನ್ ಎಕ್ಸ್, ಬಿ ವೈ ಎಕ್ಸ್ ಜೊತೆ. ನಿಮಗೆ ವೈ ಬೇಕು, ಅದಕ್ಕೆ ವೈ ಎಡಗಡೆ ಇರುತ್ತೆ. ಅದೇ ಒನ್ ಸೆಕೆಂಡ್ ರೂಲ್!"
+  },
+  {
+   "id": "10-0",
+   "slide_title": "The traps that cost marks",
+   "caption": "Want x: x on y.",
+   "en": "The traps. One, the big one: the wrong equation. Want x, x on y. Want y, y on x.",
+   "limit_s": 9.01,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟ್ರ್ಯಾಪ್ಸ್. 1, ದೊಡ್ಡದು: ತಪ್ಪು ಈಕ್ವೇಶನ್. ಎಕ್ಸ್ ಬೇಕಾ, ಎಕ್ಸ್ ಆನ್ ವೈ. ವೈ ಬೇಕಾ, ವೈ ಆನ್ ಎಕ್ಸ್."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "The traps that cost marks",
+   "caption": "bxy = r σx / σy.",
+   "en": "Two: in b x y, sigma x goes on top. r into sigma x by sigma y.",
+   "limit_s": 7.42,
+   "quiz_pause_after": null,
+   "kn": "2: ಬಿ ಎಕ್ಸ್ ವೈ ಫಾರ್ಮುಲಾದಲ್ಲಿ, ಸಿಗ್ಮಾ ಎಕ್ಸ್ ಮೇಲೆ. ಆರ್ ಇಂಟು ಸಿಗ್ಮಾ ಎಕ್ಸ್ ಬೈ ಸಿಗ್ಮಾ ವೈ."
+  },
+  {
+   "id": "10-2",
+   "slide_title": "The traps that cost marks",
+   "caption": "bxy = Σdxdy / Σdy².",
+   "en": "Three: from sums, b x y divides by sigma d y square.",
+   "limit_s": 8.74,
+   "quiz_pause_after": null,
+   "kn": "3: ಸಮ್ಸ್‌ನಿಂದ, ಬಿ ಎಕ್ಸ್ ವೈ ಗೆ ಸಿಗ್ಮಾ ಡಿ ವೈ ಸ್ಕ್ವೇರ್ ಇಂದ ಭಾಗಿಸಿ."
+  },
+  {
+   "id": "10-3",
+   "slide_title": "The traps that cost marks",
+   "caption": "Signs in the bracket.",
+   "en": "Four: minus signs when you open the bracket.",
+   "limit_s": 3.7,
+   "quiz_pause_after": null,
+   "kn": "4: ಬ್ರಾಕೆಟ್ ಓಪನ್ ಮಾಡುವಾಗ, ಮೈನಸ್ ಸೈನ್ ಹುಷಾರು."
+  },
+  {
+   "id": "10-4",
+   "slide_title": "The traps that cost marks",
+   "caption": "Finish the estimate.",
+   "en": "Five: if they ask for an estimate, finish it. The equation alone is not the answer.",
+   "limit_s": 5.9,
+   "quiz_pause_after": null,
+   "kn": "5: ಎಸ್ಟಿಮೇಟ್ ಕೇಳಿದ್ರೆ, ಅದನ್ನೂ ಮುಗಿಸಿ. ಬರೀ ಈಕ್ವೇಶನ್ ಆನ್ಸರ್ ಅಲ್ಲ."
+  },
+  {
+   "id": "10-5",
+   "slide_title": "The traps that cost marks",
+   "caption": "Means · b · equation · simplify · estimate.",
+   "en": "Checklist: means, coefficients, equation, simplify, estimate, and box it.",
+   "limit_s": 5.97,
+   "quiz_pause_after": null,
+   "kn": "ಚೆಕ್‌ಲಿಸ್ಟ್: ಮೀನ್ಸ್, ಕೋಎಫಿಶಿಯಂಟ್ಸ್, ಈಕ್ವೇಶನ್, ಸಿಂಪ್ಲಿಫೈ, ಎಸ್ಟಿಮೇಟ್, ಆಮೇಲೆ ಬಾಕ್ಸ್."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Five steps + the one-second rule.",
+   "en": "Fifteen-second recap. Means, coefficients, equation, simplify, estimate. And the one-second rule: what you want goes on the left.",
+   "limit_s": 9.81,
+   "quiz_pause_after": null,
+   "kn": "15 ಸೆಕೆಂಡ್ ರಿಕ್ಯಾಪ್. ಮೀನ್ಸ್, ಕೋಎಫಿಶಿಯಂಟ್ಸ್, ಈಕ್ವೇಶನ್, ಸಿಂಪ್ಲಿಫೈ, ಎಸ್ಟಿಮೇಟ್. ಮತ್ತೆ ಒನ್ ಸೆಕೆಂಡ್ ರೂಲ್: ಯಾವುದು ಬೇಕೋ, ಅದು ಎಡಗಡೆ."
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Next: GM and HM with logs.",
+   "en": "Next video: geometric mean and harmonic mean, using log tables. See you there!",
+   "limit_s": 7.55,
+   "quiz_pause_after": null,
+   "kn": "ಮುಂದಿನ ವಿಡಿಯೋ: ಜಿಯೋಮೆಟ್ರಿಕ್ ಮೀನ್ ಮತ್ತೆ ಹಾರ್ಮೋನಿಕ್ ಮೀನ್, ಲಾಗ್ ಟೇಬಲ್ಸ್ ಯೂಸ್ ಮಾಡಿ. ಅಲ್ಲಿ ಸಿಗೋಣ!"
+  }
+ ]
+}

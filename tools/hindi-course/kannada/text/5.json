@@ -1,0 +1,474 @@
+{
+ "video": "business-statistics-5-gm-hm-logs",
+ "lesson_title": "Business Statistics · Geometric and Harmonic Mean (Logs)",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "GM and HM with log tables",
+   "caption": "GM and HM: five marks.",
+   "en": "Five ugly numbers. Find the geometric mean and the harmonic mean. Five marks.",
+   "limit_s": 6.33,
+   "quiz_pause_after": null,
+   "kn": "5 ಗಲೀಜು ನಂಬರ್ಸ್. ಜಿಯೋಮೆಟ್ರಿಕ್ ಮೀನ್, ಹಾರ್ಮೋನಿಕ್ ಮೀನ್ ಕಂಡುಹಿಡೀರಿ. 5 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "GM and HM with log tables",
+   "caption": "Log tables: simple addition.",
+   "en": "Log tables turn this into simple addition. By the end, you'll read a log table like a pro. No tension, only steps!",
+   "limit_s": 7.34,
+   "quiz_pause_after": null,
+   "kn": "ಲಾಗ್ ಟೇಬಲ್ ಇದ್ರೆ ಇದು ಬರೀ ಕೂಡಿಸೋ ಲೆಕ್ಕ. ಕೊನೆಗೆ ಲಾಗ್ ಟೇಬಲ್‌ನ ಪ್ರೋ ತರ ಓದ್ತೀರ. ಟೆನ್ಷನ್ ಬೇಡ, ಬರೀ ಸ್ಟೆಪ್ಸ್!"
+  },
+  {
+   "id": "0-2",
+   "slide_title": "GM and HM with log tables",
+   "caption": "A trap in the characteristic.",
+   "en": "But this last number, zero point zero zero zero eight six four, hides a trap in its characteristic. Stay with me, I'll show you.",
+   "limit_s": 10.13,
+   "quiz_pause_after": null,
+   "kn": "ಆದ್ರೆ ಕೊನೆ ನಂಬರ್ 0 ಪಾಯಿಂಟ್ 0 0 0 8 6 4, ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್‌ನಲ್ಲಿ ಟ್ರ್ಯಾಪ್ ಇದೆ. ತೋರಿಸ್ತೀನಿ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: GM and HM.",
+   "en": "Five marks: G M and H M, often with decimals like these.",
+   "limit_s": 4.73,
+   "quiz_pause_after": null,
+   "kn": "5 ಮಾರ್ಕ್ಸ್: ಜಿ ಎಮ್, ಎಚ್ ಎಮ್, ಜಾಸ್ತಿ ಸಲ ಇಂಥ ಡೆಸಿಮಲ್ಸ್ ಜೊತೆ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: GM (previous year paper).",
+   "en": "Five marks: your previous year paper asked the geometric mean using logs.",
+   "limit_s": 5.54,
+   "quiz_pause_after": null,
+   "kn": "5 ಮಾರ್ಕ್ಸ್: ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನಲ್ಲಿ ಲಾಗ್ ಬಳಸಿ ಜಿಯೋಮೆಟ್ರಿಕ್ ಮೀನ್ ಬಂತು."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "How it comes in the exam",
+   "caption": "2 marks: formula or definition.",
+   "en": "And two marks: the formula of G M, or the definition of H M.",
+   "limit_s": 5.54,
+   "quiz_pause_after": null,
+   "kn": "ಮತ್ತೆ 2 ಮಾರ್ಕ್ಸ್: ಜಿ ಎಮ್ ಫಾರ್ಮುಲಾ, ಇಲ್ಲಾಂದ್ರೆ ಎಚ್ ಎಮ್ ಡೆಫಿನಿಶನ್."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "How it comes in the exam",
+   "caption": "Log table first.",
+   "en": "First, how to read the log table. Then the extra practice question, then the previous year question.",
+   "limit_s": 6.37,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಲಾಗ್ ಟೇಬಲ್. ಆಮೇಲೆ ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್, ಆಮೇಲೆ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "The 5 steps (and 2 formulas)",
+   "caption": "Characteristic · mantissa · add.",
+   "en": "Five steps. One: the characteristic. Two: the mantissa from the log table. Three: add the logs.",
+   "limit_s": 8.57,
+   "quiz_pause_after": null,
+   "kn": "5 ಸ್ಟೆಪ್ಸ್. 1: ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್. 2: ಲಾಗ್ ಟೇಬಲ್‌ನಿಂದ ಮ್ಯಾಂಟಿಸಾ. 3: ಎಲ್ಲಾ ಲಾಗ್ ಕೂಡಿಸಿ."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "The 5 steps (and 2 formulas)",
+   "caption": "Antilog → GM · HM.",
+   "en": "Four: divide by n and take the antilog. That's G M. Five: H M, n by sigma one by x.",
+   "limit_s": 10.58,
+   "quiz_pause_after": null,
+   "kn": "4: ಎನ್‌ನಿಂದ ಭಾಗಿಸಿ, ಆಂಟಿಲಾಗ್ ತಗೊಳ್ಳಿ. ಅದೇ ಜಿ ಎಮ್. 5: ಎಚ್ ಎಮ್, ಎನ್ ಬೈ ಸಿಗ್ಮಾ 1 ಬೈ ಎಕ್ಸ್."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "The 5 steps (and 2 formulas)",
+   "caption": "GM formula.",
+   "en": "Two formulas. G M is the antilog of sigma log x by n.",
+   "limit_s": 7.06,
+   "quiz_pause_after": null,
+   "kn": "2 ಫಾರ್ಮುಲಾ. ಜಿ ಎಮ್ ಈಕ್ವಲ್ಸ್ ಆಂಟಿಲಾಗ್ ಆಫ್ ಸಿಗ್ಮಾ ಲಾಗ್ ಎಕ್ಸ್ ಬೈ ಎನ್."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "The 5 steps (and 2 formulas)",
+   "caption": "HM formula.",
+   "en": "H M is n by sigma one by x. Screenshot this card!",
+   "limit_s": 6.41,
+   "quiz_pause_after": null,
+   "kn": "ಎಚ್ ಎಮ್ ಈಕ್ವಲ್ಸ್ ಎನ್ ಬೈ ಸಿಗ್ಮಾ 1 ಬೈ ಎಕ್ಸ್. ಈ ಕಾರ್ಡ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಗೊಳ್ಳಿ!"
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "Reading log 3468.",
+   "en": "Let's read one log together: three four six eight.",
+   "limit_s": 3.61,
+   "quiz_pause_after": null,
+   "kn": "ಲಾಗ್ ಓದೋಣ: 3 4 6 8."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "Characteristic 3.",
+   "en": "Characteristic: four digits before the point, minus one. Three.",
+   "limit_s": 4.46,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್: 4 ಡಿಜಿಟ್ ಮೈನಸ್ 1, 3."
+  },
+  {
+   "id": "3-2",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "Row 34, column 6 → 5391.",
+   "en": "Mantissa: take the first two digits, three four, as the row. The third digit, six, is the column. The table says five three nine one.",
+   "limit_s": 11.14,
+   "quiz_pause_after": null,
+   "kn": "ಮ್ಯಾಂಟಿಸಾ: ಮೊದಲ ಎರಡು ಡಿಜಿಟ್, 3 4, ಅದು ರೋ. ಮೂರನೇ ಡಿಜಿಟ್, 6, ಅದು ಕಾಲಮ್. ಟೇಬಲ್‌ನಲ್ಲಿ ಸಿಗೋದು 5 3 9 1."
+  },
+  {
+   "id": "3-3",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "Mean difference 8 → +10 → 5401.",
+   "en": "The fourth digit, eight, goes to the mean difference columns on the right. Row three four, column eight: plus ten. Five three nine one plus ten, five four zero one.",
+   "limit_s": 13.18,
+   "quiz_pause_after": null,
+   "kn": "ನಾಲ್ಕನೇ ಡಿಜಿಟ್ 8, ಬಲದ ಮೀನ್ ಡಿಫರೆನ್ಸ್ ಕಾಲಮ್‌ಗೆ. ಅದೇ ರೋ, ಕಾಲಮ್ 8: ಪ್ಲಸ್ 10. 5 3 9 1 ಪ್ಲಸ್ 10, 5 4 0 1."
+  },
+  {
+   "id": "3-4",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "log 3468 = 3.5401.",
+   "en": "So log three four six eight is three point five four zero one. Characteristic, point, mantissa.",
+   "limit_s": 8.38,
+   "quiz_pause_after": null,
+   "kn": "ಅಂದ್ರೆ ಇದರ ಲಾಗ್, 3 ಪಾಯಿಂಟ್ 5 4 0 1. ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್, ಪಾಯಿಂಟ್, ಮ್ಯಾಂಟಿಸಾ."
+  },
+  {
+   "id": "3-5",
+   "slide_title": "Reading the log table: 3468",
+   "caption": "0.000864 → −4.",
+   "en": "And for a number like zero point zero zero zero eight six four: count the zeros right after the point, three, add one, and put a minus. Minus four.",
+   "limit_s": 11.97,
+   "quiz_pause_after": null,
+   "kn": "0 ಪಾಯಿಂಟ್ 0 0 0 8 6 4 ತರ ಇದ್ರೆ: ಪಾಯಿಂಟ್ ಆದ್ಮೇಲೆ ಜೀರೋ ಎಣಿಸಿ, 3. 1 ಸೇರಿಸಿ, ಮೈನಸ್ ಹಾಕಿ. ಮೈನಸ್ 4."
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Extra practice question: GM and HM, 5 marks.",
+   "en": "Here's the extra practice question. Find the harmonic mean and geometric mean of three thousand four hundred sixty-eight, six forty-eight point five, twenty-eight point eight four, zero point eight nine six four, and zero point zero zero zero eight six four.",
+   "limit_s": 15.69,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್: ಎಚ್ ಎಮ್, ಜಿ ಎಮ್ ಕಂಡುಹಿಡೀರಿ. 3468, 648 ಪಾಯಿಂಟ್ 5, 28 ಪಾಯಿಂಟ್ 8 4, ಹೀಗೇ, ಕೊನೆ 0 ಪಾಯಿಂಟ್ 0 0 0 8 6 4."
+  },
+  {
+   "id": "4-1",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Characteristic = digits before the point − 1.",
+   "en": "Step one for every number: the characteristic. Count the digits before the decimal point, and subtract one.",
+   "limit_s": 6.5,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 1, ಎಲ್ಲಕ್ಕೂ: ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್. ಪಾಯಿಂಟ್ ಮುಂಚೆ ಡಿಜಿಟ್ ಎಣಿಸಿ, 1 ಕಳೀರಿ."
+  },
+  {
+   "id": "4-2",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Column 1: copy x; n = 5.",
+   "en": "Three columns: x, log x, and one by x. First copy the x values from the question. Five values, so n is five.",
+   "limit_s": 9.9,
+   "quiz_pause_after": null,
+   "kn": "3 ಕಾಲಮ್: ಎಕ್ಸ್, ಲಾಗ್ ಎಕ್ಸ್, 1 ಬೈ ಎಕ್ಸ್. ಮೊದಲು ಪ್ರಶ್ನೆಯಿಂದ ಎಕ್ಸ್ ಕಾಪಿ ಮಾಡಿ. 5 ವ್ಯಾಲ್ಯೂಸ್, ಅದಕ್ಕೆ ಎನ್ ಈಕ್ವಲ್ಸ್ 5."
+  },
+  {
+   "id": "4-3",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "log column: 3.5401 · 2.8119 · 1.4600.",
+   "en": "Now the log column, top to bottom. Three four six eight: four digits, characteristic three, mantissa point five four zero one. Six forty-eight point five: characteristic two, point eight one one nine. Twenty-eight point eight four: characteristic one, point four six zero zero.",
+   "limit_s": 18.7,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಲಾಗ್ ಕಾಲಮ್. 3 4 6 8: 4 ಡಿಜಿಟ್, ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ 3, ಮ್ಯಾಂಟಿಸಾ ಪಾಯಿಂಟ್ 5 4 0 1. ಎರಡನೇದು 2 ಪಾಯಿಂಟ್ 8 1 1 9, ಮೂರನೇದು 1 ಪಾಯಿಂಟ್ 4 6 0 0."
+  },
+  {
+   "id": "4-4",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "0.8964 → −1 + 0.9525.",
+   "en": "Now the tricky ones. Zero point eight nine six four: nothing before the point, no zeros after it. Characteristic minus one. Mantissa point nine five two five. The mantissa is always positive!",
+   "limit_s": 12.94,
+   "quiz_pause_after": null,
+   "kn": "0 ಪಾಯಿಂಟ್ 8 9 6 4: ಪಾಯಿಂಟ್ ನಂತರ ಜೀರೋ ಇಲ್ಲ, ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ ಮೈನಸ್ 1. ಮ್ಯಾಂಟಿಸಾ 9 5 2 5, ಯಾವಾಗ್ಲೂ ಪಾಸಿಟಿವ್!"
+  },
+  {
+   "id": "4-5",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "THE TRAP: 0.000864 → characteristic −4.",
+   "en": "And here's the trap I promised. Zero point zero zero zero eight six four. Three zeros after the point, so the characteristic is minus four. Not minus three! Zeros plus one, with a minus sign.",
+   "limit_s": 15.18,
+   "quiz_pause_after": null,
+   "kn": "ಹೇಳಿದ್ದ ಟ್ರ್ಯಾಪ್: 0 ಪಾಯಿಂಟ್ 0 0 0 8 6 4. ಪಾಯಿಂಟ್ ಆದ್ಮೇಲೆ 3 ಜೀರೋ, ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ ಮೈನಸ್ 4. ಮೈನಸ್ 3 ಅಲ್ಲ! ಜೀರೋಸ್ ಪ್ಲಸ್ 1, ಮೈನಸ್ ಜೊತೆ."
+  },
+  {
+   "id": "4-6",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Σ log x = 1 + 3.7010 = 4.7010.",
+   "en": "Add the logs in two parts. Characteristics: three plus two plus one, minus one, minus four. That's one. Mantissae: three point seven zero one zero. Total: four point seven zero one zero.",
+   "limit_s": 12.82,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡು ಭಾಗದಲ್ಲಿ ಕೂಡಿಸಿ. ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ಸ್: 3 ಪ್ಲಸ್ 2 ಪ್ಲಸ್ 1 ಮೈನಸ್ 1 ಮೈನಸ್ 4, 1. ಮ್ಯಾಂಟಿಸಾ 3 ಪಾಯಿಂಟ್ 7 0 1 0. ಟೋಟಲ್ 4 ಪಾಯಿಂಟ್ 7 0 1 0."
+  },
+  {
+   "id": "4-7",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Σ log x = 4.7010.",
+   "en": "Write that total at the bottom of the log column.",
+   "limit_s": 2.86,
+   "quiz_pause_after": null,
+   "kn": "ಅದನ್ನ ಲಾಗ್ ಕಾಲಮ್ ಕೆಳಗೆ ಬರೀರಿ."
+  },
+  {
+   "id": "4-8",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Antilog 0.9402 → 8714.",
+   "en": "G M is the antilog of sigma log x by n. Four point seven zero one zero by five, zero point nine four zero two. In the antilog table: row point nine four, column zero, eight seven one zero. Mean difference two: plus four. Eight seven one four.",
+   "limit_s": 17.54,
+   "quiz_pause_after": null,
+   "kn": "ಟೋಟಲ್ ಬೈ 5, 0 ಪಾಯಿಂಟ್ 9 4 0 2. ಆಂಟಿಲಾಗ್: ರೋ ಪಾಯಿಂಟ್ 9 4, ಕಾಲಮ್ 0, 8 7 1 0. ಎಮ್ ಡಿ 2, ಪ್ಲಸ್ 4: 8 7 1 4."
+  },
+  {
+   "id": "4-9",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "GM = 8.714.",
+   "en": "Characteristic zero means one digit before the point. G M: eight point seven one four. Box it!",
+   "limit_s": 8.66,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ 0, ಪಾಯಿಂಟ್ ಮುಂಚೆ ಒಂದೇ ಡಿಜಿಟ್. ಜಿ ಎಮ್: 8 ಪಾಯಿಂಟ್ 7 1 4. ಬಾಕ್ಸ್ ಮಾಡಿ!"
+  },
+  {
+   "id": "4-10",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "limit_s": 3.78,
+   "quiz_pause_after": null,
+   "kn": "ಉಪಯೋಗ ಆದ್ರೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಮುಂದಿನದು ಇನ್ನೂ ಈಸಿ!"
+  },
+  {
+   "id": "4-11",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "Column 3: 1/x; Σ = 1158.559484.",
+   "en": "Now the third column, one by x, top to bottom: zero point zero zero zero two eight eight, zero point zero zero one five four two, and so on. Total: eleven fifty-eight point five five nine four eight four.",
+   "limit_s": 15.58,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಮೂರನೇ ಕಾಲಮ್, 1 ಬೈ ಎಕ್ಸ್, ಅಂದ್ರೆ ರೆಸಿಪ್ರೋಕಲ್: 0 ಪಾಯಿಂಟ್ 0 0 0 2 8 8, ಹೀಗೇ. ಟೋಟಲ್: 1158 ಪಾಯಿಂಟ್ 5 5 9 4 8 4."
+  },
+  {
+   "id": "4-12",
+   "slide_title": "Extra practice question · GM and HM",
+   "caption": "HM = 5 / 1158.559484 = 0.004316.",
+   "en": "H M is n by sigma one by x. The reciprocals are in the last column, and they add to eleven fifty-eight point five five nine four eight four. Five by that: zero point zero zero four three one six. Two answers, five marks!",
+   "limit_s": 18.85,
+   "quiz_pause_after": null,
+   "kn": "ಎಚ್ ಎಮ್, ಎನ್ ಬೈ ಸಿಗ್ಮಾ 1 ಬೈ ಎಕ್ಸ್. ಕೊನೆ ಕಾಲಮ್ ಟೋಟಲ್ 1158 ಪಾಯಿಂಟ್ 5 5 9 4 8 4. 5 ಬೈ ಅದು, 0 ಪಾಯಿಂಟ್ 0 0 4 3 1 6. 2 ಆನ್ಸರ್, 5 ಮಾರ್ಕ್ಸ್!"
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Done!",
+   "caption": "Now the previous year paper.",
+   "en": "Extra practice question, done! And you beat the trap. Now the previous year paper.",
+   "limit_s": 6.28,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ ಮುಗೀತು! ಟ್ರ್ಯಾಪ್‌ನೂ ಗೆದ್ರಿ. ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: characteristic of log 0.0567?",
+   "en": "Quick one. Pause: what is the characteristic of log zero point zero five six seven?",
+   "limit_s": 6.12,
+   "quiz_pause_after": 6,
+   "kn": "ಪಾಸ್: 0 ಪಾಯಿಂಟ್ 0 5 6 7 ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "−2.",
+   "en": "One zero after the point, plus one: minus two. You've got it!",
+   "limit_s": 5.53,
+   "quiz_pause_after": null,
+   "kn": "ಪಾಯಿಂಟ್ ಆದ್ಮೇಲೆ ಒಂದು ಜೀರೋ, ಪ್ಲಸ್ 1: ಮೈನಸ್ 2. ಬಂತಲ್ಲ, ಸೂಪರ್!"
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "Previous year paper (Q.P. 54322), 5 marks.",
+   "en": "Now the previous year paper, Q P five four three two two, five marks. Find the geometric mean of twenty, three fifty, four fifty, six hundred, eight sixty-one and nine fifty-eight.",
+   "limit_s": 13.45,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 2, 5 ಮಾರ್ಕ್ಸ್. ಜಿ ಎಮ್ ಕಂಡುಹಿಡೀರಿ: 20, 350, 450, 600, 861, 958."
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "Column 1: copy x; n = 6.",
+   "en": "Two columns. Copy x first: twenty, three fifty, four fifty, six hundred, eight sixty-one, nine fifty-eight. n is six.",
+   "limit_s": 8.98,
+   "quiz_pause_after": null,
+   "kn": "2 ಕಾಲಮ್. ಎಕ್ಸ್ ಕಾಪಿ ಮಾಡಿ: 20, 350, 450, 600, 861, 958. ಎನ್ 6."
+  },
+  {
+   "id": "7-2",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "20 → 1.3010 · 350 → 2.5441 · 450 → 2.6532.",
+   "en": "Then the log column. All whole numbers, so all characteristics are positive. Twenty: two digits, characteristic one, log one point three zero one zero. Three fifty: two point five four four one. Four fifty: two point six five three two.",
+   "limit_s": 16.5,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಲಾಗ್ ಕಾಲಮ್. 20: ಎರಡು ಡಿಜಿಟ್, 1 ಪಾಯಿಂಟ್ 3 0 1 0. 350, 2 ಪಾಯಿಂಟ್ 5 4 4 1. 450, 2 ಪಾಯಿಂಟ್ 6 5 3 2."
+  },
+  {
+   "id": "7-3",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "600 → 2.7782 · 861 → 2.9350 · 958 → 2.9814.",
+   "en": "Six hundred, two point seven seven eight two. Eight sixty-one, two point nine three five zero. Nine fifty-eight, two point nine eight one four.",
+   "limit_s": 10.42,
+   "quiz_pause_after": null,
+   "kn": "600, 2 ಪಾಯಿಂಟ್ 7 7 8 2. 861, 2 ಪಾಯಿಂಟ್ 9 3 5 0. 958, 2 ಪಾಯಿಂಟ್ 9 8 1 4."
+  },
+  {
+   "id": "7-4",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "Σ log x = 15.1929.",
+   "en": "Add them, and write the total at the bottom: fifteen point one nine two nine.",
+   "limit_s": 4.86,
+   "quiz_pause_after": null,
+   "kn": "ಕೆಳಗೆ ಟೋಟಲ್: 15 ಪಾಯಿಂಟ್ 1 9 2 9."
+  },
+  {
+   "id": "7-5",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "Pause: Σ log x / n?",
+   "en": "Your turn. Pause and divide by n.",
+   "limit_s": 2.37,
+   "quiz_pause_after": 6,
+   "kn": "ಪಾಸ್ ಮಾಡಿ, ಎನ್‌ನಿಂದ ಭಾಗಿಸಿ."
+  },
+  {
+   "id": "7-6",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "2.5322.",
+   "en": "Two point five three two two. Now the antilog.",
+   "limit_s": 3.34,
+   "quiz_pause_after": null,
+   "kn": "2 ಪಾಯಿಂಟ್ 5 3 2 2. ಈಗ ಆಂಟಿಲಾಗ್."
+  },
+  {
+   "id": "7-7",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "Antilog .5322 → 3406.",
+   "en": "Antilog of two point five three two two. Use only the mantissa in the table: row point five three, column two, three four zero four. Mean difference two: plus two. Three four zero six.",
+   "limit_s": 13.78,
+   "quiz_pause_after": null,
+   "kn": "2 ಪಾಯಿಂಟ್ 5 3 2 2 ರ ಆಂಟಿಲಾಗ್. ಟೇಬಲ್‌ನಲ್ಲಿ ಮ್ಯಾಂಟಿಸಾ ಮಾತ್ರ: ರೋ ಪಾಯಿಂಟ್ 5 3, ಕಾಲಮ್ 2: 3 4 0 4. ಮೀನ್ ಡಿಫರೆನ್ಸ್ 2, ಪ್ಲಸ್ 2: 3 4 0 6."
+  },
+  {
+   "id": "7-8",
+   "slide_title": "Previous year paper · GM by logs, 5 marks",
+   "caption": "GM = 340.6 (tables).",
+   "en": "Characteristic two means three digits before the point. G M: three forty point six. A calculator, keeping more decimals, gives about three forty point five. The tiny gap is only the rounding in four-figure tables.",
+   "limit_s": 16.37,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ 2, ಪಾಯಿಂಟ್ ಮುಂಚೆ 3 ಡಿಜಿಟ್. ಜಿ ಎಮ್: 340 ಪಾಯಿಂಟ್ 6. ಕ್ಯಾಲ್ಕುಲೇಟರ್ ಜಾಸ್ತಿ ಡೆಸಿಮಲ್ಸ್ ಇಟ್ಕೊಂಡು ಸುಮಾರು 340 ಪಾಯಿಂಟ್ 5 ಕೊಡುತ್ತೆ. ಈ ಸಣ್ಣ ಗ್ಯಾಪ್, 4 ಫಿಗರ್ ಟೇಬಲ್ ರೌಂಡಿಂಗ್ ಅಷ್ಟೇ."
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: GM?",
+   "en": "Quick check! Sigma log x is six, and n is three. Pause: what's the G M?",
+   "limit_s": 7.36,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್! ಸಿಗ್ಮಾ ಲಾಗ್ ಎಕ್ಸ್ 6, ಎನ್ 3. ವಿಡಿಯೋ ಪಾಸ್ ಮಾಡಿ: ಜಿ ಎಮ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Quick check",
+   "caption": "GM = 100.",
+   "en": "Six by three is two. Antilog of two is one hundred. Easy!",
+   "limit_s": 5.49,
+   "quiz_pause_after": null,
+   "kn": "6 ಬೈ 3, 2. ಆಂಟಿಲಾಗ್ ಆಫ್ 2, 100. ಈಸಿ!"
+  },
+  {
+   "id": "9-0",
+   "slide_title": "The traps that cost marks",
+   "caption": "0.000864 → −4.",
+   "en": "The traps. One, the one I promised: zero point zero zero zero eight six four has characteristic minus four. Zeros plus one.",
+   "limit_s": 10.69,
+   "quiz_pause_after": null,
+   "kn": "ಟ್ರ್ಯಾಪ್ 1: 0 ಪಾಯಿಂಟ್ 0 0 0 8 6 4, ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ ಮೈನಸ್ 4. ಜೀರೋಸ್ ಪ್ಲಸ್ 1."
+  },
+  {
+   "id": "9-1",
+   "slide_title": "The traps that cost marks",
+   "caption": "Mantissa: always positive.",
+   "en": "Two: the mantissa from the table is always positive.",
+   "limit_s": 4.58,
+   "quiz_pause_after": null,
+   "kn": "2: ಟೇಬಲ್‌ನಿಂದ ಬರೋ ಮ್ಯಾಂಟಿಸಾ ಯಾವಾಗ್ಲೂ ಪಾಸಿಟಿವ್."
+  },
+  {
+   "id": "9-2",
+   "slide_title": "The traps that cost marks",
+   "caption": "Add the two parts separately.",
+   "en": "Three: add characteristics and mantissae separately, then combine.",
+   "limit_s": 6.34,
+   "quiz_pause_after": null,
+   "kn": "3: ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ಸ್ ಬೇರೆ, ಮ್ಯಾಂಟಿಸಾ ಬೇರೆ ಕೂಡಿಸಿ, ಆಮೇಲೆ ಎರಡನ್ನೂ ಸೇರಿಸಿ."
+  },
+  {
+   "id": "9-3",
+   "slide_title": "The traps that cost marks",
+   "caption": "Mean difference for the 4th digit.",
+   "en": "Four: don't forget the mean difference for the fourth digit.",
+   "limit_s": 4.14,
+   "quiz_pause_after": null,
+   "kn": "4: ನಾಲ್ಕನೇ ಡಿಜಿಟ್‌ಗೆ ಮೀನ್ ಡಿಫರೆನ್ಸ್ ಮರೀಬೇಡಿ."
+  },
+  {
+   "id": "9-4",
+   "slide_title": "The traps that cost marks",
+   "caption": "Place the decimal point.",
+   "en": "Five: after the antilog, place the point. Characteristic plus one digits before it.",
+   "limit_s": 6.06,
+   "quiz_pause_after": null,
+   "kn": "5: ಆಂಟಿಲಾಗ್ ನಂತರ ಪಾಯಿಂಟ್ ಹಾಕಿ, ಮುಂಚೆ ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್ ಪ್ಲಸ್ 1 ಡಿಜಿಟ್."
+  },
+  {
+   "id": "9-5",
+   "slide_title": "The traps that cost marks",
+   "caption": "The checklist.",
+   "en": "Checklist: characteristic, mantissa, sigma log x, divide by n, antilog. And H M is n by sigma one by x.",
+   "limit_s": 10.01,
+   "quiz_pause_after": null,
+   "kn": "ಚೆಕ್‌ಲಿಸ್ಟ್: ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್, ಮ್ಯಾಂಟಿಸಾ, ಸಿಗ್ಮಾ ಲಾಗ್ ಎಕ್ಸ್, ಎನ್‌ನಿಂದ ಭಾಗಿಸಿ, ಆಂಟಿಲಾಗ್. ಎಚ್ ಎಮ್, ಎನ್ ಬೈ ಸಿಗ್ಮಾ 1 ಬೈ ಎಕ್ಸ್."
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Five steps: GM and HM.",
+   "en": "Fifteen-second recap. Characteristic, mantissa, add, divide by n, antilog. And H M is n by sigma one by x.",
+   "limit_s": 10.41,
+   "quiz_pause_after": null,
+   "kn": "15 ಸೆಕೆಂಡ್ ರೀಕ್ಯಾಪ್. ಕ್ಯಾರೆಕ್ಟರಿಸ್ಟಿಕ್, ಮ್ಯಾಂಟಿಸಾ, ಕೂಡಿಸಿ, ಎನ್‌ನಿಂದ ಭಾಗಿಸಿ, ಆಂಟಿಲಾಗ್. ಎಚ್ ಎಮ್, ಎನ್ ಬೈ ಸಿಗ್ಮಾ 1 ಬೈ ಎಕ್ಸ್."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Next: tables and diagrams.",
+   "en": "Next and last video: tables and diagrams. Tabulation and the percentage bar diagram. See you there!",
+   "limit_s": 8.01,
+   "quiz_pause_after": null,
+   "kn": "ಮುಂದಿನದು ಕೊನೆ ವಿಡಿಯೋ: ಟೇಬಲ್ಸ್ ಮತ್ತೆ ಡಯಾಗ್ರಾಮ್ಸ್. ಟ್ಯಾಬ್ಯುಲೇಶನ್, ಪರ್ಸೆಂಟೇಜ್ ಬಾರ್ ಡಯಾಗ್ರಾಮ್. ಅಲ್ಲಿ ಸಿಗೋಣ!"
+  }
+ ]
+}

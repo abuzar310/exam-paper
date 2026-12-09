@@ -1,0 +1,573 @@
+{
+ "video": "business-statistics-6-tables-diagrams",
+ "lesson_title": "Business Statistics · Tables and Diagrams",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Tables and diagrams: marks for drawing",
+   "caption": "A percentage bar diagram: ten marks.",
+   "en": "Two families, six items of expenditure. Show it as a percentage sub-divided bar diagram. Ten marks.",
+   "limit_s": 8.01,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡು ಫ್ಯಾಮಿಲಿ, ಆರು ಖರ್ಚಿನ ಐಟಮ್ಸ್. ಇದನ್ನ ಪರ್ಸೆಂಟೇಜ್ ಸಬ್-ಡಿವೈಡೆಡ್ ಬಾರ್ ಡಯಾಗ್ರಾಮ್ ಆಗಿ ತೋರಿಸಬೇಕು. 10 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Tables and diagrams: marks for drawing",
+   "caption": "Division and neat drawing.",
+   "en": "It's simple division and neat drawing, and I'll show you every line. No tension, only steps!",
+   "limit_s": 7.18,
+   "quiz_pause_after": null,
+   "kn": "ಇದು ಬರೀ ಸಿಂಪಲ್ ಡಿವಿಶನ್, ನೀಟಾಗಿ ಡ್ರಾಯಿಂಗ್. ಪ್ರತಿ ಲೈನ್ ತೋರಿಸ್ತೀನಿ. ಟೆನ್ಷನ್ ಬೇಡ, ಬರೀ ಸ್ಟೆಪ್ಸ್!"
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Tables and diagrams: marks for drawing",
+   "caption": "One rule makes or breaks it.",
+   "en": "But one rule makes or breaks this diagram. Get it wrong, and the picture tells a lie. I'll show you which.",
+   "limit_s": 7.33,
+   "quiz_pause_after": null,
+   "kn": "ಆದ್ರೆ ಒಂದು ರೂಲ್ ಮೇಲೆ ಈ ಡಯಾಗ್ರಾಮ್ ನಿಂತಿದೆ. ತಪ್ಪಾದ್ರೆ, ಪಿಕ್ಚರ್ ಸುಳ್ಳು ಹೇಳುತ್ತೆ. ಯಾವುದು ಅಂತ ತೋರಿಸ್ತೀನಿ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: tabulation.",
+   "en": "Five marks: tabulate some given information in a neat table.",
+   "limit_s": 4.37,
+   "quiz_pause_after": null,
+   "kn": "5 ಮಾರ್ಕ್ಸ್: ಕೊಟ್ಟಿರೋ ಮಾಹಿತಿನ ನೀಟ್ ಟೇಬಲ್‌ನಲ್ಲಿ ಹಾಕೋದು."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "How it comes in the exam",
+   "caption": "10 marks: percentage bars.",
+   "en": "Ten marks: a percentage sub-divided bar diagram.",
+   "limit_s": 3.94,
+   "quiz_pause_after": null,
+   "kn": "10 ಮಾರ್ಕ್ಸ್: ಪರ್ಸೆಂಟೇಜ್ ಸಬ್-ಡಿವೈಡೆಡ್ ಬಾರ್ಸ್."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "How it comes in the exam",
+   "caption": "Previous year: three questions of this type.",
+   "en": "And your previous year paper asked three of these, five marks each: a frequency distribution, a sub-divided bar diagram, and a blank table.",
+   "limit_s": 9.66,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್ ಇಂಥ ಮೂರು ಕೇಳಿದೆ, ತಲಾ 5 ಮಾರ್ಕ್ಸ್: ಫ್ರೀಕ್ವೆನ್ಸಿ ಡಿಸ್ಟ್ರಿಬ್ಯೂಶನ್, ಸಬ್-ಡಿವೈಡೆಡ್ ಬಾರ್ ಡಯಾಗ್ರಾಮ್, ಬ್ಲ್ಯಾಂಕ್ ಟೇಬಲ್."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "How it comes in the exam",
+   "caption": "Extra practice first, then the previous year.",
+   "en": "Extra practice questions first, slowly. Then the previous year questions.",
+   "limit_s": 5.21,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ ನಿಧಾನಕ್ಕೆ, ಆಮೇಲೆ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "The 5 steps (for tables and diagrams)",
+   "caption": "Read · work out · frame.",
+   "en": "Five steps. One: read what's given. Two: work out the missing figures, or the percentages. Three: draw the frame.",
+   "limit_s": 7.61,
+   "quiz_pause_after": null,
+   "kn": "ಐದು ಸ್ಟೆಪ್ಸ್. ಒಂದು: ಕೊಟ್ಟಿದ್ದು ಓದಿ. ಎರಡು: ಮಿಸ್ಸಿಂಗ್ ಫಿಗರ್ಸ್, ಇಲ್ಲ ಪರ್ಸೆಂಟೇಜ್ ವರ್ಕ್ ಔಟ್. ಮೂರು: ಫ್ರೇಮ್ ಬರೀರಿ."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "The 5 steps (for tables and diagrams)",
+   "caption": "Fill · finish.",
+   "en": "Four: fill it in. Five: finish it, with totals, source and index.",
+   "limit_s": 6.74,
+   "quiz_pause_after": null,
+   "kn": "ನಾಲ್ಕು: ಫಿಲ್ ಮಾಡಿ. ಐದು: ಫಿನಿಶ್ ಮಾಡಿ, ಟೋಟಲ್, ಸೋರ್ಸ್, ಇಂಡೆಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "The 5 steps (for tables and diagrams)",
+   "caption": "Percentage.",
+   "en": "One formula: percent is item by total, into hundred.",
+   "limit_s": 4.3,
+   "quiz_pause_after": null,
+   "kn": "ಒಂದೇ ಫಾರ್ಮುಲಾ: ಪರ್ಸೆಂಟ್, ಐಟಮ್ ಬೈ ಟೋಟಲ್, ಇಂಟು 100."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "The 5 steps (for tables and diagrams)",
+   "caption": "Five parts of a table.",
+   "en": "A table has five parts: title, captions, stub, body and source.",
+   "limit_s": 6.18,
+   "quiz_pause_after": null,
+   "kn": "ಟೇಬಲ್‌ಗೆ 5 ಪಾರ್ಟ್ಸ್: ಟೈಟಲ್, ಕ್ಯಾಪ್ಶನ್ಸ್, ಸ್ಟಬ್, ಬಾಡಿ, ಮತ್ತೆ ಸೋರ್ಸ್."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "The 5 steps (for tables and diagrams)",
+   "caption": "Title · scale · index.",
+   "en": "And a diagram needs a title, a scale, and an index. Screenshot this card!",
+   "limit_s": 6.21,
+   "quiz_pause_after": null,
+   "kn": "ಡಯಾಗ್ರಾಮ್‌ಗೆ ಟೈಟಲ್, ಸ್ಕೇಲ್, ಇಂಡೆಕ್ಸ್ ಬೇಕು. ಈ ಕಾರ್ಡ್‌ನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಗೊಳ್ಳಿ!"
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Extra practice question 1: tabulation, 5 marks.",
+   "en": "Extra practice question one, five marks. In a school there are one hundred forty-seven students. Eighty-four are male, and fifty-six of them write with the right hand. Fifteen female students write with the left hand. Tabulate it.",
+   "limit_s": 13.37,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 1, 5 ಮಾರ್ಕ್ಸ್. ಸ್ಕೂಲ್‌ನಲ್ಲಿ 147 ಸ್ಟೂಡೆಂಟ್ಸ್. 84 ಮೇಲ್, ಇವರಲ್ಲಿ 56 ಬಲಗೈಲಿ ಬರೀತಾರೆ. 15 ಫೀಮೇಲ್ ಎಡಗೈಲಿ. ಟೇಬಲ್ ಮಾಡಿ."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Missing figures: 28 · 63 · 48.",
+   "en": "First, find the missing figures. Male left-hand: eighty-four minus fifty-six, twenty-eight. Female students: one forty-seven minus eighty-four, sixty-three. Female right-hand: sixty-three minus fifteen, forty-eight.",
+   "limit_s": 13.98,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಮಿಸ್ಸಿಂಗ್ ಫಿಗರ್ಸ್ ಹುಡುಕಿ. ಮೇಲ್ ಲೆಫ್ಟ್ ಹ್ಯಾಂಡ್: 84 ಮೈನಸ್ 56, 28. ಫೀಮೇಲ್ ಟೋಟಲ್: 147 ಮೈನಸ್ 84, 63. ಫೀಮೇಲ್ ರೈಟ್ ಹ್ಯಾಂಡ್: 63 ಮೈನಸ್ 15, 48."
+  },
+  {
+   "id": "3-2",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Part 1: the title.",
+   "en": "Now the table. Part one, the title, with a table number. Say what, and classified by what: students according to sex and writing hand.",
+   "limit_s": 9.62,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟೇಬಲ್. ಪಾರ್ಟ್ 1, ಟೈಟಲ್, ಟೇಬಲ್ ನಂಬರ್ ಜೊತೆ. ಏನು, ಯಾವುದರ ಪ್ರಕಾರ ಅಂತ ಹೇಳಿ: ಸೆಕ್ಸ್ ಮತ್ತೆ ರೈಟಿಂಗ್ ಹ್ಯಾಂಡ್ ಪ್ರಕಾರ ಸ್ಟೂಡೆಂಟ್ಸ್."
+  },
+  {
+   "id": "3-3",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "The stub: male · female · total.",
+   "en": "Part two, the stub: the row headings, written down the left side. Sex: male, female, and total.",
+   "limit_s": 7.7,
+   "quiz_pause_after": null,
+   "kn": "ಪಾರ್ಟ್ 2, ಸ್ಟಬ್: ಅಂದ್ರೆ ರೋ ಹೆಡಿಂಗ್ಸ್, ಎಡಗಡೆ ಕೆಳಗೆ ಕೆಳಗೆ ಬರೆಯೋದು. ಸೆಕ್ಸ್: ಮೇಲ್, ಫೀಮೇಲ್, ಮತ್ತೆ ಟೋಟಲ್."
+  },
+  {
+   "id": "3-4",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Right-hand: 56 · 48 · 104.",
+   "en": "Part three, the captions and the body, column by column. Right-hand writers: fifty-six male, forty-eight female, total one hundred four.",
+   "limit_s": 9.02,
+   "quiz_pause_after": null,
+   "kn": "ಪಾರ್ಟ್ 3, ಕ್ಯಾಪ್ಶನ್ಸ್ ಮತ್ತೆ ಬಾಡಿ, ಒಂದೊಂದೇ ಕಾಲಮ್. ರೈಟ್ ಹ್ಯಾಂಡ್ ರೈಟರ್ಸ್: 56 ಮೇಲ್, 48 ಫೀಮೇಲ್, ಟೋಟಲ್ 104."
+  },
+  {
+   "id": "3-5",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Left-hand: 28 · 15 · 43.",
+   "en": "Left-hand writers: twenty-eight male, fifteen female, total forty-three.",
+   "limit_s": 6.06,
+   "quiz_pause_after": null,
+   "kn": "ಲೆಫ್ಟ್ ಹ್ಯಾಂಡ್ ರೈಟರ್ಸ್: 28 ಮೇಲ್, 15 ಫೀಮೇಲ್, ಟೋಟಲ್ 43."
+  },
+  {
+   "id": "3-6",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Total: 84 · 63 · 147 ✓.",
+   "en": "And the total column: eighty-four, sixty-three, and one hundred forty-seven. That matches the question. Your check!",
+   "limit_s": 8.22,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಟೋಟಲ್ ಕಾಲಮ್: 84, 63, ಮತ್ತೆ 147. ಇದು ಪ್ರಶ್ನೆಗೆ ಮ್ಯಾಚ್ ಆಗುತ್ತೆ. ಇದೇ ನಿಮ್ಮ ಚೆಕ್!"
+  },
+  {
+   "id": "3-7",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "Part 5: the source.",
+   "en": "And the last part, the source. Here: given data. Title, captions, stub, body, source. Five parts, five marks!",
+   "limit_s": 8.3,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆ ಪಾರ್ಟ್, ಸೋರ್ಸ್. ಇಲ್ಲಿ ಗಿವನ್ ಡೇಟಾ. ಟೈಟಲ್, ಕ್ಯಾಪ್ಶನ್ಸ್, ಸ್ಟಬ್, ಬಾಡಿ, ಸೋರ್ಸ್. 5 ಪಾರ್ಟ್, 5 ಮಾರ್ಕ್ಸ್!"
+  },
+  {
+   "id": "3-8",
+   "slide_title": "Extra practice question 1 · tabulation",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "limit_s": 4.45,
+   "quiz_pause_after": null,
+   "kn": "ಹೆಲ್ಪ್ ಆದ್ರೆ, ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಮುಂದಿನದು ಇನ್ನೂ ಈಸಿ!"
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Done!",
+   "caption": "Now the diagram.",
+   "en": "Table, done! Five parts, five marks. Now the ten-mark diagram.",
+   "limit_s": 5.48,
+   "quiz_pause_after": null,
+   "kn": "ಟೇಬಲ್ ಡನ್! 5 ಪಾರ್ಟ್, 5 ಮಾರ್ಕ್ಸ್. ಈಗ 10 ಮಾರ್ಕ್ ಡಯಾಗ್ರಾಮ್."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Extra practice question 2: percentage bars, 10 marks.",
+   "en": "Extra practice question two, ten marks. Present the expenditure of two families by a percentage sub-divided bar diagram. Food, clothing, house rent, education, fuel and others.",
+   "limit_s": 11.85,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 2, 10 ಮಾರ್ಕ್ಸ್. ಎರಡು ಮನೆ ಖರ್ಚು, ಪರ್ಸೆಂಟೇಜ್ ಸಬ್-ಡಿವೈಡೆಡ್ ಬಾರ್ ಆಗಿ: ಫುಡ್, ಕ್ಲೋತಿಂಗ್, ಹೌಸ್ ರೆಂಟ್, ಎಜುಕೇಶನ್, ಫ್ಯೂಲ್, ಅದರ್ಸ್."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "% = item / total × 100.",
+   "en": "In a percentage diagram, every item becomes a percentage of its own family's total. Food for family A: fifteen hundred by five thousand, into hundred. Thirty percent.",
+   "limit_s": 11.14,
+   "quiz_pause_after": null,
+   "kn": "ಪರ್ಸೆಂಟೇಜ್ ಡಯಾಗ್ರಾಮ್‌ನಲ್ಲಿ, ಪ್ರತಿ ಐಟಮ್ ಅದರದೇ ಫ್ಯಾಮಿಲಿ ಟೋಟಲ್‌ನ ಪರ್ಸೆಂಟೇಜ್ ಆಗುತ್ತೆ. ಫ್ಯಾಮಿಲಿ ಎ ಫುಡ್: 1500 ಬೈ 5000, ಇಂಟು 100. 30 ಪರ್ಸೆಂಟ್."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 1: copy the items.",
+   "en": "Make a table, column by column. Copy the items first: food, clothing, house rent, education, fuel, others.",
+   "limit_s": 7.46,
+   "quiz_pause_after": null,
+   "kn": "ಟೇಬಲ್ ಮಾಡಿ, ಒಂದೊಂದೇ ಕಾಲಮ್. ಮೊದಲು ಐಟಮ್ಸ್ ಕಾಪಿ ಮಾಡಿ: ಫುಡ್, ಕ್ಲೋತಿಂಗ್, ಹೌಸ್ ರೆಂಟ್, ಎಜುಕೇಶನ್, ಫ್ಯೂಲ್, ಅದರ್ಸ್."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 2: A (Rs.); total 5,000.",
+   "en": "Family A's rupees from the question: fifteen hundred, seven fifty, six hundred, seven hundred, eight hundred, six fifty. Total five thousand.",
+   "limit_s": 8.34,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ಯಾಮಿಲಿ ಎ ರೂಪಾಯಿ, ಪ್ರಶ್ನೆಯಿಂದ: 1500, 750, 600, 700, 800, 650. ಟೋಟಲ್ 5000."
+  },
+  {
+   "id": "5-4",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 3: A %.",
+   "en": "A's percentages: thirty, fifteen, twelve, fourteen, sixteen, thirteen. Total one hundred.",
+   "limit_s": 7.14,
+   "quiz_pause_after": null,
+   "kn": "ಎ ಪರ್ಸೆಂಟೇಜ್: 30, 15, 12, 14, 16, 13. ಟೋಟಲ್ 100."
+  },
+  {
+   "id": "5-5",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 4: A cumulative %.",
+   "en": "A's cumulative percent: thirty, forty-five, fifty-seven, seventy-one, eighty-seven, one hundred.",
+   "limit_s": 7.7,
+   "quiz_pause_after": null,
+   "kn": "ಎ ಕ್ಯುಮುಲೇಟಿವ್ ಪರ್ಸೆಂಟ್, ರನ್ನಿಂಗ್ ಟೋಟಲ್: 30, 45, 57, 71, 87, 100."
+  },
+  {
+   "id": "5-6",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 5: B (Rs.); total 6,000.",
+   "en": "Family B's rupees: twenty-one hundred, twelve hundred, nine hundred, seven twenty, six hundred, four eighty. Total six thousand.",
+   "limit_s": 8.74,
+   "quiz_pause_after": null,
+   "kn": "ಬಿ: 2100, 1200, 900, 720, 600, 480. ಟೋಟಲ್ 6000"
+  },
+  {
+   "id": "5-7",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 6: B %.",
+   "en": "B's percentages: thirty-five, twenty, fifteen, twelve, ten, eight.",
+   "limit_s": 5.54,
+   "quiz_pause_after": null,
+   "kn": "ಬಿ ಪರ್ಸೆಂಟ್: 35, 20, 15, 12, 10, 8."
+  },
+  {
+   "id": "5-8",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Column 7: B cumulative % → 100 ✓.",
+   "en": "B's cumulative percent: thirty-five, fifty-five, seventy, eighty-two, ninety-two, one hundred. Both cumulative columns end at exactly one hundred. If not, check your division.",
+   "limit_s": 13.82,
+   "quiz_pause_after": null,
+   "kn": "ಬಿ ಕ್ಯುಮುಲೇಟಿವ್ ಪರ್ಸೆಂಟ್: 35, 55, 70, 82, 92, 100. ಎರಡೂ ಕ್ಯುಮುಲೇಟಿವ್ ಕಾಲಮ್ ಕರೆಕ್ಟಾಗಿ 100 ಗೆ ಮುಗಿಯಬೇಕು. ಇಲ್ಲಾಂದ್ರೆ, ನಿಮ್ಮ ಡಿವಿಶನ್ ಚೆಕ್ ಮಾಡಿ."
+  },
+  {
+   "id": "5-9",
+   "slide_title": "Extra practice question 2 · percentages",
+   "caption": "Both bars = 100.",
+   "en": "And now the key idea. Both bars are the same height: one hundred. We divide each bar at its cumulative percentages.",
+   "limit_s": 9.13,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಮುಖ್ಯವಾದ ಐಡಿಯಾ. ಎರಡೂ ಬಾರ್ ಒಂದೇ ಹೈಟ್: 100. ಪ್ರತಿ ಬಾರ್ ಅನ್ನ ಅದರ ಕ್ಯುಮುಲೇಟಿವ್ ಪರ್ಸೆಂಟೇಜ್‌ನಲ್ಲಿ ಡಿವೈಡ್ ಮಾಡ್ತೀವಿ."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Extra practice question 2 · the diagram",
+   "caption": "THE RULE: both bars = 100.",
+   "en": "Draw the axes. Percentage up the side, zero to hundred. And here is the rule that makes or breaks it: both bars are the same height, one hundred. Not five thousand and six thousand!",
+   "limit_s": 12.73,
+   "quiz_pause_after": null,
+   "kn": "ಆಕ್ಸಿಸ್ ಬರೆಯಿರಿ. ಸೈಡ್‌ನಲ್ಲಿ ಮೇಲಕ್ಕೆ ಪರ್ಸೆಂಟೇಜ್, 0 ರಿಂದ 100. ಈಗ ಆ ರೂಲ್, ಸರಿ ಮಾಡೋದೂ ಇದೇ, ಹಾಳು ಮಾಡೋದೂ ಇದೇ: ಎರಡೂ ಬಾರ್ ಒಂದೇ ಹೈಟ್, 100. 5000, 6000 ಅಲ್ಲ!"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Extra practice question 2 · the diagram",
+   "caption": "Family A: 30 · 45 · 57 · 71 · 87 · 100.",
+   "en": "Family A. Mark thirty for food, forty-five for clothing, fifty-seven, seventy-one, eighty-seven, and one hundred. Shade each part.",
+   "limit_s": 9.94,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ಯಾಮಿಲಿ ಎ. ಫುಡ್‌ಗೆ 30 ಮಾರ್ಕ್ ಮಾಡಿ, ಕ್ಲೋತಿಂಗ್‌ಗೆ 45, ಆಮೇಲೆ 57, 71, 87, 100. ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಶೇಡ್ ಮಾಡಿ."
+  },
+  {
+   "id": "6-2",
+   "slide_title": "Extra practice question 2 · the diagram",
+   "caption": "Family B: 35 · 55 · 70 · 82 · 92 · 100.",
+   "en": "Family B, the same way: thirty-five, fifty-five, seventy, eighty-two, ninety-two, one hundred. Same shade for the same item in both bars.",
+   "limit_s": 9.42,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ಯಾಮಿಲಿ ಬಿ, ಹೀಗೇ: 35, 55, 70, 82, 92, 100. ಎರಡೂ ಬಾರ್‌ನಲ್ಲಿ, ಒಂದೇ ಐಟಮ್‌ಗೆ ಒಂದೇ ಶೇಡ್."
+  },
+  {
+   "id": "6-3",
+   "slide_title": "Extra practice question 2 · the diagram",
+   "caption": "Add the index. Ten marks!",
+   "en": "Finish with the index: which shade is which item. Now the picture speaks: family B spends a bigger share on food, clothing and rent. Family A spends more on education, fuel and others. Ten marks!",
+   "limit_s": 14.81,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆಗೆ ಇಂಡೆಕ್ಸ್ ಹಾಕಿ: ಯಾವ ಶೇಡ್ ಯಾವ ಐಟಮ್ ಅಂತ. ಈಗ ಪಿಕ್ಚರ್ ಮಾತಾಡುತ್ತೆ: ಫುಡ್, ಕ್ಲೋತಿಂಗ್, ರೆಂಟ್‌ನಲ್ಲಿ ಫ್ಯಾಮಿಲಿ ಬಿ ಶೇರ್ ಜಾಸ್ತಿ. ಎಜುಕೇಶನ್, ಫ್ಯೂಲ್, ಅದರ್ಸ್‌ನಲ್ಲಿ ಫ್ಯಾಮಿಲಿ ಎ ಶೇರ್ ಜಾಸ್ತಿ. 10 ಮಾರ್ಕ್ಸ್!"
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Two down!",
+   "caption": "Now the previous year paper.",
+   "en": "Both extra practice questions, done! Now three quick ones from the previous year paper.",
+   "limit_s": 6.64,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡೂ ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ ಮುಗೀತು! ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನ ಮೂರು ಪ್ರಶ್ನೆ."
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: where does 10 go?",
+   "en": "Quick one before the next question. Classes zero to ten, ten to twenty. Pause: where does the value ten go?",
+   "limit_s": 7.36,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ಲಾಸ್ 0 ರಿಂದ 10, 10 ರಿಂದ 20. ಪಾಸ್ ಮಾಡಿ: 10 ಯಾವ ಕ್ಲಾಸ್‌ಗೆ?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Pause and try",
+   "caption": "10 → class 10–20.",
+   "en": "Ten to twenty. In these classes the upper limit is not included, so ten starts the next class. Let's use that now.",
+   "limit_s": 8.93,
+   "quiz_pause_after": null,
+   "kn": "10 ರಿಂದ 20. ಈ ಕ್ಲಾಸ್‌ಗಳಲ್ಲಿ ಅಪ್ಪರ್ ಲಿಮಿಟ್ ಸೇರಲ್ಲ, ಅದಕ್ಕೆ 10 ಇಂದ ಮುಂದಿನ ಕ್ಲಾಸ್ ಶುರು. ಈಗ ಇದನ್ನ ಯೂಸ್ ಮಾಡೋಣ."
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Previous year paper · frequency distribution, 5 marks",
+   "caption": "Previous year paper (Q.P. 54322): frequency distribution.",
+   "en": "Previous year paper, Q P five four three two two, five marks. Thirty marks scores. Make a frequency distribution with classes zero to ten, ten to twenty, and so on.",
+   "limit_s": 11.33,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 2, 5 ಮಾರ್ಕ್ಸ್. 30 ಸ್ಕೋರ್ಸ್. ಇದರ ಫ್ರೀಕ್ವೆನ್ಸಿ ಡಿಸ್ಟ್ರಿಬ್ಯೂಶನ್ ಮಾಡಿ."
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Previous year paper · frequency distribution, 5 marks",
+   "caption": "Column 1: the classes.",
+   "en": "Three columns: class, tally bars, frequency. Write the classes first: zero to ten, up to forty to fifty.",
+   "limit_s": 7.5,
+   "quiz_pause_after": null,
+   "kn": "ಮೂರು ಕಾಲಮ್: ಕ್ಲಾಸ್, ಟ್ಯಾಲಿ ಬಾರ್, ಫ್ರೀಕ್ವೆನ್ಸಿ. ಮೊದಲು 0 ರಿಂದ 10, 40 ರಿಂದ 50 ತನಕ."
+  },
+  {
+   "id": "9-2",
+   "slide_title": "Previous year paper · frequency distribution, 5 marks",
+   "caption": "Column 2: tally bars; every 5th stroke across.",
+   "en": "Now go through the numbers once, in order, and put one stroke against the right class for each number. Every fifth stroke cuts across the four.",
+   "limit_s": 9.66,
+   "quiz_pause_after": null,
+   "kn": "ನಂಬರ್ಸ್ ಒಂದೇ ಸಲ, ಆರ್ಡರ್‌ನಲ್ಲಿ ನೋಡಿ. ಒಂದೊಂದಕ್ಕೂ ಸರಿಯಾದ ಕ್ಲಾಸ್ ಮುಂದೆ ಒಂದು ಗೆರೆ. ಪ್ರತಿ 5ನೇ ಗೆರೆ 4 ಗೆರೆ ಮೇಲೆ ಅಡ್ಡ ಹೋಗುತ್ತೆ."
+  },
+  {
+   "id": "9-3",
+   "slide_title": "Previous year paper · frequency distribution, 5 marks",
+   "caption": "Column 3: frequency.",
+   "en": "Count the strokes in each class: four, eight, ten, four, four.",
+   "limit_s": 5.26,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲಾಸ್‌ನ ಗೆರೆ ಎಣಿಸಿ: 4, 8, 10, 4, 4."
+  },
+  {
+   "id": "9-4",
+   "slide_title": "Previous year paper · frequency distribution, 5 marks",
+   "caption": "Total = 30 ✓.",
+   "en": "Total: thirty. Exactly the number of values given. Your check!",
+   "limit_s": 5.41,
+   "quiz_pause_after": null,
+   "kn": "ಟೋಟಲ್: 30. ಕೊಟ್ಟಿರೋ ವ್ಯಾಲ್ಯೂಸ್ ಎಷ್ಟೋ ಅಷ್ಟೇ. ಇದೇ ನಿಮ್ಮ ಚೆಕ್!"
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Previous year paper · sub-divided bar diagram, 5 marks",
+   "caption": "Actual values: bar height = total.",
+   "en": "Next from the previous year paper: a sub-divided bar diagram of two family budgets. This time not percentages, actual rupees. So each bar is as tall as its family's total.",
+   "limit_s": 12.37,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನಿಂದ ಮುಂದಿನದು: ಎರಡು ಫ್ಯಾಮಿಲಿ ಬಜೆಟ್‌ನ ಸಬ್-ಡಿವೈಡೆಡ್ ಬಾರ್ ಡಯಾಗ್ರಾಮ್. ಈ ಸಲ ಪರ್ಸೆಂಟೇಜ್ ಅಲ್ಲ, ಆಕ್ಚುಯಲ್ ರೂಪಾಯಿ. ಅದಕ್ಕೆ ಪ್ರತಿ ಬಾರ್‌ನ ಹೈಟ್, ಫ್ಯಾಮಿಲಿ ಟೋಟಲ್‌ನಷ್ಟು."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Previous year paper · sub-divided bar diagram, 5 marks",
+   "caption": "Family A: 1,400 · 2,600 · 3,300 · 4,300 · 5,000.",
+   "en": "Family A: food fourteen hundred, then add house rent, twenty-six hundred, then thirty-three hundred, forty-three hundred, and five thousand at the top.",
+   "limit_s": 9.74,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ಯಾಮಿಲಿ ಎ: ಫುಡ್ 1400, ಹೌಸ್ ರೆಂಟ್ ಕೂಡಿಸಿ 2600, ಆಮೇಲೆ 3300, 4300, ಟಾಪ್‌ನಲ್ಲಿ 5000."
+  },
+  {
+   "id": "10-2",
+   "slide_title": "Previous year paper · sub-divided bar diagram, 5 marks",
+   "caption": "Family B's items add up to 7,400.",
+   "en": "Family B: sixteen hundred, thirty-two hundred, four thousand, five thousand, and seventy-four hundred. Careful: the paper prints the total as eight thousand, but the items add up to seven thousand four hundred. Always add them yourself.",
+   "limit_s": 14.98,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ಯಾಮಿಲಿ ಬಿ: 1600, 3200, 4000, 5000, 7400. ಹುಷಾರ್: ಪೇಪರ್‌ನಲ್ಲಿ ಟೋಟಲ್ 8000 ಅಂತ ಇದೆ, ಆದ್ರೆ ಕೂಡಿಸಿದ್ರೆ 7400. ಯಾವಾಗ್ಲೂ ನೀವೇ ಕೂಡಿಸಿ."
+  },
+  {
+   "id": "10-3",
+   "slide_title": "Previous year paper · sub-divided bar diagram, 5 marks",
+   "caption": "Index · title · scale.",
+   "en": "Index, title, scale. Done. Family B saves much more: twenty-four hundred against seven hundred.",
+   "limit_s": 7.49,
+   "quiz_pause_after": null,
+   "kn": "ಇಂಡೆಕ್ಸ್, ಟೈಟಲ್, ಸ್ಕೇಲ್. ಮುಗೀತು. ಬಿ ತುಂಬಾ ಜಾಸ್ತಿ ಸೇವ್ ಮಾಡುತ್ತೆ: 2400, ಎ ಬರೀ 700."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Previous year paper · blank table, 5 marks",
+   "caption": "Previous year paper (Q.P. 54322): a blank table.",
+   "en": "Last one from the previous year paper: a blank table. No numbers at all! Employees by sex, salary grade, and designation.",
+   "limit_s": 8.37,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನ ಕೊನೆ ಪ್ರಶ್ನೆ: ಬ್ಲ್ಯಾಂಕ್ ಟೇಬಲ್. ಒಂದೂ ನಂಬರ್ ಇಲ್ಲ! ಎಂಪ್ಲಾಯೀಸ್: ಸೆಕ್ಸ್, ಸ್ಯಾಲರಿ ಗ್ರೇಡ್, ಡೆಸಿಗ್ನೇಶನ್."
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Previous year paper · blank table, 5 marks",
+   "caption": "The title.",
+   "en": "Title first: employees according to designation, sex and salary grade.",
+   "limit_s": 4.78,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಟೈಟಲ್: ಡೆಸಿಗ್ನೇಶನ್, ಸೆಕ್ಸ್, ಸ್ಯಾಲರಿ ಗ್ರೇಡ್ ಪ್ರಕಾರ ಎಂಪ್ಲಾಯೀಸ್."
+  },
+  {
+   "id": "11-2",
+   "slide_title": "Previous year paper · blank table, 5 marks",
+   "caption": "The stub: the salary grades and a total row.",
+   "en": "The stub first, down the left side: the three salary grades, below three thousand, three to five thousand, five thousand and above, and a total row.",
+   "limit_s": 9.62,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಸ್ಟಬ್, ಎಡಗಡೆ ಕೆಳಗೆ: ಮೂರು ಸ್ಯಾಲರಿ ಗ್ರೇಡ್, 3000 ಕ್ಕಿಂತ ಕಮ್ಮಿ, 3000 ರಿಂದ 5000, 5000 ಇಂದ ಮೇಲೆ, ಆಮೇಲೆ ಒಂದು ಟೋಟಲ್ ರೋ."
+  },
+  {
+   "id": "11-3",
+   "slide_title": "Previous year paper · blank table, 5 marks",
+   "caption": "Captions: designation × sex. Body: blank.",
+   "en": "Then the captions across the top: each designation splits into male and female. Supervisor male, supervisor female, and so on, then a total column. Leave the body empty. It's a blank table!",
+   "limit_s": 13.02,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಟಾಪ್‌ನಲ್ಲಿ ಕ್ಯಾಪ್ಶನ್ಸ್: ಪ್ರತಿ ಡೆಸಿಗ್ನೇಶನ್, ಮೇಲ್, ಫೀಮೇಲ್ ಅಂತ ಎರಡಾಗುತ್ತೆ. ಸೂಪರ್‌ವೈಸರ್ ಮೇಲ್, ಸೂಪರ್‌ವೈಸರ್ ಫೀಮೇಲ್, ಹೀಗೇ, ಕೊನೆಗೆ ಒಂದು ಟೋಟಲ್ ಕಾಲಮ್. ಬಾಡಿ ಖಾಲಿ ಬಿಡಿ. ಇದು ಬ್ಲ್ಯಾಂಕ್ ಟೇಬಲ್!"
+  },
+  {
+   "id": "11-4",
+   "slide_title": "Previous year paper · blank table, 5 marks",
+   "caption": "Short forms · source · note.",
+   "en": "Explain the short forms, and leave space for source and note. Easiest five marks in the paper? Maybe!",
+   "limit_s": 7.21,
+   "quiz_pause_after": null,
+   "kn": "ಶಾರ್ಟ್ ಫಾರ್ಮ್ಸ್ ವಿವರಿಸಿ, ಸೋರ್ಸ್, ನೋಟ್‌ಗೆ ಜಾಗ ಬಿಡಿ. ಪೇಪರ್‌ನಲ್ಲೇ ಅತಿ ಸುಲಭದ 5 ಮಾರ್ಕ್ಸ್? ಇರಬಹುದು!"
+  },
+  {
+   "id": "12-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: what percent?",
+   "en": "Quick check! Nine hundred out of six thousand. Pause: what percent?",
+   "limit_s": 4.88,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್! 900 ಔಟ್ ಆಫ್ 6000. ಪಾಸ್: ಎಷ್ಟು ಪರ್ಸೆಂಟ್?"
+  },
+  {
+   "id": "12-1",
+   "slide_title": "Quick check",
+   "caption": "15%.",
+   "en": "Fifteen percent. That's house rent for family B. Well done!",
+   "limit_s": 6.25,
+   "quiz_pause_after": null,
+   "kn": "15 ಪರ್ಸೆಂಟ್. ಅದು ಫ್ಯಾಮಿಲಿ ಬಿ ಹೌಸ್ ರೆಂಟ್. ಭೇಷ್!"
+  },
+  {
+   "id": "13-0",
+   "slide_title": "The traps that cost marks",
+   "caption": "Both bars = 100.",
+   "en": "The traps. One, the rule I promised: in a percentage diagram, both bars are one hundred tall.",
+   "limit_s": 7.53,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟ್ರ್ಯಾಪ್ಸ್. 1, ಪ್ರಾಮಿಸ್ ಮಾಡಿದ್ದ ರೂಲ್: ಪರ್ಸೆಂಟೇಜ್ ಡಯಾಗ್ರಾಮ್‌ನಲ್ಲಿ, ಎರಡೂ ಬಾರ್ 100 ಹೈಟ್."
+  },
+  {
+   "id": "13-1",
+   "slide_title": "The traps that cost marks",
+   "caption": "Always the index.",
+   "en": "Two: always draw the index.",
+   "limit_s": 2.62,
+   "quiz_pause_after": null,
+   "kn": "2: ಯಾವಾಗ್ಲೂ ಇಂಡೆಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "13-2",
+   "slide_title": "The traps that cost marks",
+   "caption": "Title and source.",
+   "en": "Three: every table needs a title and a source.",
+   "limit_s": 4.38,
+   "quiz_pause_after": null,
+   "kn": "3: ಪ್ರತಿ ಟೇಬಲ್‌ಗೆ ಟೈಟಲ್ ಮತ್ತೆ ಸೋರ್ಸ್ ಬೇಕು."
+  },
+  {
+   "id": "13-3",
+   "slide_title": "The traps that cost marks",
+   "caption": "10 → 10–20.",
+   "en": "Four: a value equal to a class limit goes in the next class.",
+   "limit_s": 4.86,
+   "quiz_pause_after": null,
+   "kn": "4: ಕ್ಲಾಸ್ ಲಿಮಿಟ್‌ಗೆ ಸಮ ಇರೋ ವ್ಯಾಲ್ಯೂ ಮುಂದಿನ ಕ್ಲಾಸ್‌ಗೆ ಹೋಗುತ್ತೆ."
+  },
+  {
+   "id": "13-4",
+   "slide_title": "The traps that cost marks",
+   "caption": "Add the items yourself.",
+   "en": "Five: add the items yourself, and don't trust a printed total.",
+   "limit_s": 4.98,
+   "quiz_pause_after": null,
+   "kn": "5: ಐಟಮ್ಸ್ ನೀವೇ ಕೂಡಿಸಿ, ಪ್ರಿಂಟ್ ಆದ ಟೋಟಲ್ ನಂಬಬೇಡಿ."
+  },
+  {
+   "id": "13-5",
+   "slide_title": "The traps that cost marks",
+   "caption": "The checklist.",
+   "en": "Checklist: title, captions, stub, body, totals, source, and index.",
+   "limit_s": 8.61,
+   "quiz_pause_after": null,
+   "kn": "ಚೆಕ್‌ಲಿಸ್ಟ್: ಟೈಟಲ್, ಕ್ಯಾಪ್ಶನ್ಸ್, ಸ್ಟಬ್, ಬಾಡಿ, ಟೋಟಲ್ಸ್, ಸೋರ್ಸ್, ಮತ್ತೆ ಇಂಡೆಕ್ಸ್."
+  },
+  {
+   "id": "14-0",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Five steps: tables and diagrams.",
+   "en": "Fifteen-second recap. Read, work out, frame, fill, finish. And for percentage bars, both bars are one hundred.",
+   "limit_s": 8.21,
+   "quiz_pause_after": null,
+   "kn": "15 ಸೆಕೆಂಡ್ ರೀಕ್ಯಾಪ್. ಓದಿ, ವರ್ಕ್ ಔಟ್, ಫ್ರೇಮ್, ಫಿಲ್, ಫಿನಿಶ್. ಪರ್ಸೆಂಟೇಜ್ ಬಾರ್‌ನಲ್ಲಿ, ಎರಡೂ ಬಾರ್ 100."
+  },
+  {
+   "id": "14-1",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Series complete. All the best!",
+   "en": "That's the whole series: six videos, every problem type. Revise them once before the exam, and go get those marks. All the best!",
+   "limit_s": 8.89,
+   "quiz_pause_after": null,
+   "kn": "ಇದೇ ಪೂರ್ತಿ ಸೀರೀಸ್: 6 ವಿಡಿಯೋ, ಎಲ್ಲಾ ಟೈಪ್ ಪ್ರಾಬ್ಲಮ್. ಎಕ್ಸಾಮ್‌ಗೂ ಮುಂಚೆ ಒಂದ್ಸಲ ರಿವೈಸ್ ಮಾಡಿ, ಮಾರ್ಕ್ಸ್ ತಗೊಳ್ಳಿ. ಆಲ್ ದ ಬೆಸ್ಟ್!"
+  }
+ ]
+}

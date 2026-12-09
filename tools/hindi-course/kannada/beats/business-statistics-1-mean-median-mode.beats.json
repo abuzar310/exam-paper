@@ -1,0 +1,1123 @@
+{
+ "base": "business-statistics-1-mean-median-mode",
+ "module": "bs_mean_median_mode",
+ "duration": 718.6,
+ "main_end": 715.4,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Look at this table. One question, three answers: mean, median and mode. Ten marks.",
+   "caption": "Mean, median and mode: one table, ten marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "cam"
+   ],
+   "next": 7.85,
+   "slot": 7.35
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 7.85,
+   "slide_start": 0.0,
+   "en": "By the end of this video, you'll solve it in five steps. No tension, only steps!",
+   "caption": "Five steps. No tension, only steps!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 13.61,
+   "slot": 5.76
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 13.61,
+   "slide_start": 0.0,
+   "en": "And stay with me. This exact table hides a trap in the mode, and it can cost you marks. I'll show you where it hides.",
+   "caption": "A trap in the mode. Watch for it.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 23.92,
+   "slot": 10.31
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 24.42,
+   "slide_start": 23.92,
+   "en": "Here's how it comes in the exam. A ten-mark question: mean, median and mode, all from one frequency table.",
+   "caption": "10 marks: mean, median and mode.",
+   "hold": null,
+   "do": [
+    "in",
+    "hl"
+   ],
+   "next": 32.37,
+   "slot": 7.95
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 32.37,
+   "slide_start": 23.92,
+   "en": "A five-mark question: draw a histogram and find the mode from it.",
+   "caption": "5 marks: histogram and mode.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 37.09,
+   "slot": 4.72
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 37.09,
+   "slide_start": 23.92,
+   "en": "And your previous year paper, Q P five four three two two, asked the same ten-mark type. We solve all of them today.",
+   "caption": "The previous year paper asked the same type.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 45.61,
+   "slot": 8.52
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 45.61,
+   "slide_start": 23.92,
+   "en": "First, the extra practice questions, slowly, line by line. Then the previous year question, faster.",
+   "caption": "Extra practice first, then the previous year.",
+   "hold": null,
+   "do": [
+    "unhl"
+   ],
+   "next": 53.72,
+   "slot": 8.11
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 54.22,
+   "slide_start": 53.72,
+   "en": "Here are the five steps. One: write the classes with true limits. Two: build the table. f, the mid-value x, d dash, f d dash, and c f.",
+   "caption": "1 Classes · 2 Table.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 67.97,
+   "slot": 13.75
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 67.97,
+   "slide_start": 53.72,
+   "en": "Three: the mean. Four: the median. Five: the mode.",
+   "caption": "3 Mean · 4 Median · 5 Mode.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 73.57,
+   "slot": 5.6
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 73.57,
+   "slide_start": 53.72,
+   "en": "And just three formulas. The mean: A, plus sigma f d dash by N, into c.",
+   "caption": "Mean formula.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 80.93,
+   "slot": 7.36
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 80.93,
+   "slide_start": 53.72,
+   "en": "The median: L one, plus L two minus L one by f, into m minus c.",
+   "caption": "Median formula.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 86.93,
+   "slot": 6.0
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 86.93,
+   "slide_start": 53.72,
+   "en": "And the mode: the mode formula for a single tallest class, or Z equals three M minus two x bar. That's the whole chapter on one card. Screenshot it!",
+   "caption": "Mode: formula or Z = 3M − 2x̄.",
+   "hold": null,
+   "do": [
+    "in",
+    "key"
+   ],
+   "next": 99.48,
+   "slot": 12.55
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 99.98,
+   "slide_start": 99.48,
+   "en": "Here's Extra practice question one. Marks above twenty: five students. Above thirty: twelve. Above forty: twenty. And so on, up to above seventy: six.",
+   "caption": "Extra practice question 1: mean, median and mode.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 111.49,
+   "slot": 11.51
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 111.49,
+   "slide_start": 99.48,
+   "en": "First, a small puzzle. What does above twenty mean? In your notes, above forty means the class forty to fifty. So above twenty is twenty to thirty. Above thirty, thirty to forty. Easy!",
+   "caption": "Marks above 20 → class 20–30.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 126.61,
+   "slot": 15.12
+  },
+  {
+   "slide": 3,
+   "line": 2,
+   "start": 126.61,
+   "slide_start": 99.48,
+   "en": "Step two. Pick an assumed mean, A. Take the middle of a class near the centre: fifty-five. The class width, c, is ten. Why? Smaller numbers, fewer mistakes.",
+   "caption": "A = 55, c = 10: smaller numbers.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 138.69,
+   "slot": 12.08
+  },
+  {
+   "slide": 3,
+   "line": 3,
+   "start": 138.69,
+   "slide_start": 99.48,
+   "en": "Now the table, column by column, the way you write it in the exam. First copy the classes from the question: twenty to thirty, thirty to forty, up to seventy to eighty.",
+   "caption": "Column 1: copy the classes.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 149.41,
+   "slot": 10.72
+  },
+  {
+   "slide": 3,
+   "line": 4,
+   "start": 149.41,
+   "slide_start": 99.48,
+   "en": "Next, the frequencies, also from the question: five, twelve, twenty, thirteen, twenty, six. Their total at the bottom: N equals seventy-six.",
+   "caption": "Column 2: f, then N = 76.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 160.85,
+   "slot": 11.44
+  },
+  {
+   "slide": 3,
+   "line": 5,
+   "start": 160.85,
+   "slide_start": 99.48,
+   "en": "Now the mid-values. Add the limits and halve: twenty plus thirty, by two, twenty-five. Then thirty-five, forty-five, fifty-five, sixty-five, seventy-five.",
+   "caption": "Column 3: x = (lower + upper) / 2.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 172.45,
+   "slot": 11.6
+  },
+  {
+   "slide": 3,
+   "line": 6,
+   "start": 172.45,
+   "slide_start": 99.48,
+   "en": "d dash is x minus fifty-five, by ten. Twenty-five minus fifty-five is minus thirty, by ten, minus three. Then minus two, minus one, zero, one, two. Below A minus, at A zero, above A plus.",
+   "caption": "Column 4: d' = (x − 55) / 10.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 191.13,
+   "slot": 18.68
+  },
+  {
+   "slide": 3,
+   "line": 7,
+   "start": 191.13,
+   "slide_start": 99.48,
+   "en": "f d dash is f times d dash. Five into minus three, minus fifteen. Then minus twenty-four, minus twenty, zero, twenty, twelve. Total at the bottom: minus twenty-seven. Check that sign twice!",
+   "caption": "Column 5: fd' = f × d'; Σfd' = −27.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 206.93,
+   "slot": 15.8
+  },
+  {
+   "slide": 3,
+   "line": 8,
+   "start": 206.93,
+   "slide_start": 99.48,
+   "en": "And the last column, c f, the running total: five, seventeen, thirty-seven, fifty, seventy, seventy-six. The last c f must equal N. It does!",
+   "caption": "Column 6: cf, the running total.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 220.33,
+   "slot": 13.4
+  },
+  {
+   "slide": 3,
+   "line": 9,
+   "start": 220.33,
+   "slide_start": 99.48,
+   "en": "Mean. x bar equals A, plus sigma f d dash by N, into c. Fifty-five, plus minus twenty-seven by seventy-six, into ten. That's fifty-five minus three point five five.",
+   "caption": "x̄ = 55 + (−27/76) × 10 = 55 − 3.55.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 236.49,
+   "slot": 16.16
+  },
+  {
+   "slide": 3,
+   "line": 10,
+   "start": 236.49,
+   "slide_start": 99.48,
+   "en": "Mean: fifty-one point four five marks. Box it, and the marks are in your pocket!",
+   "caption": "Mean = 51.45 marks.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 242.85,
+   "slot": 6.36
+  },
+  {
+   "slide": 3,
+   "line": 11,
+   "start": 242.85,
+   "slide_start": 99.48,
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 248.36,
+   "slot": 5.51
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 248.86,
+   "slide_start": 248.36,
+   "en": "Mean done! Two more answers to go, from the same table. Let's keep the momentum.",
+   "caption": "Mean done!",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 255.08,
+   "slot": 6.22
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 255.58,
+   "slide_start": 255.08,
+   "en": "Page two of the same answer. Median next. Same table, so keep it in front of you.",
+   "caption": "Median and mode, from the same table.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 262.17,
+   "slot": 6.59
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 262.17,
+   "slide_start": 255.08,
+   "en": "Median. m equals N by two: seventy-six by two, the thirty-eighth item.",
+   "caption": "m = N/2 = 38th item.",
+   "hold": null,
+   "do": [
+    "write",
+    "cam"
+   ],
+   "next": 268.53,
+   "slot": 6.36
+  },
+  {
+   "slide": 5,
+   "line": 2,
+   "start": 268.53,
+   "slide_start": 255.08,
+   "en": "Now look down the c f column. Thirty-seven? Not yet. Fifty? Yes, fifty is the first c f that crosses thirty-eight. So the median class is fifty to sixty.",
+   "caption": "First cf above 38 → median class 50–60.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 280.93,
+   "slot": 12.4
+  },
+  {
+   "slide": 5,
+   "line": 3,
+   "start": 280.93,
+   "slide_start": 255.08,
+   "en": "L one, fifty. L two, sixty. f, thirteen, the frequency of the median class. And c is thirty-seven: the c f of the class before. Not its own c f! This one catches many students.",
+   "caption": "c = cf of the class BEFORE = 37.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 297.89,
+   "slot": 16.96
+  },
+  {
+   "slide": 5,
+   "line": 4,
+   "start": 297.89,
+   "slide_start": 255.08,
+   "en": "Put it in. Fifty, plus ten by thirteen, into thirty-eight minus thirty-seven. Fifty plus zero point seven seven.",
+   "caption": "Median = 50 + (10/13) × 1.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 306.21,
+   "slot": 8.32
+  },
+  {
+   "slide": 5,
+   "line": 5,
+   "start": 306.21,
+   "slide_start": 255.08,
+   "en": "Median: fifty point seven seven marks. Box it!",
+   "caption": "Median = 50.77 marks.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 310.21,
+   "slot": 4.0
+  },
+  {
+   "slide": 5,
+   "line": 6,
+   "start": 310.21,
+   "slide_start": 255.08,
+   "en": "And now, the trap I promised. Look at the frequencies. Forty to fifty has twenty. Sixty to seventy also has twenty. Two classes share the top! This table can't pick a favourite, like me at a buffet.",
+   "caption": "THE TRAP: two classes share the highest frequency.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 325.13,
+   "slot": 14.92
+  },
+  {
+   "slide": 5,
+   "line": 7,
+   "start": 325.13,
+   "slide_start": 255.08,
+   "en": "So the mode formula with f one, f zero, f two doesn't work here. Which class would you even pick? Use the empirical formula: Z equals three M minus two x bar.",
+   "caption": "Bimodal → Z = 3M − 2x̄.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 338.01,
+   "slot": 12.88
+  },
+  {
+   "slide": 5,
+   "line": 8,
+   "start": 338.01,
+   "slide_start": 255.08,
+   "en": "Three into fifty point seven seven is one fifty-two point three one. Two into fifty-one point four five is one hundred two point nine. Subtract.",
+   "caption": "152.31 − 102.90.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 348.33,
+   "slot": 10.32
+  },
+  {
+   "slide": 5,
+   "line": 9,
+   "start": 348.33,
+   "slide_start": 255.08,
+   "en": "Mode: forty-nine point four one marks. Then write all three together in one answer line. Mean, median, mode. Ten marks, done!",
+   "caption": "Mean 51.45 · Median 50.77 · Mode 49.41.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 358.92,
+   "slot": 10.59
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 359.42,
+   "slide_start": 358.92,
+   "en": "Quick one before the next question. Pause and tell me: which class is the modal class here?",
+   "caption": "Pause: which is the modal class?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 371.85,
+   "slot": 12.43
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 371.85,
+   "slide_start": 358.92,
+   "en": "Forty to fifty, the class with the highest frequency, twenty. Now let's draw it!",
+   "caption": "Modal class: 40–50.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 378.44,
+   "slot": 6.59
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 378.94,
+   "slide_start": 378.44,
+   "en": "Extra practice question two, five marks. Draw a histogram and locate the mode. Marks ten to twenty, eight students. Up to seventy to eighty, five students.",
+   "caption": "Extra practice question 2: histogram and mode.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam",
+    "in"
+   ],
+   "next": 390.65,
+   "slot": 11.71
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 390.65,
+   "slide_start": 378.44,
+   "en": "Draw the axes. Marks on the x axis, number of students on the y axis. Now one bar for each class, touching each other. No gaps in a histogram!",
+   "caption": "Bars touch: no gaps in a histogram.",
+   "hold": null,
+   "do": [
+    "cam",
+    "in"
+   ],
+   "next": 401.21,
+   "slot": 10.56
+  },
+  {
+   "slide": 7,
+   "line": 2,
+   "start": 401.21,
+   "slide_start": 378.44,
+   "en": "The tallest bar is forty to fifty, with twenty students. That's the modal class.",
+   "caption": "Tallest bar: 40–50, the modal class.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "pulse"
+   ],
+   "next": 407.69,
+   "slot": 6.48
+  },
+  {
+   "slide": 7,
+   "line": 3,
+   "start": 407.69,
+   "slide_start": 378.44,
+   "en": "Now the trick. Join the top right corner of the tall bar to the top right corner of the bar before it. And the top left corner to the top left corner of the bar after it. Two lines make a cross.",
+   "caption": "Join the corners: the lines cross.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "in"
+   ],
+   "next": 419.13,
+   "slot": 11.44
+  },
+  {
+   "slide": 7,
+   "line": 4,
+   "start": 419.13,
+   "slide_start": 378.44,
+   "en": "From the crossing point, drop a line straight down to the x axis. Where it lands is the mode: about forty-four point four four.",
+   "caption": "Drop a perpendicular: mode ≈ 44.44.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam",
+    "in"
+   ],
+   "next": 427.73,
+   "slot": 8.6
+  },
+  {
+   "slide": 7,
+   "line": 5,
+   "start": 427.73,
+   "slide_start": 378.44,
+   "en": "Now check it by formula. L one, forty. f one, twenty. f zero, the bar before, sixteen. f two, the bar after, fifteen. i, ten.",
+   "caption": "L1 40 · f1 20 · f0 16 · f2 15 · i 10.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 440.17,
+   "slot": 12.44
+  },
+  {
+   "slide": 7,
+   "line": 6,
+   "start": 440.17,
+   "slide_start": 378.44,
+   "en": "L one, plus f one minus f zero, by two f one minus f zero minus f two, into i. Forty, plus four by nine, into ten. Forty plus four point four four.",
+   "caption": "40 + 4/9 × 10.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 454.61,
+   "slot": 14.44
+  },
+  {
+   "slide": 7,
+   "line": 7,
+   "start": 454.61,
+   "slide_start": 378.44,
+   "en": "Mode: forty-four point four four marks. The graph and the formula agree. That's how you know you're right!",
+   "caption": "Mode = 44.44 marks: graph = formula.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 463.24,
+   "slot": 8.63
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 463.74,
+   "slide_start": 463.24,
+   "en": "Both extra practice questions, done! Now the previous year paper. Same method, faster. Ready?",
+   "caption": "Now the previous year paper.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 471.0,
+   "slot": 7.26
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 471.5,
+   "slide_start": 471.0,
+   "en": "Now the previous year paper, Q P five four three two two, ten marks. The same question type. Look at the classes: ten to nineteen, twenty to twenty-nine. See the gaps? These are inclusive classes.",
+   "caption": "Previous year paper (Q.P. 54322), 10 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 486.53,
+   "slot": 15.03
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 486.53,
+   "slide_start": 471.0,
+   "en": "For the mean, the mid-values are fine as they are. But for the median we need true limits: take half a mark off the lower limit and add half to the upper. Nine point five to nineteen point five.",
+   "caption": "Median needs 9.5–19.5, 19.5–29.5, …",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 498.45,
+   "slot": 11.92
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 498.45,
+   "slide_start": 471.0,
+   "en": "Same table, column by column. Copy the classes first: ten to nineteen, up to eighty to eighty-nine.",
+   "caption": "Column 1: copy the classes.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 505.65,
+   "slot": 7.2
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 505.65,
+   "slide_start": 471.0,
+   "en": "Then the frequencies: ten, eighteen, eight, six, four, two, five, seven. N is sixty.",
+   "caption": "Column 2: f, then N = 60.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 513.89,
+   "slot": 8.24
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 513.89,
+   "slide_start": 471.0,
+   "en": "Mid-values: fourteen point five, twenty-four point five, and so on, ten more each time.",
+   "caption": "Column 3: mid-values.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 520.37,
+   "slot": 6.48
+  },
+  {
+   "slide": 9,
+   "line": 5,
+   "start": 520.37,
+   "slide_start": 471.0,
+   "en": "Take A as fourteen point five, the first mid-value. Now d dash is simply zero, one, two, up to seven. Super easy!",
+   "caption": "Column 4: d' = 0, 1, 2, … 7.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 531.05,
+   "slot": 10.68
+  },
+  {
+   "slide": 9,
+   "line": 6,
+   "start": 531.05,
+   "slide_start": 471.0,
+   "en": "f d dash: zero, eighteen, sixteen, eighteen, sixteen, ten, thirty, forty-nine. Total: one hundred fifty-seven.",
+   "caption": "Column 5: fd'; Σfd' = 157.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 541.05,
+   "slot": 10.0
+  },
+  {
+   "slide": 9,
+   "line": 7,
+   "start": 541.05,
+   "slide_start": 471.0,
+   "en": "And c f: ten, twenty-eight, thirty-six, forty-two, forty-six, forty-eight, fifty-three, sixty.",
+   "caption": "Column 6: cf.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 550.69,
+   "slot": 9.64
+  },
+  {
+   "slide": 9,
+   "line": 8,
+   "start": 550.69,
+   "slide_start": 471.0,
+   "en": "Your turn! Pause the video and find the mean. You have everything on the screen.",
+   "caption": "Pause and find the mean.",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "quiz"
+   ],
+   "next": 562.89,
+   "slot": 12.2
+  },
+  {
+   "slide": 9,
+   "line": 9,
+   "start": 562.89,
+   "slide_start": 471.0,
+   "en": "Got it? Fourteen point five, plus one fifty-seven by sixty into ten. Forty point six seven. Let's write it.",
+   "caption": "x̄ = 40.67.",
+   "hold": null,
+   "do": [
+    "cam",
+    "reveal",
+    "ding"
+   ],
+   "next": 571.05,
+   "slot": 8.16
+  },
+  {
+   "slide": 9,
+   "line": 10,
+   "start": 571.05,
+   "slide_start": 471.0,
+   "en": "Fourteen point five plus twenty-six point one seven. Mean: forty point six seven.",
+   "caption": "x̄ = 40.67.",
+   "hold": null,
+   "do": [
+    "out",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 577.77,
+   "slot": 6.72
+  },
+  {
+   "slide": 9,
+   "line": 11,
+   "start": 577.77,
+   "slide_start": 471.0,
+   "en": "Median. The thirtieth item. The first c f above thirty is thirty-six, so the class is twenty-nine point five to thirty-nine point five. f is eight, and the c f before is twenty-eight.",
+   "caption": "30th item → 29.5–39.5; f 8; c 28.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 591.05,
+   "slot": 13.28
+  },
+  {
+   "slide": 9,
+   "line": 12,
+   "start": 591.05,
+   "slide_start": 471.0,
+   "en": "Twenty-nine point five, plus ten by eight into two. Plus two point five. Median: thirty-two.",
+   "caption": "Median = 32.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 598.93,
+   "slot": 7.88
+  },
+  {
+   "slide": 9,
+   "line": 13,
+   "start": 598.93,
+   "slide_start": 471.0,
+   "en": "Mode with the easy formula from your notes: three into thirty-two, minus two into forty point six seven. Ninety-six minus eighty-one point three three. Fourteen point six seven.",
+   "caption": "Z = 96 − 81.33 = 14.67.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 611.05,
+   "slot": 12.12
+  },
+  {
+   "slide": 9,
+   "line": 14,
+   "start": 611.05,
+   "slide_start": 471.0,
+   "en": "All three in one line, boxed. Ten marks. You just solved a full previous year question!",
+   "caption": "Mean 40.67 · Median 32 · Mode 14.67.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 619.16,
+   "slot": 8.11
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 619.66,
+   "slide_start": 619.16,
+   "en": "Quick check! Mean forty, median forty-two. Pause and find the mode with the empirical formula.",
+   "caption": "Quick check: mean 40, median 42. Mode?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 633.25,
+   "slot": 13.59
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 633.25,
+   "slide_start": 619.16,
+   "en": "Three into forty-two is one twenty-six. Minus two into forty, eighty. Forty-six! If you got it, you're ready.",
+   "caption": "Mode = 46.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 643.04,
+   "slot": 9.79
+  },
+  {
+   "slide": 11,
+   "line": 0,
+   "start": 643.54,
+   "slide_start": 643.04,
+   "en": "Now the traps. One: above twenty does not mean zero to twenty. It's the class twenty to thirty.",
+   "caption": "Above 20 = class 20–30.",
+   "hold": null,
+   "do": [],
+   "next": 652.17,
+   "slot": 8.63
+  },
+  {
+   "slide": 11,
+   "line": 1,
+   "start": 652.17,
+   "slide_start": 643.04,
+   "en": "Two, the big one from today: when two classes tie for the highest frequency, don't force the mode formula. Use three M minus two x bar.",
+   "caption": "Tie at the top → Z = 3M − 2x̄.",
+   "hold": null,
+   "do": [],
+   "next": 663.61,
+   "slot": 11.44
+  },
+  {
+   "slide": 11,
+   "line": 2,
+   "start": 663.61,
+   "slide_start": 643.04,
+   "en": "Three: inclusive classes like ten to nineteen. For the median, make them nine point five to nineteen point five.",
+   "caption": "Inclusive classes: make them exclusive for the median.",
+   "hold": null,
+   "do": [],
+   "next": 670.41,
+   "slot": 6.8
+  },
+  {
+   "slide": 11,
+   "line": 3,
+   "start": 670.41,
+   "slide_start": 643.04,
+   "en": "Four: c in the median formula is the c f of the class before the median class. Not its own.",
+   "caption": "c = cf of the class before.",
+   "hold": null,
+   "do": [],
+   "next": 679.37,
+   "slot": 8.96
+  },
+  {
+   "slide": 11,
+   "line": 4,
+   "start": 679.37,
+   "slide_start": 643.04,
+   "en": "Five: never forget to multiply by c in the mean, and check the sign of sigma f d dash.",
+   "caption": "× c, and check the sign.",
+   "hold": null,
+   "do": [],
+   "next": 687.09,
+   "slot": 7.72
+  },
+  {
+   "slide": 11,
+   "line": 5,
+   "start": 687.09,
+   "slide_start": 643.04,
+   "en": "And the checklist: classes, table, mean, median, mode, and box all three answers.",
+   "caption": "Classes · table · mean · median · mode · box.",
+   "hold": null,
+   "do": [],
+   "next": 696.76,
+   "slot": 9.67
+  },
+  {
+   "slide": 12,
+   "line": 0,
+   "start": 697.26,
+   "slide_start": 696.76,
+   "en": "Fifteen-second recap. Classes. Table. Mean. Median. Mode. Five steps, three answers, ten marks.",
+   "caption": "Five steps, ten marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 705.77,
+   "slot": 8.51
+  },
+  {
+   "slide": 12,
+   "line": 1,
+   "start": 705.77,
+   "slide_start": 696.76,
+   "en": "Next video: standard deviation and the coefficient of variation, and how to say which series is more consistent. See you there!",
+   "caption": "Next: standard deviation and CV.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 715.4,
+   "slot": 9.63
+  }
+ ]
+}

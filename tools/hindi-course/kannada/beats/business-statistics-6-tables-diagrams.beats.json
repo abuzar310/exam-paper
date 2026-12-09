@@ -1,0 +1,971 @@
+{
+ "base": "business-statistics-6-tables-diagrams",
+ "module": "bs_tables_diagrams",
+ "duration": 554.48,
+ "main_end": 551.28,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Two families, six items of expenditure. Show it as a percentage sub-divided bar diagram. Ten marks.",
+   "caption": "A percentage bar diagram: ten marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "cam"
+   ],
+   "next": 8.81,
+   "slot": 8.31
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 8.81,
+   "slide_start": 0.0,
+   "en": "It's simple division and neat drawing, and I'll show you every line. No tension, only steps!",
+   "caption": "Division and neat drawing.",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 16.29,
+   "slot": 7.48
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 16.29,
+   "slide_start": 0.0,
+   "en": "But one rule makes or breaks this diagram. Get it wrong, and the picture tells a lie. I'll show you which.",
+   "caption": "One rule makes or breaks it.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 23.92,
+   "slot": 7.63
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 24.42,
+   "slide_start": 23.92,
+   "en": "Five marks: tabulate some given information in a neat table.",
+   "caption": "5 marks: tabulation.",
+   "hold": null,
+   "do": [
+    "in",
+    "hl"
+   ],
+   "next": 29.09,
+   "slot": 4.67
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 29.09,
+   "slide_start": 23.92,
+   "en": "Ten marks: a percentage sub-divided bar diagram.",
+   "caption": "10 marks: percentage bars.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 33.33,
+   "slot": 4.24
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 33.33,
+   "slide_start": 23.92,
+   "en": "And your previous year paper asked three of these, five marks each: a frequency distribution, a sub-divided bar diagram, and a blank table.",
+   "caption": "Previous year: three questions of this type.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 43.29,
+   "slot": 9.96
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 43.29,
+   "slide_start": 23.92,
+   "en": "Extra practice questions first, slowly. Then the previous year questions.",
+   "caption": "Extra practice first, then the previous year.",
+   "hold": null,
+   "do": [
+    "unhl"
+   ],
+   "next": 48.8,
+   "slot": 5.51
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 49.3,
+   "slide_start": 48.8,
+   "en": "Five steps. One: read what's given. Two: work out the missing figures, or the percentages. Three: draw the frame.",
+   "caption": "Read · work out · frame.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 57.21,
+   "slot": 7.91
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 57.21,
+   "slide_start": 48.8,
+   "en": "Four: fill it in. Five: finish it, with totals, source and index.",
+   "caption": "Fill · finish.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 64.25,
+   "slot": 7.04
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 64.25,
+   "slide_start": 48.8,
+   "en": "One formula: percent is item by total, into hundred.",
+   "caption": "Percentage.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 68.85,
+   "slot": 4.6
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 68.85,
+   "slide_start": 48.8,
+   "en": "A table has five parts: title, captions, stub, body and source.",
+   "caption": "Five parts of a table.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 75.33,
+   "slot": 6.48
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 75.33,
+   "slide_start": 48.8,
+   "en": "And a diagram needs a title, a scale, and an index. Screenshot this card!",
+   "caption": "Title · scale · index.",
+   "hold": null,
+   "do": [
+    "in",
+    "key"
+   ],
+   "next": 81.84,
+   "slot": 6.51
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 82.34,
+   "slide_start": 81.84,
+   "en": "Extra practice question one, five marks. In a school there are one hundred forty-seven students. Eighty-four are male, and fifty-six of them write with the right hand. Fifteen female students write with the left hand. Tabulate it.",
+   "caption": "Extra practice question 1: tabulation, 5 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 96.01,
+   "slot": 13.67
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 96.01,
+   "slide_start": 81.84,
+   "en": "First, find the missing figures. Male left-hand: eighty-four minus fifty-six, twenty-eight. Female students: one forty-seven minus eighty-four, sixty-three. Female right-hand: sixty-three minus fifteen, forty-eight.",
+   "caption": "Missing figures: 28 · 63 · 48.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 110.29,
+   "slot": 14.28
+  },
+  {
+   "slide": 3,
+   "line": 2,
+   "start": 110.29,
+   "slide_start": 81.84,
+   "en": "Now the table. Part one, the title, with a table number. Say what, and classified by what: students according to sex and writing hand.",
+   "caption": "Part 1: the title.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 120.21,
+   "slot": 9.92
+  },
+  {
+   "slide": 3,
+   "line": 3,
+   "start": 120.21,
+   "slide_start": 81.84,
+   "en": "Part two, the stub: the row headings, written down the left side. Sex: male, female, and total.",
+   "caption": "The stub: male · female · total.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 128.21,
+   "slot": 8.0
+  },
+  {
+   "slide": 3,
+   "line": 4,
+   "start": 128.21,
+   "slide_start": 81.84,
+   "en": "Part three, the captions and the body, column by column. Right-hand writers: fifty-six male, forty-eight female, total one hundred four.",
+   "caption": "Right-hand: 56 · 48 · 104.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 137.53,
+   "slot": 9.32
+  },
+  {
+   "slide": 3,
+   "line": 5,
+   "start": 137.53,
+   "slide_start": 81.84,
+   "en": "Left-hand writers: twenty-eight male, fifteen female, total forty-three.",
+   "caption": "Left-hand: 28 · 15 · 43.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 143.89,
+   "slot": 6.36
+  },
+  {
+   "slide": 3,
+   "line": 6,
+   "start": 143.89,
+   "slide_start": 81.84,
+   "en": "And the total column: eighty-four, sixty-three, and one hundred forty-seven. That matches the question. Your check!",
+   "caption": "Total: 84 · 63 · 147 ✓.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 152.41,
+   "slot": 8.52
+  },
+  {
+   "slide": 3,
+   "line": 7,
+   "start": 152.41,
+   "slide_start": 81.84,
+   "en": "And the last part, the source. Here: given data. Title, captions, stub, body, source. Five parts, five marks!",
+   "caption": "Part 5: the source.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 161.01,
+   "slot": 8.6
+  },
+  {
+   "slide": 3,
+   "line": 8,
+   "start": 161.01,
+   "slide_start": 81.84,
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 165.76,
+   "slot": 4.75
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 166.26,
+   "slide_start": 165.76,
+   "en": "Table, done! Five parts, five marks. Now the ten-mark diagram.",
+   "caption": "Now the diagram.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 172.04,
+   "slot": 5.78
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 172.54,
+   "slide_start": 172.04,
+   "en": "Extra practice question two, ten marks. Present the expenditure of two families by a percentage sub-divided bar diagram. Food, clothing, house rent, education, fuel and others.",
+   "caption": "Extra practice question 2: percentage bars, 10 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 184.69,
+   "slot": 12.15
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 184.69,
+   "slide_start": 172.04,
+   "en": "In a percentage diagram, every item becomes a percentage of its own family's total. Food for family A: fifteen hundred by five thousand, into hundred. Thirty percent.",
+   "caption": "% = item / total × 100.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 196.13,
+   "slot": 11.44
+  },
+  {
+   "slide": 5,
+   "line": 2,
+   "start": 196.13,
+   "slide_start": 172.04,
+   "en": "Make a table, column by column. Copy the items first: food, clothing, house rent, education, fuel, others.",
+   "caption": "Column 1: copy the items.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 203.89,
+   "slot": 7.76
+  },
+  {
+   "slide": 5,
+   "line": 3,
+   "start": 203.89,
+   "slide_start": 172.04,
+   "en": "Family A's rupees from the question: fifteen hundred, seven fifty, six hundred, seven hundred, eight hundred, six fifty. Total five thousand.",
+   "caption": "Column 2: A (Rs.); total 5,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 212.53,
+   "slot": 8.64
+  },
+  {
+   "slide": 5,
+   "line": 4,
+   "start": 212.53,
+   "slide_start": 172.04,
+   "en": "A's percentages: thirty, fifteen, twelve, fourteen, sixteen, thirteen. Total one hundred.",
+   "caption": "Column 3: A %.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 219.97,
+   "slot": 7.44
+  },
+  {
+   "slide": 5,
+   "line": 5,
+   "start": 219.97,
+   "slide_start": 172.04,
+   "en": "A's cumulative percent: thirty, forty-five, fifty-seven, seventy-one, eighty-seven, one hundred.",
+   "caption": "Column 4: A cumulative %.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 227.97,
+   "slot": 8.0
+  },
+  {
+   "slide": 5,
+   "line": 6,
+   "start": 227.97,
+   "slide_start": 172.04,
+   "en": "Family B's rupees: twenty-one hundred, twelve hundred, nine hundred, seven twenty, six hundred, four eighty. Total six thousand.",
+   "caption": "Column 5: B (Rs.); total 6,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 237.01,
+   "slot": 9.04
+  },
+  {
+   "slide": 5,
+   "line": 7,
+   "start": 237.01,
+   "slide_start": 172.04,
+   "en": "B's percentages: thirty-five, twenty, fifteen, twelve, ten, eight.",
+   "caption": "Column 6: B %.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 242.85,
+   "slot": 5.84
+  },
+  {
+   "slide": 5,
+   "line": 8,
+   "start": 242.85,
+   "slide_start": 172.04,
+   "en": "B's cumulative percent: thirty-five, fifty-five, seventy, eighty-two, ninety-two, one hundred. Both cumulative columns end at exactly one hundred. If not, check your division.",
+   "caption": "Column 7: B cumulative % → 100 ✓.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 256.97,
+   "slot": 14.12
+  },
+  {
+   "slide": 5,
+   "line": 9,
+   "start": 256.97,
+   "slide_start": 172.04,
+   "en": "And now the key idea. Both bars are the same height: one hundred. We divide each bar at its cumulative percentages.",
+   "caption": "Both bars = 100.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 266.4,
+   "slot": 9.43
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 266.9,
+   "slide_start": 266.4,
+   "en": "Draw the axes. Percentage up the side, zero to hundred. And here is the rule that makes or breaks it: both bars are the same height, one hundred. Not five thousand and six thousand!",
+   "caption": "THE RULE: both bars = 100.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 279.93,
+   "slot": 13.03
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 279.93,
+   "slide_start": 266.4,
+   "en": "Family A. Mark thirty for food, forty-five for clothing, fifty-seven, seventy-one, eighty-seven, and one hundred. Shade each part.",
+   "caption": "Family A: 30 · 45 · 57 · 71 · 87 · 100.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 290.17,
+   "slot": 10.24
+  },
+  {
+   "slide": 6,
+   "line": 2,
+   "start": 290.17,
+   "slide_start": 266.4,
+   "en": "Family B, the same way: thirty-five, fifty-five, seventy, eighty-two, ninety-two, one hundred. Same shade for the same item in both bars.",
+   "caption": "Family B: 35 · 55 · 70 · 82 · 92 · 100.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 299.89,
+   "slot": 9.72
+  },
+  {
+   "slide": 6,
+   "line": 3,
+   "start": 299.89,
+   "slide_start": 266.4,
+   "en": "Finish with the index: which shade is which item. Now the picture speaks: family B spends a bigger share on food, clothing and rent. Family A spends more on education, fuel and others. Ten marks!",
+   "caption": "Add the index. Ten marks!",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "ding"
+   ],
+   "next": 315.0,
+   "slot": 15.11
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 315.5,
+   "slide_start": 315.0,
+   "en": "Both extra practice questions, done! Now three quick ones from the previous year paper.",
+   "caption": "Now the previous year paper.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 322.44,
+   "slot": 6.94
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 322.94,
+   "slide_start": 322.44,
+   "en": "Quick one before the next question. Classes zero to ten, ten to twenty. Pause: where does the value ten go?",
+   "caption": "Pause: where does 10 go?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 337.25,
+   "slot": 14.31
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 337.25,
+   "slide_start": 322.44,
+   "en": "Ten to twenty. In these classes the upper limit is not included, so ten starts the next class. Let's use that now.",
+   "caption": "10 → class 10–20.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 346.48,
+   "slot": 9.23
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 346.98,
+   "slide_start": 346.48,
+   "en": "Previous year paper, Q P five four three two two, five marks. Thirty marks scores. Make a frequency distribution with classes zero to ten, ten to twenty, and so on.",
+   "caption": "Previous year paper (Q.P. 54322): frequency distribution.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 358.61,
+   "slot": 11.63
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 358.61,
+   "slide_start": 346.48,
+   "en": "Three columns: class, tally bars, frequency. Write the classes first: zero to ten, up to forty to fifty.",
+   "caption": "Column 1: the classes.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 366.41,
+   "slot": 7.8
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 366.41,
+   "slide_start": 346.48,
+   "en": "Now go through the numbers once, in order, and put one stroke against the right class for each number. Every fifth stroke cuts across the four.",
+   "caption": "Column 2: tally bars; every 5th stroke across.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 376.37,
+   "slot": 9.96
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 376.37,
+   "slide_start": 346.48,
+   "en": "Count the strokes in each class: four, eight, ten, four, four.",
+   "caption": "Column 3: frequency.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 381.93,
+   "slot": 5.56
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 381.93,
+   "slide_start": 346.48,
+   "en": "Total: thirty. Exactly the number of values given. Your check!",
+   "caption": "Total = 30 ✓.",
+   "hold": null,
+   "do": [
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 387.64,
+   "slot": 5.71
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 388.14,
+   "slide_start": 387.64,
+   "en": "Next from the previous year paper: a sub-divided bar diagram of two family budgets. This time not percentages, actual rupees. So each bar is as tall as its family's total.",
+   "caption": "Actual values: bar height = total.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 400.81,
+   "slot": 12.67
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 400.81,
+   "slide_start": 387.64,
+   "en": "Family A: food fourteen hundred, then add house rent, twenty-six hundred, then thirty-three hundred, forty-three hundred, and five thousand at the top.",
+   "caption": "Family A: 1,400 · 2,600 · 3,300 · 4,300 · 5,000.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 410.85,
+   "slot": 10.04
+  },
+  {
+   "slide": 10,
+   "line": 2,
+   "start": 410.85,
+   "slide_start": 387.64,
+   "en": "Family B: sixteen hundred, thirty-two hundred, four thousand, five thousand, and seventy-four hundred. Careful: the paper prints the total as eight thousand, but the items add up to seven thousand four hundred. Always add them yourself.",
+   "caption": "Family B's items add up to 7,400.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 426.13,
+   "slot": 15.28
+  },
+  {
+   "slide": 10,
+   "line": 3,
+   "start": 426.13,
+   "slide_start": 387.64,
+   "en": "Index, title, scale. Done. Family B saves much more: twenty-four hundred against seven hundred.",
+   "caption": "Index · title · scale.",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 433.92,
+   "slot": 7.79
+  },
+  {
+   "slide": 11,
+   "line": 0,
+   "start": 434.42,
+   "slide_start": 433.92,
+   "en": "Last one from the previous year paper: a blank table. No numbers at all! Employees by sex, salary grade, and designation.",
+   "caption": "Previous year paper (Q.P. 54322): a blank table.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 443.09,
+   "slot": 8.67
+  },
+  {
+   "slide": 11,
+   "line": 1,
+   "start": 443.09,
+   "slide_start": 433.92,
+   "en": "Title first: employees according to designation, sex and salary grade.",
+   "caption": "The title.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 448.17,
+   "slot": 5.08
+  },
+  {
+   "slide": 11,
+   "line": 2,
+   "start": 448.17,
+   "slide_start": 433.92,
+   "en": "The stub first, down the left side: the three salary grades, below three thousand, three to five thousand, five thousand and above, and a total row.",
+   "caption": "The stub: the salary grades and a total row.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 458.09,
+   "slot": 9.92
+  },
+  {
+   "slide": 11,
+   "line": 3,
+   "start": 458.09,
+   "slide_start": 433.92,
+   "en": "Then the captions across the top: each designation splits into male and female. Supervisor male, supervisor female, and so on, then a total column. Leave the body empty. It's a blank table!",
+   "caption": "Captions: designation × sex. Body: blank.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 471.41,
+   "slot": 13.32
+  },
+  {
+   "slide": 11,
+   "line": 4,
+   "start": 471.41,
+   "slide_start": 433.92,
+   "en": "Explain the short forms, and leave space for source and note. Easiest five marks in the paper? Maybe!",
+   "caption": "Short forms · source · note.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 478.92,
+   "slot": 7.51
+  },
+  {
+   "slide": 12,
+   "line": 0,
+   "start": 479.42,
+   "slide_start": 478.92,
+   "en": "Quick check! Nine hundred out of six thousand. Pause: what percent?",
+   "caption": "Quick check: what percent?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 491.25,
+   "slot": 11.83
+  },
+  {
+   "slide": 12,
+   "line": 1,
+   "start": 491.25,
+   "slide_start": 478.92,
+   "en": "Fifteen percent. That's house rent for family B. Well done!",
+   "caption": "15%.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 497.8,
+   "slot": 6.55
+  },
+  {
+   "slide": 13,
+   "line": 0,
+   "start": 498.3,
+   "slide_start": 497.8,
+   "en": "The traps. One, the rule I promised: in a percentage diagram, both bars are one hundred tall.",
+   "caption": "Both bars = 100.",
+   "hold": null,
+   "do": [],
+   "next": 506.13,
+   "slot": 7.83
+  },
+  {
+   "slide": 13,
+   "line": 1,
+   "start": 506.13,
+   "slide_start": 497.8,
+   "en": "Two: always draw the index.",
+   "caption": "Always the index.",
+   "hold": null,
+   "do": [],
+   "next": 509.05,
+   "slot": 2.92
+  },
+  {
+   "slide": 13,
+   "line": 2,
+   "start": 509.05,
+   "slide_start": 497.8,
+   "en": "Three: every table needs a title and a source.",
+   "caption": "Title and source.",
+   "hold": null,
+   "do": [],
+   "next": 513.73,
+   "slot": 4.68
+  },
+  {
+   "slide": 13,
+   "line": 3,
+   "start": 513.73,
+   "slide_start": 497.8,
+   "en": "Four: a value equal to a class limit goes in the next class.",
+   "caption": "10 → 10–20.",
+   "hold": null,
+   "do": [],
+   "next": 518.89,
+   "slot": 5.16
+  },
+  {
+   "slide": 13,
+   "line": 4,
+   "start": 518.89,
+   "slide_start": 497.8,
+   "en": "Five: add the items yourself, and don't trust a printed total.",
+   "caption": "Add the items yourself.",
+   "hold": null,
+   "do": [],
+   "next": 524.17,
+   "slot": 5.28
+  },
+  {
+   "slide": 13,
+   "line": 5,
+   "start": 524.17,
+   "slide_start": 497.8,
+   "en": "Checklist: title, captions, stub, body, totals, source, and index.",
+   "caption": "The checklist.",
+   "hold": null,
+   "do": [],
+   "next": 533.08,
+   "slot": 8.91
+  },
+  {
+   "slide": 14,
+   "line": 0,
+   "start": 533.58,
+   "slide_start": 533.08,
+   "en": "Fifteen-second recap. Read, work out, frame, fill, finish. And for percentage bars, both bars are one hundred.",
+   "caption": "Five steps: tables and diagrams.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 542.09,
+   "slot": 8.51
+  },
+  {
+   "slide": 14,
+   "line": 1,
+   "start": 542.09,
+   "slide_start": 533.08,
+   "en": "That's the whole series: six videos, every problem type. Revise them once before the exam, and go get those marks. All the best!",
+   "caption": "Series complete. All the best!",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 551.28,
+   "slot": 9.19
+  }
+ ]
+}

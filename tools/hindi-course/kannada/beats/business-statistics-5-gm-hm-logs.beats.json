@@ -1,0 +1,804 @@
+{
+ "base": "business-statistics-5-gm-hm-logs",
+ "module": "bs_gm_hm",
+ "duration": 515.68,
+ "main_end": 512.48,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Five ugly numbers. Find the geometric mean and the harmonic mean. Five marks.",
+   "caption": "GM and HM: five marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "cam"
+   ],
+   "next": 7.13,
+   "slot": 6.63
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 7.13,
+   "slide_start": 0.0,
+   "en": "Log tables turn this into simple addition. By the end, you'll read a log table like a pro. No tension, only steps!",
+   "caption": "Log tables: simple addition.",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 14.77,
+   "slot": 7.64
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 14.77,
+   "slide_start": 0.0,
+   "en": "But this last number, zero point zero zero zero eight six four, hides a trap in its characteristic. Stay with me, I'll show you.",
+   "caption": "A trap in the characteristic.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 25.2,
+   "slot": 10.43
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 25.7,
+   "slide_start": 25.2,
+   "en": "Five marks: G M and H M, often with decimals like these.",
+   "caption": "5 marks: GM and HM.",
+   "hold": null,
+   "do": [
+    "in",
+    "hl"
+   ],
+   "next": 30.73,
+   "slot": 5.03
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 30.73,
+   "slide_start": 25.2,
+   "en": "Five marks: your previous year paper asked the geometric mean using logs.",
+   "caption": "5 marks: GM (previous year paper).",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 36.57,
+   "slot": 5.84
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 36.57,
+   "slide_start": 25.2,
+   "en": "And two marks: the formula of G M, or the definition of H M.",
+   "caption": "2 marks: formula or definition.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 42.41,
+   "slot": 5.84
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 42.41,
+   "slide_start": 25.2,
+   "en": "First, how to read the log table. Then the extra practice question, then the previous year question.",
+   "caption": "Log table first.",
+   "hold": null,
+   "do": [
+    "unhl"
+   ],
+   "next": 49.08,
+   "slot": 6.67
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 49.58,
+   "slide_start": 49.08,
+   "en": "Five steps. One: the characteristic. Two: the mantissa from the log table. Three: add the logs.",
+   "caption": "Characteristic · mantissa · add.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 58.45,
+   "slot": 8.87
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 58.45,
+   "slide_start": 49.08,
+   "en": "Four: divide by n and take the antilog. That's G M. Five: H M, n by sigma one by x.",
+   "caption": "Antilog → GM · HM.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 69.33,
+   "slot": 10.88
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 69.33,
+   "slide_start": 49.08,
+   "en": "Two formulas. G M is the antilog of sigma log x by n.",
+   "caption": "GM formula.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 76.69,
+   "slot": 7.36
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 76.69,
+   "slide_start": 49.08,
+   "en": "H M is n by sigma one by x. Screenshot this card!",
+   "caption": "HM formula.",
+   "hold": null,
+   "do": [
+    "in",
+    "key"
+   ],
+   "next": 83.4,
+   "slot": 6.71
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 83.9,
+   "slide_start": 83.4,
+   "en": "Let's read one log together: three four six eight.",
+   "caption": "Reading log 3468.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 87.81,
+   "slot": 3.91
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 87.81,
+   "slide_start": 83.4,
+   "en": "Characteristic: four digits before the point, minus one. Three.",
+   "caption": "Characteristic 3.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 92.57,
+   "slot": 4.76
+  },
+  {
+   "slide": 3,
+   "line": 2,
+   "start": 92.57,
+   "slide_start": 83.4,
+   "en": "Mantissa: take the first two digits, three four, as the row. The third digit, six, is the column. The table says five three nine one.",
+   "caption": "Row 34, column 6 → 5391.",
+   "hold": null,
+   "do": [
+    "in",
+    "arrow"
+   ],
+   "next": 104.01,
+   "slot": 11.44
+  },
+  {
+   "slide": 3,
+   "line": 3,
+   "start": 104.01,
+   "slide_start": 83.4,
+   "en": "The fourth digit, eight, goes to the mean difference columns on the right. Row three four, column eight: plus ten. Five three nine one plus ten, five four zero one.",
+   "caption": "Mean difference 8 → +10 → 5401.",
+   "hold": null,
+   "do": [
+    "in",
+    "arrow"
+   ],
+   "next": 117.49,
+   "slot": 13.48
+  },
+  {
+   "slide": 3,
+   "line": 4,
+   "start": 117.49,
+   "slide_start": 83.4,
+   "en": "So log three four six eight is three point five four zero one. Characteristic, point, mantissa.",
+   "caption": "log 3468 = 3.5401.",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 126.17,
+   "slot": 8.68
+  },
+  {
+   "slide": 3,
+   "line": 5,
+   "start": 126.17,
+   "slide_start": 83.4,
+   "en": "And for a number like zero point zero zero zero eight six four: count the zeros right after the point, three, add one, and put a minus. Minus four.",
+   "caption": "0.000864 → −4.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 138.44,
+   "slot": 12.27
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 138.94,
+   "slide_start": 138.44,
+   "en": "Here's the extra practice question. Find the harmonic mean and geometric mean of three thousand four hundred sixty-eight, six forty-eight point five, twenty-eight point eight four, zero point eight nine six four, and zero point zero zero zero eight six four.",
+   "caption": "Extra practice question: GM and HM, 5 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 154.93,
+   "slot": 15.99
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 154.93,
+   "slide_start": 138.44,
+   "en": "Step one for every number: the characteristic. Count the digits before the decimal point, and subtract one.",
+   "caption": "Characteristic = digits before the point − 1.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 161.73,
+   "slot": 6.8
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 161.73,
+   "slide_start": 138.44,
+   "en": "Three columns: x, log x, and one by x. First copy the x values from the question. Five values, so n is five.",
+   "caption": "Column 1: copy x; n = 5.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 171.93,
+   "slot": 10.2
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 171.93,
+   "slide_start": 138.44,
+   "en": "Now the log column, top to bottom. Three four six eight: four digits, characteristic three, mantissa point five four zero one. Six forty-eight point five: characteristic two, point eight one one nine. Twenty-eight point eight four: characteristic one, point four six zero zero.",
+   "caption": "log column: 3.5401 · 2.8119 · 1.4600.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 190.93,
+   "slot": 19.0
+  },
+  {
+   "slide": 4,
+   "line": 4,
+   "start": 190.93,
+   "slide_start": 138.44,
+   "en": "Now the tricky ones. Zero point eight nine six four: nothing before the point, no zeros after it. Characteristic minus one. Mantissa point nine five two five. The mantissa is always positive!",
+   "caption": "0.8964 → −1 + 0.9525.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 204.17,
+   "slot": 13.24
+  },
+  {
+   "slide": 4,
+   "line": 5,
+   "start": 204.17,
+   "slide_start": 138.44,
+   "en": "And here's the trap I promised. Zero point zero zero zero eight six four. Three zeros after the point, so the characteristic is minus four. Not minus three! Zeros plus one, with a minus sign.",
+   "caption": "THE TRAP: 0.000864 → characteristic −4.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 219.65,
+   "slot": 15.48
+  },
+  {
+   "slide": 4,
+   "line": 6,
+   "start": 219.65,
+   "slide_start": 138.44,
+   "en": "Add the logs in two parts. Characteristics: three plus two plus one, minus one, minus four. That's one. Mantissae: three point seven zero one zero. Total: four point seven zero one zero.",
+   "caption": "Σ log x = 1 + 3.7010 = 4.7010.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 232.77,
+   "slot": 13.12
+  },
+  {
+   "slide": 4,
+   "line": 7,
+   "start": 232.77,
+   "slide_start": 138.44,
+   "en": "Write that total at the bottom of the log column.",
+   "caption": "Σ log x = 4.7010.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 235.93,
+   "slot": 3.16
+  },
+  {
+   "slide": 4,
+   "line": 8,
+   "start": 235.93,
+   "slide_start": 138.44,
+   "en": "G M is the antilog of sigma log x by n. Four point seven zero one zero by five, zero point nine four zero two. In the antilog table: row point nine four, column zero, eight seven one zero. Mean difference two: plus four. Eight seven one four.",
+   "caption": "Antilog 0.9402 → 8714.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 253.77,
+   "slot": 17.84
+  },
+  {
+   "slide": 4,
+   "line": 9,
+   "start": 253.77,
+   "slide_start": 138.44,
+   "en": "Characteristic zero means one digit before the point. G M: eight point seven one four. Box it!",
+   "caption": "GM = 8.714.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 262.73,
+   "slot": 8.96
+  },
+  {
+   "slide": 4,
+   "line": 10,
+   "start": 262.73,
+   "slide_start": 138.44,
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 266.81,
+   "slot": 4.08
+  },
+  {
+   "slide": 4,
+   "line": 11,
+   "start": 266.81,
+   "slide_start": 138.44,
+   "en": "Now the third column, one by x, top to bottom: zero point zero zero zero two eight eight, zero point zero zero one five four two, and so on. Total: eleven fifty-eight point five five nine four eight four.",
+   "caption": "Column 3: 1/x; Σ = 1158.559484.",
+   "hold": null,
+   "do": [
+    "out",
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 282.69,
+   "slot": 15.88
+  },
+  {
+   "slide": 4,
+   "line": 12,
+   "start": 282.69,
+   "slide_start": 138.44,
+   "en": "H M is n by sigma one by x. The reciprocals are in the last column, and they add to eleven fifty-eight point five five nine four eight four. Five by that: zero point zero zero four three one six. Two answers, five marks!",
+   "caption": "HM = 5 / 1158.559484 = 0.004316.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 301.84,
+   "slot": 19.15
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 302.34,
+   "slide_start": 301.84,
+   "en": "Extra practice question, done! And you beat the trap. Now the previous year paper.",
+   "caption": "Now the previous year paper.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 308.92,
+   "slot": 6.58
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 309.42,
+   "slide_start": 308.92,
+   "en": "Quick one. Pause: what is the characteristic of log zero point zero five six seven?",
+   "caption": "Pause: characteristic of log 0.0567?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 322.49,
+   "slot": 13.07
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 322.49,
+   "slide_start": 308.92,
+   "en": "One zero after the point, plus one: minus two. You've got it!",
+   "caption": "−2.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 328.32,
+   "slot": 5.83
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 328.82,
+   "slide_start": 328.32,
+   "en": "Now the previous year paper, Q P five four three two two, five marks. Find the geometric mean of twenty, three fifty, four fifty, six hundred, eight sixty-one and nine fifty-eight.",
+   "caption": "Previous year paper (Q.P. 54322), 5 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 342.57,
+   "slot": 13.75
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 342.57,
+   "slide_start": 328.32,
+   "en": "Two columns. Copy x first: twenty, three fifty, four fifty, six hundred, eight sixty-one, nine fifty-eight. n is six.",
+   "caption": "Column 1: copy x; n = 6.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 351.85,
+   "slot": 9.28
+  },
+  {
+   "slide": 7,
+   "line": 2,
+   "start": 351.85,
+   "slide_start": 328.32,
+   "en": "Then the log column. All whole numbers, so all characteristics are positive. Twenty: two digits, characteristic one, log one point three zero one zero. Three fifty: two point five four four one. Four fifty: two point six five three two.",
+   "caption": "20 → 1.3010 · 350 → 2.5441 · 450 → 2.6532.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 368.65,
+   "slot": 16.8
+  },
+  {
+   "slide": 7,
+   "line": 3,
+   "start": 368.65,
+   "slide_start": 328.32,
+   "en": "Six hundred, two point seven seven eight two. Eight sixty-one, two point nine three five zero. Nine fifty-eight, two point nine eight one four.",
+   "caption": "600 → 2.7782 · 861 → 2.9350 · 958 → 2.9814.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 379.37,
+   "slot": 10.72
+  },
+  {
+   "slide": 7,
+   "line": 4,
+   "start": 379.37,
+   "slide_start": 328.32,
+   "en": "Add them, and write the total at the bottom: fifteen point one nine two nine.",
+   "caption": "Σ log x = 15.1929.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 384.53,
+   "slot": 5.16
+  },
+  {
+   "slide": 7,
+   "line": 5,
+   "start": 384.53,
+   "slide_start": 328.32,
+   "en": "Your turn. Pause and divide by n.",
+   "caption": "Pause: Σ log x / n?",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam",
+    "in",
+    "quiz"
+   ],
+   "next": 393.85,
+   "slot": 9.32
+  },
+  {
+   "slide": 7,
+   "line": 6,
+   "start": 393.85,
+   "slide_start": 328.32,
+   "en": "Two point five three two two. Now the antilog.",
+   "caption": "2.5322.",
+   "hold": null,
+   "do": [
+    "cam",
+    "reveal",
+    "ding"
+   ],
+   "next": 397.49,
+   "slot": 3.64
+  },
+  {
+   "slide": 7,
+   "line": 7,
+   "start": 397.49,
+   "slide_start": 328.32,
+   "en": "Antilog of two point five three two two. Use only the mantissa in the table: row point five three, column two, three four zero four. Mean difference two: plus two. Three four zero six.",
+   "caption": "Antilog .5322 → 3406.",
+   "hold": null,
+   "do": [
+    "out",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 411.57,
+   "slot": 14.08
+  },
+  {
+   "slide": 7,
+   "line": 8,
+   "start": 411.57,
+   "slide_start": 328.32,
+   "en": "Characteristic two means three digits before the point. G M: three forty point six. A calculator, keeping more decimals, gives about three forty point five. The tiny gap is only the rounding in four-figure tables.",
+   "caption": "GM = 340.6 (tables).",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 428.24,
+   "slot": 16.67
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 428.74,
+   "slide_start": 428.24,
+   "en": "Quick check! Sigma log x is six, and n is three. Pause: what's the G M?",
+   "caption": "Quick check: GM?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 443.05,
+   "slot": 14.31
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 443.05,
+   "slide_start": 428.24,
+   "en": "Six by three is two. Antilog of two is one hundred. Easy!",
+   "caption": "GM = 100.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 448.84,
+   "slot": 5.79
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 449.34,
+   "slide_start": 448.84,
+   "en": "The traps. One, the one I promised: zero point zero zero zero eight six four has characteristic minus four. Zeros plus one.",
+   "caption": "0.000864 → −4.",
+   "hold": null,
+   "do": [],
+   "next": 460.33,
+   "slot": 10.99
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 460.33,
+   "slide_start": 448.84,
+   "en": "Two: the mantissa from the table is always positive.",
+   "caption": "Mantissa: always positive.",
+   "hold": null,
+   "do": [],
+   "next": 465.21,
+   "slot": 4.88
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 465.21,
+   "slide_start": 448.84,
+   "en": "Three: add characteristics and mantissae separately, then combine.",
+   "caption": "Add the two parts separately.",
+   "hold": null,
+   "do": [],
+   "next": 471.85,
+   "slot": 6.64
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 471.85,
+   "slide_start": 448.84,
+   "en": "Four: don't forget the mean difference for the fourth digit.",
+   "caption": "Mean difference for the 4th digit.",
+   "hold": null,
+   "do": [],
+   "next": 476.29,
+   "slot": 4.44
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 476.29,
+   "slide_start": 448.84,
+   "en": "Five: after the antilog, place the point. Characteristic plus one digits before it.",
+   "caption": "Place the decimal point.",
+   "hold": null,
+   "do": [],
+   "next": 482.65,
+   "slot": 6.36
+  },
+  {
+   "slide": 9,
+   "line": 5,
+   "start": 482.65,
+   "slide_start": 448.84,
+   "en": "Checklist: characteristic, mantissa, sigma log x, divide by n, antilog. And H M is n by sigma one by x.",
+   "caption": "The checklist.",
+   "hold": null,
+   "do": [],
+   "next": 492.96,
+   "slot": 10.31
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 493.46,
+   "slide_start": 492.96,
+   "en": "Fifteen-second recap. Characteristic, mantissa, add, divide by n, antilog. And H M is n by sigma one by x.",
+   "caption": "Five steps: GM and HM.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 504.17,
+   "slot": 10.71
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 504.17,
+   "slide_start": 492.96,
+   "en": "Next and last video: tables and diagrams. Tabulation and the percentage bar diagram. See you there!",
+   "caption": "Next: tables and diagrams.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 512.48,
+   "slot": 8.31
+  }
+ ]
+}
