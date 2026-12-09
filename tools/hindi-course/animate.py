@@ -549,7 +549,7 @@ def build_lesson(lesson, out):
 if __name__ == "__main__":
     out, mod = os.path.abspath(sys.argv[1]), sys.argv[2]
     only = set(sys.argv[3:])
-    for L in importlib.import_module(mod).LESSONS:
+    for L in getattr(importlib.import_module(mod), os.environ.get("LESSONS_VAR", "LESSONS")):  # LESSONS_VAR=TRIAL: a play's trial
         if only and L["id"] not in only:
             continue
         p = build_lesson(L, out)
