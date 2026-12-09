@@ -39,6 +39,9 @@ const only = process.argv.slice(2);
 const chosen = thumbs.filter(([name]) => !only.length || only.some(prefix => name.startsWith(prefix)));
 
 function html([name, subject, title, sub, paper, part, of, artName]) {
+  // Business Statistics (his call, 9 Dec 2026): the subject was too small in the chip, so it is a big banner at the top
+  // instead, and the channel name moves to the bottom line.
+  const big = subject === BS;
   const art = fs.readFileSync(path.join(out, 'art', (artName || name) + '.png')).toString('base64');
   return `<!doctype html><meta charset="utf-8"><style>
   *{box-sizing:border-box;margin:0}
@@ -60,13 +63,16 @@ function html([name, subject, title, sub, paper, part, of, artName]) {
     font:900 64px Inter;letter-spacing:6px;padding:2px 22px;border-radius:12px;background:rgba(255,255,255,.75)}
   .ep{position:absolute;left:48px;bottom:40px;font:800 26px Inter;color:#fff;background:#c62828;padding:10px 18px;border-radius:6px}
   .uni{position:absolute;left:250px;bottom:50px;font:700 22px 'Noto Sans';color:#1f3a5f}
-  </style><main>
+  .subj{position:absolute;left:48px;top:30px;max-width:575px;white-space:nowrap;overflow:hidden;background:#1f3a5f;color:#fff;
+    font:900 52px/1.15 Inter;letter-spacing:1px;padding:8px 20px;border-radius:8px;text-transform:uppercase}
+  .big .left{top:135px;height:430px}
+  </style><main${big ? ' class="big"' : ''}>
   <div class="sheet"><img src="data:image/png;base64,${art}"></div>
-  <div class="brand"><i></i>Easy B.Com Classes</div>
-  <div class="left"><div class="chip">${subject}</div><h1>${title}</h1><div class="sub">${sub}</div><div class="paper">${paper}</div></div>
+  ${big ? `<div class="subj">${subject}</div>` : `<div class="brand"><i></i>Easy B.Com Classes</div>`}
+  <div class="left">${big ? '' : `<div class="chip">${subject}</div>`}<h1>${title}</h1><div class="sub">${sub}</div><div class="paper">${paper}</div></div>
   <div class="stamp">SOLVED</div>
   <div class="ep">${typeof part === 'string' ? part : `Part ${part} of ${of}`}</div>
-  <div class="uni"${typeof part === 'string' ? ' style="left:310px"' : ''}>Davangere University · B.Com 3rd Sem · SEP</div>
+  <div class="uni"${typeof part === 'string' ? ' style="left:310px"' : ''}>${big ? 'Easy B.Com Classes · Davangere University' + (typeof part === 'string' ? '' : ' · B.Com 3rd Sem') : 'Davangere University · B.Com 3rd Sem · SEP'}</div>
   </main>`;
 }
 
@@ -82,6 +88,8 @@ function html([name, subject, title, sub, paper, part, of, artName]) {
         const fit = (el, max) => { let z = parseFloat(getComputedStyle(el).fontSize); while ((el.scrollWidth > el.clientWidth || el.offsetHeight > max) && z > 20) el.style.fontSize = --z + 'px'; };
         fit(document.querySelector('h1'), 240);
         fit(document.querySelector('.sub'), 80);
+        const subj = document.querySelector('.subj');
+        if (subj) fit(subj, 80);
       });
       const file = path.join(out, t[0] + '.jpg');
       await page.screenshot({ path: file, quality: 94 });
