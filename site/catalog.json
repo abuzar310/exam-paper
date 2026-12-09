@@ -1,5 +1,5 @@
 {
- "built": "09 December 2026, 04:15 PM IST",
+ "built": "09 December 2026, 04:31 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -2036,25 +2036,25 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas.pdf?v=3f643d64",
+       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas.pdf?v=f66c8de1",
        "pdf_pages": 1,
-       "pdf_size": "44 kB",
+       "pdf_size": "210 kB",
        "images": [
         {
-         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-page-1.png?v=4753547b",
-         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas/1.webp?v=8d942f14"
+         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-page-1.png?v=d2decfe0",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas/1.webp?v=a1e628d0"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single.pdf?v=3fca6681",
+       "pdf": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single.pdf?v=3554ce17",
        "pdf_pages": 1,
-       "pdf_size": "43 kB",
+       "pdf_size": "210 kB",
        "images": [
         {
-         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single-page-1.png?v=01dc360f",
-         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas-single/1.webp?v=003fed06"
+         "full": "papers/business-statistics-sample-dec-2026-formulas/output/business-statistics-sample-dec-2026-formulas-single-page-1.png?v=a264e914",
+         "thumb": "site/thumbs/business-statistics-sample-dec-2026-formulas-single/1.webp?v=160fa0cd"
         }
        ]
       }

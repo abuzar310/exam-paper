@@ -114,3 +114,9 @@ Plain text, one answer file per paper:
 ```
 
 `**bold**` and `*italic*` work inside any line. `- ` makes a bullet point.
+
+Pictures: `![caption](figure.png)` alone on a line is a figure, as wide as the column. Inside a line,
+`![](f/mean.png)` is a formula written the exam way (a stacked fraction, a root, subscripts) at the
+answer text's size. Make those with `python tools/formulas.py papers/<folder>/formulas.txt`: one
+`name = math` a line (LaTeX style, e.g. `mean = \bar{x} = A + \dfrac{\Sigma fd'}{N} \times c`), drawn to
+`papers/<folder>/f/<name>.png`. Example: `papers/business-statistics-sample-dec-2026-formulas/`.
