@@ -31,7 +31,9 @@ from build import tts  # noqa: E402  (Sarvam voice, pace from HC_PACE)
 from brand import finalize  # noqa: E402
 
 def install_fonts():
-    """The handwriting font (Kalam, OFL) for answer sheets: copied where Chromium's fontconfig finds it."""
+    """The fonts every scene uses (all OFL), copied where Chromium's fontconfig finds them: Kalam (the handwriting on
+    answer sheets) and Noto Sans / Noto Sans Devanagari (titles, cards, captions). A fresh container has no Noto Sans:
+    on 9 Dec 2026 a whole video came out with the emoji font's grey, wide-spaced digits, so it is bundled and checked."""
     import glob, shutil
     dst = os.path.expanduser("~/.local/share/fonts")
     new = [f for f in glob.glob(os.path.join(HERE, "assets", "fonts", "*.ttf")) if not os.path.exists(os.path.join(dst, os.path.basename(f)))]
@@ -40,6 +42,10 @@ def install_fonts():
         for f in new:
             shutil.copy(f, dst)
         subprocess.run(["fc-cache", "-f"], check=False)
+    have = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True).stdout
+    for fam in ("Kalam", "Noto Sans"):
+        if not any(line.split(",")[0].strip() == fam for line in have.splitlines()):
+            sys.exit(f"font '{fam}' is missing: put its .ttf files in {os.path.join(HERE, 'assets', 'fonts')}")
 
 
 install_fonts()
