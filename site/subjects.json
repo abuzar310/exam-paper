@@ -11,7 +11,7 @@
   "earlier": [
     {"id": "corporate-administration", "name": "Corporate Administration", "semester": "Second semester", "prefixes": ["corporate-administration"]}
   ],
-  "courses": ["papers/english-animated", "papers/corporate-accounting-problems-animated", "papers/business-statistics-problems-animated", "papers/hindi-plays-animated", "papers/hindi-essays-animated", "papers/hindi-study-guide"],
+  "courses": ["papers/english-animated", "papers/corporate-accounting-problems-animated", "papers/business-statistics-problems-animated", "papers/accounting-standards-problems-animated", "papers/hindi-plays-animated", "papers/hindi-essays-animated", "papers/hindi-study-guide"],
   "question_papers": [
     {"subject": "hrd", "title": "Q.P. 50374, November / December 2026", "source": "papers/hrd-50374-nov-dec-2026/question-paper.pdf"},
     {"subject": "english", "title": "Q.P. 54302, December 2025 / January 2026", "source": "papers/sem3-dec-2025-jan-2026/all-question-papers.pdf", "pages": [1, 1]},
