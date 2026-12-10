@@ -1,0 +1,519 @@
+{
+ "video": "accounting-standards-4-investments",
+ "lesson_title": "Accounting Standards · Investments (AS 13)",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "limit_s": 4.73,
+   "quiz_pause_after": null,
+   "kn": "ಹಲೋ ಫ್ರೆಂಡ್ಸ್! ಅಕೌಂಟಿಂಗ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್ಸ್, ಬಿ ಕಾಮ್ 3ನೇ ಸೆಮ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Today: Q11 Mr Jagan's TELCO shares (AS 13).",
+   "en": "Today we solve one big problem from your previous year question paper, Q P five four three two three. Question eleven, ten marks: Mr Jagan's investment in TELCO shares, with a bonus issue, under AS 13, investments.",
+   "limit_s": 15.66,
+   "quiz_pause_after": null,
+   "kn": "ಇವತ್ತು ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 3 ಇಂದ ಒಂದು ದೊಡ್ಡ ಪ್ರಾಬ್ಲಮ್. ಕ್ವೆಶ್ಚನ್ 11, 10 ಮಾರ್ಕ್ಸ್: ಜಗನ್‌ನ ಟೆಲ್ಕೋ ಶೇರ್ಸ್, ಬೋನಸ್ ಇಶ್ಯೂ ಜೊತೆ, ಎ ಎಸ್ 13, ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ಸ್."
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Four working notes, then the account.",
+   "en": "We make four short working notes and then the investment account. I will explain every figure, so you can write it the same way in the exam. Let's start.",
+   "limit_s": 10.57,
+   "quiz_pause_after": null,
+   "kn": "4 ಚಿಕ್ಕ ವರ್ಕಿಂಗ್ ನೋಟ್ಸ್, ಆಮೇಲೆ ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಅಕೌಂಟ್. ಪ್ರತಿ ಫಿಗರ್ ಹೇಳ್ತೀನಿ, ಎಕ್ಸಾಮ್‌ನಲ್ಲಿ ಹಾಗೇ ಬರೀರಿ. ಶುರು ಮಾಡೋಣ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "AS 13: the rules for this problem",
+   "caption": "Cost = price + brokerage + stamps.",
+   "en": "Four rules from AS 13. One: the cost of an investment includes the price and every charge to buy it, like brokerage and stamp duty.",
+   "limit_s": 11.21,
+   "quiz_pause_after": null,
+   "kn": "ಎ ಎಸ್ 13 ಇಂದ 4 ರೂಲ್ಸ್. 1: ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಕಾಸ್ಟ್ ಅಂದ್ರೆ ಪ್ರೈಸ್ ಮತ್ತೆ ತಗೊಳ್ಳೋಕೆ ಆದ ಎಲ್ಲಾ ಚಾರ್ಜಸ್, ಬ್ರೋಕರೇಜ್, ಸ್ಟ್ಯಾಂಪ್ ಡ್ಯೂಟಿ ಹಾಗೆ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "AS 13: the rules for this problem",
+   "caption": "Bonus: nil cost; average cost falls.",
+   "en": "Two: bonus shares cost nothing. So the same total cost is now spread over more shares, and the average cost per share falls.",
+   "limit_s": 10.62,
+   "quiz_pause_after": null,
+   "kn": "2: ಬೋನಸ್ ಶೇರ್ಸ್‌ಗೆ ಕಾಸ್ಟ್ ಇಲ್ಲ. ಅದೇ ಟೋಟಲ್ ಕಾಸ್ಟ್ ಜಾಸ್ತಿ ಶೇರ್ಸ್ ಮೇಲೆ ಹಂಚುತ್ತೆ, ಒಂದು ಶೇರ್ ಆವರೇಜ್ ಕಾಸ್ಟ್ ಕಮ್ಮಿ ಆಗುತ್ತೆ."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "AS 13: the rules for this problem",
+   "caption": "Current: lower of cost and market.",
+   "en": "Three: a current investment is shown at the lower of cost and market value.",
+   "limit_s": 5.38,
+   "quiz_pause_after": null,
+   "kn": "3: ಕರೆಂಟ್ ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್, ಕಾಸ್ಟ್ ಮತ್ತೆ ಮಾರ್ಕೆಟ್ ವ್ಯಾಲ್ಯೂನಲ್ಲಿ ಕಮ್ಮಿ."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "AS 13: the rules for this problem",
+   "caption": "Use the ex-bonus price.",
+   "en": "Four: after a bonus, the share price falls. Use the price after the record date, called the ex-bonus price.",
+   "limit_s": 8.02,
+   "quiz_pause_after": null,
+   "kn": "4: ಬೋನಸ್ ಆದ್ಮೇಲೆ ಶೇರ್ ಪ್ರೈಸ್ ಇಳಿಯುತ್ತೆ. ರೆಕಾರ್ಡ್ ಡೇಟ್ ನಂತರದ ಪ್ರೈಸ್, ಎಕ್ಸ್ ಬೋನಸ್ ಪ್ರೈಸ್ ತಗೊಳ್ಳಿ."
+  },
+  {
+   "id": "1-4",
+   "slide_title": "AS 13: the rules for this problem",
+   "caption": "Now the problem.",
+   "en": "That's all we need. Now the problem.",
+   "limit_s": 3.01,
+   "quiz_pause_after": null,
+   "kn": "ಇಷ್ಟೇ ಸಾಕು. ಈಗ ಪ್ರಾಬ್ಲಮ್."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "What is a bonus issue?",
+   "caption": "Bonus: free shares from reserves.",
+   "en": "What is a bonus issue? A company gives free shares to its shareholders out of its reserves. Mr Jagan has one thousand shares that cost one lakh twenty-three thousand.",
+   "limit_s": 11.05,
+   "quiz_pause_after": null,
+   "kn": "ಬೋನಸ್ ಇಶ್ಯೂ ಅಂದ್ರೆ? ರಿಸರ್ವ್ಸ್‌ನಿಂದ ಶೇರ್‌ಹೋಲ್ಡರ್ಸ್‌ಗೆ ಫ್ರೀ ಶೇರ್ಸ್. ಜಗನ್ ಹತ್ರ 1000 ಶೇರ್ಸ್, ಕಾಸ್ಟ್ 1 ಲಕ್ಷ 23 ಸಾವಿರ."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "What is a bonus issue?",
+   "caption": "1:2 → 500 free shares.",
+   "en": "A bonus of one for two gives him five hundred free shares. He pays nothing for them.",
+   "limit_s": 5.46,
+   "quiz_pause_after": null,
+   "kn": "1 ಫಾರ್ 2 ಬೋನಸ್, 500 ಫ್ರೀ ಶೇರ್ಸ್. ಅವನು ಏನೂ ಕೊಡಲ್ಲ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "What is a bonus issue?",
+   "caption": "1,500 shares, same cost.",
+   "en": "So now he has one thousand five hundred shares, but his total cost is still one lakh twenty-three thousand.",
+   "limit_s": 5.46,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ 1500 ಶೇರ್ಸ್, ಆದ್ರೆ ಕಾಸ್ಟ್ ಇನ್ನೂ 1 ಲಕ್ಷ 23 ಸಾವಿರ."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "What is a bonus issue?",
+   "caption": "Cost per share falls.",
+   "en": "Same cost, more shares. That's why the cost of one share falls, and why the market price also falls after the bonus.",
+   "limit_s": 9.37,
+   "quiz_pause_after": null,
+   "kn": "ಅದೇ ಕಾಸ್ಟ್, ಜಾಸ್ತಿ ಶೇರ್ಸ್. ಅದಕ್ಕೇ ಒಂದು ಶೇರ್ ಕಾಸ್ಟ್ ಕಮ್ಮಿ ಆಗುತ್ತೆ, ಬೋನಸ್ ಆದ್ಮೇಲೆ ಮಾರ್ಕೆಟ್ ಪ್ರೈಸ್ ಕೂಡ ಇಳಿಯುತ್ತೆ."
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Cum-bonus and ex-bonus prices",
+   "caption": "Cum-bonus 175: the buyer also gets the bonus.",
+   "en": "The question gives two prices, one seventy-five and ninety. Which one do we use? Before the record date, a buyer of the share also gets the bonus shares. So the price is high: one seventy-five. This is called the cum-bonus price.",
+   "limit_s": 14.25,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರಶ್ನೆಯಲ್ಲಿ ಎರಡು ಪ್ರೈಸ್, 1 75 ಮತ್ತೆ 90. ಯಾವುದು? ರೆಕಾರ್ಡ್ ಡೇಟ್‌ಗೆ ಮುಂಚೆ ಶೇರ್ ತಗೊಂಡವನಿಗೆ ಬೋನಸ್ ಕೂಡ ಸಿಗುತ್ತೆ. ಅದಕ್ಕೆ ಪ್ರೈಸ್ ಜಾಸ್ತಿ: 1 75. ಇದು ಕಮ್ ಬೋನಸ್ ಪ್ರೈಸ್."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Cum-bonus and ex-bonus prices",
+   "caption": "Ex-bonus 90: after the record date.",
+   "en": "After the record date, the bonus has already been given away, so the price drops: ninety. This is the ex-bonus price.",
+   "limit_s": 8.22,
+   "quiz_pause_after": null,
+   "kn": "ರೆಕಾರ್ಡ್ ಡೇಟ್ ನಂತರ, ಬೋನಸ್ ಕೊಟ್ಟಾಗಿದೆ, ಪ್ರೈಸ್ ಇಳಿಯುತ್ತೆ: 90. ಇದು ಎಕ್ಸ್ ಬೋನಸ್ ಪ್ರೈಸ್."
+  },
+  {
+   "id": "3-2",
+   "slide_title": "Cum-bonus and ex-bonus prices",
+   "caption": "Use 90 at the year end.",
+   "en": "On thirty-first March the bonus is long over. So the market value is ninety, and one seventy-five is not used at all.",
+   "limit_s": 9.57,
+   "quiz_pause_after": null,
+   "kn": "31 ಮಾರ್ಚ್‌ಗೆ ಬೋನಸ್ ಮುಗಿದು ತುಂಬಾ ದಿನ ಆಗಿದೆ. ಮಾರ್ಕೆಟ್ ವ್ಯಾಲ್ಯೂ 90, 1 75 ಯೂಸ್ ಆಗಲ್ಲ."
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Why two columns: nominal and cost",
+   "caption": "Nominal: face value; counts the shares.",
+   "en": "The investment account has two money columns on each side. The nominal column shows the face value of the shares. One thousand shares of one hundred: one lakh. It simply keeps count of the shares.",
+   "limit_s": 12.57,
+   "quiz_pause_after": null,
+   "kn": "ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಪ್ರತಿ ಸೈಡ್ ಎರಡು ಮನಿ ಕಾಲಮ್. ನಾಮಿನಲ್, ಶೇರ್ಸ್‌ನ ಫೇಸ್ ವ್ಯಾಲ್ಯೂ. 100ರ 1000 ಶೇರ್ಸ್: 1 ಲಕ್ಷ. ಶೇರ್ಸ್ ಲೆಕ್ಕ ಇಡೋಕೆ ಅಷ್ಟೇ."
+  },
+  {
+   "id": "4-1",
+   "slide_title": "Why two columns: nominal and cost",
+   "caption": "Cost: the real rupees; bonus = nominal only.",
+   "en": "The cost column shows the rupees actually paid or received. This is the column that gives the profit on sale and the closing balance. Bonus shares go in the nominal column, but nothing in the cost column.",
+   "limit_s": 13.33,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಸ್ಟ್ ಕಾಲಮ್, ನಿಜವಾಗಿ ಕೊಟ್ಟ ಅಥವಾ ಬಂದ ರೂಪಾಯಿ. ಸೇಲ್ ಪ್ರಾಫಿಟ್ ಮತ್ತೆ ಕ್ಲೋಸಿಂಗ್ ಬ್ಯಾಲೆನ್ಸ್ ಇದರಿಂದಾನೇ. ಬೋನಸ್ ಶೇರ್ಸ್ ನಾಮಿನಲ್‌ನಲ್ಲಿ, ಕಾಸ್ಟ್‌ನಲ್ಲಿ ಏನೂ ಇಲ್ಲ."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Q11 Mr Jagan: 1,000 TELCO shares at 120; bonus 1:2; sells the bonus shares at 90.",
+   "en": "Here is question eleven. On first April twenty twenty-one, Mr Jagan buys one thousand equity shares of TELCO Limited, face value one hundred, at one hundred twenty each. The broker charges two percent, and stamps cost fifty paise for every hundred rupees. On thirty-first January, a bonus of one for two is declared. Before the record date the shares were quoted at one seventy-five, and after it at ninety. On thirty-first March he sells the bonus shares at ninety, less two percent brokerage. He holds them as current assets, at cost or market value, whichever is lower. Show the investment account.",
+   "limit_s": 40.69,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 11. 1 ಏಪ್ರಿಲ್ 2021ಕ್ಕೆ, ಜಗನ್ ಟೆಲ್ಕೋ ಲಿಮಿಟೆಡ್‌ನ 1000 ಈಕ್ವಿಟಿ ಶೇರ್ಸ್ ತಗೊಳ್ತಾನೆ, ಫೇಸ್ ವ್ಯಾಲ್ಯೂ 100, ಒಂದಕ್ಕೆ 120. ಬ್ರೋಕರ್ 2 ಪರ್ಸೆಂಟ್, ಸ್ಟ್ಯಾಂಪ್ಸ್ ಪ್ರತಿ 100ಕ್ಕೆ 50 ಪೈಸೆ. 31 ಜನವರಿಗೆ 1 ಫಾರ್ 2 ಬೋನಸ್. ರೆಕಾರ್ಡ್ ಡೇಟ್‌ಗೆ ಮುಂಚೆ ಪ್ರೈಸ್ 1 75, ಆಮೇಲೆ 90. 31 ಮಾರ್ಚ್‌ಗೆ ಬೋನಸ್ ಶೇರ್ಸ್ 90ಕ್ಕೆ ಮಾರ್ತಾನೆ, ಲೆಸ್ 2 ಪರ್ಸೆಂಟ್ ಬ್ರೋಕರೇಜ್. ಇವು ಕರೆಂಟ್ ಅಸೆಟ್ಸ್, ಕಾಸ್ಟ್ ಅಥವಾ ಮಾರ್ಕೆಟ್ ವ್ಯಾಲ್ಯೂ, ಯಾವುದು ಕಮ್ಮಿನೋ ಅದು. ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಅಕೌಂಟ್ ತೋರಿಸಿ."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "W.N. 1: the cost of the shares.",
+   "en": "We will make four working notes first, then the account. Working note one: the cost of the shares.",
+   "limit_s": 7.06,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು 4 ವರ್ಕಿಂಗ್ ನೋಟ್ಸ್, ಆಮೇಲೆ ಅಕೌಂಟ್. ವರ್ಕಿಂಗ್ ನೋಟ್ 1: ಶೇರ್ಸ್‌ನ ಕಾಸ್ಟ್."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Column 1: what makes up the cost.",
+   "en": "Column one: price, brokerage, stamps, and the total cost.",
+   "limit_s": 5.3,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 1: ಪ್ರೈಸ್, ಬ್ರೋಕರೇಜ್, ಸ್ಟ್ಯಾಂಪ್ಸ್, ಟೋಟಲ್ ಕಾಸ್ಟ್."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "1,000 × 120 = 1,20,000.",
+   "en": "Column two. The price: one thousand shares into one hundred twenty, one lakh twenty thousand.",
+   "limit_s": 7.3,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2. ಪ್ರೈಸ್: 1000 ಶೇರ್ಸ್ ಇಂಟು 120, 1 ಲಕ್ಷ 20 ಸಾವಿರ."
+  },
+  {
+   "id": "5-4",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Brokerage 2% = 2,400: part of the cost.",
+   "en": "Brokerage: two percent of one lakh twenty thousand, two thousand four hundred. It is part of the cost, because we paid it to get the shares.",
+   "limit_s": 9.18,
+   "quiz_pause_after": null,
+   "kn": "ಬ್ರೋಕರೇಜ್: 1 ಲಕ್ಷ 20 ಸಾವಿರದ 2 ಪರ್ಸೆಂಟ್, 2400. ಇದು ಕಾಸ್ಟ್‌ನ ಭಾಗ, ಶೇರ್ಸ್ ಪಡೆಯೋಕೆ ಕೊಟ್ಟಿದ್ದು."
+  },
+  {
+   "id": "5-5",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Stamps: 1,200 × 0.50 = 600.",
+   "en": "Stamps: fifty paise for every hundred rupees. One lakh twenty thousand has one thousand two hundred hundreds. Into fifty paise: six hundred rupees.",
+   "limit_s": 9.94,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟ್ಯಾಂಪ್ಸ್: ಪ್ರತಿ 100ಕ್ಕೆ 50 ಪೈಸೆ. 1 ಲಕ್ಷ 20 ಸಾವಿರದಲ್ಲಿ 1200 ನೂರುಗಳು. ಇಂಟು 50 ಪೈಸೆ: 600."
+  },
+  {
+   "id": "5-6",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Total cost = 1,23,000.",
+   "en": "Total cost: one lakh twenty-three thousand.",
+   "limit_s": 3.22,
+   "quiz_pause_after": null,
+   "kn": "ಟೋಟಲ್ ಕಾಸ್ಟ್: 1 ಲಕ್ಷ 23 ಸಾವಿರ."
+  },
+  {
+   "id": "5-7",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Bonus 1:2 → 500 free shares; 1,500 shares in all.",
+   "en": "Working note two, the bonus. One for two means one free share for every two held. One thousand shares bring five hundred bonus shares. They are free, so their cost is nil. Now he holds one thousand five hundred shares, for the same one lakh twenty-three thousand.",
+   "limit_s": 17.1,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 2, ಬೋನಸ್. 1 ಫಾರ್ 2 ಅಂದ್ರೆ ಪ್ರತಿ 2 ಶೇರ್‌ಗೆ 1 ಫ್ರೀ. 1000 ಶೇರ್ಸ್‌ಗೆ 500 ಬೋನಸ್. ಫ್ರೀ, ಕಾಸ್ಟ್ ನಿಲ್. ಈಗ 1500 ಶೇರ್ಸ್, ಅದೇ 1 ಲಕ್ಷ 23 ಸಾವಿರಕ್ಕೆ."
+  },
+  {
+   "id": "5-8",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Average cost = 82 a share.",
+   "en": "So the average cost falls. One lakh twenty-three thousand by one thousand five hundred: eighty-two rupees a share. We need this to find the profit on the sale.",
+   "limit_s": 10.34,
+   "quiz_pause_after": null,
+   "kn": "ಅಂದ್ರೆ ಆವರೇಜ್ ಕಾಸ್ಟ್ ಇಳಿಯುತ್ತೆ. 1 ಲಕ್ಷ 23 ಸಾವಿರ ಬೈ 1500: ಶೇರ್‌ಗೆ 82 ರೂಪಾಯಿ. ಸೇಲ್ ಪ್ರಾಫಿಟ್‌ಗೆ ಇದು ಬೇಕು."
+  },
+  {
+   "id": "5-9",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Net sale = 45,000 − 900 = 44,100.",
+   "en": "Working note three, the sale. Five hundred bonus shares at ninety: forty-five thousand. The broker takes two percent, nine hundred. So he receives forty-four thousand one hundred.",
+   "limit_s": 11.18,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 3, ಸೇಲ್. 500 ಬೋನಸ್ ಶೇರ್ಸ್ 90ಕ್ಕೆ: 45000. ಬ್ರೋಕರ್ 2 ಪರ್ಸೆಂಟ್, 900. ಅವನಿಗೆ ಬರೋದು 44100."
+  },
+  {
+   "id": "5-10",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Cost sold 41,000 → profit 3,100.",
+   "en": "What did those five hundred shares cost? Five hundred into the average cost of eighty-two: forty-one thousand. Forty-four thousand one hundred minus forty-one thousand: a profit of three thousand one hundred.",
+   "limit_s": 12.62,
+   "quiz_pause_after": null,
+   "kn": "ಆ 500 ಶೇರ್ಸ್‌ನ ಕಾಸ್ಟ್ ಎಷ್ಟು? 500 ಇಂಟು ಆವರೇಜ್ ಕಾಸ್ಟ್ 82: 41000. 44100 ಮೈನಸ್ 41000: ಪ್ರಾಫಿಟ್ 3100."
+  },
+  {
+   "id": "5-11",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Lower of cost 82,000 and market 90,000 = 82,000.",
+   "en": "Working note four, the shares left. One thousand shares, at eighty-two, cost eighty-two thousand. Their market value at ninety is ninety thousand. Current investments are shown at the lower of the two: eighty-two thousand. And the one seventy-five? That was the price before the bonus. After the bonus the price is ninety, so one seventy-five is not used.",
+   "limit_s": 23.54,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 4, ಉಳಿದ ಶೇರ್ಸ್. 1000 ಶೇರ್ಸ್, 82ಕ್ಕೆ, ಕಾಸ್ಟ್ 82000. 90ರಲ್ಲಿ ಮಾರ್ಕೆಟ್ ವ್ಯಾಲ್ಯೂ 90000. ಕರೆಂಟ್ ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್, ಎರಡರಲ್ಲಿ ಕಮ್ಮಿ: 82000. ಮತ್ತೆ 1 75? ಅದು ಬೋನಸ್‌ಗೆ ಮುಂಚಿನ ಪ್ರೈಸ್. ಬೋನಸ್ ನಂತರ ಪ್ರೈಸ್ 90, ಅದಕ್ಕೆ 1 75 ಯೂಸ್ ಆಗಲ್ಲ."
+  },
+  {
+   "id": "5-12",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "The account: nominal and cost columns.",
+   "en": "Now the investment account. It has two money columns on each side: nominal, the face value of the shares, and cost, the actual rupees.",
+   "limit_s": 8.82,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಅಕೌಂಟ್. ಪ್ರತಿ ಸೈಡ್ ಎರಡು ಮನಿ ಕಾಲಮ್: ನಾಮಿನಲ್, ಫೇಸ್ ವ್ಯಾಲ್ಯೂ, ಮತ್ತೆ ಕಾಸ್ಟ್, ನಿಜವಾದ ರೂಪಾಯಿ."
+  },
+  {
+   "id": "5-13",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Debit: the particulars.",
+   "en": "Debit side first. Column one, the particulars: to bank, to bonus shares, to profit and loss.",
+   "limit_s": 6.38,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಡೆಬಿಟ್ ಸೈಡ್. ಕಾಲಮ್ 1: ಟು ಬ್ಯಾಂಕ್, ಟು ಬೋನಸ್ ಶೇರ್ಸ್, ಟು ಪಿ ಅಂಡ್ ಎಲ್."
+  },
+  {
+   "id": "5-14",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Debit nominal: 1,00,000 + 50,000.",
+   "en": "The nominal column. One thousand shares of one hundred: one lakh. The five hundred bonus shares: fifty thousand. Total nominal: one lakh fifty thousand.",
+   "limit_s": 9.9,
+   "quiz_pause_after": null,
+   "kn": "ನಾಮಿನಲ್. 100ರ 1000 ಶೇರ್ಸ್: 1 ಲಕ್ಷ. 500 ಬೋನಸ್ ಶೇರ್ಸ್: 50000. ಟೋಟಲ್: 1 ಲಕ್ಷ 50 ಸಾವಿರ."
+  },
+  {
+   "id": "5-15",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Debit cost: 1,23,000 + 3,100 = 1,26,100.",
+   "en": "The cost column. The cost from working note one, one lakh twenty-three thousand. Bonus shares, nil. And the profit on sale, three thousand one hundred, is added here. Total: one lakh twenty-six thousand one hundred.",
+   "limit_s": 14.06,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಸ್ಟ್ ಕಾಲಮ್. ವರ್ಕಿಂಗ್ ನೋಟ್ 1 ಇಂದ, 1 ಲಕ್ಷ 23 ಸಾವಿರ. ಬೋನಸ್ ಶೇರ್ಸ್, ನಿಲ್. ಸೇಲ್ ಪ್ರಾಫಿಟ್ 3100 ಇಲ್ಲಿ ಸೇರುತ್ತೆ. ಟೋಟಲ್: 1 ಲಕ್ಷ 26 ಸಾವಿರ 100."
+  },
+  {
+   "id": "5-16",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Credit: the particulars.",
+   "en": "Now the credit side. Particulars: by bank, for the sale, and by balance carried down.",
+   "limit_s": 6.02,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಕ್ರೆಡಿಟ್ ಸೈಡ್. ಬೈ ಬ್ಯಾಂಕ್, ಸೇಲ್‌ಗೆ, ಮತ್ತೆ ಬೈ ಬ್ಯಾಲೆನ್ಸ್ ಸಿ ಡಿ."
+  },
+  {
+   "id": "5-17",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Credit nominal: 50,000 + 1,00,000.",
+   "en": "Nominal: the five hundred shares sold, fifty thousand. The one thousand left, one lakh. Total, one lakh fifty thousand: the same as the debit side.",
+   "limit_s": 10.22,
+   "quiz_pause_after": null,
+   "kn": "ನಾಮಿನಲ್: ಮಾರಿದ 500 ಶೇರ್ಸ್, 50000. ಉಳಿದ 1000, 1 ಲಕ್ಷ. ಟೋಟಲ್ 1 ಲಕ್ಷ 50 ಸಾವಿರ: ಡೆಬಿಟ್ ಸೈಡ್ ಅಷ್ಟೇ."
+  },
+  {
+   "id": "5-18",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Credit cost: 44,100 + 82,000 = 1,26,100 ✓.",
+   "en": "Cost: the net sale proceeds, forty-four thousand one hundred. The balance at the lower value, eighty-two thousand. Total, one lakh twenty-six thousand one hundred. Both sides agree!",
+   "limit_s": 12.58,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಸ್ಟ್: ನೆಟ್ ಸೇಲ್ ಪ್ರೊಸೀಡ್ಸ್, 44100. ಕಮ್ಮಿ ವ್ಯಾಲ್ಯೂನಲ್ಲಿ ಬ್ಯಾಲೆನ್ಸ್, 82000. ಟೋಟಲ್, 1 ಲಕ್ಷ 26 ಸಾವಿರ 100. ಎರಡೂ ಸೈಡ್ ಸರಿ!"
+  },
+  {
+   "id": "5-19",
+   "slide_title": "Q11 · Mr Jagan: investment account (AS 13)",
+   "caption": "Balance b/d: 1,000 shares, Rs. 82,000.",
+   "en": "Write the balance brought down on first April twenty twenty-two: one thousand shares, at a cost of eighty-two thousand. Box it. Ten marks.",
+   "limit_s": 10.09,
+   "quiz_pause_after": null,
+   "kn": "1 ಏಪ್ರಿಲ್ 2022ಕ್ಕೆ ಬ್ಯಾಲೆನ್ಸ್ ಬಿ ಡಿ ಬರೀರಿ: 1000 ಶೇರ್ಸ್, ಕಾಸ್ಟ್ 82000. ಬಾಕ್ಸ್ ಹಾಕಿ. 10 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: cost?",
+   "en": "Pause and try. Five hundred shares at two hundred each, and the broker charges one percent. What is the cost of the investment?",
+   "limit_s": 8.16,
+   "quiz_pause_after": 6,
+   "kn": "ಟ್ರೈ ಮಾಡಿ. 500 ಶೇರ್ಸ್, ಒಂದಕ್ಕೆ 200, ಬ್ರೋಕರ್ 1 ಪರ್ಸೆಂಟ್. ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ ಕಾಸ್ಟ್?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 1,01,000.",
+   "en": "Five hundred into two hundred is one lakh. One percent brokerage, one thousand. Cost: one lakh one thousand.",
+   "limit_s": 8.17,
+   "quiz_pause_after": null,
+   "kn": "500 ಇಂಟು 200, 1 ಲಕ್ಷ. 1 ಪರ್ಸೆಂಟ್, 1000. ಕಾಸ್ಟ್: 1 ಲಕ್ಷ 1000."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: profit on sale?",
+   "en": "And one on the sale. One hundred shares sold for nine thousand five hundred, net. The average cost is eighty-two. Pause: what is the profit?",
+   "limit_s": 10.28,
+   "quiz_pause_after": 6,
+   "kn": "ಸೇಲ್ ಮೇಲೆ ಒಂದು. 100 ಶೇರ್ಸ್ ನೆಟ್ 9500ಕ್ಕೆ ಮಾರಿದ್ರು. ಆವರೇಜ್ ಕಾಸ್ಟ್ 82. ಪ್ರಾಫಿಟ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 1,300.",
+   "en": "Cost of the shares sold is one hundred into eighty-two, eight thousand two hundred. Profit: one thousand three hundred.",
+   "limit_s": 9.01,
+   "quiz_pause_after": null,
+   "kn": "ಮಾರಿದ ಶೇರ್ಸ್ ಕಾಸ್ಟ್ 100 ಇಂಟು 82, 8200. ಪ್ರಾಫಿಟ್: 1300."
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: average cost?",
+   "en": "Pause and try. One thousand shares cost sixty thousand, and a bonus of one for two comes in. What is the average cost per share now?",
+   "limit_s": 9.48,
+   "quiz_pause_after": 6,
+   "kn": "ಟ್ರೈ ಮಾಡಿ. 1000 ಶೇರ್ಸ್ ಕಾಸ್ಟ್ 60000, 1 ಫಾರ್ 2 ಬೋನಸ್ ಬರುತ್ತೆ. ಈಗ ಶೇರ್ ಆವರೇಜ್ ಕಾಸ್ಟ್?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 40 a share.",
+   "en": "One thousand five hundred shares for sixty thousand: forty rupees each.",
+   "limit_s": 5.05,
+   "quiz_pause_after": null,
+   "kn": "1500 ಶೇರ್ಸ್ 60000ಕ್ಕೆ: ಒಂದಕ್ಕೆ 40."
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: value in the books?",
+   "en": "What if the market fell? The shares left cost eighty-two thousand, but their market value is only seventy-eight thousand. Pause: at what value do we carry them?",
+   "limit_s": 9.76,
+   "quiz_pause_after": 6,
+   "kn": "ಮಾರ್ಕೆಟ್ ಇಳಿದ್ರೆ? ಉಳಿದ ಶೇರ್ಸ್ ಕಾಸ್ಟ್ 82000, ಮಾರ್ಕೆಟ್ ವ್ಯಾಲ್ಯೂ 78000 ಅಷ್ಟೇ. ಯಾವ ವ್ಯಾಲ್ಯೂಗೆ?"
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 78,000.",
+   "en": "Seventy-eight thousand: the lower of cost and market. Here the market is lower, so the market value is used.",
+   "limit_s": 7.89,
+   "quiz_pause_after": null,
+   "kn": "78000: ಕಾಸ್ಟ್, ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿ ಕಮ್ಮಿ. ಇಲ್ಲಿ ಮಾರ್ಕೆಟ್ ಕಮ್ಮಿ, ಅದನ್ನೇ ತಗೊಳ್ಳಿ."
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: balance c/d?",
+   "en": "And a check you can use in the exam. The debit cost column totals one lakh twenty-six thousand one hundred, and the sale brought forty-four thousand one hundred. Pause: what must the balance carried down be?",
+   "limit_s": 13.2,
+   "quiz_pause_after": 6,
+   "kn": "ಎಕ್ಸಾಮ್‌ಗೆ ಒಂದು ಚೆಕ್. ಡೆಬಿಟ್ ಕಾಸ್ಟ್ ಟೋಟಲ್ 1 ಲಕ್ಷ 26 ಸಾವಿರ 100, ಸೇಲ್‌ನಿಂದ 44100. ಬ್ಯಾಲೆನ್ಸ್ ಸಿ ಡಿ ಎಷ್ಟು?"
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 82,000.",
+   "en": "Eighty-two thousand, exactly our working note four. When both agree, your account is right.",
+   "limit_s": 6.57,
+   "quiz_pause_after": null,
+   "kn": "82000, ವರ್ಕಿಂಗ್ ನೋಟ್ 4 ಅಷ್ಟೇ. ಎರಡೂ ಸರಿ ಆದ್ರೆ, ಅಕೌಂಟ್ ಕರೆಕ್ಟ್."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: bonus shares?",
+   "en": "Quick check. He holds two thousand shares, and a bonus of one for two is declared. Pause: how many bonus shares?",
+   "limit_s": 7.12,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್. 2000 ಶೇರ್ಸ್, 1 ಫಾರ್ 2 ಬೋನಸ್. ಎಷ್ಟು ಬೋನಸ್ ಶೇರ್ಸ್?"
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Quick check",
+   "caption": "1,000 shares.",
+   "en": "One for every two: one thousand bonus shares.",
+   "limit_s": 4.65,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರತಿ 2ಕ್ಕೆ 1: 1000 ಬೋನಸ್ ಶೇರ್ಸ್."
+  },
+  {
+   "id": "12-0",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Brokerage and stamps are cost.",
+   "en": "The mistakes that lose marks. One: leaving brokerage and stamps out of the cost.",
+   "limit_s": 6.45,
+   "quiz_pause_after": null,
+   "kn": "ಮಾರ್ಕ್ಸ್ ಕಳೆಯೋ ಮಿಸ್ಟೇಕ್ಸ್. 1: ಬ್ರೋಕರೇಜ್, ಸ್ಟ್ಯಾಂಪ್ಸ್ ಕಾಸ್ಟ್‌ನಿಂದ ಬಿಡೋದು."
+  },
+  {
+   "id": "12-1",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Bonus: nil cost.",
+   "en": "Two: bonus shares come at nil cost.",
+   "limit_s": 2.78,
+   "quiz_pause_after": null,
+   "kn": "2: ಬೋನಸ್ ಕಾಸ್ಟ್ ನಿಲ್."
+  },
+  {
+   "id": "12-2",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Use the average cost.",
+   "en": "Three: the profit on sale uses the average cost after the bonus, eighty-two.",
+   "limit_s": 6.34,
+   "quiz_pause_after": null,
+   "kn": "3: ಸೇಲ್ ಪ್ರಾಫಿಟ್‌ಗೆ ಬೋನಸ್ ನಂತರದ ಆವರೇಜ್ ಕಾಸ್ಟ್, 82."
+  },
+  {
+   "id": "12-3",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Ex-bonus price; lower of cost and market.",
+   "en": "Four: the one seventy-five is the price before the bonus. Use ninety, and take the lower of cost and market.",
+   "limit_s": 8.42,
+   "quiz_pause_after": null,
+   "kn": "4: 1 75 ಬೋನಸ್‌ಗೆ ಮುಂಚಿನ ಪ್ರೈಸ್. 90 ತಗೊಳ್ಳಿ, ಕಾಸ್ಟ್ ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿ ಕಮ್ಮಿ ಬರೀರಿ."
+  },
+  {
+   "id": "12-4",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Nominal and cost columns.",
+   "en": "Five: the account needs both nominal and cost columns.",
+   "limit_s": 4.9,
+   "quiz_pause_after": null,
+   "kn": "5: ನಾಮಿನಲ್, ಕಾಸ್ಟ್ ಎರಡೂ ಕಾಲಮ್ ಬೇಕು."
+  },
+  {
+   "id": "12-5",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Both sides must agree.",
+   "en": "And always check that both sides total the same.",
+   "limit_s": 3.69,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡೂ ಸೈಡ್ ಟೋಟಲ್ ಚೆಕ್ ಮಾಡಿ."
+  },
+  {
+   "id": "13-0",
+   "slide_title": "Revision in one screen",
+   "caption": "Average 82 · profit 3,100 · balance 82,000.",
+   "en": "Let's revise. Cost one lakh twenty-three thousand. Five hundred bonus shares at nil cost, so the average cost is eighty-two. The sale gives a profit of three thousand one hundred. The one thousand shares left are carried at eighty-two thousand, the lower of cost and market. Both sides of the account total one lakh fifty thousand nominal and one lakh twenty-six thousand one hundred cost.",
+   "limit_s": 25.37,
+   "quiz_pause_after": null,
+   "kn": "ರಿವೈಸ್ ಮಾಡೋಣ. ಕಾಸ್ಟ್ 1 ಲಕ್ಷ 23 ಸಾವಿರ. 500 ಬೋನಸ್ ಶೇರ್ಸ್ ನಿಲ್ ಕಾಸ್ಟ್, ಆವರೇಜ್ 82. ಸೇಲ್ ಪ್ರಾಫಿಟ್ 3100. ಉಳಿದ 1000 ಶೇರ್ಸ್ 82000ಕ್ಕೆ, ಕಾಸ್ಟ್ ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿ ಕಮ್ಮಿ. ಅಕೌಂಟ್ ಎರಡೂ ಸೈಡ್ ನಾಮಿನಲ್ 1 ಲಕ್ಷ 50 ಸಾವಿರ, ಕಾಸ್ಟ್ 1 ಲಕ್ಷ 26 ಸಾವಿರ 100."
+  },
+  {
+   "id": "13-1",
+   "slide_title": "Revision in one screen",
+   "caption": "Next: Q12 borrowing costs. All the best!",
+   "en": "Ten marks done. In the next video: borrowing costs under AS 16, question twelve, First Limited. If this helped, subscribe. Thank you, and all the best!",
+   "limit_s": 11.85,
+   "quiz_pause_after": null,
+   "kn": "10 ಮಾರ್ಕ್ಸ್ ಆಯ್ತು. ಮುಂದೆ: ಎ ಎಸ್ 16 ಬಾರೋಯಿಂಗ್ ಕಾಸ್ಟ್ಸ್, ಕ್ವೆಶ್ಚನ್ 12, ಫಸ್ಟ್ ಲಿಮಿಟೆಡ್. ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಆಲ್ ದ ಬೆಸ್ಟ್!"
+  }
+ ]
+}

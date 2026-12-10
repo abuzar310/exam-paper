@@ -1,0 +1,510 @@
+{
+ "video": "accounting-standards-2-employee-benefits",
+ "lesson_title": "Accounting Standards · Employee Benefits (AS 15)",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "limit_s": 5.57,
+   "quiz_pause_after": null,
+   "kn": "ಹಲೋ ಫ್ರೆಂಡ್ಸ್, ವೆಲ್‌ಕಮ್! ಇದು ಅಕೌಂಟಿಂಗ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್ಸ್, ಬಿ ಕಾಮ್ 3ನೇ ಸೆಮ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Today: Q8 Shri Ltd and Q13 Sharath (AS 15).",
+   "en": "Today we solve two problems on employee benefits, under AS 15, from your previous year question paper, Q P five four three two three. Question eight: the actual return on plan assets, Shri Limited. And question thirteen: gratuity for Sharath, by the projected unit credit method.",
+   "limit_s": 18.02,
+   "quiz_pause_after": null,
+   "kn": "ಇವತ್ತು ಎ ಎಸ್ 15, ಎಂಪ್ಲಾಯೀ ಬೆನಿಫಿಟ್ಸ್, ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್ ಕ್ಯೂ ಪಿ 5 4 3 2 3 ಇಂದ ಎರಡು ಪ್ರಾಬ್ಲಮ್. ಕ್ವೆಶ್ಚನ್ 8: ಶ್ರೀ ಲಿಮಿಟೆಡ್, ಪ್ಲಾನ್ ಅಸೆಟ್ಸ್ ರಿಟರ್ನ್. ಕ್ವೆಶ್ಚನ್ 13: ಶರತ್‌ನ ಗ್ರ್ಯಾಚ್ಯುಟಿ, ಯೂನಿಟ್ ಕ್ರೆಡಿಟ್."
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "5 + 10 marks. Every number explained.",
+   "en": "Question eight is five marks, and question thirteen is ten marks. I will explain every number before we use it. Let's start.",
+   "limit_s": 10.49,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 8, 5 ಮಾರ್ಕ್ಸ್. ಕ್ವೆಶ್ಚನ್ 13, 10 ಮಾರ್ಕ್ಸ್. ಪ್ರತಿ ನಂಬರ್ ಯೂಸ್ ಮಾಡೋಕೆ ಮುಂಚೆ ಎಕ್ಸ್‌ಪ್ಲೇನ್ ಮಾಡ್ತೀನಿ. ಶುರು ಮಾಡೋಣ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "AS 15: plan assets",
+   "caption": "Plan assets: a fund for employee benefits.",
+   "en": "Before question eight, one idea from AS 15. Plan assets are a fund that the company keeps aside to pay benefits to its employees, like pensions.",
+   "limit_s": 10.25,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 8ಕ್ಕೆ ಮುಂಚೆ, ಎ ಎಸ್ 15 ಇಂದ ಒಂದು ಐಡಿಯಾ. ಪ್ಲಾನ್ ಅಸೆಟ್ಸ್ ಅಂದ್ರೆ, ಎಂಪ್ಲಾಯೀಸ್‌ಗೆ ಪೆನ್ಷನ್ ತರ ಬೆನಿಫಿಟ್ ಕೊಡೋಕೆ ಕಂಪನಿ ಇಡೋ ಫಂಡ್."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "AS 15: plan assets",
+   "caption": "It grows by contributions + return.",
+   "en": "The fund grows in two ways: the company puts money in, called contributions, and the fund earns a return.",
+   "limit_s": 7.06,
+   "quiz_pause_after": null,
+   "kn": "ಫಂಡ್ ಎರಡು ರೀತಿ ಬೆಳೆಯುತ್ತೆ: ಕಂಪನಿ ದುಡ್ಡು ಹಾಕುತ್ತೆ, ಅದು ಕಾಂಟ್ರಿಬ್ಯೂಷನ್, ಮತ್ತೆ ಫಂಡ್ ರಿಟರ್ನ್ ಗಳಿಸುತ್ತೆ."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "AS 15: plan assets",
+   "caption": "It falls by benefits paid.",
+   "en": "And it falls when it pays benefits to retired employees.",
+   "limit_s": 4.02,
+   "quiz_pause_after": null,
+   "kn": "ರಿಟೈರ್ಡ್ ಎಂಪ್ಲಾಯೀಸ್‌ಗೆ ಬೆನಿಫಿಟ್ ಕೊಟ್ರೆ ಕಮ್ಮಿ ಆಗುತ್ತೆ."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "AS 15: plan assets",
+   "caption": "Return = growth − contributions + benefits paid.",
+   "en": "So the return is whatever growth is left after we take out the contributions and put back the benefits paid.",
+   "limit_s": 8.69,
+   "quiz_pause_after": null,
+   "kn": "ಅಂದ್ರೆ ರಿಟರ್ನ್ ಅಂದ್ರೆ, ಗ್ರೋತ್‌ನಿಂದ ಕಾಂಟ್ರಿಬ್ಯೂಷನ್ ತೆಗೆದು, ಬೆನಿಫಿಟ್ಸ್ ಪೇಯ್ಡ್ ವಾಪಸ್ ಸೇರಿಸಿದ್ರೆ ಉಳಿಯೋದು."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Q8 Shri Ltd: actual return on plan assets.",
+   "en": "Question eight, Shri Limited. It runs a defined-benefit pension plan. For the year ended thirty-first March twenty twenty-two we are given: benefits paid, two lakh. Employer contribution, two lakh eighty thousand. Fair value of plan assets at the end of the year, eleven lakh forty thousand, and at the start of the year, eight lakh. Find the actual return on plan assets.",
+   "limit_s": 24.49,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 8, ಶ್ರೀ ಲಿಮಿಟೆಡ್. ಡಿಫೈನ್ಡ್ ಬೆನಿಫಿಟ್ ಪೆನ್ಷನ್ ಪ್ಲಾನ್. 31 ಮಾರ್ಚ್ 2022ಕ್ಕೆ ಮುಗಿದ ವರ್ಷ: ಬೆನಿಫಿಟ್ಸ್ ಪೇಯ್ಡ್, 2 ಲಕ್ಷ. ಎಂಪ್ಲಾಯರ್ ಕಾಂಟ್ರಿಬ್ಯೂಷನ್, 2 ಲಕ್ಷ 80 ಸಾವಿರ. ಪ್ಲಾನ್ ಅಸೆಟ್ಸ್ ಫೇರ್ ವ್ಯಾಲ್ಯೂ ವರ್ಷದ ಕೊನೆಗೆ 11 ಲಕ್ಷ 40 ಸಾವಿರ, ಶುರುವಲ್ಲಿ 8 ಲಕ್ಷ. ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್ ಬೇಕು."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Actual return = what the fund itself earned.",
+   "en": "Plan assets are the fund the company keeps aside to pay pensions. The actual return is what that fund earned by itself, from interest and investments. So start with how much the fund grew, and remove everything that was not earned.",
+   "limit_s": 15.5,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ಲಾನ್ ಅಸೆಟ್ಸ್, ಪೆನ್ಷನ್ ಕೊಡೋಕೆ ಇಟ್ಟಿರೋ ಫಂಡ್. ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್ ಅಂದ್ರೆ, ಆ ಫಂಡ್ ತಾನೇ ಇಂಟರೆಸ್ಟ್, ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್‌ನಿಂದ ಗಳಿಸಿದ್ದು. ಅದಕ್ಕೆ ಫಂಡ್ ಎಷ್ಟು ಬೆಳೀತು ಅಂತ ಶುರು ಮಾಡಿ, ಗಳಿಸದೇ ಇರೋದನ್ನೆಲ್ಲಾ ತೆಗೀರಿ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Column 1: the particulars.",
+   "en": "Two columns. Column one, the particulars: closing fair value, less opening fair value, the increase, less contributions, add benefits paid, and the actual return.",
+   "limit_s": 10.7,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡು ಕಾಲಮ್. ಕಾಲಮ್ 1: ಕ್ಲೋಸಿಂಗ್ ಫೇರ್ ವ್ಯಾಲ್ಯೂ, ಲೆಸ್ ಓಪನಿಂಗ್, ಇನ್‌ಕ್ರೀಸ್, ಲೆಸ್ ಕಾಂಟ್ರಿಬ್ಯೂಷನ್, ಆಡ್ ಬೆನಿಫಿಟ್ಸ್ ಪೇಯ್ಡ್, ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "11,40,000 − 8,00,000 = 3,40,000.",
+   "en": "Column two. Closing fair value, eleven lakh forty thousand. Less opening fair value, eight lakh. The fund grew by three lakh forty thousand.",
+   "limit_s": 9.14,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2. ಕ್ಲೋಸಿಂಗ್, 11 ಲಕ್ಷ 40 ಸಾವಿರ. ಲೆಸ್ ಓಪನಿಂಗ್, 8 ಲಕ್ಷ. ಫಂಡ್ 3 ಲಕ್ಷ 40 ಸಾವಿರ ಬೆಳೀತು."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Less contribution 2,80,000: not earned.",
+   "en": "But part of that growth is not earned. The company itself put two lakh eighty thousand into the fund. That is a contribution, not a return, so we subtract it.",
+   "limit_s": 9.86,
+   "quiz_pause_after": null,
+   "kn": "ಆದ್ರೆ ಆ ಗ್ರೋತ್‌ನಲ್ಲಿ ಸ್ವಲ್ಪ ಗಳಿಸಿದ್ದಲ್ಲ. ಕಂಪನಿನೇ 2 ಲಕ್ಷ 80 ಸಾವಿರ ಫಂಡ್‌ಗೆ ಹಾಕಿದೆ. ಅದು ಕಾಂಟ್ರಿಬ್ಯೂಷನ್, ರಿಟರ್ನ್ ಅಲ್ಲ, ಅದಕ್ಕೆ ಮೈನಸ್."
+  },
+  {
+   "id": "2-5",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Add benefits paid 2,00,000: paid out, not lost.",
+   "en": "And the fund paid two lakh to retired employees. That payment made the fund smaller, but it is not a loss of return. So we add it back.",
+   "limit_s": 10.1,
+   "quiz_pause_after": null,
+   "kn": "ಫಂಡ್ ರಿಟೈರ್ಡ್ ಎಂಪ್ಲಾಯೀಸ್‌ಗೆ 2 ಲಕ್ಷ ಕೊಟ್ಟಿದೆ. ಅದರಿಂದ ಫಂಡ್ ಕಮ್ಮಿ ಆಯ್ತು, ಆದ್ರೆ ಅದು ರಿಟರ್ನ್ ಲಾಸ್ ಅಲ್ಲ. ಅದಕ್ಕೆ ವಾಪಸ್ ಆಡ್ ಮಾಡಿ."
+  },
+  {
+   "id": "2-6",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Actual return = 2,60,000.",
+   "en": "Three lakh forty thousand, minus two lakh eighty thousand, plus two lakh. Actual return on plan assets: two lakh sixty thousand.",
+   "limit_s": 10.34,
+   "quiz_pause_after": null,
+   "kn": "3 ಲಕ್ಷ 40 ಸಾವಿರ, ಮೈನಸ್ 2 ಲಕ್ಷ 80 ಸಾವಿರ, ಪ್ಲಸ್ 2 ಲಕ್ಷ. ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್: 2 ಲಕ್ಷ 60 ಸಾವಿರ."
+  },
+  {
+   "id": "2-7",
+   "slide_title": "Q8 · Shri Ltd: actual return on plan assets",
+   "caption": "Rs. 2,60,000.",
+   "en": "Box it. Two lakh sixty thousand rupees. Five marks.",
+   "limit_s": 4.61,
+   "quiz_pause_after": null,
+   "kn": "ಬಾಕ್ಸ್ ಹಾಕಿ. 2 ಲಕ್ಷ 60 ಸಾವಿರ. 5 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: actual return?",
+   "en": "Your turn. Opening fair value five lakh, closing six lakh, contributions fifty thousand, benefits paid twenty thousand. Pause and find the actual return.",
+   "limit_s": 10.64,
+   "quiz_pause_after": 6,
+   "kn": "ನಿಮ್ಮ ಸರದಿ. ಓಪನಿಂಗ್ 5 ಲಕ್ಷ, ಕ್ಲೋಸಿಂಗ್ 6 ಲಕ್ಷ, ಕಾಂಟ್ರಿಬ್ಯೂಷನ್ 50 ಸಾವಿರ, ಬೆನಿಫಿಟ್ಸ್ 20 ಸಾವಿರ. ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್?"
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Pause and try",
+   "caption": "70,000.",
+   "en": "One lakh growth, minus fifty thousand, plus twenty thousand: seventy thousand. Well done!",
+   "limit_s": 7.09,
+   "quiz_pause_after": null,
+   "kn": "1 ಲಕ್ಷ ಗ್ರೋತ್, ಮೈನಸ್ 50 ಸಾವಿರ, ಪ್ಲಸ್ 20 ಸಾವಿರ: 70 ಸಾವಿರ. ವೆಲ್ ಡನ್!"
+  },
+  {
+   "id": "4-0",
+   "slide_title": "AS 15: the projected unit credit method",
+   "caption": "Each year earns an equal unit.",
+   "en": "Question thirteen uses the projected unit credit method. The idea: every year the employee works, he earns one equal unit of the final benefit.",
+   "limit_s": 11.21,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 13, ಪ್ರೊಜೆಕ್ಟೆಡ್ ಯೂನಿಟ್ ಕ್ರೆಡಿಟ್ ಮೆಥಡ್. ಐಡಿಯಾ: ಎಂಪ್ಲಾಯೀ ಕೆಲಸ ಮಾಡೋ ಪ್ರತಿ ವರ್ಷ, ಫೈನಲ್ ಬೆನಿಫಿಟ್‌ನ ಒಂದು ಸಮ ಯೂನಿಟ್ ಗಳಿಸ್ತಾನೆ."
+  },
+  {
+   "id": "4-1",
+   "slide_title": "AS 15: the projected unit credit method",
+   "caption": "Service cost = PV of this year's unit.",
+   "en": "The current service cost is the present value of the unit earned this year, because it is paid only later.",
+   "limit_s": 7.26,
+   "quiz_pause_after": null,
+   "kn": "ಕರೆಂಟ್ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, ಈ ವರ್ಷದ ಯೂನಿಟ್‌ನ ಪ್ರೆಸೆಂಟ್ ವ್ಯಾಲ್ಯೂ, ಯಾಕಂದ್ರೆ ಅದು ಆಮೇಲೆ ಕೊಡ್ತಾರೆ."
+  },
+  {
+   "id": "4-2",
+   "slide_title": "AS 15: the projected unit credit method",
+   "caption": "Interest cost = rate × opening obligation.",
+   "en": "The interest cost is the discount rate on the obligation at the start of the year, because a year has passed and it has come closer to payment.",
+   "limit_s": 9.26,
+   "quiz_pause_after": null,
+   "kn": "ಇಂಟರೆಸ್ಟ್ ಕಾಸ್ಟ್, ವರ್ಷದ ಶುರುವಿನ ಆಬ್ಲಿಗೇಶನ್ ಮೇಲೆ ಡಿಸ್ಕೌಂಟ್ ರೇಟ್, ಯಾಕಂದ್ರೆ ಒಂದು ವರ್ಷ ಕಳೀತು, ಪೇಮೆಂಟ್ ಹತ್ತಿರ ಬಂತು."
+  },
+  {
+   "id": "4-3",
+   "slide_title": "AS 15: the projected unit credit method",
+   "caption": "Charge to P&L = service cost + interest cost.",
+   "en": "And the charge to profit and loss each year is service cost plus interest cost.",
+   "limit_s": 5.49,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರತಿ ವರ್ಷ ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್ ಚಾರ್ಜ್, ಸರ್ವಿಸ್ ಕಾಸ್ಟ್ ಪ್ಲಸ್ ಇಂಟರೆಸ್ಟ್ ಕಾಸ್ಟ್."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Why each year has its own PV factor",
+   "caption": "Year 1 waits 4 years → 0.735; year 2 waits 3 → 0.794.",
+   "en": "Why does each year use a different factor? All the six lakh units are paid together at the end of year five. The unit earned in year one waits four more years, so it uses the four-year factor, zero point seven three five. Year two's unit waits three years: zero point seven nine four.",
+   "limit_s": 20.41,
+   "quiz_pause_after": null,
+   "kn": "ಬೇರೆ ಬೇರೆ ಫ್ಯಾಕ್ಟರ್ ಯಾಕೆ? 6 ಲಕ್ಷದ ಎಲ್ಲಾ ಯೂನಿಟ್ 5ನೇ ವರ್ಷದ ಕೊನೆಗೆ ಒಟ್ಟಿಗೆ ಕೊಡ್ತಾರೆ. 1ನೇ ವರ್ಷದ ಯೂನಿಟ್ 4 ವರ್ಷ ಕಾಯುತ್ತೆ, ಅದಕ್ಕೆ 0 ಪಾಯಿಂಟ್ 7 3 5. 2ನೇ ವರ್ಷದ್ದು 3 ವರ್ಷ: 0 ಪಾಯಿಂಟ್ 7 9 4."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Why each year has its own PV factor",
+   "caption": "Year 3 → 0.857 · year 4 → 0.926 · year 5 → 1.",
+   "en": "Year three waits two years, year four waits one year, and year five's unit is paid immediately, so its factor is one.",
+   "limit_s": 10.42,
+   "quiz_pause_after": null,
+   "kn": "3ನೇ ವರ್ಷದ್ದು 2 ವರ್ಷ, 4ನೇ ವರ್ಷದ್ದು 1 ವರ್ಷ ಕಾಯುತ್ತೆ, 5ನೇ ವರ್ಷದ ಯೂನಿಟ್ ತಕ್ಷಣ ಕೊಡ್ತಾರೆ, ಅದರ ಫ್ಯಾಕ್ಟರ್ 1."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Why each year has its own PV factor",
+   "caption": "Later payment → smaller value today.",
+   "en": "The later money is paid, the smaller its value today. That is why the service cost grows every year, from four lakh forty-one thousand to six lakh.",
+   "limit_s": 10.53,
+   "quiz_pause_after": null,
+   "kn": "ದುಡ್ಡು ಎಷ್ಟು ಲೇಟ್ ಆಗಿ ಬರುತ್ತೋ, ಇವತ್ತು ಅಷ್ಟು ಕಮ್ಮಿ ವ್ಯಾಲ್ಯೂ. ಅದಕ್ಕೆ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್ ಪ್ರತಿ ವರ್ಷ ಜಾಸ್ತಿ, 4 ಲಕ್ಷ 41 ಸಾವಿರದಿಂದ 6 ಲಕ್ಷ."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Q13 Sharath: gratuity, 25% of last salary per year; 5 increments of 10%; discount 8%.",
+   "en": "Question thirteen, ten marks. Sharath joins XYZ Limited. His salary is fourteen lakh ninety thousand two hundred ten. The company pays a lump sum of twenty-five percent of his last salary for each completed year, if he works at least five years. Salary grows ten percent a year, and he will get five increments. We must find the service cost, the interest cost and the charge to profit and loss each year, at eight percent.",
+   "limit_s": 28.41,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 13, 10 ಮಾರ್ಕ್ಸ್. ಶರತ್ ಎಕ್ಸ್ ವೈ ಜೆಡ್ ಲಿಮಿಟೆಡ್ ಸೇರ್ತಾನೆ. ಸ್ಯಾಲರಿ 14 ಲಕ್ಷ 90 ಸಾವಿರ 210. ಕನಿಷ್ಠ 5 ವರ್ಷ ಕೆಲಸ ಮಾಡಿದ್ರೆ, ಪ್ರತಿ ವರ್ಷಕ್ಕೆ ಲಾಸ್ಟ್ ಸ್ಯಾಲರಿಯ 25 ಪರ್ಸೆಂಟ್ ಲಂಪ್ ಸಮ್. ಸ್ಯಾಲರಿ ವರ್ಷಕ್ಕೆ 10 ಪರ್ಸೆಂಟ್ ಜಾಸ್ತಿ, 5 ಇನ್‌ಕ್ರಿಮೆಂಟ್. 8 ಪರ್ಸೆಂಟ್‌ನಲ್ಲಿ, ಪ್ರತಿ ವರ್ಷದ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, ಇಂಟರೆಸ್ಟ್ ಕಾಸ್ಟ್, ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್ ಚಾರ್ಜ್ ಬೇಕು."
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Last salary = 14,90,210 × 1.61051 = 24,00,000.",
+   "en": "Step one: his last salary. Five increments of ten percent means multiply by one point one, five times. One point one to the power five is one point six one zero five one. Fourteen lakh ninety thousand two hundred ten into that is twenty-four lakh. The question was set to give this round figure.",
+   "limit_s": 19.94,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 1: ಲಾಸ್ಟ್ ಸ್ಯಾಲರಿ. 10 ಪರ್ಸೆಂಟ್‌ನ 5 ಇನ್‌ಕ್ರಿಮೆಂಟ್, ಅಂದ್ರೆ 1 ಪಾಯಿಂಟ್ 1 ಇಂದ 5 ಸಲ ಗುಣಿಸಿ. 1 ಪಾಯಿಂಟ್ 1 ಪವರ್ 5, 1 ಪಾಯಿಂಟ್ 6 1 0 5 1. ಸ್ಯಾಲರಿ ಇಂಟು ಅದು, 24 ಲಕ್ಷ."
+  },
+  {
+   "id": "6-2",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "6,00,000 per year · 30,00,000 in all.",
+   "en": "Step two: the benefit. Twenty-five percent of twenty-four lakh is six lakh for each year of service. After five years, five into six lakh: thirty lakh, paid as a lump sum at the end.",
+   "limit_s": 12.94,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 2: ಬೆನಿಫಿಟ್. 24 ಲಕ್ಷದ 25 ಪರ್ಸೆಂಟ್, ಪ್ರತಿ ಸರ್ವಿಸ್ ವರ್ಷಕ್ಕೆ 6 ಲಕ್ಷ. 5 ವರ್ಷ ಆದ್ಮೇಲೆ, 5 ಇಂಟು 6 ಲಕ್ಷ: 30 ಲಕ್ಷ, ಕೊನೆಗೆ ಲಂಪ್ ಸಮ್."
+  },
+  {
+   "id": "6-3",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Service cost = PV of the 6,00,000 unit.",
+   "en": "Now the projected unit credit method. Each year of service earns one equal unit of benefit: six lakh. But that six lakh is paid only at the end of year five. So the cost of each year is the present value of six lakh, today.",
+   "limit_s": 17.98,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಪ್ರೊಜೆಕ್ಟೆಡ್ ಯೂನಿಟ್ ಕ್ರೆಡಿಟ್ ಮೆಥಡ್. ಪ್ರತಿ ಸರ್ವಿಸ್ ವರ್ಷ ಒಂದು ಸಮ ಯೂನಿಟ್: 6 ಲಕ್ಷ. ಆದ್ರೆ ಆ 6 ಲಕ್ಷ 5ನೇ ವರ್ಷದ ಕೊನೆಗೇ ಕೊಡ್ತಾರೆ. ಅದಕ್ಕೆ ಪ್ರತಿ ವರ್ಷದ ಕಾಸ್ಟ್, ಇವತ್ತಿನ 6 ಲಕ್ಷದ ಪ್ರೆಸೆಂಟ್ ವ್ಯಾಲ್ಯೂ."
+  },
+  {
+   "id": "6-4",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Service costs: 4,41,000 · 4,76,400 · 5,14,200 · 5,55,600 · 6,00,000.",
+   "en": "Year one's unit is paid four years later, so we use the four-year factor, zero point seven three five: four lakh forty-one thousand. Year two: three years later, zero point seven nine four, four lakh seventy-six thousand four hundred. Year three: five lakh fourteen thousand two hundred. Year four: five lakh fifty-five thousand six hundred. Year five is paid right away: the full six lakh.",
+   "limit_s": 25.46,
+   "quiz_pause_after": null,
+   "kn": "1ನೇ ವರ್ಷದ ಯೂನಿಟ್ 4 ವರ್ಷ ಆಮೇಲೆ, 0 ಪಾಯಿಂಟ್ 7 3 5: 4 ಲಕ್ಷ 41 ಸಾವಿರ. 2ನೇ ವರ್ಷ, 0 ಪಾಯಿಂಟ್ 7 9 4: 4 ಲಕ್ಷ 76 ಸಾವಿರ 400. ಆಮೇಲೆ 5 ಲಕ್ಷ 14 ಸಾವಿರ 200, 5 ಲಕ್ಷ 55 ಸಾವಿರ 600. 5ನೇ ವರ್ಷ: ಪೂರ್ತಿ 6 ಲಕ್ಷ."
+  },
+  {
+   "id": "6-5",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Interest cost = 8% × opening obligation.",
+   "en": "And the interest cost. The obligation we owe grows with time, at eight percent of the opening obligation each year.",
+   "limit_s": 6.74,
+   "quiz_pause_after": null,
+   "kn": "ಇಂಟರೆಸ್ಟ್ ಕಾಸ್ಟ್. ಆಬ್ಲಿಗೇಶನ್ ಟೈಮ್ ಜೊತೆ ಬೆಳೆಯುತ್ತೆ, ಓಪನಿಂಗ್‌ನ 8 ಪರ್ಸೆಂಟ್."
+  },
+  {
+   "id": "6-6",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "The statement: six columns.",
+   "en": "Now the statement. Write the heading and the six column titles: year, opening obligation, interest, service cost, closing obligation, and the charge to profit and loss.",
+   "limit_s": 12.62,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಸ್ಟೇಟ್‌ಮೆಂಟ್. ಹೆಡಿಂಗ್, 6 ಕಾಲಮ್ ಟೈಟಲ್: ಇಯರ್, ಓಪನಿಂಗ್ ಆಬ್ಲಿಗೇಶನ್, ಇಂಟರೆಸ್ಟ್, ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, ಕ್ಲೋಸಿಂಗ್ ಆಬ್ಲಿಗೇಶನ್, ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್ ಚಾರ್ಜ್."
+  },
+  {
+   "id": "6-7",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Column 1: years 1-5.",
+   "en": "Column one: years one to five.",
+   "limit_s": 2.62,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 1: ಇಯರ್ಸ್."
+  },
+  {
+   "id": "6-8",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Service cost column, from the working.",
+   "en": "The service cost column we already know. Write it down: four lakh forty-one thousand, up to six lakh.",
+   "limit_s": 6.02,
+   "quiz_pause_after": null,
+   "kn": "ಸರ್ವಿಸ್ ಕಾಸ್ಟ್ ಗೊತ್ತಿದೆ. ಬರೀರಿ: 4 ಲಕ್ಷ 41 ಸಾವಿರ, 6 ಲಕ್ಷದವರೆಗೆ."
+  },
+  {
+   "id": "6-9",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 1: no opening, no interest.",
+   "en": "The other columns depend on each other: each year's opening is the previous year's closing. So here we fill year by year. Year one: there is no opening obligation yet, so no interest.",
+   "limit_s": 13.82,
+   "quiz_pause_after": null,
+   "kn": "ಬೇರೆ ಕಾಲಮ್ ಒಂದಕ್ಕೊಂದು ಡಿಪೆಂಡ್: ಪ್ರತಿ ವರ್ಷದ ಓಪನಿಂಗ್, ಹಿಂದಿನ ವರ್ಷದ ಕ್ಲೋಸಿಂಗ್. ಅದಕ್ಕೆ ಇಲ್ಲಿ ವರ್ಷ ವರ್ಷ ತುಂಬ್ತೀವಿ. ಇಯರ್ 1: ಓಪನಿಂಗ್ ಆಬ್ಲಿಗೇಶನ್ ಇಲ್ಲ, ಅದಕ್ಕೆ ಇಂಟರೆಸ್ಟ್ ಇಲ್ಲ."
+  },
+  {
+   "id": "6-10",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 1: closing 4,41,000; charge 4,41,000.",
+   "en": "Closing obligation: just the service cost, four lakh forty-one thousand. Charge to profit and loss, the same: four lakh forty-one thousand.",
+   "limit_s": 8.54,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲೋಸಿಂಗ್, ಬರೀ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, 4 ಲಕ್ಷ 41 ಸಾವಿರ. ಚಾರ್ಜ್ ಕೂಡ: 4 ಲಕ್ಷ 41 ಸಾವಿರ."
+  },
+  {
+   "id": "6-11",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 2: opening 4,41,000; interest 35,280.",
+   "en": "Year two. Opening, last year's closing: four lakh forty-one thousand. Interest, eight percent of that: thirty-five thousand two hundred eighty.",
+   "limit_s": 9.58,
+   "quiz_pause_after": null,
+   "kn": "ಇಯರ್ 2. ಓಪನಿಂಗ್, ಹಿಂದಿನ ಕ್ಲೋಸಿಂಗ್: 4 ಲಕ್ಷ 41 ಸಾವಿರ. ಇಂಟರೆಸ್ಟ್, ಅದರ 8 ಪರ್ಸೆಂಟ್: 35 ಸಾವಿರ 280."
+  },
+  {
+   "id": "6-12",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Closing 9,52,680; charge 5,11,680.",
+   "en": "Closing: opening plus interest plus service cost, nine lakh fifty-two thousand six hundred eighty. Charge to profit and loss: interest plus service cost, five lakh eleven thousand six hundred eighty.",
+   "limit_s": 12.66,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲೋಸಿಂಗ್: ಓಪನಿಂಗ್ ಪ್ಲಸ್ ಇಂಟರೆಸ್ಟ್ ಪ್ಲಸ್ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, 9 ಲಕ್ಷ 52 ಸಾವಿರ 680. ಚಾರ್ಜ್: ಇಂಟರೆಸ್ಟ್ ಪ್ಲಸ್ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, 5 ಲಕ್ಷ 11 ಸಾವಿರ 680."
+  },
+  {
+   "id": "6-13",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 3: opening 9,52,680; interest 76,214.",
+   "en": "Year three. Opening nine lakh fifty-two thousand six hundred eighty. Interest, seventy-six thousand two hundred fourteen.",
+   "limit_s": 7.38,
+   "quiz_pause_after": null,
+   "kn": "ಇಯರ್ 3. ಓಪನಿಂಗ್ 9 ಲಕ್ಷ 52 ಸಾವಿರ 680. ಇಂಟರೆಸ್ಟ್, 76 ಸಾವಿರ 214."
+  },
+  {
+   "id": "6-14",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Closing 15,43,094; charge 5,90,414.",
+   "en": "Closing, fifteen lakh forty-three thousand ninety-four. Charge, five lakh ninety thousand four hundred fourteen.",
+   "limit_s": 7.1,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲೋಸಿಂಗ್, 15 ಲಕ್ಷ 43 ಸಾವಿರ 94. ಚಾರ್ಜ್, 5 ಲಕ್ಷ 90 ಸಾವಿರ 414."
+  },
+  {
+   "id": "6-15",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 4: interest 1,23,448.",
+   "en": "Year four. Opening fifteen lakh forty-three thousand ninety-four. Interest, one lakh twenty-three thousand four hundred forty-eight.",
+   "limit_s": 7.14,
+   "quiz_pause_after": null,
+   "kn": "ಇಯರ್ 4. ಓಪನಿಂಗ್ 15 ಲಕ್ಷ 43 ಸಾವಿರ 94. ಇಂಟರೆಸ್ಟ್ 1 ಲಕ್ಷ 23 ಸಾವಿರ 448"
+  },
+  {
+   "id": "6-16",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Closing 22,22,142; charge 6,79,048.",
+   "en": "Closing, twenty-two lakh twenty-two thousand one hundred forty-two. Charge, six lakh seventy-nine thousand forty-eight.",
+   "limit_s": 6.62,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲೋಸಿಂಗ್ 22 ಲಕ್ಷ 22 ಸಾವಿರ 142. ಚಾರ್ಜ್ 6 ಲಕ್ಷ 79 ಸಾವಿರ 48"
+  },
+  {
+   "id": "6-17",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Year 5: interest 1,77,771.",
+   "en": "Year five. Opening twenty-two lakh twenty-two thousand one hundred forty-two. Interest, one lakh seventy-seven thousand seven hundred seventy-one.",
+   "limit_s": 9.46,
+   "quiz_pause_after": null,
+   "kn": "ಇಯರ್ 5. ಓಪನಿಂಗ್ 22 ಲಕ್ಷ 22 ಸಾವಿರ 142. ಇಂಟರೆಸ್ಟ್, 1 ಲಕ್ಷ 77 ಸಾವಿರ 771."
+  },
+  {
+   "id": "6-18",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Closing 29,99,913; charge 7,77,771.",
+   "en": "Closing, twenty-nine lakh ninety-nine thousand nine hundred thirteen. Charge, seven lakh seventy-seven thousand seven hundred seventy-one.",
+   "limit_s": 8.58,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಲೋಸಿಂಗ್, 29 ಲಕ್ಷ 99 ಸಾವಿರ 913. ಚಾರ್ಜ್, 7 ಲಕ್ಷ 77 ಸಾವಿರ 771."
+  },
+  {
+   "id": "6-19",
+   "slide_title": "Q13 · Sharath: gratuity (projected unit credit)",
+   "caption": "Closing ≈ 30,00,000 ✓ · box the five charges.",
+   "en": "Check: the closing obligation in year five is about thirty lakh, the full lump sum. It is not exact only because the factors are rounded to three places. Write the five charges in one answer line and box it. Ten marks.",
+   "limit_s": 14.37,
+   "quiz_pause_after": null,
+   "kn": "ಚೆಕ್: 5ನೇ ವರ್ಷದ ಕ್ಲೋಸಿಂಗ್ ಸುಮಾರು 30 ಲಕ್ಷ, ಪೂರ್ತಿ ಲಂಪ್ ಸಮ್. ಫ್ಯಾಕ್ಟರ್ 3 ಡೆಸಿಮಲ್‌ಗೆ ರೌಂಡ್ ಆಗಿರೋದ್ರಿಂದ ಎಕ್ಸ್ಯಾಕ್ಟ್ ಅಲ್ಲ. 5 ಚಾರ್ಜ್ ಒಂದೇ ಲೈನ್‌ನಲ್ಲಿ ಬರೆದು ಬಾಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: service cost?",
+   "en": "Pause and try. A unit of six lakh, paid two years later, with the factor zero point eight five seven. What is the current service cost?",
+   "limit_s": 9.96,
+   "quiz_pause_after": 6,
+   "kn": "ಟ್ರೈ ಮಾಡಿ. 6 ಲಕ್ಷದ ಯೂನಿಟ್, 2 ವರ್ಷ ಆಮೇಲೆ, ಫ್ಯಾಕ್ಟರ್ 0 ಪಾಯಿಂಟ್ 8 5 7. ಸರ್ವಿಸ್ ಕಾಸ್ಟ್?"
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 5,14,200.",
+   "en": "Six lakh into zero point eight five seven: five lakh fourteen thousand two hundred. That's year three in our table!",
+   "limit_s": 8.93,
+   "quiz_pause_after": null,
+   "kn": "6 ಲಕ್ಷ ಇಂಟು 0 ಪಾಯಿಂಟ್ 8 5 7: 5 ಲಕ್ಷ 14 ಸಾವಿರ 200. ಇಯರ್ 3!"
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: interest cost?",
+   "en": "Quick check. The opening obligation is one lakh and the discount rate is eight percent. Pause: what is the interest cost?",
+   "limit_s": 7.28,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್. ಓಪನಿಂಗ್ ಆಬ್ಲಿಗೇಶನ್ 1 ಲಕ್ಷ, ರೇಟ್ 8 ಪರ್ಸೆಂಟ್. ಇಂಟರೆಸ್ಟ್ ಕಾಸ್ಟ್?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Quick check",
+   "caption": "Rs. 8,000.",
+   "en": "Eight percent of one lakh: eight thousand rupees.",
+   "limit_s": 4.33,
+   "quiz_pause_after": null,
+   "kn": "1 ಲಕ್ಷದ 8 ಪರ್ಸೆಂಟ್: 8 ಸಾವಿರ ರೂಪಾಯಿ."
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Less contributions, add benefits.",
+   "en": "The mistakes that lose marks. One: the actual return is not just closing minus opening. Take out contributions and add back benefits paid.",
+   "limit_s": 9.81,
+   "quiz_pause_after": null,
+   "kn": "ಮಾರ್ಕ್ಸ್ ಕಳೆಯೋ ಮಿಸ್ಟೇಕ್ಸ್. 1: ಆಕ್ಚುಯಲ್ ರಿಟರ್ನ್ ಬರೀ ಕ್ಲೋಸಿಂಗ್ ಮೈನಸ್ ಓಪನಿಂಗ್ ಅಲ್ಲ. ಕಾಂಟ್ರಿಬ್ಯೂಷನ್ ತೆಗೀರಿ, ಬೆನಿಫಿಟ್ಸ್ ಸೇರಿಸಿ."
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Contributions: subtract.",
+   "en": "Two: contributions are subtracted, because the fund did not earn them.",
+   "limit_s": 5.46,
+   "quiz_pause_after": null,
+   "kn": "2: ಕಾಂಟ್ರಿಬ್ಯೂಷನ್ ಮೈನಸ್, ಫಂಡ್ ಅದನ್ನ ಗಳಿಸಿಲ್ಲ."
+  },
+  {
+   "id": "9-2",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Last salary, not present salary.",
+   "en": "Three: gratuity is on the last salary, after all the increments, not the present one.",
+   "limit_s": 6.34,
+   "quiz_pause_after": null,
+   "kn": "3: ಗ್ರ್ಯಾಚ್ಯುಟಿ ಲಾಸ್ಟ್ ಸ್ಯಾಲರಿ ಮೇಲೆ, ಇನ್‌ಕ್ರಿಮೆಂಟ್ ಆದ್ಮೇಲೆ, ಈಗಿನ ಸ್ಯಾಲರಿ ಅಲ್ಲ."
+  },
+  {
+   "id": "9-3",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Use the PV factor.",
+   "en": "Four: the service cost always uses the present value factor.",
+   "limit_s": 5.02,
+   "quiz_pause_after": null,
+   "kn": "4: ಸರ್ವಿಸ್ ಕಾಸ್ಟ್‌ಗೆ ಯಾವಾಗ್ಲೂ ಪ್ರೆಸೆಂಟ್ ವ್ಯಾಲ್ಯೂ ಫ್ಯಾಕ್ಟರ್."
+  },
+  {
+   "id": "9-4",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Interest on the opening obligation.",
+   "en": "Five: interest is on the opening obligation.",
+   "limit_s": 3.58,
+   "quiz_pause_after": null,
+   "kn": "5: ಇಂಟರೆಸ್ಟ್ ಓಪನಿಂಗ್ ಮೇಲೆ."
+  },
+  {
+   "id": "9-5",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Charge = service + interest.",
+   "en": "Six: the charge to profit and loss is service cost plus interest cost.",
+   "limit_s": 5.77,
+   "quiz_pause_after": null,
+   "kn": "6: ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್ ಚಾರ್ಜ್, ಸರ್ವಿಸ್ ಕಾಸ್ಟ್ ಪ್ಲಸ್ ಇಂಟರೆಸ್ಟ್."
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Revision in one screen",
+   "caption": "Q8 2,60,000 · Q13 charges 4,41,000 to 7,77,771.",
+   "en": "Let's revise. Question eight: growth three lakh forty thousand, less contributions, plus benefits paid: two lakh sixty thousand. Question thirteen: a unit of six lakh a year, service cost by the present value factors, interest at eight percent on the opening obligation, and the charges from four lakh forty-one thousand to seven lakh seventy-seven thousand seven hundred seventy-one.",
+   "limit_s": 24.41,
+   "quiz_pause_after": null,
+   "kn": "ರಿವೈಸ್ ಮಾಡೋಣ. ಕ್ವೆಶ್ಚನ್ 8: ಗ್ರೋತ್ 3 ಲಕ್ಷ 40 ಸಾವಿರ, ಲೆಸ್ ಕಾಂಟ್ರಿಬ್ಯೂಷನ್, ಪ್ಲಸ್ ಬೆನಿಫಿಟ್ಸ್: 2 ಲಕ್ಷ 60 ಸಾವಿರ. ಕ್ವೆಶ್ಚನ್ 13: ವರ್ಷಕ್ಕೆ 6 ಲಕ್ಷದ ಯೂನಿಟ್, ಪಿ ವಿ ಫ್ಯಾಕ್ಟರ್‌ನಿಂದ ಸರ್ವಿಸ್ ಕಾಸ್ಟ್, ಓಪನಿಂಗ್ ಮೇಲೆ 8 ಪರ್ಸೆಂಟ್, ಚಾರ್ಜ್ 4 ಲಕ್ಷ 41 ಸಾವಿರದಿಂದ 7 ಲಕ್ಷ 77 ಸಾವಿರ 771."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Revision in one screen",
+   "caption": "Next: Q9 and Q14. All the best!",
+   "en": "That's fifteen marks. In the next video: revenue under AS 9, and construction contracts under AS 7, questions nine and fourteen. If this helped, subscribe. Thank you, and all the best!",
+   "limit_s": 13.61,
+   "quiz_pause_after": null,
+   "kn": "15 ಮಾರ್ಕ್ಸ್. ಮುಂದೆ: ಎ ಎಸ್ 9 ರೆವೆನ್ಯೂ, ಎ ಎಸ್ 7 ಕನ್‌ಸ್ಟ್ರಕ್ಷನ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ಸ್, ಕ್ವೆಶ್ಚನ್ 9, 14. ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಥ್ಯಾಂಕ್ ಯೂ, ಆಲ್ ದ ಬೆಸ್ಟ್!"
+  }
+ ]
+}
