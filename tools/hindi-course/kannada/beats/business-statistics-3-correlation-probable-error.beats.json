@@ -1,0 +1,869 @@
+{
+ "base": "business-statistics-3-correlation-probable-error",
+ "module": "bs_correlation",
+ "duration": 518.5,
+ "main_end": 515.3,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Eight x values, eight y values. Find Karl Pearson's coefficient of correlation and its probable error. Ten marks.",
+   "caption": "r and PE: ten marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "cam"
+   ],
+   "next": 9.45,
+   "slot": 8.95
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 9.45,
+   "slide_start": 0.0,
+   "en": "It's one table with seven columns, and two formulas. By the end, you'll do it without fear. No tension, only steps!",
+   "caption": "Seven columns, two formulas.",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 19.01,
+   "slot": 9.56
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 19.01,
+   "slide_start": 0.0,
+   "en": "And stay till the end of the problem: there's one last line that many students skip, and it decides full marks.",
+   "caption": "One last line decides full marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 26.32,
+   "slot": 7.31
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 26.82,
+   "slide_start": 26.32,
+   "en": "Here's how it comes. Ten marks: find r and its probable error.",
+   "caption": "10 marks: r and PE.",
+   "hold": null,
+   "do": [
+    "in",
+    "hl"
+   ],
+   "next": 31.93,
+   "slot": 5.11
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 31.93,
+   "slide_start": 26.32,
+   "en": "Two marks: just the formula of probable error. Easy marks, so learn it today.",
+   "caption": "2 marks: the PE formula.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 38.49,
+   "slot": 6.56
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 38.49,
+   "slide_start": 26.32,
+   "en": "And your previous year paper asked exactly this ten-mark type.",
+   "caption": "The previous year paper asked the same type.",
+   "hold": null,
+   "do": [
+    "unhl",
+    "in",
+    "hl"
+   ],
+   "next": 42.93,
+   "slot": 4.44
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 42.93,
+   "slide_start": 26.32,
+   "en": "Extra practice question first, slowly. Then the previous year question.",
+   "caption": "Extra practice first, then the previous year.",
+   "hold": null,
+   "do": [
+    "unhl"
+   ],
+   "next": 48.2,
+   "slot": 5.27
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 48.7,
+   "slide_start": 48.2,
+   "en": "Five steps. One: both means. Two: deviations, small x and small y. Three: the columns x y, x square, y square.",
+   "caption": "Means · deviations · columns.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 59.17,
+   "slot": 10.47
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 59.17,
+   "slide_start": 48.2,
+   "en": "Four: r. Five: the probable error, and the six P E test.",
+   "caption": "r · PE.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 65.81,
+   "slot": 6.64
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 65.81,
+   "slide_start": 48.2,
+   "en": "The r formula: sigma x y, by root of sigma x square into sigma y square.",
+   "caption": "r formula.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 72.81,
+   "slot": 7.0
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 72.81,
+   "slide_start": 48.2,
+   "en": "The P E formula: zero point six seven four five, into one minus r square, by root n.",
+   "caption": "PE formula.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 79.73,
+   "slot": 6.92
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 79.73,
+   "slide_start": 48.2,
+   "en": "And the test: if r is more than six P E, the correlation is significant. If less, it's not. Screenshot this card!",
+   "caption": "The 6 PE test.",
+   "hold": null,
+   "do": [
+    "in",
+    "key"
+   ],
+   "next": 90.0,
+   "slot": 10.27
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 90.5,
+   "slide_start": 90.0,
+   "en": "One quick picture before we start. r runs from minus one to plus one. Minus one: perfect negative. Zero: no relation. Plus one: perfect positive.",
+   "caption": "r: from −1 to +1.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 101.77,
+   "slot": 11.27
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 101.77,
+   "slide_start": 90.0,
+   "en": "So if you ever get r more than one, stop. Something is wrong in your working. That's a free check!",
+   "caption": "r > 1? Recheck!",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 110.24,
+   "slot": 8.47
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 110.74,
+   "slide_start": 110.24,
+   "en": "Here's the extra practice question. Compute Karl Pearson's coefficient of correlation, and its probable error. Eight values of x, eight values of y.",
+   "caption": "Extra practice question: r and PE, 10 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 120.93,
+   "slot": 10.19
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 120.93,
+   "slide_start": 110.24,
+   "en": "Step one, both means. Sigma X is two eighty, by eight, thirty-five. Sigma Y is one fifty-eight, by eight, nineteen point seven five.",
+   "caption": "x̄ = 35, ȳ = 19.75.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 132.21,
+   "slot": 11.28
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 132.21,
+   "slide_start": 110.24,
+   "en": "Seven columns, filled one at a time. First copy capital X from the question: twenty-five, thirty-five, up to thirty. Total, two eighty.",
+   "caption": "Column 1: copy X.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 143.29,
+   "slot": 11.08
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 143.29,
+   "slide_start": 110.24,
+   "en": "Then capital Y: twenty, fifteen, up to thirty. Total, one fifty-eight.",
+   "caption": "Column 2: copy Y.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 149.33,
+   "slot": 6.04
+  },
+  {
+   "slide": 4,
+   "line": 4,
+   "start": 149.33,
+   "slide_start": 110.24,
+   "en": "Small x is X minus thirty-five: minus ten, zero, ten, seventeen, minus fifteen, minus two, five, minus five.",
+   "caption": "Column 3: x = X − 35.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 159.97,
+   "slot": 10.64
+  },
+  {
+   "slide": 4,
+   "line": 5,
+   "start": 159.97,
+   "slide_start": 110.24,
+   "en": "Small y is Y minus nineteen point seven five: zero point two five, minus four point seven five, and so on down the column.",
+   "caption": "Column 4: y = Y − 19.75.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 169.57,
+   "slot": 9.6
+  },
+  {
+   "slide": 4,
+   "line": 6,
+   "start": 169.57,
+   "slide_start": 110.24,
+   "en": "x y: multiply the two deviations in each row. Watch the signs! Minus ten into zero point two five, minus two point five. Minus into minus is plus. Total: minus two fifty-three.",
+   "caption": "Column 5: xy; Σxy = −253.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 182.33,
+   "slot": 12.76
+  },
+  {
+   "slide": 4,
+   "line": 7,
+   "start": 182.33,
+   "slide_start": 110.24,
+   "en": "x square: squares are always plus. Total, seven sixty-eight.",
+   "caption": "Column 6: x²; Σx² = 768.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 187.45,
+   "slot": 5.12
+  },
+  {
+   "slide": 4,
+   "line": 8,
+   "start": 187.45,
+   "slide_start": 110.24,
+   "en": "y square. These decimals look heavy, but it's just multiplication. Total, three thirty-seven point five.",
+   "caption": "Column 7: y²; Σy² = 337.5.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 195.97,
+   "slot": 8.52
+  },
+  {
+   "slide": 4,
+   "line": 9,
+   "start": 195.97,
+   "slide_start": 110.24,
+   "en": "r equals sigma x y, by the root of sigma x square into sigma y square. Seven sixty-eight into three thirty-seven point five is two lakh fifty-nine thousand two hundred. Root: five hundred nine point one two.",
+   "caption": "r = −253 / 509.12.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 213.45,
+   "slot": 17.48
+  },
+  {
+   "slide": 4,
+   "line": 10,
+   "start": 213.45,
+   "slide_start": 110.24,
+   "en": "r equals minus zero point four nine seven. Keep the minus sign! It tells the direction: as x goes up, y goes down.",
+   "caption": "r = −0.497: keep the minus sign.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 223.77,
+   "slot": 10.32
+  },
+  {
+   "slide": 4,
+   "line": 11,
+   "start": 223.77,
+   "slide_start": 110.24,
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "hold": null,
+   "do": [
+    "cam",
+    "in",
+    "pulse"
+   ],
+   "next": 228.89,
+   "slot": 5.12
+  },
+  {
+   "slide": 4,
+   "line": 12,
+   "start": 228.89,
+   "slide_start": 110.24,
+   "en": "Probable error. Zero point six seven four five, into one minus r square, by root n. r square is zero point two four seven. One minus that, zero point seven five three. Root eight is two point eight two eight.",
+   "caption": "PE = 0.6745 × 0.7530 / 2.828.",
+   "hold": null,
+   "do": [
+    "out",
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 246.37,
+   "slot": 17.48
+  },
+  {
+   "slide": 4,
+   "line": 13,
+   "start": 246.37,
+   "slide_start": 110.24,
+   "en": "P E: zero point one seven nine six. Box it!",
+   "caption": "PE = 0.1796.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 251.05,
+   "slot": 4.68
+  },
+  {
+   "slide": 4,
+   "line": 14,
+   "start": 251.05,
+   "slide_start": 110.24,
+   "en": "And here's the line many students skip. Six times P E is one point zero seven seven six. r, without its sign, is only zero point four nine seven. Less than six P E, so the correlation is not significant. Write that line, and your answer is complete.",
+   "caption": "|r| < 6 PE → not significant.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 270.68,
+   "slot": 19.63
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 271.18,
+   "slide_start": 270.68,
+   "en": "Extra practice question, done! Now the previous year paper. You already know every step.",
+   "caption": "Now the previous year paper.",
+   "hold": null,
+   "do": [
+    "in",
+    "rain",
+    "in",
+    "ding"
+   ],
+   "next": 278.04,
+   "slot": 6.86
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 278.54,
+   "slide_start": 278.04,
+   "en": "Warm-up from the previous year question. Pause and find the mean of x.",
+   "caption": "Pause: find x̄.",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 291.17,
+   "slot": 12.63
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 291.17,
+   "slide_start": 278.04,
+   "en": "One forty-one by eight: seventeen point six two five. The answer sheet writes about seventeen point six.",
+   "caption": "x̄ ≈ 17.6.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 298.96,
+   "slot": 7.79
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 299.46,
+   "slide_start": 298.96,
+   "en": "Now the previous year paper, Q P five four three two two. Ten marks, the same type. x goes up from eight to twenty-five, and y from twenty-five to forty-five.",
+   "caption": "Previous year paper (Q.P. 54322), 10 marks.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 311.33,
+   "slot": 11.87
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 311.33,
+   "slide_start": 298.96,
+   "en": "Means: one forty-one by eight, about seventeen point six. Two eighty-six by eight, about thirty-five point seven. This answer sheet rounds them to one decimal, so the decimals stay short.",
+   "caption": "x̄ ≈ 17.6, ȳ ≈ 35.7.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 324.65,
+   "slot": 13.32
+  },
+  {
+   "slide": 7,
+   "line": 2,
+   "start": 324.65,
+   "slide_start": 298.96,
+   "en": "The same seven columns. Copy X: eight up to twenty-five. Total one forty-one.",
+   "caption": "Column 1: copy X.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 331.21,
+   "slot": 6.56
+  },
+  {
+   "slide": 7,
+   "line": 3,
+   "start": 331.21,
+   "slide_start": 298.96,
+   "en": "Copy Y: twenty-five up to forty-five. Total two eighty-six.",
+   "caption": "Column 2: copy Y.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 336.97,
+   "slot": 5.76
+  },
+  {
+   "slide": 7,
+   "line": 4,
+   "start": 336.97,
+   "slide_start": 298.96,
+   "en": "Small x, X minus seventeen point six: minus nine point six, minus seven point six, up to seven point four.",
+   "caption": "Column 3: x = X − 17.6.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 345.49,
+   "slot": 8.52
+  },
+  {
+   "slide": 7,
+   "line": 5,
+   "start": 345.49,
+   "slide_start": 298.96,
+   "en": "Small y, Y minus thirty-five point seven: minus ten point seven, up to nine point three. See how x and y have the same sign in every row? A strong positive relationship is coming.",
+   "caption": "Column 4: y = Y − 35.7.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 359.69,
+   "slot": 14.2
+  },
+  {
+   "slide": 7,
+   "line": 6,
+   "start": 359.69,
+   "slide_start": 298.96,
+   "en": "x y: one oh two point seven two, and so on. Total two eighty-seven point two six.",
+   "caption": "Column 5: xy; Σ = 287.26.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 365.81,
+   "slot": 6.12
+  },
+  {
+   "slide": 7,
+   "line": 7,
+   "start": 365.81,
+   "slide_start": 298.96,
+   "en": "x square: total two seventy-seven point eight eight.",
+   "caption": "Column 6: x²; Σ = 277.88.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 369.41,
+   "slot": 3.6
+  },
+  {
+   "slide": 7,
+   "line": 8,
+   "start": 369.41,
+   "slide_start": 298.96,
+   "en": "y square: total three oh seven point five two.",
+   "caption": "Column 7: y²; Σ = 307.52.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 373.61,
+   "slot": 4.2
+  },
+  {
+   "slide": 7,
+   "line": 9,
+   "start": 373.61,
+   "slide_start": 298.96,
+   "en": "r equals two eighty-seven point two six, by the root of eighty-five thousand four hundred fifty-three point six six. That root is two ninety-two point three two. r is zero point nine eight three.",
+   "caption": "r = 0.983.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 389.93,
+   "slot": 16.32
+  },
+  {
+   "slide": 7,
+   "line": 10,
+   "start": 389.93,
+   "slide_start": 298.96,
+   "en": "Your turn! Finish the probable error. Everything you need is on the screen. Pause now.",
+   "caption": "Pause: find PE.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam",
+    "in",
+    "quiz"
+   ],
+   "next": 403.01,
+   "slot": 13.08
+  },
+  {
+   "slide": 7,
+   "line": 11,
+   "start": 403.01,
+   "slide_start": 298.96,
+   "en": "Zero point zero zero eight two. Did you get it? Tiny P E, big r. Let's write it.",
+   "caption": "PE = 0.0082.",
+   "hold": null,
+   "do": [
+    "cam",
+    "reveal",
+    "ding"
+   ],
+   "next": 410.77,
+   "slot": 7.76
+  },
+  {
+   "slide": 7,
+   "line": 12,
+   "start": 410.77,
+   "slide_start": 298.96,
+   "en": "r square is zero point nine six five seven. One minus that, zero point zero three four three. P E: zero point zero zero eight two.",
+   "caption": "PE = 0.0082.",
+   "hold": null,
+   "do": [
+    "out",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 421.09,
+   "slot": 10.32
+  },
+  {
+   "slide": 7,
+   "line": 13,
+   "start": 421.09,
+   "slide_start": 298.96,
+   "en": "Six P E is zero point zero four nine two. r is far bigger, so the correlation is significant. Very high positive correlation. Ten marks, done!",
+   "caption": "r > 6 PE → significant.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 433.92,
+   "slot": 12.83
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 434.42,
+   "slide_start": 433.92,
+   "en": "Quick check! r is zero point six, and P E is zero point zero five. Pause: is it significant?",
+   "caption": "Quick check: significant?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 448.65,
+   "slot": 14.23
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 448.65,
+   "slide_start": 433.92,
+   "en": "Six P E is zero point three. r is zero point six, bigger. So yes, significant!",
+   "caption": "Yes: r > 6 PE.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 457.44,
+   "slot": 8.79
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 457.94,
+   "slide_start": 457.44,
+   "en": "The traps. One: dropping the minus sign of r. The sign is the direction.",
+   "caption": "Keep the sign of r.",
+   "hold": null,
+   "do": [],
+   "next": 463.25,
+   "slot": 5.31
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 463.25,
+   "slide_start": 457.44,
+   "en": "Two: sign slips in x y. Minus into minus is plus.",
+   "caption": "Minus × minus = plus.",
+   "hold": null,
+   "do": [],
+   "next": 468.49,
+   "slot": 5.24
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 468.49,
+   "slide_start": 457.44,
+   "en": "Three: r more than one means a mistake. Recheck.",
+   "caption": "r > 1: recheck.",
+   "hold": null,
+   "do": [],
+   "next": 473.69,
+   "slot": 5.2
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 473.69,
+   "slide_start": 457.44,
+   "en": "Four: the P E formula needs r square, and root n at the bottom.",
+   "caption": "PE: r² and √n.",
+   "hold": null,
+   "do": [],
+   "next": 480.25,
+   "slot": 6.56
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 480.25,
+   "slide_start": 457.44,
+   "en": "Five, the one I promised: always end with the six P E line. Significant or not.",
+   "caption": "Always the 6 PE line.",
+   "hold": null,
+   "do": [],
+   "next": 489.21,
+   "slot": 8.96
+  },
+  {
+   "slide": 9,
+   "line": 5,
+   "start": 489.21,
+   "slide_start": 457.44,
+   "en": "Checklist: means, deviations, the three columns, r, P E, and the six P E line.",
+   "caption": "Means · deviations · columns · r · PE · 6 PE.",
+   "hold": null,
+   "do": [],
+   "next": 497.8,
+   "slot": 8.59
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 498.3,
+   "slide_start": 497.8,
+   "en": "Fifteen-second recap. Means, deviations, three columns, r, and P E with the six P E test.",
+   "caption": "Five steps: r and PE.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 507.97,
+   "slot": 9.67
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 507.97,
+   "slide_start": 497.8,
+   "en": "Next video: regression equations, and how to estimate one value from the other. See you there!",
+   "caption": "Next: regression equations.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse",
+    "ding"
+   ],
+   "next": 515.3,
+   "slot": 7.33
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# The formulas of answers.md, drawn as the exam writes them. Remake the pictures in f/ with:
+#   python tools/formulas.py papers/business-statistics-sample-dec-2026-formulas/formulas.txt
+midvalue  = x = \dfrac{L_1 + L_2}{2}
+step      = d' = \dfrac{x - A}{c}
+mean      = \bar{x} = A + \dfrac{\Sigma fd'}{N} \times c
+medpos    = m = \dfrac{N}{2}
+median    = L_1 + \dfrac{L_2 - L_1}{f} \times (m - c)
+mode      = Z = L_1 + \dfrac{f_1 - f_0}{2f_1 - f_0 - f_2} \times i
+tie       = Z = 3M - 2\bar{x}
+gm        = GM = \sqrt[n]{x_1 \times x_2 \times \ldots \times x_n} = Antilog\left(\dfrac{\Sigma \log x}{n}\right)
+hm        = HM = \dfrac{n}{\Sigma\left(\dfrac{1}{x}\right)}
+corange   = \dfrac{L - S}{L + S}
+smean     = \bar{x} = \dfrac{\Sigma x}{n}
+dev       = d = x - \bar{x}
+sdsimple  = \sigma = \sqrt{\dfrac{\Sigma d^2}{n} - \left(\dfrac{\Sigma d}{n}\right)^2}
+sdtable   = \sigma = \sqrt{\dfrac{\Sigma fd'^2}{N} - \left(\dfrac{\Sigma fd'}{N}\right)^2} \times c
+cv        = CV = \dfrac{\sigma}{\bar{x}} \times 100
+means     = \bar{x} = \dfrac{\Sigma X}{n},\quad \bar{y} = \dfrac{\Sigma Y}{n}
+devs      = x = X - \bar{x},\quad y = Y - \bar{y}
+r         = r = \dfrac{\Sigma xy}{\sqrt{\Sigma x^2 \times \Sigma y^2}}
+pe        = PE = 0.6745 \times \dfrac{1 - r^2}{\sqrt{n}}
+bxy       = b_{xy} = r \times \dfrac{\sigma_x}{\sigma_y}
+xony      = x - \bar{x} = b_{xy}\,(y - \bar{y})
+byx       = b_{yx} = r \times \dfrac{\sigma_y}{\sigma_x}
+yonx      = y - \bar{y} = b_{yx}\,(x - \bar{x})
+percent   = \% = \dfrac{item}{total} \times 100

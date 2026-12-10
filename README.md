@@ -85,6 +85,16 @@ Options: `--scale 1.6` (draws everything 1.6× bigger, more pages), `--columns 1
 (default 2), `--paper letter` (default A4), `--dpi 200` (default 300),
 `--out some/folder`, `--name <folder>-single` (with `--columns 1`, the single-column version).
 
+A typed question paper printed the way the university prints it (centred header, Time and Max. Marks,
+section titles, a) b) parts, data rows in columns, tables with a grid, page numbers):
+
+```
+python tools/question_paper.py papers/<folder>/question-paper.md
+```
+
+It writes `question-paper.pdf` beside it and `output/<folder>-question-paper-page-N.png`. The syntax is in the
+tool's opening comment; `papers/business-statistics-sample-dec-2026/question-paper.md` is the example.
+
 ## Answer file format
 
 Plain text, one answer file per paper:
@@ -114,3 +124,9 @@ Plain text, one answer file per paper:
 ```
 
 `**bold**` and `*italic*` work inside any line. `- ` makes a bullet point.
+
+Pictures: `![caption](figure.png)` alone on a line is a figure, as wide as the column. Inside a line,
+`![](f/mean.png)` is a formula written the exam way (a stacked fraction, a root, subscripts) at the
+answer text's size. Make those with `python tools/formulas.py papers/<folder>/formulas.txt`: one
+`name = math` a line (LaTeX style, e.g. `mean = \bar{x} = A + \dfrac{\Sigma fd'}{N} \times c`), drawn to
+`papers/<folder>/f/<name>.png`. Example: `papers/business-statistics-sample-dec-2026-formulas/`.

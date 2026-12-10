@@ -1,0 +1,653 @@
+{
+ "video": "business-statistics-1-mean-median-mode",
+ "lesson_title": "Business Statistics · Mean, Median and Mode",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Mean, median and mode in 5 steps",
+   "caption": "Mean, median and mode: one table, ten marks.",
+   "en": "Look at this table. One question, three answers: mean, median and mode. Ten marks.",
+   "limit_s": 7.05,
+   "quiz_pause_after": null,
+   "kn": "ಈ ಟೇಬಲ್ ನೋಡಿ. ಒಂದೇ ಪ್ರಶ್ನೆ, ಮೂರು ಉತ್ತರ: ಮೀನ್, ಮೀಡಿಯನ್, ಮೋಡ್. 10 ಮಾರ್ಕ್ಸ್.",
+   "approved_keep": true
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Mean, median and mode in 5 steps",
+   "caption": "Five steps. No tension, only steps!",
+   "en": "By the end of this video, you'll solve it in five steps. No tension, only steps!",
+   "limit_s": 5.46,
+   "quiz_pause_after": null,
+   "kn": "ವಿಡಿಯೋ ಮುಗಿಯೋಷ್ಟರಲ್ಲಿ, ಇದನ್ನ 5 ಸ್ಟೆಪ್‌ನಲ್ಲಿ ಸಾಲ್ವ್ ಮಾಡ್ತೀರ. ಟೆನ್ಷನ್ ಬೇಡ!",
+   "approved_keep": true
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Mean, median and mode in 5 steps",
+   "caption": "A trap in the mode. Watch for it.",
+   "en": "And stay with me. This exact table hides a trap in the mode, and it can cost you marks. I'll show you where it hides.",
+   "limit_s": 10.01,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆವರೆಗೂ ನೋಡಿ. ಇದೇ ಟೇಬಲ್‌ನ ಮೋಡ್‌ನಲ್ಲಿ ಒಂದು ಟ್ರ್ಯಾಪ್ ಇದೆ, ಅದರಿಂದ ಮಾರ್ಕ್ಸ್ ಹೋಗಬಹುದು. ಅದು ಎಲ್ಲಿದೆ ಅಂತ ತೋರಿಸ್ತೀನಿ.",
+   "approved_keep": true
+  },
+  {
+   "id": "1-0",
+   "slide_title": "How it comes in the exam",
+   "caption": "10 marks: mean, median and mode.",
+   "en": "Here's how it comes in the exam. A ten-mark question: mean, median and mode, all from one frequency table.",
+   "limit_s": 7.65,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸಾಮ್‌ನಲ್ಲಿ ಹೀಗೆ ಬರುತ್ತೆ. 10 ಮಾರ್ಕ್ಸ್: ಮೀನ್, ಮೀಡಿಯನ್, ಮೋಡ್, ಮೂರೂ ಒಂದೇ ಫ್ರೀಕ್ವೆನ್ಸಿ ಟೇಬಲ್‌ನಿಂದ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "How it comes in the exam",
+   "caption": "5 marks: histogram and mode.",
+   "en": "A five-mark question: draw a histogram and find the mode from it.",
+   "limit_s": 4.42,
+   "quiz_pause_after": null,
+   "kn": "5 ಮಾರ್ಕ್ಸ್: ಹಿಸ್ಟೋಗ್ರಾಮ್ ಬರೆದು, ಅದರಿಂದ ಮೋಡ್ ಹುಡುಕೋದು."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "How it comes in the exam",
+   "caption": "The previous year paper asked the same type.",
+   "en": "And your previous year paper, Q P five four three two two, asked the same ten-mark type. We solve all of them today.",
+   "limit_s": 8.22,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್ ಕ್ಯೂ ಪಿ 5 4 3 2 2 ಕೂಡ ಇದೇ 10 ಮಾರ್ಕ್ಸ್. ಎಲ್ಲಾ ಇವತ್ತೇ!"
+  },
+  {
+   "id": "1-3",
+   "slide_title": "How it comes in the exam",
+   "caption": "Extra practice first, then the previous year.",
+   "en": "First, the extra practice questions, slowly, line by line. Then the previous year question, faster.",
+   "limit_s": 7.81,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ಸ್, ನಿಧಾನವಾಗಿ, ಲೈನ್ ಬೈ ಲೈನ್. ಆಮೇಲೆ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಫಾಸ್ಟ್ ಆಗಿ."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "1 Classes · 2 Table.",
+   "en": "Here are the five steps. One: write the classes with true limits. Two: build the table. f, the mid-value x, d dash, f d dash, and c f.",
+   "limit_s": 13.45,
+   "quiz_pause_after": null,
+   "kn": "ಇಲ್ಲಿವೆ 5 ಸ್ಟೆಪ್ಸ್. ಸ್ಟೆಪ್ 1: ಕ್ಲಾಸ್‌ಗಳನ್ನ ಟ್ರೂ ಲಿಮಿಟ್ಸ್ ಜೊತೆ ಬರೀರಿ. ಸ್ಟೆಪ್ 2: ಟೇಬಲ್ ಮಾಡಿ. ಎಫ್, ಮಿಡ್ ವ್ಯಾಲ್ಯೂ ಎಕ್ಸ್, ಡಿ ಡ್ಯಾಶ್, ಎಫ್ ಡಿ ಡ್ಯಾಶ್, ಮತ್ತೆ ಸಿ ಎಫ್."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "3 Mean · 4 Median · 5 Mode.",
+   "en": "Three: the mean. Four: the median. Five: the mode.",
+   "limit_s": 5.3,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 3: ಮೀನ್. ಸ್ಟೆಪ್ 4: ಮೀಡಿಯನ್. ಸ್ಟೆಪ್ 5: ಮೋಡ್."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Mean formula.",
+   "en": "And just three formulas. The mean: A, plus sigma f d dash by N, into c.",
+   "limit_s": 7.06,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್: ಎ ಪ್ಲಸ್ ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಬೈ ಎನ್, ಇಂಟು ಸಿ."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Median formula.",
+   "en": "The median: L one, plus L two minus L one by f, into m minus c.",
+   "limit_s": 5.7,
+   "quiz_pause_after": null,
+   "kn": "ಎಲ್ 1 ಪ್ಲಸ್ ಎಲ್ 2 ಮೈನಸ್ ಎಲ್ 1 ಬೈ ಎಫ್ ಇಂಟು ಎಮ್ ಮೈನಸ್ ಸಿ."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "The 5 steps (and 3 formulas)",
+   "caption": "Mode: formula or Z = 3M − 2x̄.",
+   "en": "And the mode: the mode formula for a single tallest class, or Z equals three M minus two x bar. That's the whole chapter on one card. Screenshot it!",
+   "limit_s": 12.25,
+   "quiz_pause_after": null,
+   "kn": "ಮೋಡ್: ಟಾಪ್ ಕ್ಲಾಸ್ ಒಂದೇ ಇದ್ರೆ ಮೋಡ್ ಫಾರ್ಮುಲಾ, ಇಲ್ಲಾಂದ್ರೆ ಜೆಡ್ ಈಕ್ವಲ್ಸ್ 3 ಎಮ್ ಮೈನಸ್ 2 ಎಕ್ಸ್ ಬಾರ್. ಇಡೀ ಚಾಪ್ಟರ್ ಒಂದೇ ಕಾರ್ಡ್‌ನಲ್ಲಿ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತಗೊಳ್ಳಿ!"
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Extra practice question 1: mean, median and mode.",
+   "en": "Here's Extra practice question one. Marks above twenty: five students. Above thirty: twelve. Above forty: twenty. And so on, up to above seventy: six.",
+   "limit_s": 11.21,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 1: ಮಾರ್ಕ್ಸ್ 20 ಮೇಲೆ 5 ಜನ, 30 ಮೇಲೆ 12, 40 ಮೇಲೆ 20, ಹೀಗೇ 70 ಮೇಲೆ 6."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Marks above 20 → class 20–30.",
+   "en": "First, a small puzzle. What does above twenty mean? In your notes, above forty means the class forty to fifty. So above twenty is twenty to thirty. Above thirty, thirty to forty. Easy!",
+   "limit_s": 14.82,
+   "quiz_pause_after": null,
+   "kn": "ಮೊದಲು ಸಣ್ಣ ಪಜಲ್. 20 ಮೇಲೆ ಅಂದ್ರೆ ಏನು? ನೋಟ್ಸ್‌ನಲ್ಲಿ, 40 ಮೇಲೆ ಅಂದ್ರೆ 40 ರಿಂದ 50 ಕ್ಲಾಸ್. ಹಾಗಾಗಿ 20 ಮೇಲೆ, 20 ರಿಂದ 30. 30 ಮೇಲೆ, 30 ರಿಂದ 40. ಈಸಿ!"
+  },
+  {
+   "id": "3-2",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "A = 55, c = 10: smaller numbers.",
+   "en": "Step two. Pick an assumed mean, A. Take the middle of a class near the centre: fifty-five. The class width, c, is ten. Why? Smaller numbers, fewer mistakes.",
+   "limit_s": 11.78,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಟೆಪ್ 2. ಅಸ್ಯೂಮ್ಡ್ ಮೀನ್ ಎ ಆರಿಸಿ. ಎ ಅಂದ್ರೆ ನಾವೇ ತಗೊಳ್ಳೋ ಒಂದು ಮಿಡ್ ವ್ಯಾಲ್ಯೂ, ಟೇಬಲ್ ಮಧ್ಯದ ಹತ್ತಿರ: 55. ಕ್ಲಾಸ್ ವಿಡ್ತ್ ಸಿ, 10. ಯಾಕೆ? ಸಣ್ಣ ನಂಬರ್ಸ್, ಕಮ್ಮಿ ಮಿಸ್ಟೇಕ್ಸ್.",
+   "approved_keep": true
+  },
+  {
+   "id": "3-3",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 1: copy the classes.",
+   "en": "Now the table, column by column, the way you write it in the exam. First copy the classes from the question: twenty to thirty, thirty to forty, up to seventy to eighty.",
+   "limit_s": 10.42,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟೇಬಲ್. ಎಕ್ಸಾಮ್‌ನಲ್ಲಿ ಬರೆಯೋ ಹಾಗೆ, ಒಂದೊಂದೇ ಕಾಲಮ್. ಮೊದಲು ಕ್ಲಾಸ್‌ಗಳನ್ನ ಕಾಪಿ ಮಾಡಿ: 20 ರಿಂದ 30, 30 ರಿಂದ 40, ಹೀಗೇ 70 ರಿಂದ 80.",
+   "approved_keep": true
+  },
+  {
+   "id": "3-4",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 2: f, then N = 76.",
+   "en": "Next, the frequencies, also from the question: five, twelve, twenty, thirteen, twenty, six. Their total at the bottom: N equals seventy-six.",
+   "limit_s": 11.14,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಫ್ರೀಕ್ವೆನ್ಸಿ, ಇದೂ ಪ್ರಶ್ನೆಯಿಂದಾನೇ: 5, 12, 20, 13, 20, 6. ಕೆಳಗಡೆ ಟೋಟಲ್: ಎನ್ ಈಕ್ವಲ್ಸ್ 76.",
+   "approved_keep": true
+  },
+  {
+   "id": "3-5",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 3: x = (lower + upper) / 2.",
+   "en": "Now the mid-values. Add the limits and halve: twenty plus thirty, by two, twenty-five. Then thirty-five, forty-five, fifty-five, sixty-five, seventy-five.",
+   "limit_s": 11.3,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ ಎಕ್ಸ್. ಲಿಮಿಟ್ ಕೂಡಿಸಿ, ಅರ್ಧ ಮಾಡಿ: 20 ಪ್ಲಸ್ 30, ಬೈ 2, 25. ಆಮೇಲೆ 35, 45, 55, 65, 75.",
+   "approved_keep": true
+  },
+  {
+   "id": "3-6",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 4: d' = (x − 55) / 10.",
+   "en": "d dash is x minus fifty-five, by ten. Twenty-five minus fifty-five is minus thirty, by ten, minus three. Then minus two, minus one, zero, one, two. Below A minus, at A zero, above A plus.",
+   "limit_s": 18.38,
+   "quiz_pause_after": null,
+   "kn": "ಡಿ ಡ್ಯಾಶ್ ಅಂದ್ರೆ, ಎಕ್ಸ್, ಎ ಇಂದ ಎಷ್ಟು ಕ್ಲಾಸ್ ದೂರ ಇದೆ ಅಂತ: ಎಕ್ಸ್ ಮೈನಸ್ 55, ಬೈ 10. 25 ಮೈನಸ್ 55, ಮೈನಸ್ 30. ಬೈ 10, ಮೈನಸ್ 3. ಆಮೇಲೆ ಮೈನಸ್ 2, ಮೈನಸ್ 1, 0, 1, 2. ಎ ಗಿಂತ ಕೆಳಗೆ ಮೈನಸ್, ಮೇಲೆ ಪ್ಲಸ್.",
+   "approved_keep": true
+  },
+  {
+   "id": "3-7",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 5: fd' = f × d'; Σfd' = −27.",
+   "en": "f d dash is f times d dash. Five into minus three, minus fifteen. Then minus twenty-four, minus twenty, zero, twenty, twelve. Total at the bottom: minus twenty-seven. Check that sign twice!",
+   "limit_s": 15.5,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಅಂದ್ರೆ ಎಫ್ ಇಂಟು ಡಿ ಡ್ಯಾಶ್. 5 ಇಂಟು ಮೈನಸ್ 3, ಮೈನಸ್ 15. ಆಮೇಲೆ ಮೈನಸ್ 24, ಮೈನಸ್ 20, 0, 20, 12. ಕೆಳಗಡೆ ಟೋಟಲ್: ಮೈನಸ್ 27. ಸೈನ್ ಎರಡು ಸಲ ಚೆಕ್ ಮಾಡಿ!"
+  },
+  {
+   "id": "3-8",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Column 6: cf, the running total.",
+   "en": "And the last column, c f, the running total: five, seventeen, thirty-seven, fifty, seventy, seventy-six. The last c f must equal N. It does!",
+   "limit_s": 13.1,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆಯ ಕಾಲಮ್ ಸಿ ಎಫ್, ಅಂದ್ರೆ ರನ್ನಿಂಗ್ ಟೋಟಲ್, ಫ್ರೀಕ್ವೆನ್ಸಿ ಕೂಡಿಸ್ತಾ ಹೋಗಿ: 5, 17, 37, 50, 70, 76. ಕೊನೆಯ ಸಿ ಎಫ್, ಎನ್‌ಗೆ ಈಕ್ವಲ್ ಇರಬೇಕು. ಹೌದು, ಸರಿ ಇದೆ!"
+  },
+  {
+   "id": "3-9",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "x̄ = 55 + (−27/76) × 10 = 55 − 3.55.",
+   "en": "Mean. x bar equals A, plus sigma f d dash by N, into c. Fifty-five, plus minus twenty-seven by seventy-six, into ten. That's fifty-five minus three point five five.",
+   "limit_s": 15.86,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್. ಎಕ್ಸ್ ಬಾರ್ ಈಕ್ವಲ್ಸ್ ಎ, ಪ್ಲಸ್ ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಬೈ ಎನ್, ಇಂಟು ಸಿ. ಎಲ್ಲಾ ವ್ಯಾಲ್ಯೂ ಟೇಬಲ್‌ನಿಂದಾನೇ: 55, ಪ್ಲಸ್ ಮೈನಸ್ 27 ಬೈ 76, ಇಂಟು 10. ಅಂದ್ರೆ 55 ಮೈನಸ್ 3 ಪಾಯಿಂಟ್ 5 5."
+  },
+  {
+   "id": "3-10",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "Mean = 51.45 marks.",
+   "en": "Mean: fifty-one point four five marks. Box it, and the marks are in your pocket!",
+   "limit_s": 6.06,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್: 51 ಪಾಯಿಂಟ್ 4 5 ಮಾರ್ಕ್ಸ್. ಬಾಕ್ಸ್ ಹಾಕಿ, ಮಾರ್ಕ್ಸ್ ಜೇಬಲ್ಲಿ!"
+  },
+  {
+   "id": "3-11",
+   "slide_title": "Extra practice question 1 · the table and the mean",
+   "caption": "🔔 Found this useful? Subscribe!",
+   "en": "If this helped, hit subscribe. The next one is even easier!",
+   "limit_s": 5.21,
+   "quiz_pause_after": null,
+   "kn": "ಇದು ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ, ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಮುಂದಿನದು ಇನ್ನೂ ಈಸಿ!"
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Step 3 done!",
+   "caption": "Mean done!",
+   "en": "Mean done! Two more answers to go, from the same table. Let's keep the momentum.",
+   "limit_s": 5.92,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್ ಆಯ್ತು! ಇದೇ ಟೇಬಲ್‌ನಿಂದ ಇನ್ನೂ 2 ಆನ್ಸರ್ ಬಾಕಿ. ಹೀಗೇ ಮುಂದುವರಿಸೋಣ."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "Median and mode, from the same table.",
+   "en": "Page two of the same answer. Median next. Same table, so keep it in front of you.",
+   "limit_s": 6.29,
+   "quiz_pause_after": null,
+   "kn": "ಇದೇ ಆನ್ಸರ್‌ನ ಪೇಜ್ 2. ಈಗ ಮೀಡಿಯನ್. ಅದೇ ಟೇಬಲ್, ಕಣ್ಣ ಮುಂದೆ ಇಟ್ಕೊಳ್ಳಿ."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "m = N/2 = 38th item.",
+   "en": "Median. m equals N by two: seventy-six by two, the thirty-eighth item.",
+   "limit_s": 6.06,
+   "quiz_pause_after": null,
+   "kn": "ಮೀಡಿಯನ್. ಎಮ್ ಈಕ್ವಲ್ಸ್ ಎನ್ ಬೈ 2: 76 ಬೈ 2, 38 ನೇ ಐಟಂ."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "First cf above 38 → median class 50–60.",
+   "en": "Now look down the c f column. Thirty-seven? Not yet. Fifty? Yes, fifty is the first c f that crosses thirty-eight. So the median class is fifty to sixty.",
+   "limit_s": 12.1,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಸಿ ಎಫ್ ಕಾಲಮ್ ಕೆಳಗೆ ನೋಡಿ. 37? ಇನ್ನೂ ಇಲ್ಲ. 50? ಹೌದು! 38 ನ ದಾಟೋ ಮೊದಲ ಸಿ ಎಫ್ ಇದೇ. ಹಾಗಾಗಿ ಮೀಡಿಯನ್ ಕ್ಲಾಸ್ 50 ರಿಂದ 60."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "c = cf of the class BEFORE = 37.",
+   "en": "L one, fifty. L two, sixty. f, thirteen, the frequency of the median class. And c is thirty-seven: the c f of the class before. Not its own c f! This one catches many students.",
+   "limit_s": 16.66,
+   "quiz_pause_after": null,
+   "kn": "ಎಲ್ 1, ಲೋವರ್ ಲಿಮಿಟ್, 50. ಎಲ್ 2, ಅಪ್ಪರ್ ಲಿಮಿಟ್, 60. ಎಫ್, 13, ಮೀಡಿಯನ್ ಕ್ಲಾಸ್‌ನ ಫ್ರೀಕ್ವೆನ್ಸಿ. ಸಿ, 37: ಹಿಂದಿನ ಕ್ಲಾಸ್‌ನ ಸಿ ಎಫ್. ಅದರದ್ದೇ ಸಿ ಎಫ್ ಅಲ್ಲ! ಇಲ್ಲೇ ತುಂಬಾ ಸ್ಟೂಡೆಂಟ್ಸ್ ತಪ್ಪು ಮಾಡ್ತಾರೆ."
+  },
+  {
+   "id": "5-4",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "Median = 50 + (10/13) × 1.",
+   "en": "Put it in. Fifty, plus ten by thirteen, into thirty-eight minus thirty-seven. Fifty plus zero point seven seven.",
+   "limit_s": 8.02,
+   "quiz_pause_after": null,
+   "kn": "50, ಪ್ಲಸ್ 10 ಬೈ 13 ಇಂಟು 38 ಮೈನಸ್ 37. 50 ಪ್ಲಸ್ ಪಾಯಿಂಟ್ 7 7."
+  },
+  {
+   "id": "5-5",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "Median = 50.77 marks.",
+   "en": "Median: fifty point seven seven marks. Box it!",
+   "limit_s": 3.7,
+   "quiz_pause_after": null,
+   "kn": "ಮೀಡಿಯನ್ 50 ಪಾಯಿಂಟ್ 7 7. ಬಾಕ್ಸ್!"
+  },
+  {
+   "id": "5-6",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "THE TRAP: two classes share the highest frequency.",
+   "en": "And now, the trap I promised. Look at the frequencies. Forty to fifty has twenty. Sixty to seventy also has twenty. Two classes share the top! This table can't pick a favourite, like me at a buffet.",
+   "limit_s": 14.62,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ನಾನು ಹೇಳಿದ್ದ ಟ್ರ್ಯಾಪ್. ಫ್ರೀಕ್ವೆನ್ಸಿ ನೋಡಿ. 40 ರಿಂದ 50 ಕ್ಕೆ 20. 60 ರಿಂದ 70 ಕ್ಕೂ 20. 2 ಕ್ಲಾಸ್ ಟಾಪ್‌ನಲ್ಲಿವೆ! ಈ ಟೇಬಲ್‌ಗೆ ಒಂದನ್ನ ಆರಿಸೋಕೆ ಆಗ್ತಿಲ್ಲ, ಬಫೆಯಲ್ಲಿ ನನ್ನ ಹಾಗೆ."
+  },
+  {
+   "id": "5-7",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "Bimodal → Z = 3M − 2x̄.",
+   "en": "So the mode formula with f one, f zero, f two doesn't work here. Which class would you even pick? Use the empirical formula: Z equals three M minus two x bar.",
+   "limit_s": 12.58,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ 1, ಎಫ್ 0, ಎಫ್ 2 ಇರೋ ಮೋಡ್ ಫಾರ್ಮುಲಾ ಇಲ್ಲಿ ನಡೆಯಲ್ಲ. ಯಾವ ಕ್ಲಾಸ್ ತಗೊಳ್ತೀರ? ಎಂಪಿರಿಕಲ್ ಫಾರ್ಮುಲಾ ಹಾಕಿ: ಜೆಡ್ ಈಕ್ವಲ್ಸ್ 3 ಎಮ್ ಮೈನಸ್ 2 ಎಕ್ಸ್ ಬಾರ್."
+  },
+  {
+   "id": "5-8",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "152.31 − 102.90.",
+   "en": "Three into fifty point seven seven is one fifty-two point three one. Two into fifty-one point four five is one hundred two point nine. Subtract.",
+   "limit_s": 10.02,
+   "quiz_pause_after": null,
+   "kn": "3 ಇಂಟು ಮೀಡಿಯನ್, 152 ಪಾಯಿಂಟ್ 3 1. 2 ಇಂಟು ಮೀನ್, 102 ಪಾಯಿಂಟ್ 9. ಈಗ ಕಳೀರಿ."
+  },
+  {
+   "id": "5-9",
+   "slide_title": "Extra practice question 1 · median, mode, and the trap",
+   "caption": "Mean 51.45 · Median 50.77 · Mode 49.41.",
+   "en": "Mode: forty-nine point four one marks. Then write all three together in one answer line. Mean, median, mode. Ten marks, done!",
+   "limit_s": 10.29,
+   "quiz_pause_after": null,
+   "kn": "ಮೋಡ್: 49 ಪಾಯಿಂಟ್ 4 1 ಮಾರ್ಕ್ಸ್. ಆಮೇಲೆ ಮೂರನ್ನೂ ಒಂದೇ ಆನ್ಸರ್ ಲೈನ್‌ನಲ್ಲಿ ಬರೀರಿ. ಮೀನ್, ಮೀಡಿಯನ್, ಮೋಡ್. 10 ಮಾರ್ಕ್ಸ್, ಮುಗೀತು!"
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: which is the modal class?",
+   "en": "Quick one before the next question. Pause and tell me: which class is the modal class here?",
+   "limit_s": 5.48,
+   "quiz_pause_after": 6,
+   "kn": "ಒಂದು ಕ್ವಿಕ್ ಪ್ರಶ್ನೆ. ವಿಡಿಯೋ ಪಾಸ್ ಮಾಡಿ: ಇಲ್ಲಿ ಮೋಡಲ್ ಕ್ಲಾಸ್ ಯಾವುದು?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "Modal class: 40–50.",
+   "en": "Forty to fifty, the class with the highest frequency, twenty. Now let's draw it!",
+   "limit_s": 6.29,
+   "quiz_pause_after": null,
+   "kn": "40 ರಿಂದ 50, ಅತಿ ಜಾಸ್ತಿ ಫ್ರೀಕ್ವೆನ್ಸಿ ಇರೋ ಕ್ಲಾಸ್, 20. ಈಗ ಇದನ್ನ ಬರೆಯೋಣ!"
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Extra practice question 2: histogram and mode.",
+   "en": "Extra practice question two, five marks. Draw a histogram and locate the mode. Marks ten to twenty, eight students. Up to seventy to eighty, five students.",
+   "limit_s": 11.41,
+   "quiz_pause_after": null,
+   "kn": "ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ 2, 5 ಮಾರ್ಕ್ಸ್: ಹಿಸ್ಟೋಗ್ರಾಮ್, ಮೋಡ್. 10 ರಿಂದ 20, 8 ಜನ, ಹೀಗೇ 70 ರಿಂದ 80, 5."
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Bars touch: no gaps in a histogram.",
+   "en": "Draw the axes. Marks on the x axis, number of students on the y axis. Now one bar for each class, touching each other. No gaps in a histogram!",
+   "limit_s": 10.26,
+   "quiz_pause_after": null,
+   "kn": "ಆಕ್ಸಿಸ್ ಬರೀರಿ: ಎಕ್ಸ್ ಆಕ್ಸಿಸ್‌ಗೆ ಮಾರ್ಕ್ಸ್, ವೈ ಆಕ್ಸಿಸ್‌ಗೆ ಸ್ಟೂಡೆಂಟ್ಸ್. ಪ್ರತಿ ಕ್ಲಾಸ್‌ಗೆ ಒಂದು ಬಾರ್, ಒಂದಕ್ಕೊಂದು ಟಚ್ ಆಗಿ. ಹಿಸ್ಟೋಗ್ರಾಮ್‌ನಲ್ಲಿ ಗ್ಯಾಪ್ ಇಲ್ಲ!"
+  },
+  {
+   "id": "7-2",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Tallest bar: 40–50, the modal class.",
+   "en": "The tallest bar is forty to fifty, with twenty students. That's the modal class.",
+   "limit_s": 6.18,
+   "quiz_pause_after": null,
+   "kn": "ಎತ್ತರದ ಬಾರ್ 40 ರಿಂದ 50, 20 ಸ್ಟೂಡೆಂಟ್ಸ್. ಅದೇ ಮೋಡಲ್ ಕ್ಲಾಸ್."
+  },
+  {
+   "id": "7-3",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Join the corners: the lines cross.",
+   "en": "Now the trick. Join the top right corner of the tall bar to the top right corner of the bar before it. And the top left corner to the top left corner of the bar after it. Two lines make a cross.",
+   "limit_s": 11.14,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟ್ರಿಕ್. ಎತ್ತರದ ಬಾರ್‌ನ ಮೇಲಿನ ಬಲ ಮೂಲೆನ, ಹಿಂದಿನ ಬಾರ್‌ನ ಬಲ ಮೂಲೆಗೆ ಸೇರಿಸಿ. ಎಡ ಮೂಲೆನ, ಮುಂದಿನ ಬಾರ್‌ನ ಎಡ ಮೂಲೆಗೆ. 2 ಲೈನ್ ಕ್ರಾಸ್ ಆಗುತ್ತೆ."
+  },
+  {
+   "id": "7-4",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Drop a perpendicular: mode ≈ 44.44.",
+   "en": "From the crossing point, drop a line straight down to the x axis. Where it lands is the mode: about forty-four point four four.",
+   "limit_s": 8.3,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ರಾಸ್ ಪಾಯಿಂಟ್‌ನಿಂದ ಎಕ್ಸ್ ಆಕ್ಸಿಸ್‌ಗೆ ನೇರ ಲೈನ್ ಇಳಿಸಿ. ಮುಟ್ಟೋ ಜಾಗನೇ ಮೋಡ್: ಸುಮಾರು 44 ಪಾಯಿಂಟ್ 4 4."
+  },
+  {
+   "id": "7-5",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "L1 40 · f1 20 · f0 16 · f2 15 · i 10.",
+   "en": "Now check it by formula. L one, forty. f one, twenty. f zero, the bar before, sixteen. f two, the bar after, fifteen. i, ten.",
+   "limit_s": 12.14,
+   "quiz_pause_after": null,
+   "kn": "ಫಾರ್ಮುಲಾದಿಂದ ಚೆಕ್ ಮಾಡಿ. ಎಲ್ 1, 40. ಎಫ್ 1, 20. ಎಫ್ 0, ಹಿಂದಿನ ಬಾರ್, 16. ಎಫ್ 2, ಮುಂದಿನ ಬಾರ್, 15. ಐ, 10."
+  },
+  {
+   "id": "7-6",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "40 + 4/9 × 10.",
+   "en": "L one, plus f one minus f zero, by two f one minus f zero minus f two, into i. Forty, plus four by nine, into ten. Forty plus four point four four.",
+   "limit_s": 14.14,
+   "quiz_pause_after": null,
+   "kn": "ಎಲ್ 1, ಪ್ಲಸ್ ಎಫ್ 1 ಮೈನಸ್ ಎಫ್ 0, ಬೈ 2 ಎಫ್ 1 ಮೈನಸ್ ಎಫ್ 0 ಮೈನಸ್ ಎಫ್ 2, ಇಂಟು ಐ. 40, ಪ್ಲಸ್ 4 ಬೈ 9, ಇಂಟು 10."
+  },
+  {
+   "id": "7-7",
+   "slide_title": "Extra practice question 2 · histogram and mode",
+   "caption": "Mode = 44.44 marks: graph = formula.",
+   "en": "Mode: forty-four point four four marks. The graph and the formula agree. That's how you know you're right!",
+   "limit_s": 8.33,
+   "quiz_pause_after": null,
+   "kn": "ಮೋಡ್: 44 ಪಾಯಿಂಟ್ 4 4 ಮಾರ್ಕ್ಸ್. ಗ್ರಾಫ್ ಮತ್ತೆ ಫಾರ್ಮುಲಾ ಎರಡೂ ಒಂದೇ. ಅಂದ್ರೆ ನಿಮ್ಮ ಆನ್ಸರ್ ಸರಿ!"
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Two down!",
+   "caption": "Now the previous year paper.",
+   "en": "Both extra practice questions, done! Now the previous year paper. Same method, faster. Ready?",
+   "limit_s": 6.96,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡೂ ಎಕ್ಸ್‌ಟ್ರಾ ಪ್ರ್ಯಾಕ್ಟೀಸ್ ಕ್ವೆಶ್ಚನ್ಸ್ ಮುಗೀತು! ಈಗ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್. ಅದೇ ಮೆಥಡ್, ಫಾಸ್ಟ್. ರೆಡಿ?"
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Previous year paper (Q.P. 54322), 10 marks.",
+   "en": "Now the previous year paper, Q P five four three two two, ten marks. The same question type. Look at the classes: ten to nineteen, twenty to twenty-nine. See the gaps? These are inclusive classes.",
+   "limit_s": 14.73,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 2, 10 ಮಾರ್ಕ್ಸ್. ಅದೇ ಟೈಪ್. ಕ್ಲಾಸ್ ನೋಡಿ: 10 ರಿಂದ 19, 20 ರಿಂದ 29. ಗ್ಯಾಪ್ ಕಾಣ್ತಾ? ಇನ್‌ಕ್ಲೂಸಿವ್ ಕ್ಲಾಸ್."
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Median needs 9.5–19.5, 19.5–29.5, …",
+   "en": "For the mean, the mid-values are fine as they are. But for the median we need true limits: take half a mark off the lower limit and add half to the upper. Nine point five to nineteen point five.",
+   "limit_s": 11.62,
+   "quiz_pause_after": null,
+   "kn": "ಮೀನ್‌ಗೆ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ ಹಾಗೇ ಸಾಕು. ಆದರೆ ಮೀಡಿಯನ್‌ಗೆ ಟ್ರೂ ಲಿಮಿಟ್ಸ್ ಬೇಕು: ಲೋವರ್ ಮೈನಸ್ ಅರ್ಧ, ಅಪ್ಪರ್ ಪ್ಲಸ್ ಅರ್ಧ. 9 ಪಾಯಿಂಟ್ 5 ರಿಂದ 19 ಪಾಯಿಂಟ್ 5."
+  },
+  {
+   "id": "9-2",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 1: copy the classes.",
+   "en": "Same table, column by column. Copy the classes first: ten to nineteen, up to eighty to eighty-nine.",
+   "limit_s": 6.9,
+   "quiz_pause_after": null,
+   "kn": "ಅದೇ ಟೇಬಲ್, ಒಂದೊಂದೇ ಕಾಲಮ್. ಕ್ಲಾಸ್: 10 ರಿಂದ 19, ಹೀಗೇ 80 ರಿಂದ 89."
+  },
+  {
+   "id": "9-3",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 2: f, then N = 60.",
+   "en": "Then the frequencies: ten, eighteen, eight, six, four, two, five, seven. N is sixty.",
+   "limit_s": 7.94,
+   "quiz_pause_after": null,
+   "kn": "ಫ್ರೀಕ್ವೆನ್ಸಿ: 10, 18, 8, 6, 4, 2, 5, 7. ಎನ್ 60."
+  },
+  {
+   "id": "9-4",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 3: mid-values.",
+   "en": "Mid-values: fourteen point five, twenty-four point five, and so on, ten more each time.",
+   "limit_s": 6.18,
+   "quiz_pause_after": null,
+   "kn": "14 ಪಾಯಿಂಟ್ 5, 24 ಪಾಯಿಂಟ್ 5, ಹೀಗೇ ಪ್ರತಿ ಸಲ 10 ಜಾಸ್ತಿ."
+  },
+  {
+   "id": "9-5",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 4: d' = 0, 1, 2, … 7.",
+   "en": "Take A as fourteen point five, the first mid-value. Now d dash is simply zero, one, two, up to seven. Super easy!",
+   "limit_s": 10.38,
+   "quiz_pause_after": null,
+   "kn": "ಎ ಅಂತ 14 ಪಾಯಿಂಟ್ 5 ತಗೊಳ್ಳಿ, ಮೊದಲ ಮಿಡ್ ವ್ಯಾಲ್ಯೂ. ಆಗ ಡಿ ಡ್ಯಾಶ್ ಸೀದಾ 0, 1, 2, ಹೀಗೇ 7 ತನಕ. ಸೂಪರ್ ಈಸಿ!"
+  },
+  {
+   "id": "9-6",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 5: fd'; Σfd' = 157.",
+   "en": "f d dash: zero, eighteen, sixteen, eighteen, sixteen, ten, thirty, forty-nine. Total: one hundred fifty-seven.",
+   "limit_s": 9.7,
+   "quiz_pause_after": null,
+   "kn": "ಎಫ್ ಡಿ ಡ್ಯಾಶ್, ಎಫ್ ಇಂಟು ಡಿ ಡ್ಯಾಶ್: 0, 18, 16, 18, 16, 10, 30, 49. ಟೋಟಲ್: 157."
+  },
+  {
+   "id": "9-7",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Column 6: cf.",
+   "en": "And c f: ten, twenty-eight, thirty-six, forty-two, forty-six, forty-eight, fifty-three, sixty.",
+   "limit_s": 9.34,
+   "quiz_pause_after": null,
+   "kn": "ಆಮೇಲೆ ಸಿ ಎಫ್, ರನ್ನಿಂಗ್ ಟೋಟಲ್: 10, 28, 36, 42, 46, 48, 53, 60."
+  },
+  {
+   "id": "9-8",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Pause and find the mean.",
+   "en": "Your turn! Pause the video and find the mean. You have everything on the screen.",
+   "limit_s": 5.25,
+   "quiz_pause_after": 6,
+   "kn": "ನಿಮ್ಮ ಸರದಿ! ವಿಡಿಯೋ ಪಾಸ್ ಮಾಡಿ, ಮೀನ್ ಹುಡುಕಿ. ಎಲ್ಲಾ ಸ್ಕ್ರೀನ್ ಮೇಲಿದೆ."
+  },
+  {
+   "id": "9-9",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "x̄ = 40.67.",
+   "en": "Got it? Fourteen point five, plus one fifty-seven by sixty into ten. Forty point six seven. Let's write it.",
+   "limit_s": 7.86,
+   "quiz_pause_after": null,
+   "kn": "14 ಪಾಯಿಂಟ್ 5, ಪ್ಲಸ್ 157 ಬೈ 60 ಇಂಟು 10. 40 ಪಾಯಿಂಟ್ 6 7."
+  },
+  {
+   "id": "9-10",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "x̄ = 40.67.",
+   "en": "Fourteen point five plus twenty-six point one seven. Mean: forty point six seven.",
+   "limit_s": 6.42,
+   "quiz_pause_after": null,
+   "kn": "14 ಪಾಯಿಂಟ್ 5 ಪ್ಲಸ್ 26 ಪಾಯಿಂಟ್ 1 7. ಮೀನ್: 40 ಪಾಯಿಂಟ್ 6 7."
+  },
+  {
+   "id": "9-11",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "30th item → 29.5–39.5; f 8; c 28.",
+   "en": "Median. The thirtieth item. The first c f above thirty is thirty-six, so the class is twenty-nine point five to thirty-nine point five. f is eight, and the c f before is twenty-eight.",
+   "limit_s": 12.98,
+   "quiz_pause_after": null,
+   "kn": "ಮೀಡಿಯನ್. 30 ನೇ ಐಟಂ. 30 ದಾಟಿದ ಮೊದಲ ಸಿ ಎಫ್ 36, ಹಾಗಾಗಿ ಕ್ಲಾಸ್ 29 ಪಾಯಿಂಟ್ 5 ರಿಂದ 39 ಪಾಯಿಂಟ್ 5. ಎಫ್ 8, ಹಿಂದಿನ ಸಿ ಎಫ್ 28."
+  },
+  {
+   "id": "9-12",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Median = 32.",
+   "en": "Twenty-nine point five, plus ten by eight into two. Plus two point five. Median: thirty-two.",
+   "limit_s": 7.58,
+   "quiz_pause_after": null,
+   "kn": "29 ಪಾಯಿಂಟ್ 5 ಪ್ಲಸ್ 10 ಬೈ 8 ಇಂಟು 2. ಪ್ಲಸ್ 2 ಪಾಯಿಂಟ್ 5. ಮೀಡಿಯನ್ 32."
+  },
+  {
+   "id": "9-13",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Z = 96 − 81.33 = 14.67.",
+   "en": "Mode with the easy formula from your notes: three into thirty-two, minus two into forty point six seven. Ninety-six minus eighty-one point three three. Fourteen point six seven.",
+   "limit_s": 11.82,
+   "quiz_pause_after": null,
+   "kn": "ಮೋಡ್, ಈಸಿ ಫಾರ್ಮುಲಾ: 3 ಇಂಟು 32, ಮೈನಸ್ 2 ಇಂಟು 40 ಪಾಯಿಂಟ್ 6 7. 96 ಮೈನಸ್ 81 ಪಾಯಿಂಟ್ 3 3. 14 ಪಾಯಿಂಟ್ 6 7."
+  },
+  {
+   "id": "9-14",
+   "slide_title": "Previous year paper · Q.P. 54322, 10 marks",
+   "caption": "Mean 40.67 · Median 32 · Mode 14.67.",
+   "en": "All three in one line, boxed. Ten marks. You just solved a full previous year question!",
+   "limit_s": 7.81,
+   "quiz_pause_after": null,
+   "kn": "ಮೂರೂ ಒಂದೇ ಲೈನ್‌ನಲ್ಲಿ, ಬಾಕ್ಸ್ ಹಾಕಿ. 10 ಮಾರ್ಕ್ಸ್. ಈಗ ಪೂರ್ತಿ ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್ ಪ್ರಶ್ನೆ ಸಾಲ್ವ್ ಮಾಡಿದ್ರಿ!"
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: mean 40, median 42. Mode?",
+   "en": "Quick check! Mean forty, median forty-two. Pause and find the mode with the empirical formula.",
+   "limit_s": 6.64,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್! ಮೀನ್ 40, ಮೀಡಿಯನ್ 42. ಪಾಸ್ ಮಾಡಿ, ಎಂಪಿರಿಕಲ್ ಫಾರ್ಮುಲಾದಿಂದ ಮೋಡ್?"
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Quick check",
+   "caption": "Mode = 46.",
+   "en": "Three into forty-two is one twenty-six. Minus two into forty, eighty. Forty-six! If you got it, you're ready.",
+   "limit_s": 9.49,
+   "quiz_pause_after": null,
+   "kn": "3 ಇಂಟು 42, 126. ಮೈನಸ್ 2 ಇಂಟು 40, 80. 46! ಇದು ಬಂದಿದ್ರೆ, ನೀವು ರೆಡಿ."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "The traps that cost marks",
+   "caption": "Above 20 = class 20–30.",
+   "en": "Now the traps. One: above twenty does not mean zero to twenty. It's the class twenty to thirty.",
+   "limit_s": 8.33,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಟ್ರ್ಯಾಪ್ಸ್. 1: 20 ಮೇಲೆ ಅಂದ್ರೆ 0 ರಿಂದ 20 ಅಲ್ಲ. ಅದು 20 ರಿಂದ 30 ಕ್ಲಾಸ್."
+  },
+  {
+   "id": "11-1",
+   "slide_title": "The traps that cost marks",
+   "caption": "Tie at the top → Z = 3M − 2x̄.",
+   "en": "Two, the big one from today: when two classes tie for the highest frequency, don't force the mode formula. Use three M minus two x bar.",
+   "limit_s": 11.14,
+   "quiz_pause_after": null,
+   "kn": "2, ಇವತ್ತಿನ ದೊಡ್ಡ ಟ್ರ್ಯಾಪ್: 2 ಕ್ಲಾಸ್‌ಗೆ ಒಂದೇ ಹೈಯೆಸ್ಟ್ ಫ್ರೀಕ್ವೆನ್ಸಿ ಇದ್ರೆ, ಮೋಡ್ ಫಾರ್ಮುಲಾ ಬೇಡ. 3 ಎಮ್ ಮೈನಸ್ 2 ಎಕ್ಸ್ ಬಾರ್ ಹಾಕಿ."
+  },
+  {
+   "id": "11-2",
+   "slide_title": "The traps that cost marks",
+   "caption": "Inclusive classes: make them exclusive for the median.",
+   "en": "Three: inclusive classes like ten to nineteen. For the median, make them nine point five to nineteen point five.",
+   "limit_s": 6.5,
+   "quiz_pause_after": null,
+   "kn": "ಇನ್‌ಕ್ಲೂಸಿವ್ ಕ್ಲಾಸ್: ಮೀಡಿಯನ್‌ಗೆ 9 ಪಾಯಿಂಟ್ 5 ರಿಂದ 19 ಪಾಯಿಂಟ್ 5."
+  },
+  {
+   "id": "11-3",
+   "slide_title": "The traps that cost marks",
+   "caption": "c = cf of the class before.",
+   "en": "Four: c in the median formula is the c f of the class before the median class. Not its own.",
+   "limit_s": 8.66,
+   "quiz_pause_after": null,
+   "kn": "4: ಮೀಡಿಯನ್ ಫಾರ್ಮುಲಾದಲ್ಲಿ ಸಿ ಅಂದ್ರೆ, ಮೀಡಿಯನ್ ಕ್ಲಾಸ್‌ನ ಹಿಂದಿನ ಕ್ಲಾಸ್‌ನ ಸಿ ಎಫ್. ಅದರದ್ದೇ ಅಲ್ಲ."
+  },
+  {
+   "id": "11-4",
+   "slide_title": "The traps that cost marks",
+   "caption": "× c, and check the sign.",
+   "en": "Five: never forget to multiply by c in the mean, and check the sign of sigma f d dash.",
+   "limit_s": 7.42,
+   "quiz_pause_after": null,
+   "kn": "5: ಮೀನ್‌ನಲ್ಲಿ ಇಂಟು ಸಿ ಮಾಡೋದು ಮರೀಬೇಡಿ, ಮತ್ತೆ ಸಿಗ್ಮಾ ಎಫ್ ಡಿ ಡ್ಯಾಶ್ ಸೈನ್ ಚೆಕ್ ಮಾಡಿ."
+  },
+  {
+   "id": "11-5",
+   "slide_title": "The traps that cost marks",
+   "caption": "Classes · table · mean · median · mode · box.",
+   "en": "And the checklist: classes, table, mean, median, mode, and box all three answers.",
+   "limit_s": 9.37,
+   "quiz_pause_after": null,
+   "kn": "ಮತ್ತೆ ಚೆಕ್‌ಲಿಸ್ಟ್: ಕ್ಲಾಸ್‌ಗಳು, ಟೇಬಲ್, ಮೀನ್, ಮೀಡಿಯನ್, ಮೋಡ್, ಆಮೇಲೆ ಮೂರೂ ಆನ್ಸರ್‌ಗಳಿಗೆ ಬಾಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "12-0",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Five steps, ten marks.",
+   "en": "Fifteen-second recap. Classes. Table. Mean. Median. Mode. Five steps, three answers, ten marks.",
+   "limit_s": 8.21,
+   "quiz_pause_after": null,
+   "kn": "15 ಸೆಕೆಂಡ್ ರೀಕ್ಯಾಪ್. ಕ್ಲಾಸ್. ಟೇಬಲ್. ಮೀನ್. ಮೀಡಿಯನ್. ಮೋಡ್. 5 ಸ್ಟೆಪ್, 3 ಆನ್ಸರ್, 10 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "12-1",
+   "slide_title": "Recap in 15 seconds",
+   "caption": "Next: standard deviation and CV.",
+   "en": "Next video: standard deviation and the coefficient of variation, and how to say which series is more consistent. See you there!",
+   "limit_s": 9.33,
+   "quiz_pause_after": null,
+   "kn": "ಮುಂದಿನ ವಿಡಿಯೋ: ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಡೀವಿಯೇಶನ್ ಮತ್ತೆ ಕೋಎಫಿಶಿಯಂಟ್ ಆಫ್ ವೇರಿಯೇಶನ್, ಯಾವ ಸೀರೀಸ್ ಜಾಸ್ತಿ ಕನ್ಸಿಸ್ಟೆಂಟ್ ಅಂತ ಹೇಗೆ ಹೇಳೋದು. ಅಲ್ಲಿ ಸಿಗೋಣ!"
+  }
+ ]
+}

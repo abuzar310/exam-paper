@@ -13,11 +13,13 @@ import re
 from pathlib import Path
 
 import pymupdf
+from PIL import Image as Picture
 from reportlab.lib.colors import HexColor, black, white
 from reportlab.lib.pagesizes import A4, LETTER
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus.paragraph import imgNormV, imgVRange
 from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Frame, HRFlowable, Image, PageTemplate,
                                 Paragraph, Table, TableStyle)
 
@@ -115,6 +117,73 @@ def inline(s):
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"~~(.+?)~~", r"<strike>\1</strike>", s)
     return re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])", r"<i>\1</i>", s)
+
+
+PICTURE_GAP = 1.5  # pt kept clear above a picture in a line, so a fraction never touches the line above (below it,
+                   # the next line has room of its own: a text line's capitals stand lower than its leading)
+
+
+class PictureParagraph(Paragraph):
+    """A paragraph whose lines may hold pictures taller than the text (formulas). ReportLab gets such lines wrong:
+    a line that wraps onto a picture can keep the text's height (or another line's), and the first baseline sits
+    one font size below the top whatever the line holds (rl_config.paraFontSizeHeightOffset). So measure every
+    line from what it holds, give the paragraph the height its lines are drawn with (autoLeading "max"), and
+    draw a tall first line that much lower."""
+
+    def wrap(self, aw, ah):
+        super().wrap(aw, ah)
+        lines = getattr(self.blPara, "lines", None)
+        if self.blPara.kind != 1 or not lines:
+            return self.width, self.height
+        lead, size = self.style.leading, self.style.fontSize
+        for line in lines:
+            up, down = [0], [0]
+            for f in line.words:
+                if getattr(getattr(f, "cbDefn", None), "kind", "") == "img":
+                    lo, hi = imgVRange(imgNormV(f.cbDefn.height, f.fontSize), f.cbDefn.valign, f.fontSize)
+                    hi += PICTURE_GAP
+                elif hasattr(f, "fontName"):
+                    hi, lo = pdfmetrics.getAscentDescent(f.fontName, f.fontSize)
+                else:
+                    continue
+                up.append(hi)
+                down.append(-lo)
+            line.ascent, line.descent = max(up), -max(down)
+        self.height = max(size, lines[0].ascent) + max(lead / 6, -lines[0].descent) + sum(
+            max(5 * lead / 6, l.ascent) + max(lead / 6, -l.descent) for l in lines[1:])
+        return self.width, self.height
+
+    def drawPara(self, debug=0):
+        lines = getattr(self.blPara, "lines", [])
+        ascent = getattr(lines[0], "ascent", 0) if lines else 0
+        self.canv.translate(0, -max(0, ascent - self.style.fontSize))
+        super().drawPara(debug)
+
+
+INLINE_PIC = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
+
+
+def with_pictures(s, base, style):
+    """inline() for text that may hold pictures inside the line, such as a formula drawn by tools/formulas.py
+    (`3. **Mean:** ![](f/mean.png)`). Such a picture keeps its own size (pixels at the PNG's dpi), not the
+    column width, and sits on the baseline: the PNG's text field "baseline" says how many pixels hang below
+    it. A line that holds a tall one opens up to fit. Returns the text and the style to use."""
+    pics = []
+    s = INLINE_PIC.sub(lambda m: pics.append(m[1]) or f"\x00{len(pics) - 1}\x00", s)
+    if not pics:
+        return inline(s), style
+
+    def tag(m):
+        path = Path(pics[int(m[1])])
+        path = path if path.is_absolute() else Path(base) / path
+        with Picture.open(path) as im:
+            k = 72 / float(im.info.get("dpi", (300, 300))[0])
+            (w, h), depth = im.size, float(im.info.get("baseline", 0))
+        return f'<img src="{path}" width="{w * k:.2f}" height="{h * k:.2f}" valign="{-depth * k:.2f}"/>'
+
+    tall = ParagraphStyle(style.name + "_pictures", parent=style, autoLeading="max")
+    tall.shaping = getattr(style, "shaping", 0)
+    return re.sub("\x00(\\d+)\x00", tag, inline(s)), tall
 
 
 def parse(text):
@@ -260,10 +329,12 @@ def build(blocks, st, col_w, image_base=None, max_h=700, compact=False):
         elif kind == "sub":
             out += heading(Paragraph(inline(rest[0]), st["sub"]))
         elif kind == "para":
-            out.append(Paragraph(inline(rest[0]), st["body"]))
+            text, style = with_pictures(rest[0], image_base, st["body"])
+            out.append((PictureParagraph if style is not st["body"] else Paragraph)(text, style))
         elif kind == "item":
             mark = "•" if rest[0] in "-*•" else rest[0]
-            out.append(Paragraph(f"<b>{mark}</b> {inline(rest[1])}", st["item"]))
+            text, style = with_pictures(rest[1], image_base, st["item"])
+            out.append((PictureParagraph if style is not st["item"] else Paragraph)(f"<b>{mark}</b> {text}", style))
         elif kind == "image":
             path = Path(rest[0])
             if not path.is_absolute():

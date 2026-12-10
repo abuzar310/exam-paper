@@ -20,6 +20,28 @@ This repo is public: never commit a key. The working keys are in the private rep
 `claude/exam-paper-repo-recovery-jwjvsg`, file `secrets/sarvam-keys.txt`. Attach that repo, copy its `SARVAM_KEYS=` line into
 `.env.sarvam` here (gitignored); `tools/hindi-course/build.py` reads it.
 
+## YouTube sign-in (set up 2026-12-08)
+
+Uploads need no token from the user any more. The sign-in (his own OAuth client, app "In production", and a refresh token) is in the
+same private repo and branch as the Sarvam keys, file `secrets/youtube-login.json`. Copy it to `~/.config/exam-paper-youtube/login.json`
+(chmod 600); `tools/youtube/upload.py` then makes fresh access tokens by itself (`--whoami` should print EasyBComClass). Permissions:
+`youtube` (uploads, details, playlists), `youtube.force-ssl` (comments, subtitles), `yt-analytics.readonly` (YouTube Analytics API v2).
+Post or delete a comment only with his word on its text. Never commit it here. Upload only when the user says so. He can cancel it at myaccount.google.com/permissions.
+
+## Videos: storyboard and trial before any render (the user's rule, 2026-12-09)
+
+Before rendering any video, show him (1) a **storyboard**: every scene in order with its time, the exact voice words, what is on screen,
+and how each answer-sheet table is written, and (2) a **trial**: a short sample render (about 30-60 s) of the opening and one
+answer-sheet table, with the real voice. Render the full video only after he approves both. This holds even when he is asleep or
+wants it by morning: then wait for his OK. Answer-sheet tables are written column by column, as in the exam (the whole given
+columns first, then each worked column top to bottom with its total), never row by row.
+For a batch of videos (his call, 2026-12-09): one session writes all the scripts, the storyboard and the trial; after his
+approval, start one render session per video (create_session, same repo and branch), each rendering only its own video, and
+merge their results here. About 40-45 min for 6 videos instead of about 2 hours on one machine. The voice is made once, in the
+script session (his idea, 2026-12-09): it voices every line, packs the voice cache (the work/<lesson>/v*.wav files and their .say
+keys, FLAC-compressed) and attaches it as a release asset on the private abuzar-video-studio repo, never in this public repo; each
+render session downloads and unpacks it, so render sessions need no Sarvam keys and every video uses the same audio.
+
 ## The flow, every time
 
 1. **Notes arrive** → save the originals untouched in `notes/<subject>/` (kebab-case

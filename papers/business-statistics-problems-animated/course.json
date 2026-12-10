@@ -8,62 +8,74 @@
     {
       "title": "Mean, median and mode: one table, three answers",
       "file": "videos/business-statistics-1-mean-median-mode.mp4",
-      "minutes": 12.0
+      "minutes": 12.0,
+      "youtube": "EVVlyMdjwGA"
     },
     {
       "title": "Standard deviation and CV: which is more consistent",
       "file": "videos/business-statistics-2-standard-deviation-cv.mp4",
-      "minutes": 11.6
+      "minutes": 11.6,
+      "youtube": "v2CR6yNmRgg"
     },
     {
       "title": "Karl Pearson's correlation and probable error",
       "file": "videos/business-statistics-3-correlation-probable-error.mp4",
-      "minutes": 8.6
+      "minutes": 8.6,
+      "youtube": "Kd7wMN529vU"
     },
     {
       "title": "Regression equations: estimate x or y",
       "file": "videos/business-statistics-4-regression-equations.mp4",
-      "minutes": 9.2
+      "minutes": 9.2,
+      "youtube": "DAwm4y9Bmzs"
     },
     {
       "title": "Geometric and harmonic mean using log tables",
       "file": "videos/business-statistics-5-gm-hm-logs.mp4",
-      "minutes": 8.6
+      "minutes": 8.6,
+      "youtube": "yIlaMtSUHIM"
     },
     {
       "title": "Tables and diagrams: tabulation and bar diagrams",
       "file": "videos/business-statistics-6-tables-diagrams.mp4",
-      "minutes": 9.2
+      "minutes": 9.2,
+      "youtube": "fyTblYMHgXM"
     },
     {
       "title": "Mean, Median and Mode in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-1-mean-median-mode-quick-revision.mp4",
-      "minutes": 1.9
+      "minutes": 1.9,
+      "youtube": "cTb-RFEZIMc"
     },
     {
       "title": "Standard Deviation and CV in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-2-standard-deviation-cv-quick-revision.mp4",
-      "minutes": 1.8
+      "minutes": 1.8,
+      "youtube": "NftsKWGROwU"
     },
     {
       "title": "Correlation and Probable Error in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-3-correlation-probable-error-quick-revision.mp4",
-      "minutes": 1.5
+      "minutes": 1.5,
+      "youtube": "4MMJzHoyfTs"
     },
     {
       "title": "Regression Equations in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-4-regression-equations-quick-revision.mp4",
-      "minutes": 1.6
+      "minutes": 1.6,
+      "youtube": "kLbZfamA4aw"
     },
     {
       "title": "GM and HM with Logs in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-5-gm-hm-logs-quick-revision.mp4",
-      "minutes": 1.4
+      "minutes": 1.4,
+      "youtube": "cJM4cwh0ndM"
     },
     {
       "title": "Tables and Diagrams in 2 Minutes: Quick Revision",
       "file": "videos/business-statistics-6-tables-diagrams-quick-revision.mp4",
-      "minutes": 1.5
+      "minutes": 1.5,
+      "youtube": "Lly4hQje9VU"
     }
   ]
 }

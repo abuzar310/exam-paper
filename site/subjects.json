@@ -11,7 +11,7 @@
   "earlier": [
     {"id": "corporate-administration", "name": "Corporate Administration", "semester": "Second semester", "prefixes": ["corporate-administration"]}
   ],
-  "courses": ["papers/english-animated", "papers/corporate-accounting-problems-animated", "papers/hindi-plays-animated", "papers/hindi-essays-animated", "papers/hindi-study-guide"],
+  "courses": ["papers/english-animated", "papers/corporate-accounting-problems-animated", "papers/business-statistics-problems-animated", "papers/hindi-plays-animated", "papers/hindi-essays-animated", "papers/hindi-study-guide"],
   "question_papers": [
     {"subject": "hrd", "title": "Q.P. 50374, November / December 2026", "source": "papers/hrd-50374-nov-dec-2026/question-paper.pdf"},
     {"subject": "english", "title": "Q.P. 54302, December 2025 / January 2026", "source": "papers/sem3-dec-2025-jan-2026/all-question-papers.pdf", "pages": [1, 1]},
@@ -20,6 +20,7 @@
     {"subject": "personality-development", "title": "Q.P. 54324, December 2025 / January 2026", "source": "papers/sem3-dec-2025-jan-2026/all-question-papers.pdf", "pages": [6, 7]},
     {"subject": "corporate-accounting", "title": "Q.P. 54321, December 2025 / January 2026", "source": "papers/sem3-dec-2025-jan-2026/all-question-papers.pdf", "pages": [10, 13]},
     {"subject": "accounting-standards", "title": "Q.P. 54323, December 2025 / January 2026", "source": "papers/sem3-dec-2025-jan-2026/all-question-papers.pdf", "pages": [14, 17]},
+    {"subject": "business-statistics", "title": "Ma'am's question paper, December 2026 (typed)", "source": "papers/business-statistics-sample-dec-2026/question-paper.pdf"},
     {"subject": "business-statistics", "title": "Q.P. 24CC72, December 2025 / January 2026 (another set)", "source": "papers/sem3-dec-2025-jan-2026/business-statistics-54322-scan.pdf"},
     {"subject": "business-statistics", "title": "BBA Q.P. 56421, Statistics for Business Decisions, May / June 2026", "source": "papers/business-statistics/bba-statistics-for-business-decisions.pdf"},
     {"subject": "business-statistics", "title": "BBA Q.P. 36220, Statistics for Business Decisions, January 2024", "source": "papers/business-statistics/bba-statistics-jan-2024.pdf"},

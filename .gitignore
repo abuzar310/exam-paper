@@ -13,3 +13,6 @@ sessions/.redact
 # Google OAuth client files for tools/youtube/upload.py --login (never commit)
 client_secret*.json
 dist/
+
+# downloads and caches of tools (tools/youtube/check_dubs.py)
+.cache/
