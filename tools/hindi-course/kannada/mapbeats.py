@@ -7,12 +7,15 @@ sys.path.insert(0, HC)
 import importlib
 mod, base = sys.argv[1], sys.argv[2]
 S = os.path.dirname(os.path.abspath(__file__))
-VID = f"/home/user/exam-paper/papers/business-statistics-problems-animated/videos/{base}.mp4"
+AS = base.startswith("accounting-standards-")     # the Accounting Standards videos: kept apart under as-<n> names
+VID = (f"/home/user/exam-paper/papers/accounting-standards-problems-animated/{base}.mp4" if AS else
+       f"/home/user/exam-paper/papers/business-statistics-problems-animated/videos/{base}.mp4")
+KEY = base.replace("business-statistics-", "").replace("accounting-standards-", "as-")
 L = importlib.import_module(f"plays.{mod}").LESSONS[0]
-ink = np.array(json.load(open(f"{S}/work/strip-{base.replace('business-statistics-', '')}.json"))["ink"])
+ink = np.array(json.load(open(f"{S}/work/strip-{KEY}.json"))["ink"])
 FPS = 25
 dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", VID]))
-diff = np.array(json.load(open(f"{S}/work/strip-{base.replace('business-statistics-', '')}.json"))["diff"])
+diff = np.array(json.load(open(f"{S}/work/strip-{KEY}.json"))["diff"])
 n = len(diff)
 # a line change = the caption cross-fade: a burst of frame difference in the caption strip after a still stretch
 dips, i = [], 0
@@ -27,7 +30,7 @@ while i < n:                       # runs of change; a keyframe blip (one frame,
     else:
         i += 1
 nbeats = [len(s["beats"]) for s in L["slides"]]
-cuts = [c for c in json.load(open(f"{S}/beats/titles-{base.replace('business-statistics-', '')}.json")) if c == 0 or c > 0.2]
+cuts = [c for c in json.load(open(f"{S}/beats/titles-{KEY}.json")) if c == 0 or c > 0.2]
 main_end = round(dur - 3.2, 2)                     # the silent end card (brand.CARD_SECS)
 if len(cuts) == len(nbeats) + 1 and abs(cuts[-1] - main_end) < 0.3:
     cuts = cuts[:-1]

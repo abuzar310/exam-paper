@@ -1,5 +1,5 @@
 """Kannada audio track for one Business Statistics video.
-python3 build_kn.py <N> [--voice-only]
+python3 build_kn.py <N> [--voice-only]   (N = 1..6 Business Statistics, as-1..as-5 Accounting Standards)
 Each Kannada line (text/<N>.json) starts where its English line starts (<base>.beats.json, read off the video's caption
 strip) and must end before the next line; a "Pause and think" line must end where the English voice ended, because the
 countdown ticks start there. The sound effects are the engine's (animate.py), at the same moments.
@@ -22,7 +22,8 @@ T = json.load(open(f"{S}/text/{N}.json"))
 base = T["video"]
 B = json.load(open(f"{S}/beats/{base}.beats.json"))
 L = importlib.import_module(f"plays.{B['module']}").LESSONS[0]
-VIDEO = f"/home/user/exam-paper/papers/business-statistics-problems-animated/videos/{base}.mp4"
+VIDEO = (f"/home/user/exam-paper/papers/accounting-standards-problems-animated/{base}.mp4" if base.startswith("accounting-standards-")
+         else f"/home/user/exam-paper/papers/business-statistics-problems-animated/videos/{base}.mp4")
 W = f"{S}/work/{N}"; os.makedirs(W, exist_ok=True); os.makedirs(f"{S}/out", exist_ok=True)
 kn = {r["id"]: r["kn"].strip() for r in T["lines"]}
 
@@ -40,6 +41,8 @@ def voice(text, wv):
         try:
             tts(text, wv, VOICE["lang"], PACE, VOICE["speaker"], VOICE["temperature"], VOICE["model"])
             open(wv + ".say", "w", encoding="utf-8").write(key)
+            with open(f"{W}/sarvam-chars.log", "a", encoding="utf-8") as lg:   # characters sent to Sarvam, to see how far a key lasts
+                lg.write(f"{len(text)}\t{os.path.basename(wv)}\n")
             return
         except Exception as e:  # a dropped connection or a busy server: wait and try again
             print("  retry", os.path.basename(wv), e, flush=True); time.sleep(5 * (attempt + 1))

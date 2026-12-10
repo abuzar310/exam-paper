@@ -18,4 +18,7 @@ Steps (run from this folder; `source ../../../.env.sarvam`-style keys as for bui
    engine's sound effects at the engine's moments, loudnorm -16 / -1.5. Writes `out/<base>-kannada.{wav,m4a}` and
    `out/<base>-kannada-preview.mp4`. It lists any line still too long.
 6. `python3 fix.py <n> '<slide>-<line>=<new Kannada>' ...` voices a new version of a line and keeps it only if it fits.
+Accounting Standards (10 Dec 2026): the same steps with `as-` names: `work/strip-as-<n>-….json`, `beats/titles-as-<n>-….json`,
+`python3 prep.py as` → `in/as-<n>.json`, `text/as-<n>.json`, `build_kn.py as-<n>`, `fix.py as-<n> …`; videos are read from
+`papers/accounting-standards-problems-animated/`, tracks go to `out/accounting-standards-<n>-…-kannada.*`.
 Video 1's 8 trial lines (0-0..0-2, 3-2..3-6, `approved_keep`) use the trial's own voice files.
