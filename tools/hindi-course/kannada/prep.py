@@ -1,8 +1,9 @@
 """Per video: every English line with its time limit for the Kannada line -> in/<n>.json (input for the writers)."""
 import json, glob, sys, importlib
 sys.path.insert(0, "/home/user/exam-paper/tools/hindi-course")
-for f in sorted(glob.glob("beats/business-statistics-*.beats.json")):
-    B = json.load(open(f)); n = B["base"][20]
+AS = sys.argv[1:] == ["as"]      # python3 prep.py as -> in/as-<n>.json for the Accounting Standards videos
+for f in sorted(glob.glob("beats/accounting-standards-*.beats.json" if AS else "beats/business-statistics-*.beats.json")):
+    B = json.load(open(f)); n = "as-" + B["base"][21] if AS else B["base"][20]
     L = importlib.import_module(f"plays.{B['module']}").LESSONS[0]
     rows = []
     for o in B["lines"]:

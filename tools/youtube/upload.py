@@ -29,10 +29,12 @@ import argparse, hashlib, json, os, re, socket, subprocess, sys, time, urllib.er
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-API = "https://youtube.googleapis.com"  # www.googleapis.com gets the cloud proxy's own Google header, which overrides ours
 AUTH = {"Authorization": "Bearer proxy-injected"}
 LOGIN = os.path.join(os.path.expanduser("~"), ".config", "exam-paper-youtube", "login.json")
 SCOPE = "https://www.googleapis.com/auth/youtube"
+# With the saved sign-in, talk to youtube.googleapis.com: the cloud proxy replaces the Authorization header on
+# www.googleapis.com with its own, and YouTube then refuses the request (401).
+API = "https://youtube.googleapis.com" if os.path.exists(LOGIN) else "https://www.googleapis.com"
 _access = {"token": None, "exp": 0.0}
 
 

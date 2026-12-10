@@ -190,3 +190,9 @@ Open items first. Hand-over for any agent continuing this work: `HANDOFF.md`. Wh
 - 2026-11-09: Website on Vercel at https://bcom3.vercel.app/ (project `exam-paper-bcom`, old account, auto-deploys `main`). Every solved paper now has both versions (two-column print and single column), each with PDF and full-quality PNG downloads; single-column copies rendered for Statistics 54322, Corporate Accounting 54321 and Corporate Administration 54224. `render.py --name` added.
 - 2026-11-09: Camera upload: a floating button on the site photographs question papers; they go to `exam-paper-upload.vercel.app` (new Vercel account, Blob store `exam-paper-uploads`, Mumbai) and show under "Just landed" until `python site/inbox.py done <id>`. Two test uploads are hidden via `site/solved-uploads.json`.
 - 2026-11-09: Upload alerts: website banner + tab count + "Alert me" browser notifications (live). Discord alert live: it posts to the Hand Cricket games channel (webhook from `token/discord-webhook-games.env`, saved as `DISCORD_WEBHOOK_URL` on `exam-paper-upload`, his choice).
+
+## Accounting Standards Kannada audio tracks (Videos session, 10 Dec 2026) — done
+All 5 tracks in `papers/accounting-standards-problems-animated/kannada/*-kannada.m4a` (each the video's length, -16 LUFS),
+for YouTube Studio > Languages > Add audio track (by hand). Text in `tools/hindi-course/kannada/text/as-<n>.json`.
+Sarvam characters: v1 6,819 · v2 6,473 · v3 5,808 · v4 5,417 · v5 5,669 = 30,186, all on one key (...rqVy), not yet run out.
+One line runs fast: video 2, line 6-16 (closing 22,22,142 / charge 6,79,048), sped up x1.25; three retakes did not fit.

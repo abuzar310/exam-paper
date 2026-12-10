@@ -1,0 +1,519 @@
+{
+ "video": "accounting-standards-5-borrowing-costs",
+ "lesson_title": "Accounting Standards · Borrowing Costs (AS 16)",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "limit_s": 4.85,
+   "quiz_pause_after": null,
+   "kn": "ಹಲೋ ಫ್ರೆಂಡ್ಸ್, ವೆಲ್‌ಕಮ್! ಅಕೌಂಟಿಂಗ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್ಸ್, ಬಿ ಕಾಮ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Today: Q12 First Ltd (AS 16).",
+   "en": "Today we solve one big problem from your previous year question paper, Q P five four three two three. Question twelve, ten marks: First Limited's factory building, and how much interest to add to its cost, under AS 16, borrowing costs.",
+   "limit_s": 17.26,
+   "quiz_pause_after": null,
+   "kn": "ಇವತ್ತು ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 3 ಇಂದ ಒಂದು ದೊಡ್ಡ ಪ್ರಾಬ್ಲಮ್. ಕ್ವೆಶ್ಚನ್ 12, 10 ಮಾರ್ಕ್ಸ್: ಫಸ್ಟ್ ಲಿಮಿಟೆಡ್‌ನ ಫ್ಯಾಕ್ಟರಿ ಬಿಲ್ಡಿಂಗ್ ಕಾಸ್ಟ್‌ಗೆ ಎಷ್ಟು ಇಂಟರೆಸ್ಟ್, ಎ ಎಸ್ 16, ಬಾರೋಯಿಂಗ್ ಕಾಸ್ಟ್."
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Three working notes, then the journal.",
+   "en": "We make three working notes and then the journal entry. Every number will be explained. Let's start.",
+   "limit_s": 6.37,
+   "quiz_pause_after": null,
+   "kn": "3 ವರ್ಕಿಂಗ್ ನೋಟ್, ಆಮೇಲೆ ಜರ್ನಲ್ ಎಂಟ್ರಿ. ಪ್ರತಿ ನಂಬರ್ ಎಕ್ಸ್‌ಪ್ಲೇನ್ ಮಾಡ್ತೀನಿ. ಶುರು ಮಾಡೋಣ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "AS 16: borrowing costs",
+   "caption": "Qualifying asset: takes long to get ready.",
+   "en": "Four ideas from AS 16. One: a qualifying asset is one that takes a long time to get ready, like this factory building.",
+   "limit_s": 9.53,
+   "quiz_pause_after": null,
+   "kn": "ಎ ಎಸ್ 16 ಇಂದ 4 ಐಡಿಯಾ. 1: ಕ್ವಾಲಿಫೈಯಿಂಗ್ ಅಸೆಟ್ ಅಂದ್ರೆ ರೆಡಿ ಆಗೋಕೆ ತುಂಬಾ ಟೈಮ್ ತಗೊಳ್ಳೋದು, ಈ ಫ್ಯಾಕ್ಟರಿ ಬಿಲ್ಡಿಂಗ್ ತರ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "AS 16: borrowing costs",
+   "caption": "Specific loan: capitalise its interest.",
+   "en": "Two: the interest on a loan taken specially for the asset is capitalised.",
+   "limit_s": 5.18,
+   "quiz_pause_after": null,
+   "kn": "2: ಅಸೆಟ್‌ಗಾಗಿನೇ ತಗೊಂಡ ಲೋನ್‌ನ ಇಂಟರೆಸ್ಟ್ ಕ್ಯಾಪಿಟಲೈಸ್ ಆಗುತ್ತೆ."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "AS 16: borrowing costs",
+   "caption": "General loans: weighted average rate.",
+   "en": "Three: if general loans also paid for it, use their weighted average rate on the spending they financed.",
+   "limit_s": 7.7,
+   "quiz_pause_after": null,
+   "kn": "3: ಜನರಲ್ ಲೋನ್ಸ್ ಕೂಡ ಹಣ ಕೊಟ್ರೆ, ಆ ಖರ್ಚಿನ ಮೇಲೆ ಅವುಗಳ ವೇಯ್ಟೆಡ್ ಆವರೇಜ್ ರೇಟ್."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "AS 16: borrowing costs",
+   "caption": "Capitalise = add to the asset's cost.",
+   "en": "Four: capitalised means added to the cost of the asset, not shown as an expense in profit and loss.",
+   "limit_s": 5.9,
+   "quiz_pause_after": null,
+   "kn": "4: ಕ್ಯಾಪಿಟಲೈಸ್ ಅಂದ್ರೆ ಅಸೆಟ್ ಕಾಸ್ಟ್‌ಗೆ ಸೇರಿಸೋದು, ಪಿ ಅಂಡ್ ಎಲ್ ಖರ್ಚು ಅಲ್ಲ."
+  },
+  {
+   "id": "1-4",
+   "slide_title": "AS 16: borrowing costs",
+   "caption": "Only until the asset is ready.",
+   "en": "Interest is capitalised only until the asset is ready. Here that is thirty-first March twenty eighteen.",
+   "limit_s": 6.97,
+   "quiz_pause_after": null,
+   "kn": "ಅಸೆಟ್ ರೆಡಿ ಆಗೋವರೆಗೆ ಮಾತ್ರ ಕ್ಯಾಪಿಟಲೈಸ್. ಇಲ್ಲಿ ಅದು ಮಾರ್ಚ್ 31, 2018."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "Why add interest to the building?",
+   "caption": "No loans → no factory.",
+   "en": "Why do we add interest to the building at all? Because without these loans there would be no money to build the factory.",
+   "limit_s": 7.17,
+   "quiz_pause_after": null,
+   "kn": "ಬಿಲ್ಡಿಂಗ್‌ಗೆ ಇಂಟರೆಸ್ಟ್ ಯಾಕೆ ಸೇರಿಸ್ತೀವಿ? ಈ ಲೋನ್ಸ್ ಇಲ್ಲ ಅಂದ್ರೆ, ಫ್ಯಾಕ್ಟರಿ ಕಟ್ಟೋಕೆ ಹಣಾನೇ ಇರ್ತಿರ್ಲಿಲ್ಲ."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "Why add interest to the building?",
+   "caption": "Interest = part of the cost of getting it ready.",
+   "en": "So the interest paid while the building was being made is part of the cost of getting it ready, just like the bricks and the labour.",
+   "limit_s": 8.3,
+   "quiz_pause_after": null,
+   "kn": "ಅದಕ್ಕೆ ಬಿಲ್ಡಿಂಗ್ ಕಟ್ಟುವಾಗ ಕಟ್ಟಿದ ಇಂಟರೆಸ್ಟ್, ಅದನ್ನ ರೆಡಿ ಮಾಡೋ ಕಾಸ್ಟ್‌ನ ಭಾಗ, ಇಟ್ಟಿಗೆ ಮತ್ತೆ ಲೇಬರ್ ತರಾನೇ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "Why add interest to the building?",
+   "caption": "Capitalise only until ready.",
+   "en": "That's why AS 16 adds it to the building's cost, but only until the building is ready. After that, interest is a normal expense again.",
+   "limit_s": 10.25,
+   "quiz_pause_after": null,
+   "kn": "ಅದಕ್ಕೇ ಎ ಎಸ್ 16 ಅದನ್ನ ಬಿಲ್ಡಿಂಗ್ ಕಾಸ್ಟ್‌ಗೆ ಸೇರಿಸುತ್ತೆ, ಆದ್ರೆ ಬಿಲ್ಡಿಂಗ್ ರೆಡಿ ಆಗೋವರೆಗೆ ಮಾತ್ರ. ಆಮೇಲೆ, ಇಂಟರೆಸ್ಟ್ ಮತ್ತೆ ನಾರ್ಮಲ್ ಎಕ್ಸ್‌ಪೆನ್ಸ್."
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Simple average or weighted average?",
+   "caption": "Simple average 10.33%: wrong.",
+   "en": "One trap before we start. Can we just average the three rates? Nine plus twelve plus ten, by three, is ten point three three percent. That is wrong.",
+   "limit_s": 10.73,
+   "quiz_pause_after": null,
+   "kn": "ಒಂದು ಟ್ರ್ಯಾಪ್. ಮೂರು ರೇಟ್‌ನ ಸುಮ್ನೆ ಆವರೇಜ್ ಮಾಡಬಹುದಾ? 9 ಪ್ಲಸ್ 12 ಪ್ಲಸ್ 10, ಬೈ 3, 10 ಪಾಯಿಂಟ್ 3 3. ಅದು ತಪ್ಪು."
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Simple average or weighted average?",
+   "caption": "Weighted average 10.5%: right.",
+   "en": "The biggest loan, five lakh, has the highest rate, twelve percent, so it must count more. The weighted average, total interest by total loans, gives ten point five percent. Always use this one.",
+   "limit_s": 14.17,
+   "quiz_pause_after": null,
+   "kn": "ದೊಡ್ಡ ಲೋನ್, 5 ಲಕ್ಷ, ಅದಕ್ಕೆ ಜಾಸ್ತಿ ರೇಟ್, 12 ಪರ್ಸೆಂಟ್, ಅದಕ್ಕೆ ಅದು ಜಾಸ್ತಿ ಲೆಕ್ಕಕ್ಕೆ ಬರಬೇಕು. ವೇಯ್ಟೆಡ್ ಆವರೇಜ್, ಟೋಟಲ್ ಇಂಟರೆಸ್ಟ್ ಬೈ ಟೋಟಲ್ ಲೋನ್ಸ್, 10 ಪಾಯಿಂಟ್ 5 ಪರ್ಸೆಂಟ್. ಯಾವಾಗ್ಲೂ ಇದೇ."
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Counting the months (to 31 March 2018)",
+   "caption": "1.4.2017 → 12 months.",
+   "en": "Let's count the months on a picture. Twelve months, April to March. The first payment, on first April, is used all year: twelve months.",
+   "limit_s": 9.69,
+   "quiz_pause_after": null,
+   "kn": "ಚಿತ್ರದಲ್ಲಿ ತಿಂಗಳು ಎಣಿಸೋಣ. 12 ತಿಂಗಳು, ಏಪ್ರಿಲ್ ಇಂದ ಮಾರ್ಚ್. ಮೊದಲ ಪೇಮೆಂಟ್, ಏಪ್ರಿಲ್ 1, ಇಡೀ ವರ್ಷ ಯೂಸ್ ಆಗುತ್ತೆ: 12 ತಿಂಗಳು."
+  },
+  {
+   "id": "4-1",
+   "slide_title": "Counting the months (to 31 March 2018)",
+   "caption": "31.5.2017 → June to March = 10 months.",
+   "en": "The second payment is on thirty-first May, the last day of May. So it is used from June: June to March is ten months.",
+   "limit_s": 9.94,
+   "quiz_pause_after": null,
+   "kn": "ಎರಡನೇ ಪೇಮೆಂಟ್ ಮೇ 31, ಮೇ ತಿಂಗಳ ಕೊನೆ ದಿನ. ಅದಕ್ಕೆ ಜೂನ್ ಇಂದ ಯೂಸ್: ಜೂನ್ ಇಂದ ಮಾರ್ಚ್, 10 ತಿಂಗಳು."
+  },
+  {
+   "id": "4-2",
+   "slide_title": "Counting the months (to 31 March 2018)",
+   "caption": "1.8.2017 → 8 months.",
+   "en": "The third, on first August: August to March, eight months.",
+   "limit_s": 5.18,
+   "quiz_pause_after": null,
+   "kn": "ಮೂರನೇದು, ಆಗಸ್ಟ್ 1: ಆಗಸ್ಟ್ ಇಂದ ಮಾರ್ಚ್, 8 ತಿಂಗಳು."
+  },
+  {
+   "id": "4-3",
+   "slide_title": "Counting the months (to 31 March 2018)",
+   "caption": "31.12.2017 → 3 months.",
+   "en": "And the last, on thirty-first December: January to March, three months.",
+   "limit_s": 4.82,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆಯದು, ಡಿಸೆಂಬರ್ 31: ಜನವರಿ ಇಂದ ಮಾರ್ಚ್, 3 ತಿಂಗಳು."
+  },
+  {
+   "id": "4-4",
+   "slide_title": "Counting the months (to 31 March 2018)",
+   "caption": "End of month → count from the next month.",
+   "en": "The trick: a payment on the last day of a month starts counting from the next month. A payment on the first day counts that month too.",
+   "limit_s": 9.53,
+   "quiz_pause_after": null,
+   "kn": "ಟ್ರಿಕ್: ತಿಂಗಳ ಕೊನೆ ದಿನದ ಪೇಮೆಂಟ್, ಮುಂದಿನ ತಿಂಗಳಿಂದ ಎಣಿಕೆ. ಮೊದಲ ದಿನದ ಪೇಮೆಂಟ್, ಆ ತಿಂಗಳೂ ಸೇರುತ್ತೆ."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Q12 First Ltd: special loan 2,00,000 at 8%; general loans; four payments.",
+   "en": "Here is question twelve, ten marks. First Limited starts building a factory on first April twenty seventeen. It takes a special loan of two lakh at eight percent for it. The rest is paid from three general loans: four lakh at nine percent, five lakh at twelve percent, and three lakh at ten percent. It spends money on four dates, and the building is finished on thirty-first March twenty eighteen. Find the interest to capitalise, and pass the journal entry.",
+   "limit_s": 30.01,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 12, 10 ಮಾರ್ಕ್ಸ್. ಫಸ್ಟ್ ಲಿಮಿಟೆಡ್ ಏಪ್ರಿಲ್ 1, 2017ಕ್ಕೆ ಫ್ಯಾಕ್ಟರಿ ಶುರು ಮಾಡುತ್ತೆ. ಅದಕ್ಕೇ 8 ಪರ್ಸೆಂಟ್‌ನಲ್ಲಿ 2 ಲಕ್ಷ ಸ್ಪೆಷಲ್ ಲೋನ್. ಉಳಿದದ್ದು 3 ಜನರಲ್ ಲೋನ್ಸ್‌ನಿಂದ: 4 ಲಕ್ಷ 9 ಪರ್ಸೆಂಟ್, 5 ಲಕ್ಷ 12 ಪರ್ಸೆಂಟ್, 3 ಲಕ್ಷ 10 ಪರ್ಸೆಂಟ್. 4 ಡೇಟ್‌ನಲ್ಲಿ ಖರ್ಚು, ಬಿಲ್ಡಿಂಗ್ ಮಾರ್ಚ್ 31, 2018ಕ್ಕೆ ರೆಡಿ. ಕ್ಯಾಪಿಟಲೈಸ್ ಇಂಟರೆಸ್ಟ್ ಕಂಡುಹಿಡಿದು, ಜರ್ನಲ್ ಎಂಟ್ರಿ ಪಾಸ್ ಮಾಡಿ."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "W.N. 1: one average rate for the general loans.",
+   "en": "Working note one. The general loans have different rates, so we need one average rate for them: the weighted average rate.",
+   "limit_s": 6.78,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 1. ಜನರಲ್ ಲೋನ್ಸ್‌ಗೆ ಬೇರೆ ಬೇರೆ ರೇಟ್, ಅದಕ್ಕೆ ಒಂದೇ ರೇಟ್: ವೇಯ್ಟೆಡ್ ಆವರೇಜ್ ರೇಟ್."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 1: the loans, total 12,00,000.",
+   "en": "Three columns. Column one, the loans: four lakh, five lakh, three lakh. Total, twelve lakh.",
+   "limit_s": 7.26,
+   "quiz_pause_after": null,
+   "kn": "3 ಕಾಲಮ್. ಕಾಲಮ್ 1, ಲೋನ್ಸ್: 4 ಲಕ್ಷ, 5, 3 ಲಕ್ಷ. ಟೋಟಲ್ 12 ಲಕ್ಷ."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 2: the rates.",
+   "en": "Column two, their rates: nine, twelve and ten percent.",
+   "limit_s": 4.06,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2, ರೇಟ್: 9, 12, 10."
+  },
+  {
+   "id": "5-4",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 3: interest; total 1,26,000.",
+   "en": "Column three, the yearly interest. Nine percent of four lakh, thirty-six thousand. Twelve percent of five lakh, sixty thousand. Ten percent of three lakh, thirty thousand. Total interest, one lakh twenty-six thousand.",
+   "limit_s": 13.74,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 3, ಇಂಟರೆಸ್ಟ್. 4 ಲಕ್ಷದ 9 ಪರ್ಸೆಂಟ್, 36 ಸಾವಿರ. 5 ಲಕ್ಷದ 12, 60 ಸಾವಿರ. 3 ಲಕ್ಷದ 10, 30 ಸಾವಿರ. ಟೋಟಲ್, 1 ಲಕ್ಷ 26 ಸಾವಿರ."
+  },
+  {
+   "id": "5-5",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Rate = 1,26,000 ÷ 12,00,000 × 100 = 10.5%.",
+   "en": "The weighted average rate is total interest by total loans, into hundred. One lakh twenty-six thousand by twelve lakh, into hundred: ten point five percent.",
+   "limit_s": 10.66,
+   "quiz_pause_after": null,
+   "kn": "ವೇಯ್ಟೆಡ್ ರೇಟ್, ಟೋಟಲ್ ಇಂಟರೆಸ್ಟ್ ಬೈ ಟೋಟಲ್ ಲೋನ್ಸ್, ಇಂಟು 100. 1 ಲಕ್ಷ 26 ಸಾವಿರ ಬೈ 12 ಲಕ್ಷ, ಇಂಟು 100: 10 ಪಾಯಿಂಟ್ 5 ಪರ್ಸೆಂಟ್."
+  },
+  {
+   "id": "5-6",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "W.N. 2: weight each payment by its months.",
+   "en": "Working note two. The money was not all spent on day one. Interest runs only from the day each payment was made. So we weight each payment by the months it was used before the building was ready.",
+   "limit_s": 12.66,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 2. ಹಣ ಎಲ್ಲಾ ಮೊದಲ ದಿನಾನೇ ಖರ್ಚಾಗಿಲ್ಲ. ಪ್ರತಿ ಪೇಮೆಂಟ್ ಆದ ದಿನದಿಂದ ಮಾತ್ರ ಇಂಟರೆಸ್ಟ್. ಅದಕ್ಕೆ ಪ್ರತಿ ಪೇಮೆಂಟ್‌ನ, ಬಿಲ್ಡಿಂಗ್ ರೆಡಿ ಆಗೋವರೆಗೆ ಯೂಸ್ ಆದ ತಿಂಗಳಿಂದ ವೇಯ್ಟ್ ಮಾಡ್ತೀವಿ."
+  },
+  {
+   "id": "5-7",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 1: the dates.",
+   "en": "Four columns. Column one, the dates of payment.",
+   "limit_s": 3.5,
+   "quiz_pause_after": null,
+   "kn": "4 ಕಾಲಮ್. ಕಾಲಮ್ 1, ಪೇಮೆಂಟ್ ಡೇಟ್ಸ್."
+  },
+  {
+   "id": "5-8",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 2: amounts; total 13,00,000.",
+   "en": "Column two, the amounts: three lakh, two lakh forty thousand, four lakh, three lakh sixty thousand. Total, thirteen lakh.",
+   "limit_s": 9.02,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2, ಅಮೌಂಟ್: 3 ಲಕ್ಷ, 2 ಲಕ್ಷ 40 ಸಾವಿರ, 4 ಲಕ್ಷ, 3 ಲಕ್ಷ 60 ಸಾವಿರ. ಟೋಟಲ್ 13 ಲಕ್ಷ."
+  },
+  {
+   "id": "5-9",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 3: months to 31.3.2018: 12 · 10 · 8 · 3.",
+   "en": "Column three, the months, counted up to thirty-first March twenty eighteen. First April to March: twelve months. Thirty-first May: June to March, ten months. First August: August to March, eight months. Thirty-first December: January to March, three months.",
+   "limit_s": 15.46,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 3, ಮಾರ್ಚ್ 31, 2018ರವರೆಗೆ ತಿಂಗಳು. ಏಪ್ರಿಲ್ 1: 12. ಮೇ 31: ಜೂನ್ ಇಂದ ಮಾರ್ಚ್, 10. ಆಗಸ್ಟ್ 1: ಆಗಸ್ಟ್ ಇಂದ, 8. ಡಿಸೆಂಬರ್ 31: ಜನವರಿ ಇಂದ ಮಾರ್ಚ್, 3."
+  },
+  {
+   "id": "5-10",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 4: weighted; total 8,56,666.67.",
+   "en": "Column four, amount into months by twelve. Three lakh into twelve by twelve, three lakh. Two lakh forty thousand into ten by twelve, two lakh. Four lakh into eight by twelve, two lakh sixty-six thousand six hundred sixty-six point six seven. Three lakh sixty thousand into three by twelve, ninety thousand. Total: eight lakh fifty-six thousand six hundred sixty-six point six seven.",
+   "limit_s": 27.22,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 4, ಅಮೌಂಟ್ ಇಂಟು ತಿಂಗಳು ಬೈ 12. 3 ಲಕ್ಷ ಇಂಟು 12 ಬೈ 12, 3 ಲಕ್ಷ. 2 ಲಕ್ಷ 40 ಸಾವಿರ ಇಂಟು 10 ಬೈ 12, 2 ಲಕ್ಷ. 4 ಲಕ್ಷ ಇಂಟು 8 ಬೈ 12, 2 ಲಕ್ಷ 66 ಸಾವಿರ 666 ಪಾಯಿಂಟ್ 6 7. ಆಮೇಲೆ 90 ಸಾವಿರ. ಟೋಟಲ್: 8 ಲಕ್ಷ 56 ಸಾವಿರ 666 ಪಾಯಿಂಟ್ 6 7."
+  },
+  {
+   "id": "5-11",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Specific loan: 2,00,000 × 8% = 16,000.",
+   "en": "Working note three, the interest to capitalise. First the special loan, because it was taken only for this building. Two lakh at eight percent for the full year: sixteen thousand.",
+   "limit_s": 10.26,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಕಿಂಗ್ ನೋಟ್ 3, ಕ್ಯಾಪಿಟಲೈಸ್ ಇಂಟರೆಸ್ಟ್. ಮೊದಲು ಸ್ಪೆಷಲ್ ಲೋನ್, ಅದು ಈ ಬಿಲ್ಡಿಂಗ್‌ಗೆ ಮಾತ್ರ. 2 ಲಕ್ಷದ 8 ಪರ್ಸೆಂಟ್: 16 ಸಾವಿರ."
+  },
+  {
+   "id": "5-12",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "General: 6,56,666.67 × 10.5% = 68,950.",
+   "en": "The special loan covered two lakh of the spending, for the whole year. The rest, eight lakh fifty-six thousand six hundred sixty-six point six seven minus two lakh, six lakh fifty-six thousand six hundred sixty-six point six seven, came from the general loans. At ten point five percent: sixty-eight thousand nine hundred fifty.",
+   "limit_s": 20.14,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಪೆಷಲ್ ಲೋನ್ ಇಡೀ ವರ್ಷ 2 ಲಕ್ಷ ಕವರ್ ಮಾಡಿತು. ಉಳಿದದ್ದು, 8 ಲಕ್ಷ 56 ಸಾವಿರ 666 ಪಾಯಿಂಟ್ 6 7 ಮೈನಸ್ 2 ಲಕ್ಷ, 6 ಲಕ್ಷ 56 ಸಾವಿರ 666 ಪಾಯಿಂಟ್ 6 7, ಜನರಲ್ ಲೋನ್ಸ್‌ನಿಂದ. 10 ಪಾಯಿಂಟ್ 5 ಪರ್ಸೆಂಟ್: 68 ಸಾವಿರ 950."
+  },
+  {
+   "id": "5-13",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Interest to capitalise = 84,950.",
+   "en": "Interest to capitalise: sixteen thousand plus sixty-eight thousand nine hundred fifty, eighty-four thousand nine hundred fifty. Box it.",
+   "limit_s": 8.34,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ಯಾಪಿಟಲೈಸ್ ಇಂಟರೆಸ್ಟ್: 16 ಸಾವಿರ ಪ್ಲಸ್ 68 ಸಾವಿರ 950, 84 ಸಾವಿರ 950. ಬಾಕ್ಸ್ ಹಾಕಿ."
+  },
+  {
+   "id": "5-14",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Journal: interest added to the building's cost.",
+   "en": "Last, the journal entry. Capitalising means adding the interest to the cost of the building, instead of showing it as an expense.",
+   "limit_s": 8.3,
+   "quiz_pause_after": null,
+   "kn": "ಕೊನೆಗೆ, ಜರ್ನಲ್ ಎಂಟ್ರಿ. ಕ್ಯಾಪಿಟಲೈಸ್ ಅಂದ್ರೆ ಇಂಟರೆಸ್ಟ್‌ನ ಎಕ್ಸ್‌ಪೆನ್ಸ್ ಅಂತ ತೋರಿಸದೆ, ಬಿಲ್ಡಿಂಗ್ ಕಾಸ್ಟ್‌ಗೆ ಸೇರಿಸೋದು."
+  },
+  {
+   "id": "5-15",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Column 1: the accounts.",
+   "en": "Column one, particulars. Factory building account, debit. To bank account. To interest, borrowing cost, account.",
+   "limit_s": 7.86,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 1, ಪರ್ಟಿಕ್ಯುಲರ್ಸ್. ಫ್ಯಾಕ್ಟರಿ ಬಿಲ್ಡಿಂಗ್ ಅಕೌಂಟ್, ಡೆಬಿಟ್. ಟು ಬ್ಯಾಂಕ್ ಅಕೌಂಟ್. ಟು ಇಂಟರೆಸ್ಟ್ ಅಕೌಂಟ್."
+  },
+  {
+   "id": "5-16",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Dr: building 13,84,950.",
+   "en": "Debit column. The building: thirteen lakh spent, plus eighty-four thousand nine hundred fifty interest. Thirteen lakh eighty-four thousand nine hundred fifty.",
+   "limit_s": 11.3,
+   "quiz_pause_after": null,
+   "kn": "ಡೆಬಿಟ್ ಕಾಲಮ್. ಬಿಲ್ಡಿಂಗ್: 13 ಲಕ್ಷ ಖರ್ಚು, ಪ್ಲಸ್ 84 ಸಾವಿರ 950 ಇಂಟರೆಸ್ಟ್. 13 ಲಕ್ಷ 84 ಸಾವಿರ 950."
+  },
+  {
+   "id": "5-17",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Cr: bank 13,00,000 + interest 84,950.",
+   "en": "Credit column. Bank, thirteen lakh, the money spent. Interest account, eighty-four thousand nine hundred fifty. Both sides: thirteen lakh eighty-four thousand nine hundred fifty.",
+   "limit_s": 11.34,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ರೆಡಿಟ್ ಕಾಲಮ್. ಬ್ಯಾಂಕ್, 13 ಲಕ್ಷ, ಖರ್ಚಾದ ಹಣ. ಇಂಟರೆಸ್ಟ್ ಅಕೌಂಟ್, 84 ಸಾವಿರ 950. ಎರಡೂ ಕಡೆ: 13 ಲಕ್ಷ 84 ಸಾವಿರ 950."
+  },
+  {
+   "id": "5-18",
+   "slide_title": "Q12 · First Ltd: borrowing costs (AS 16)",
+   "caption": "Building Rs. 13,84,950.",
+   "en": "Write the narration below the entry, and box the answers: interest capitalised eighty-four thousand nine hundred fifty, and the building at thirteen lakh eighty-four thousand nine hundred fifty. Ten marks.",
+   "limit_s": 13.21,
+   "quiz_pause_after": null,
+   "kn": "ಎಂಟ್ರಿ ಕೆಳಗೆ ನ್ಯಾರೇಶನ್ ಬರೆದು, ಆನ್ಸರ್‌ಗೆ ಬಾಕ್ಸ್ ಹಾಕಿ: ಇಂಟರೆಸ್ಟ್ 84 ಸಾವಿರ 950, ಬಿಲ್ಡಿಂಗ್ 13 ಲಕ್ಷ 84 ಸಾವಿರ 950. 10 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: how many months?",
+   "en": "Pause and try. Money spent on thirty-first October, and the building is ready on thirty-first March. How many months do we count?",
+   "limit_s": 7.88,
+   "quiz_pause_after": 6,
+   "kn": "ಪಾಸ್ ಮಾಡಿ ಟ್ರೈ ಮಾಡಿ. ಅಕ್ಟೋಬರ್ 31ಕ್ಕೆ ಖರ್ಚು, ಬಿಲ್ಡಿಂಗ್ ಮಾರ್ಚ್ 31ಕ್ಕೆ ರೆಡಿ. ಎಷ್ಟು ತಿಂಗಳು?"
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Pause and try",
+   "caption": "5 months.",
+   "en": "The last day of October, so we start from November. November to March: five months.",
+   "limit_s": 6.37,
+   "quiz_pause_after": null,
+   "kn": "ಅಕ್ಟೋಬರ್ ಕೊನೆ ದಿನ, ಅದಕ್ಕೆ ನವೆಂಬರ್ ಇಂದ. ನವೆಂಬರ್ ಇಂದ ಮಾರ್ಚ್: 5 ತಿಂಗಳು."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: general interest?",
+   "en": "One more. Weighted spending five lakh, a specific loan of one lakh, and a general rate of ten percent. Pause: the interest on the general loans?",
+   "limit_s": 10.32,
+   "quiz_pause_after": 6,
+   "kn": "ಇನ್ನೊಂದು. ವೇಯ್ಟೆಡ್ ಖರ್ಚು 5 ಲಕ್ಷ, ಸ್ಪೆಷಲ್ ಲೋನ್ 1 ಲಕ್ಷ, ಜನರಲ್ ರೇಟ್ 10 ಪರ್ಸೆಂಟ್. ಜನರಲ್ ಲೋನ್ ಇಂಟರೆಸ್ಟ್?"
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 40,000.",
+   "en": "Take out the specific loan: four lakh. Ten percent of four lakh: forty thousand.",
+   "limit_s": 5.89,
+   "quiz_pause_after": null,
+   "kn": "ಸ್ಪೆಷಲ್ ಲೋನ್ ತೆಗೀರಿ: 4 ಲಕ್ಷ. ಅದರ 10 ಪರ್ಸೆಂಟ್: 40 ಸಾವಿರ."
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: weighted average rate?",
+   "en": "Pause and try. General loans of one lakh in all, with total interest of ten thousand a year. What is the weighted average rate?",
+   "limit_s": 8.4,
+   "quiz_pause_after": 6,
+   "kn": "ಟ್ರೈ ಮಾಡಿ. ಜನರಲ್ ಲೋನ್ಸ್ ಒಟ್ಟು 1 ಲಕ್ಷ, ವರ್ಷಕ್ಕೆ ಇಂಟರೆಸ್ಟ್ 10 ಸಾವಿರ. ವೇಯ್ಟೆಡ್ ಆವರೇಜ್ ರೇಟ್?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Pause and try",
+   "caption": "10%.",
+   "en": "Ten thousand by one lakh, into hundred: ten percent.",
+   "limit_s": 4.61,
+   "quiz_pause_after": null,
+   "kn": "10 ಸಾವಿರ ಬೈ 1 ಲಕ್ಷ, ಇಂಟು 100: 10 ಪರ್ಸೆಂಟ್"
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: weighted amount?",
+   "en": "Pause and try. Three lakh spent on first January, and the building is ready on thirty-first March. What is the weighted amount?",
+   "limit_s": 7.72,
+   "quiz_pause_after": 6,
+   "kn": "ಟ್ರೈ ಮಾಡಿ. ಜನವರಿ 1ಕ್ಕೆ 3 ಲಕ್ಷ ಖರ್ಚು, ಮಾರ್ಚ್ 31ಕ್ಕೆ ಬಿಲ್ಡಿಂಗ್ ರೆಡಿ. ವೇಯ್ಟೆಡ್ ಅಮೌಂಟ್?"
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 75,000.",
+   "en": "First January counts January too: January to March, three months. Three lakh into three by twelve: seventy-five thousand.",
+   "limit_s": 8.69,
+   "quiz_pause_after": null,
+   "kn": "ಜನವರಿ 1 ಇಂದ ಮಾರ್ಚ್, 3 ತಿಂಗಳು. 3 ಲಕ್ಷ ಇಂಟು 3 ಬೈ 12: 75 ಸಾವಿರ."
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: which account is debited?",
+   "en": "And the journal. When interest is capitalised on a building, which account is debited?",
+   "limit_s": 5.52,
+   "quiz_pause_after": 6,
+   "kn": "ಜರ್ನಲ್. ಇಂಟರೆಸ್ಟ್ ಕ್ಯಾಪಿಟಲೈಸ್ ಆದ್ರೆ, ಯಾವ ಅಕೌಂಟ್ ಡೆಬಿಟ್?"
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Pause and try",
+   "caption": "Building A/c Dr.",
+   "en": "The building account. The interest becomes part of the asset, so the asset is debited, not an expense.",
+   "limit_s": 8.65,
+   "quiz_pause_after": null,
+   "kn": "ಬಿಲ್ಡಿಂಗ್ ಅಕೌಂಟ್. ಇಂಟರೆಸ್ಟ್ ಅಸೆಟ್‌ನ ಭಾಗ ಆಗುತ್ತೆ, ಅದಕ್ಕೆ ಅಸೆಟ್ ಡೆಬಿಟ್, ಎಕ್ಸ್‌ಪೆನ್ಸ್ ಅಲ್ಲ."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: weighted amount?",
+   "en": "Quick check. One lakh twenty thousand spent on first October, and the asset is ready on thirty-first March. Pause: what is the weighted amount?",
+   "limit_s": 8.52,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್. ಅಕ್ಟೋಬರ್ 1ಕ್ಕೆ 1 ಲಕ್ಷ 20 ಸಾವಿರ ಖರ್ಚು, ಮಾರ್ಚ್ 31ಕ್ಕೆ ರೆಡಿ. ವೇಯ್ಟೆಡ್ ಅಮೌಂಟ್?"
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Quick check",
+   "caption": "Rs. 60,000.",
+   "en": "October to March is six months. One lakh twenty thousand into six by twelve: sixty thousand.",
+   "limit_s": 6.77,
+   "quiz_pause_after": null,
+   "kn": "ಅಕ್ಟೋಬರ್ ಟು ಮಾರ್ಚ್, 6. 1 ಲಕ್ಷ 20 ಇಂಟು 6 ಬೈ 12: 60 ಸಾವಿರ."
+  },
+  {
+   "id": "12-0",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Weighted rate, not a simple average.",
+   "en": "The mistakes that lose marks. One: a simple average of the rates. Use total interest divided by total loans.",
+   "limit_s": 9.05,
+   "quiz_pause_after": null,
+   "kn": "ಮಾರ್ಕ್ಸ್ ಕಳೆಯೋ ಮಿಸ್ಟೇಕ್ಸ್. 1: ರೇಟ್‌ಗಳ ಸಿಂಪಲ್ ಆವರೇಜ್. ಟೋಟಲ್ ಇಂಟರೆಸ್ಟ್ ಬೈ ಟೋಟಲ್ ಲೋನ್ಸ್ ತಗೊಳ್ಳಿ."
+  },
+  {
+   "id": "12-1",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Count months to the ready date.",
+   "en": "Two: count the months up to the day the asset is ready.",
+   "limit_s": 4.1,
+   "quiz_pause_after": null,
+   "kn": "2: ಅಸೆಟ್ ರೆಡಿ ಆಗೋ ದಿನದವರೆಗೆ ತಿಂಗಳು ಎಣಿಸಿ."
+  },
+  {
+   "id": "12-2",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Take out the specific loan first.",
+   "en": "Three: take out the specific loan before applying the general rate.",
+   "limit_s": 4.06,
+   "quiz_pause_after": null,
+   "kn": "3: ಜನರಲ್ ರೇಟ್‌ಗೆ ಮುಂಚೆ ಸ್ಪೆಷಲ್ ಲೋನ್ ತೆಗೀರಿ."
+  },
+  {
+   "id": "12-3",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Capitalise, don't expense.",
+   "en": "Four: the interest is capitalised, not shown as an expense.",
+   "limit_s": 4.46,
+   "quiz_pause_after": null,
+   "kn": "4: ಇಂಟರೆಸ್ಟ್ ಕ್ಯಾಪಿಟಲೈಸ್, ಎಕ್ಸ್‌ಪೆನ್ಸ್ ಅಲ್ಲ."
+  },
+  {
+   "id": "12-4",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Building = cost + interest.",
+   "en": "Five: the building is debited with its cost plus the interest.",
+   "limit_s": 5.1,
+   "quiz_pause_after": null,
+   "kn": "5: ಬಿಲ್ಡಿಂಗ್‌ಗೆ ಕಾಸ್ಟ್ ಪ್ಲಸ್ ಇಂಟರೆಸ್ಟ್ ಡೆಬಿಟ್."
+  },
+  {
+   "id": "12-5",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Write the narration.",
+   "en": "And write the narration below the journal entry.",
+   "limit_s": 3.25,
+   "quiz_pause_after": null,
+   "kn": "ಮತ್ತೆ ನ್ಯಾರೇಶನ್ ಬರೀರಿ."
+  },
+  {
+   "id": "13-0",
+   "slide_title": "Revision in one screen",
+   "caption": "84,950 capitalised · building 13,84,950.",
+   "en": "Let's revise. Weighted average rate of the general loans, ten point five percent. Weighted spending, eight lakh fifty-six thousand six hundred sixty-six point six seven. Specific loan interest sixteen thousand, general sixty-eight thousand nine hundred fifty. Capitalise eighty-four thousand nine hundred fifty, and the building costs thirteen lakh eighty-four thousand nine hundred fifty.",
+   "limit_s": 22.97,
+   "quiz_pause_after": null,
+   "kn": "ರಿವೈಸ್ ಮಾಡೋಣ. ಜನರಲ್ ಲೋನ್ಸ್ ವೇಯ್ಟೆಡ್ ರೇಟ್, 10 ಪಾಯಿಂಟ್ 5 ಪರ್ಸೆಂಟ್. ವೇಯ್ಟೆಡ್ ಖರ್ಚು, 8 ಲಕ್ಷ 56 ಸಾವಿರ 666 ಪಾಯಿಂಟ್ 6 7. ಸ್ಪೆಷಲ್ ಲೋನ್ ಇಂಟರೆಸ್ಟ್ 16 ಸಾವಿರ, ಜನರಲ್ 68 ಸಾವಿರ 950. ಕ್ಯಾಪಿಟಲೈಸ್ 84 ಸಾವಿರ 950, ಬಿಲ್ಡಿಂಗ್ 13 ಲಕ್ಷ 84 ಸಾವಿರ 950."
+  },
+  {
+   "id": "13-1",
+   "slide_title": "Revision in one screen",
+   "caption": "All 9 problems done. All the best!",
+   "en": "That completes all nine problems from your previous year question paper. Revise them once before the exam. If this helped, subscribe. Thank you, and all the best!",
+   "limit_s": 10.97,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್‌ನ 9 ಪ್ರಾಬ್ಲಮ್ ಮುಗೀತು. ಎಕ್ಸಾಮ್‌ಗೆ ಮುಂಚೆ ಒಮ್ಮೆ ರಿವೈಸ್ ಮಾಡಿ. ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಥ್ಯಾಂಕ್ ಯೂ, ಆಲ್ ದ ಬೆಸ್ಟ್!"
+  }
+ ]
+}

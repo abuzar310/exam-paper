@@ -1,0 +1,483 @@
+{
+ "video": "accounting-standards-3-revenue-construction-contracts",
+ "lesson_title": "Accounting Standards · Revenue (AS 9) and Construction Contracts (AS 7)",
+ "lines": [
+  {
+   "id": "0-0",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "limit_s": 4.93,
+   "quiz_pause_after": null,
+   "kn": "ಹಲೋ ಫ್ರೆಂಡ್ಸ್! ಅಕೌಂಟಿಂಗ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್ಸ್, ಬಿ ಕಾಮ್ 3ನೇ ಸೆಮ್."
+  },
+  {
+   "id": "0-1",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "Today: Q9 revenue (AS 9) and Q14 contract (AS 7).",
+   "en": "Today we solve two problems from your previous year question paper, Q P five four three two three. Question nine: how much revenue to recognise, under AS 9, for Meghana Limited. And question fourteen: a construction contract that makes a loss, under AS 7, for Yodha Limited.",
+   "limit_s": 19.74,
+   "quiz_pause_after": null,
+   "kn": "ಇವತ್ತು ಪ್ರೀವಿಯಸ್ ಇಯರ್ ಪೇಪರ್, ಕ್ಯೂ ಪಿ 5 4 3 2 3 ಇಂದ ಎರಡು ಪ್ರಾಬ್ಲಮ್. ಕ್ವೆಶ್ಚನ್ 9: ಮೇಘನಾ ಲಿಮಿಟೆಡ್, ಎ ಎಸ್ 9 ಪ್ರಕಾರ ಎಷ್ಟು ರೆವಿನ್ಯೂ. ಕ್ವೆಶ್ಚನ್ 14: ಯೋಧಾ ಲಿಮಿಟೆಡ್, ಎ ಎಸ್ 7 ಪ್ರಕಾರ, ಲಾಸ್ ಆಗೋ ಕನ್‌ಸ್ಟ್ರಕ್ಷನ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್."
+  },
+  {
+   "id": "0-2",
+   "slide_title": "Accounting Standards: previous year problems",
+   "caption": "5 + 10 marks. A reason for every figure.",
+   "en": "Question nine is five marks, and question fourteen is ten marks. I will give the reason for every figure. Let's start.",
+   "limit_s": 8.61,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 9, 5 ಮಾರ್ಕ್ಸ್. ಕ್ವೆಶ್ಚನ್ 14, 10 ಮಾರ್ಕ್ಸ್. ಪ್ರತಿ ಫಿಗರ್‌ಗೆ ರೀಸನ್ ಹೇಳ್ತೀನಿ. ಶುರು ಮಾಡೋಣ."
+  },
+  {
+   "id": "1-0",
+   "slide_title": "AS 9: when is it revenue?",
+   "caption": "Sale: when risks and rewards pass.",
+   "en": "Before question nine, three rules from AS 9. A sale of goods is revenue when the risks and rewards of ownership have passed to the buyer, even if the delivery comes later.",
+   "limit_s": 11.53,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 9ಕ್ಕೆ ಮುಂಚೆ, ಎ ಎಸ್ 9 ಇಂದ ಮೂರು ರೂಲ್. ಓನರ್‌ಶಿಪ್‌ನ ರಿಸ್ಕ್ ಮತ್ತೆ ರಿವಾರ್ಡ್ ಬಯರ್‌ಗೆ ಹೋದ್ರೆ, ಗೂಡ್ಸ್ ಸೇಲ್ ರೆವಿನ್ಯೂ ಆಗುತ್ತೆ, ಡೆಲಿವರಿ ಆಮೇಲೆ ಆದ್ರೂ."
+  },
+  {
+   "id": "1-1",
+   "slide_title": "AS 9: when is it revenue?",
+   "caption": "Consignment: when the consignee sells.",
+   "en": "Goods sent on consignment are not sold. They are revenue only when the consignee sells them.",
+   "limit_s": 7.1,
+   "quiz_pause_after": null,
+   "kn": "ಕನ್‌ಸೈನ್‌ಮೆಂಟ್‌ಗೆ ಕಳಿಸಿದ ಗೂಡ್ಸ್ ಸೇಲ್ ಅಲ್ಲ. ಕನ್‌ಸೈನೀ ಮಾರಿದಾಗ ಮಾತ್ರ ರೆವಿನ್ಯೂ."
+  },
+  {
+   "id": "1-2",
+   "slide_title": "AS 9: when is it revenue?",
+   "caption": "On approval: approved, or the time is over.",
+   "en": "Goods sent on approval are revenue when the buyer approves, or when the time to reject them is over.",
+   "limit_s": 6.9,
+   "quiz_pause_after": null,
+   "kn": "ಅಪ್ರೂವಲ್ ಮೇಲೆ ಕಳಿಸಿದ ಗೂಡ್ಸ್, ಬಯರ್ ಅಪ್ರೂವ್ ಮಾಡಿದಾಗ, ಅಥವಾ ರಿಜೆಕ್ಟ್ ಟೈಮ್ ಮುಗಿದಾಗ ರೆವಿನ್ಯೂ."
+  },
+  {
+   "id": "1-3",
+   "slide_title": "AS 9: when is it revenue?",
+   "caption": "Revenue is net of trade discount.",
+   "en": "And revenue is always shown after trade discount.",
+   "limit_s": 3.25,
+   "quiz_pause_after": null,
+   "kn": "ರೆವಿನ್ಯೂ ಯಾವಾಗ್ಲೂ ಟ್ರೇಡ್ ಡಿಸ್ಕೌಂಟ್ ನಂತರ."
+  },
+  {
+   "id": "2-0",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "Q9 Meghana Ltd: four items; year ends 31.3.2022.",
+   "en": "Question nine, Meghana Limited. Four transactions, and the accountant asks: how much revenue should be recognised this year under AS 9? We must advise him, with reasons. The year ends on thirty-first March twenty twenty-two.",
+   "limit_s": 13.45,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 9, ಮೇಘನಾ ಲಿಮಿಟೆಡ್. 4 ಟ್ರಾನ್ಸಾಕ್ಷನ್. ಅಕೌಂಟೆಂಟ್ ಪ್ರಶ್ನೆ: ಎ ಎಸ್ 9 ಪ್ರಕಾರ ಈ ವರ್ಷ ಎಷ್ಟು ರೆವಿನ್ಯೂ? ರೀಸನ್ ಜೊತೆ ಹೇಳಿ. ಇಯರ್ ಎಂಡ್ 31 ಮಾರ್ಚ್ 20 22."
+  },
+  {
+   "id": "2-1",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "(i) Sale complete; delay by buyer → 60,000.",
+   "en": "Item one. Goods sold on twentieth March, but delivered on tenth April, because the buyer asked for late delivery. The sale is complete: the buyer has accepted the goods and the bill. Only the delivery waits, by his own choice. So sixty thousand is revenue this year.",
+   "limit_s": 17.9,
+   "quiz_pause_after": null,
+   "kn": "ಐಟಮ್ 1. ಮಾರ್ಚ್ 20ಕ್ಕೆ ಮಾರಿದ ಗೂಡ್ಸ್, ಏಪ್ರಿಲ್ 10ಕ್ಕೆ ಡೆಲಿವರಿ, ಯಾಕಂದ್ರೆ ಬಯರ್ ಲೇಟ್ ಡೆಲಿವರಿ ಕೇಳಿದಾರೆ. ಸೇಲ್ ಕಂಪ್ಲೀಟ್: ಬಯರ್ ಗೂಡ್ಸ್ ಮತ್ತೆ ಬಿಲ್ ಒಪ್ಕೊಂಡಿದಾರೆ. ಡೆಲಿವರಿ ಮಾತ್ರ ಅವರ ಇಷ್ಟಕ್ಕೆ ಕಾಯ್ತಿದೆ. ಅದಕ್ಕೆ 60 ಸಾವಿರ ಈ ವರ್ಷದ ರೆವಿನ್ಯೂ."
+  },
+  {
+   "id": "2-2",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "(ii) Only goods sold by the consignee: 80% → 1,20,000.",
+   "en": "Item two. Goods of one lakh fifty thousand sent on consignment. Sending goods to a consignee is not a sale: they still belong to us. Revenue arises only when the consignee sells them. Twenty percent is still unsold, so eighty percent was sold. Eighty percent of one lakh fifty thousand: one lakh twenty thousand.",
+   "limit_s": 21.66,
+   "quiz_pause_after": null,
+   "kn": "ಐಟಮ್ 2. 1 ಲಕ್ಷ 50 ಸಾವಿರದ ಗೂಡ್ಸ್ ಕನ್‌ಸೈನ್‌ಮೆಂಟ್‌ಗೆ. ಕನ್‌ಸೈನೀಗೆ ಕಳಿಸೋದು ಸೇಲ್ ಅಲ್ಲ: ಗೂಡ್ಸ್ ಇನ್ನೂ ನಮ್ದೇ. ಕನ್‌ಸೈನೀ ಮಾರಿದಾಗ ಮಾತ್ರ ರೆವಿನ್ಯೂ. 20 ಪರ್ಸೆಂಟ್ ಇನ್ನೂ ಮಾರಿಲ್ಲ, ಅಂದ್ರೆ 80 ಪರ್ಸೆಂಟ್ ಮಾರಿದೆ. 1 ಲಕ್ಷ 50 ಸಾವಿರದ 80 ಪರ್ಸೆಂಟ್: 1 ಲಕ್ಷ 20 ಸಾವಿರ."
+  },
+  {
+   "id": "2-3",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "(iii) Period ended 1.3.2022 with no rejection → 1,20,000.",
+   "en": "Item three. Goods sent on approval on first December, with three months to decide. Seventy-five percent was approved: ninety thousand. For the rest, no answer came. Three months from first December ends on first March, before our year end. Silence after the period means the goods are treated as sold. So the whole one lakh twenty thousand is revenue.",
+   "limit_s": 21.74,
+   "quiz_pause_after": null,
+   "kn": "ಐಟಮ್ 3. ಡಿಸೆಂಬರ್ 1ಕ್ಕೆ ಅಪ್ರೂವಲ್ ಮೇಲೆ ಗೂಡ್ಸ್, 3 ತಿಂಗಳ ಟೈಮ್. 75 ಪರ್ಸೆಂಟ್ ಅಪ್ರೂವ್: 90 ಸಾವಿರ. ಉಳಿದದ್ದಕ್ಕೆ ಉತ್ತರ ಇಲ್ಲ. 3 ತಿಂಗಳು ಮಾರ್ಚ್ 1ಕ್ಕೆ ಮುಗಿಯುತ್ತೆ, ಇಯರ್ ಎಂಡ್‌ಗೆ ಮುಂಚೆ. ಟೈಮ್ ಮುಗಿದ ಮೇಲೆ ಸುಮ್ನಿದ್ರೆ ಸೇಲ್ ಆಯ್ತು. ಅದಕ್ಕೆ ಪೂರ್ತಿ 1 ಲಕ್ಷ 20 ಸಾವಿರ ರೆವಿನ್ಯೂ."
+  },
+  {
+   "id": "2-4",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "(iv) Net of trade discount: 7,80,000 − 39,000 = 7,41,000.",
+   "en": "Item four. Cash sales of seven lakh eighty thousand, gross, with a trade discount of five percent. A trade discount is never revenue. Five percent of seven lakh eighty thousand is thirty-nine thousand. Revenue is seven lakh forty-one thousand.",
+   "limit_s": 14.62,
+   "quiz_pause_after": null,
+   "kn": "ಐಟಮ್ 4. ಗ್ರಾಸ್ ಕ್ಯಾಶ್ ಸೇಲ್ಸ್ 7 ಲಕ್ಷ 80 ಸಾವಿರ, 5 ಪರ್ಸೆಂಟ್ ಟ್ರೇಡ್ ಡಿಸ್ಕೌಂಟ್. ಡಿಸ್ಕೌಂಟ್ ರೆವಿನ್ಯೂ ಅಲ್ಲ. 5 ಪರ್ಸೆಂಟ್, 39 ಸಾವಿರ. ರೆವಿನ್ಯೂ 7 ಲಕ್ಷ 41 ಸಾವಿರ."
+  },
+  {
+   "id": "2-5",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "The question each time: has the sale really happened?",
+   "en": "Notice the pattern in all four items. We don't ask, has the cash come in? We ask, has the sale really happened? Item one, yes. Item two, only for the part the consignee sold. Item three, yes, because the time to reject is over. Item four, yes, but only the amount after trade discount.",
+   "limit_s": 22.9,
+   "quiz_pause_after": null,
+   "kn": "ನಾಲ್ಕೂ ಐಟಮ್‌ನಲ್ಲಿ ಪ್ಯಾಟರ್ನ್ ನೋಡಿ. ಕ್ಯಾಶ್ ಬಂತಾ ಅಂತ ಕೇಳಲ್ಲ. ಸೇಲ್ ನಿಜವಾಗ್ಲೂ ಆಯ್ತಾ ಅಂತ ಕೇಳ್ತೀವಿ. ಐಟಮ್ 1, ಹೌದು. ಐಟಮ್ 2, ಕನ್‌ಸೈನೀ ಮಾರಿದ ಭಾಗ ಮಾತ್ರ. ಐಟಮ್ 3, ಹೌದು, ರಿಜೆಕ್ಟ್ ಟೈಮ್ ಮುಗಿದಿದೆ. ಐಟಮ್ 4, ಹೌದು, ಆದ್ರೆ ಟ್ರೇಡ್ ಡಿಸ್ಕೌಂಟ್ ನಂತರದ ಅಮೌಂಟ್ ಮಾತ್ರ."
+  },
+  {
+   "id": "2-6",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "The summary table.",
+   "en": "Now put it together in a small table.",
+   "limit_s": 2.3,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಒಂದು ಸಣ್ಣ ಟೇಬಲ್."
+  },
+  {
+   "id": "2-7",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "Column 1: the items.",
+   "en": "Column one, the items: one, two, three, four, and the total.",
+   "limit_s": 4.06,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 1: ಐಟಮ್ 1 ಇಂದ 4, ಟೋಟಲ್."
+  },
+  {
+   "id": "2-8",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "Total revenue = 10,41,000.",
+   "en": "Column two, the revenue: sixty thousand, one lakh twenty thousand, one lakh twenty thousand, seven lakh forty-one thousand. Total: ten lakh forty-one thousand.",
+   "limit_s": 10.34,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2: 60 ಸಾವಿರ, 1 ಲಕ್ಷ 20, 1 ಲಕ್ಷ 20, 7 ಲಕ್ಷ 41. ಟೋಟಲ್: 10 ಲಕ್ಷ 41 ಸಾವಿರ."
+  },
+  {
+   "id": "2-9",
+   "slide_title": "Q9 · Meghana Ltd: revenue (AS 9)",
+   "caption": "Rs. 10,41,000.",
+   "en": "Box it. Revenue to recognise: ten lakh forty-one thousand rupees. Five marks.",
+   "limit_s": 6.01,
+   "quiz_pause_after": null,
+   "kn": "ಬಾಕ್ಸ್ ಹಾಕಿ. ರೆವಿನ್ಯೂ: 10 ಲಕ್ಷ 41 ಸಾವಿರ. 5 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "3-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: revenue?",
+   "en": "Your turn. Goods of two lakh sent on consignment, thirty percent still unsold. Pause: how much is revenue?",
+   "limit_s": 7.44,
+   "quiz_pause_after": 6,
+   "kn": "ನಿಮ್ಮ ಸರದಿ. 2 ಲಕ್ಷದ ಗೂಡ್ಸ್ ಕನ್‌ಸೈನ್‌ಮೆಂಟ್‌ಗೆ, 30 ಪರ್ಸೆಂಟ್ ಮಾರಿಲ್ಲ. ರೆವಿನ್ಯೂ ಎಷ್ಟು?"
+  },
+  {
+   "id": "3-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 1,40,000.",
+   "en": "Seventy percent of two lakh: one lakh forty thousand. Only what the consignee sold.",
+   "limit_s": 5.65,
+   "quiz_pause_after": null,
+   "kn": "2 ಲಕ್ಷದ 70 ಪರ್ಸೆಂಟ್: 1 ಲಕ್ಷ 40 ಸಾವಿರ. ಮಾರಿದ್ದು ಮಾತ್ರ."
+  },
+  {
+   "id": "4-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: revenue?",
+   "en": "One more on revenue. Cash sales of two lakh, gross, with a trade discount of ten percent. Pause: how much is revenue?",
+   "limit_s": 8.32,
+   "quiz_pause_after": 6,
+   "kn": "ಇನ್ನೊಂದು. ಕ್ಯಾಶ್ ಸೇಲ್ಸ್ 2 ಲಕ್ಷ, ಗ್ರಾಸ್, 10 ಪರ್ಸೆಂಟ್ ಟ್ರೇಡ್ ಡಿಸ್ಕೌಂಟ್. ರೆವಿನ್ಯೂ ಎಷ್ಟು?"
+  },
+  {
+   "id": "4-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 1,80,000.",
+   "en": "Ten percent of two lakh is twenty thousand. Revenue: one lakh eighty thousand, after the trade discount.",
+   "limit_s": 7.01,
+   "quiz_pause_after": null,
+   "kn": "2 ಲಕ್ಷದ 10 ಪರ್ಸೆಂಟ್, 20 ಸಾವಿರ. ರೆವಿನ್ಯೂ: 1 ಲಕ್ಷ 80 ಸಾವಿರ."
+  },
+  {
+   "id": "5-0",
+   "slide_title": "AS 7: construction contracts",
+   "caption": "Stage = cost to date ÷ total cost.",
+   "en": "Question fourteen uses AS 7. A contract runs over years, so we recognise revenue as the work progresses. The stage of completion is cost to date divided by the total estimated cost.",
+   "limit_s": 13.61,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 14ಕ್ಕೆ ಎ ಎಸ್ 7. ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ವರ್ಷಗಳ ಕಾಲ ನಡೆಯುತ್ತೆ, ಅದಕ್ಕೆ ಕೆಲಸ ಆದಹಾಗೆ ರೆವಿನ್ಯೂ. ಸ್ಟೇಜ್ ಆಫ್ ಕಂಪ್ಲೀಶನ್ ಈಕ್ವಲ್ಸ್ ಕಾಸ್ಟ್ ಟು ಡೇಟ್ ಬೈ ಟೋಟಲ್ ಎಸ್ಟಿಮೇಟೆಡ್ ಕಾಸ್ಟ್."
+  },
+  {
+   "id": "5-1",
+   "slide_title": "AS 7: construction contracts",
+   "caption": "Revenue = stage × price.",
+   "en": "Revenue for the year is that stage, multiplied by the contract price.",
+   "limit_s": 5.9,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಷದ ರೆವಿನ್ಯೂ, ಆ ಸ್ಟೇಜ್ ಇಂಟು ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಪ್ರೈಸ್."
+  },
+  {
+   "id": "5-2",
+   "slide_title": "AS 7: construction contracts",
+   "caption": "Expected loss: recognised at once.",
+   "en": "And the most important rule: if the total cost will be more than the price, the whole expected loss is recognised immediately.",
+   "limit_s": 8.58,
+   "quiz_pause_after": null,
+   "kn": "ಮುಖ್ಯ ರೂಲ್: ಟೋಟಲ್ ಕಾಸ್ಟ್ ಪ್ರೈಸ್‌ಗಿಂತ ಜಾಸ್ತಿ ಆದ್ರೆ, ಪೂರ್ತಿ ಎಕ್ಸ್‌ಪೆಕ್ಟೆಡ್ ಲಾಸ್ ತಕ್ಷಣ ರೆಕಗ್ನೈಸ್."
+  },
+  {
+   "id": "5-3",
+   "slide_title": "AS 7: construction contracts",
+   "caption": "Prudence: never postpone a loss.",
+   "en": "Profit can wait, but a loss is never postponed. That's the prudence idea.",
+   "limit_s": 5.93,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರಾಫಿಟ್ ಕಾಯಬಹುದು, ಲಾಸ್ ಯಾವತ್ತೂ ಮುಂದಕ್ಕೆ ಹಾಕಲ್ಲ. ಇದೇ ಪ್ರುಡೆನ್ಸ್."
+  },
+  {
+   "id": "6-0",
+   "slide_title": "Profit contract or loss contract?",
+   "caption": "Price > cost → profit by stages.",
+   "en": "Every contract question starts with one comparison: the contract price against the total estimated cost. If the price is more, it is a profit contract, and profit is taken bit by bit, by the stage of completion.",
+   "limit_s": 13.37,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರತಿ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಕ್ವೆಶ್ಚನ್ ಒಂದು ಕಂಪೇರಿಸನ್‌ನಿಂದ ಶುರು: ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಪ್ರೈಸ್ ವರ್ಸಸ್ ಟೋಟಲ್ ಎಸ್ಟಿಮೇಟೆಡ್ ಕಾಸ್ಟ್. ಪ್ರೈಸ್ ಜಾಸ್ತಿ ಆದ್ರೆ ಪ್ರಾಫಿಟ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್, ಪ್ರಾಫಿಟ್ ಸ್ಟೇಜ್ ಪ್ರಕಾರ ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ."
+  },
+  {
+   "id": "6-1",
+   "slide_title": "Profit contract or loss contract?",
+   "caption": "Cost > price → the whole loss at once.",
+   "en": "If the total cost is more than the price, it is a loss contract. Then the whole loss goes to profit and loss at once. Yodha's contract is the second kind. Let's see.",
+   "limit_s": 11.45,
+   "quiz_pause_after": null,
+   "kn": "ಟೋಟಲ್ ಕಾಸ್ಟ್ ಪ್ರೈಸ್‌ಗಿಂತ ಜಾಸ್ತಿ ಆದ್ರೆ ಲಾಸ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್. ಆಗ ಪೂರ್ತಿ ಲಾಸ್ ತಕ್ಷಣ ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್‌ಗೆ. ಯೋಧಾದ್ದು ಎರಡನೇ ತರ. ನೋಡೋಣ."
+  },
+  {
+   "id": "7-0",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Q14 Yodha Ltd: contract price 1,50,00,000.",
+   "en": "Question fourteen, ten marks. Yodha Limited signed a construction contract for one crore fifty lakh rupees. For the year, we are given the materials, labour paid, labour still outstanding, hire charges and other costs. And a further thirty-three lakh fifty thousand will be needed to finish the work. Find the profit or loss for the year, and any provision for a foreseeable loss.",
+   "limit_s": 23.33,
+   "quiz_pause_after": null,
+   "kn": "ಕ್ವೆಶ್ಚನ್ 14, 10 ಮಾರ್ಕ್ಸ್. ಯೋಧಾ ಲಿಮಿಟೆಡ್, 1 ಕೋಟಿ 50 ಲಕ್ಷದ ಕನ್‌ಸ್ಟ್ರಕ್ಷನ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್. ಮೆಟೀರಿಯಲ್ಸ್, ಪೇಯ್ಡ್ ಲೇಬರ್, ಔಟ್‌ಸ್ಟ್ಯಾಂಡಿಂಗ್ ಲೇಬರ್, ಹೈರ್ ಚಾರ್ಜಸ್, ಅದರ್ ಕಾಸ್ಟ್ ಕೊಟ್ಟಿದಾರೆ. ಮುಗಿಸೋಕೆ ಇನ್ನೂ 33 ಲಕ್ಷ 50 ಸಾವಿರ ಬೇಕು. ವರ್ಷದ ಪ್ರಾಫಿಟ್ ಅಥವಾ ಲಾಸ್, ಮತ್ತೆ ಫೋರ್‌ಸೀಯಬಲ್ ಲಾಸ್‌ಗೆ ಪ್ರೊವಿಷನ್ ಕಂಡುಹಿಡೀರಿ."
+  },
+  {
+   "id": "7-1",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Step 1: total estimated cost vs price.",
+   "en": "The plan: first find the total cost of the whole contract, and compare it with the price.",
+   "limit_s": 6.38,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ಲಾನ್: ಮೊದಲು ಇಡೀ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್‌ನ ಟೋಟಲ್ ಕಾಸ್ಟ್, ಪ್ರೈಸ್ ಜೊತೆ ಕಂಪೇರ್."
+  },
+  {
+   "id": "7-2",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "1 crore = 100 lakh: 1,50,00,000 = 150 lakh.",
+   "en": "A quick word on the big numbers. One crore is one hundred lakh. So one crore fifty lakh is one hundred fifty lakh, and one crore thirty-four lakh is one hundred thirty-four lakh. Thinking in lakhs makes every step easy.",
+   "limit_s": 16.1,
+   "quiz_pause_after": null,
+   "kn": "ದೊಡ್ಡ ನಂಬರ್ಸ್ ಬಗ್ಗೆ ಒಂದು ಮಾತು. 1 ಕೋಟಿ ಅಂದ್ರೆ 100 ಲಕ್ಷ. 1 ಕೋಟಿ 50 ಲಕ್ಷ ಅಂದ್ರೆ 150 ಲಕ್ಷ, 1 ಕೋಟಿ 34 ಲಕ್ಷ ಅಂದ್ರೆ 134 ಲಕ್ಷ. ಲಕ್ಷದಲ್ಲಿ ಯೋಚಿಸಿದ್ರೆ ಎಲ್ಲಾ ಸುಲಭ."
+  },
+  {
+   "id": "7-3",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Column 1: the particulars.",
+   "en": "Column one, the particulars, top to bottom: the five costs, cost to date, the further cost, the total estimated cost, the contract price, and the expected loss.",
+   "limit_s": 10.86,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 1, ಪರ್ಟಿಕ್ಯುಲರ್ಸ್: 5 ಕಾಸ್ಟ್, ಕಾಸ್ಟ್ ಟು ಡೇಟ್, ಫರ್ದರ್ ಕಾಸ್ಟ್, ಟೋಟಲ್ ಎಸ್ಟಿಮೇಟೆಡ್ ಕಾಸ್ಟ್, ಪ್ರೈಸ್, ಮತ್ತೆ ಎಕ್ಸ್‌ಪೆಕ್ಟೆಡ್ ಲಾಸ್."
+  },
+  {
+   "id": "7-4",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "71,00,000 · 36,00,000.",
+   "en": "Column two. Materials used, seventy-one lakh. Labour paid, thirty-six lakh.",
+   "limit_s": 5.74,
+   "quiz_pause_after": null,
+   "kn": "ಕಾಲಮ್ 2. ಮೆಟೀರಿಯಲ್ಸ್, 71 ಲಕ್ಷ. ಪೇಯ್ಡ್ ಲೇಬರ್, 36 ಲಕ್ಷ."
+  },
+  {
+   "id": "7-5",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Outstanding labour is a cost of this year.",
+   "en": "Labour outstanding, two lakh. Why add it? The work was done this year, even though the wages are unpaid. A cost belongs to the year in which the work is done.",
+   "limit_s": 10.06,
+   "quiz_pause_after": null,
+   "kn": "ಔಟ್‌ಸ್ಟ್ಯಾಂಡಿಂಗ್ ಲೇಬರ್, 2 ಲಕ್ಷ. ಯಾಕೆ ಸೇರಿಸ್ಬೇಕು? ಕೆಲಸ ಈ ವರ್ಷ ಆಗಿದೆ, ಸಂಬಳ ಕೊಟ್ಟಿಲ್ಲ ಅಷ್ಟೇ. ಕೆಲಸ ಆದ ವರ್ಷದ ಕಾಸ್ಟ್ ಅದು."
+  },
+  {
+   "id": "7-6",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Cost to date = 1,34,00,000.",
+   "en": "Hire charges, ten lakh. Other costs, fifteen lakh. Cost incurred to date: one crore thirty-four lakh.",
+   "limit_s": 7.06,
+   "quiz_pause_after": null,
+   "kn": "ಹೈರ್ ಚಾರ್ಜಸ್ 10 ಲಕ್ಷ. ಅದರ್ ಕಾಸ್ಟ್ 15 ಲಕ್ಷ. ಕಾಸ್ಟ್ ಟು ಡೇಟ್: 1 ಕೋಟಿ 34 ಲಕ್ಷ."
+  },
+  {
+   "id": "7-7",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Total estimated cost = 1,67,50,000.",
+   "en": "Add the further cost to finish, thirty-three lakh fifty thousand. Total estimated cost: one crore sixty-seven lakh fifty thousand.",
+   "limit_s": 8.5,
+   "quiz_pause_after": null,
+   "kn": "ಫರ್ದರ್ ಕಾಸ್ಟ್ 33 ಲಕ್ಷ 50 ಸಾವಿರ ಸೇರಿಸಿ. ಟೋಟಲ್: 1 ಕೋಟಿ 67 ಲಕ್ಷ 50 ಸಾವಿರ."
+  },
+  {
+   "id": "7-8",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Expected loss = 17,50,000.",
+   "en": "But the contract price is only one crore fifty lakh. The cost is more than the price! Expected loss: seventeen lakh fifty thousand.",
+   "limit_s": 8.66,
+   "quiz_pause_after": null,
+   "kn": "ಆದ್ರೆ ಪ್ರೈಸ್ 1 ಕೋಟಿ 50 ಲಕ್ಷ ಅಷ್ಟೇ. ಕಾಸ್ಟ್ ಜಾಸ್ತಿ! ಎಕ್ಸ್‌ಪೆಕ್ಟೆಡ್ ಲಾಸ್: 17 ಲಕ್ಷ 50 ಸಾವಿರ."
+  },
+  {
+   "id": "7-9",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Stage of completion = 80%.",
+   "en": "Now, how much of the work is done? AS 7 measures it by cost: cost to date by total estimated cost. One crore thirty-four lakh by one crore sixty-seven lakh fifty thousand is exactly eighty percent.",
+   "limit_s": 14.54,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ, ಎಷ್ಟು ಕೆಲಸ ಆಗಿದೆ? ಎ ಎಸ್ 7 ಕಾಸ್ಟ್‌ನಿಂದ ಅಳೆಯುತ್ತೆ: ಕಾಸ್ಟ್ ಟು ಡೇಟ್ ಬೈ ಟೋಟಲ್ ಕಾಸ್ಟ್. 1 ಕೋಟಿ 34 ಲಕ್ಷ ಬೈ 1 ಕೋಟಿ 67 ಲಕ್ಷ 50 ಸಾವಿರ, ಸರಿಯಾಗಿ 80 ಪರ್ಸೆಂಟ್."
+  },
+  {
+   "id": "7-10",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Check: 80% × 167.5 lakh = 134 lakh ✓.",
+   "en": "Check it in lakhs: eighty percent of one hundred sixty-seven and a half lakh is one hundred thirty-four lakh. That's exactly our cost to date, so the stage is right.",
+   "limit_s": 11.22,
+   "quiz_pause_after": null,
+   "kn": "ಲಕ್ಷದಲ್ಲಿ ಚೆಕ್: 167 ಪಾಯಿಂಟ್ 5ರ 80 ಪರ್ಸೆಂಟ್, 134 ಲಕ್ಷ. ಅದೇ ಕಾಸ್ಟ್ ಟು ಡೇಟ್, ಸ್ಟೇಜ್ ಸರಿ."
+  },
+  {
+   "id": "7-11",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Revenue 1,20,00,000 − cost 1,34,00,000 = loss 14,00,000.",
+   "en": "So revenue for the year is eighty percent of the price: one crore twenty lakh. The cost of the year is one crore thirty-four lakh. That is a loss of fourteen lakh on the work already done.",
+   "limit_s": 13.02,
+   "quiz_pause_after": null,
+   "kn": "ವರ್ಷದ ರೆವಿನ್ಯೂ, ಪ್ರೈಸ್‌ನ 80 ಪರ್ಸೆಂಟ್: 1 ಕೋಟಿ 20 ಲಕ್ಷ. ವರ್ಷದ ಕಾಸ್ಟ್ 1 ಕೋಟಿ 34 ಲಕ್ಷ. ಆದ ಕೆಲಸದ ಮೇಲೆ 14 ಲಕ್ಷ ಲಾಸ್."
+  },
+  {
+   "id": "7-12",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Provision = 17,50,000 − 14,00,000 = 3,50,000.",
+   "en": "Now listen carefully: this is the key rule of AS 7. When the whole contract is expected to make a loss, the entire loss is recognised at once, not little by little. The whole loss is seventeen lakh fifty thousand. Fourteen lakh is already in the accounts. So we make a provision for the remaining three lakh fifty thousand.",
+   "limit_s": 23.26,
+   "quiz_pause_after": null,
+   "kn": "ಈಗ ಚೆನ್ನಾಗಿ ಕೇಳಿ: ಎ ಎಸ್ 7ರ ಕೀ ರೂಲ್. ಇಡೀ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ ಲಾಸ್ ಆಗುತ್ತೆ ಅಂದ್ರೆ, ಪೂರ್ತಿ ಲಾಸ್ ತಕ್ಷಣ, ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಅಲ್ಲ. ಪೂರ್ತಿ ಲಾಸ್ 17 ಲಕ್ಷ 50 ಸಾವಿರ. 14 ಲಕ್ಷ ಆಗ್ಲೇ ಅಕೌಂಟ್ಸ್‌ನಲ್ಲಿದೆ. ಉಳಿದ 3 ಲಕ್ಷ 50 ಸಾವಿರಕ್ಕೆ ಪ್ರೊವಿಷನ್."
+  },
+  {
+   "id": "7-13",
+   "slide_title": "Q14 · Yodha Ltd: loss-making contract (AS 7)",
+   "caption": "Loss to P&L = 17,50,000.",
+   "en": "Answer: the loss charged to profit and loss this year is seventeen lakh fifty thousand, made of fourteen lakh on the work done and a provision of three lakh fifty thousand. Box it. Ten marks.",
+   "limit_s": 12.41,
+   "quiz_pause_after": null,
+   "kn": "ಆನ್ಸರ್: ಈ ವರ್ಷ ಪ್ರಾಫಿಟ್ ಅಂಡ್ ಲಾಸ್‌ಗೆ 17 ಲಕ್ಷ 50 ಸಾವಿರ ಲಾಸ್: ಆದ ಕೆಲಸದ ಮೇಲೆ 14 ಲಕ್ಷ, 3 ಲಕ್ಷ 50 ಸಾವಿರ ಪ್ರೊವಿಷನ್. ಬಾಕ್ಸ್ ಹಾಕಿ, 10 ಮಾರ್ಕ್ಸ್."
+  },
+  {
+   "id": "8-0",
+   "slide_title": "Pause and try",
+   "caption": "Pause: provision?",
+   "en": "Pause and try. The whole contract is expected to lose five lakhs, and the loss on the work done so far is three lakhs. What is the provision for the foreseeable loss?",
+   "limit_s": 12.0,
+   "quiz_pause_after": 6,
+   "kn": "ಪಾಸ್ ಮಾಡಿ ಟ್ರೈ ಮಾಡಿ. ಇಡೀ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್‌ನಲ್ಲಿ 5 ಲಕ್ಷ ಲಾಸ್ ಎಕ್ಸ್‌ಪೆಕ್ಟೆಡ್, ಆದ ಕೆಲಸದ ಮೇಲೆ 3 ಲಕ್ಷ ಲಾಸ್. ಪ್ರೊವಿಷನ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "8-1",
+   "slide_title": "Pause and try",
+   "caption": "Rs. 2 lakhs.",
+   "en": "Five minus three: two lakhs. The provision covers the part of the loss not yet in the accounts.",
+   "limit_s": 8.21,
+   "quiz_pause_after": null,
+   "kn": "5 ಮೈನಸ್ 3: 2 ಲಕ್ಷ. ಅಕೌಂಟ್ಸ್‌ಗೆ ಇನ್ನೂ ಬರದ ಲಾಸ್ ಭಾಗಕ್ಕೆ ಪ್ರೊವಿಷನ್."
+  },
+  {
+   "id": "9-0",
+   "slide_title": "Quick check",
+   "caption": "Quick check: stage of completion?",
+   "en": "Quick check. Cost to date six lakh, total estimated cost twelve lakh. Pause: what is the stage of completion?",
+   "limit_s": 8.32,
+   "quiz_pause_after": 6,
+   "kn": "ಕ್ವಿಕ್ ಚೆಕ್. ಕಾಸ್ಟ್ ಟು ಡೇಟ್ 6 ಲಕ್ಷ, ಟೋಟಲ್ ಕಾಸ್ಟ್ 12 ಲಕ್ಷ. ಸ್ಟೇಜ್ ಎಷ್ಟು?"
+  },
+  {
+   "id": "9-1",
+   "slide_title": "Quick check",
+   "caption": "50%.",
+   "en": "Six by twelve: fifty percent. Easy!",
+   "limit_s": 4.01,
+   "quiz_pause_after": null,
+   "kn": "6 ಬೈ 12: 50 ಪರ್ಸೆಂಟ್. ಈಸಿ!"
+  },
+  {
+   "id": "10-0",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Consignment: only what is sold.",
+   "en": "The mistakes that lose marks. One: goods sent on consignment are not sales. Only what the consignee sold.",
+   "limit_s": 7.77,
+   "quiz_pause_after": null,
+   "kn": "ಮಾರ್ಕ್ಸ್ ಕಳೆಯೋ ಮಿಸ್ಟೇಕ್ಸ್. 1: ಕನ್‌ಸೈನ್‌ಮೆಂಟ್ ಗೂಡ್ಸ್ ಸೇಲ್ಸ್ ಅಲ್ಲ. ಕನ್‌ಸೈನೀ ಮಾರಿದ್ದು ಮಾತ್ರ."
+  },
+  {
+   "id": "10-1",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Period over → sold.",
+   "en": "Two: once the approval period is over with no rejection, treat the goods as sold.",
+   "limit_s": 6.34,
+   "quiz_pause_after": null,
+   "kn": "2: ರಿಜೆಕ್ಷನ್ ಇಲ್ಲದೆ ಅಪ್ರೂವಲ್ ಟೈಮ್ ಮುಗಿದ್ರೆ, ಸೇಲ್ ಆಯ್ತು."
+  },
+  {
+   "id": "10-2",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Net of trade discount.",
+   "en": "Three: revenue is always net of trade discount.",
+   "limit_s": 3.86,
+   "quiz_pause_after": null,
+   "kn": "3: ರೆವಿನ್ಯೂ, ಟ್ರೇಡ್ ಡಿಸ್ಕೌಂಟ್ ನಂತರ."
+  },
+  {
+   "id": "10-3",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Include outstanding labour.",
+   "en": "Four: outstanding labour is part of the cost to date.",
+   "limit_s": 3.5,
+   "quiz_pause_after": null,
+   "kn": "4: ಔಟ್‌ಸ್ಟ್ಯಾಂಡಿಂಗ್ ಲೇಬರ್ ಸೇರಿಸಿ."
+  },
+  {
+   "id": "10-4",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Whole loss now, with a provision.",
+   "en": "Five: under AS 7, recognise the whole expected loss at once, with a provision for the rest.",
+   "limit_s": 8.22,
+   "quiz_pause_after": null,
+   "kn": "5: ಎ ಎಸ್ 7ರಲ್ಲಿ, ಪೂರ್ತಿ ಎಕ್ಸ್‌ಪೆಕ್ಟೆಡ್ ಲಾಸ್ ತಕ್ಷಣ, ಉಳಿದದ್ದಕ್ಕೆ ಪ್ರೊವಿಷನ್."
+  },
+  {
+   "id": "10-5",
+   "slide_title": "Mistakes that lose marks",
+   "caption": "Give a reason for every item.",
+   "en": "And always write the reason for each item. The question says, advise with reasons.",
+   "limit_s": 6.81,
+   "quiz_pause_after": null,
+   "kn": "ಪ್ರತಿ ಐಟಮ್‌ಗೆ ರೀಸನ್ ಬರೀರಿ. ಕ್ವೆಶ್ಚನ್ ಹೇಳುತ್ತೆ, ರೀಸನ್ ಜೊತೆ ಅಡ್ವೈಸ್."
+  },
+  {
+   "id": "11-0",
+   "slide_title": "Revision in one screen",
+   "caption": "Q9 10,41,000 · Q14 loss 17,50,000.",
+   "en": "Let's revise. Question nine: sixty thousand, one lakh twenty thousand, one lakh twenty thousand and seven lakh forty-one thousand, total ten lakh forty-one thousand. Question fourteen: eighty percent done, revenue one crore twenty lakh, loss of fourteen lakh plus a provision of three lakh fifty thousand: seventeen lakh fifty thousand.",
+   "limit_s": 23.69,
+   "quiz_pause_after": null,
+   "kn": "ರಿವೈಸ್. ಕ್ವೆಶ್ಚನ್ 9: 60 ಸಾವಿರ, 1 ಲಕ್ಷ 20, 1 ಲಕ್ಷ 20, 7 ಲಕ್ಷ 41, ಟೋಟಲ್ 10 ಲಕ್ಷ 41 ಸಾವಿರ. ಕ್ವೆಶ್ಚನ್ 14: 80 ಪರ್ಸೆಂಟ್ ಕೆಲಸ, ರೆವಿನ್ಯೂ 1 ಕೋಟಿ 20 ಲಕ್ಷ, 14 ಲಕ್ಷ ಲಾಸ್ ಪ್ಲಸ್ 3 ಲಕ್ಷ 50 ಸಾವಿರ ಪ್ರೊವಿಷನ್: 17 ಲಕ್ಷ 50 ಸಾವಿರ."
+  },
+  {
+   "id": "11-1",
+   "slide_title": "Revision in one screen",
+   "caption": "Next: Q11 investments. All the best!",
+   "en": "Fifteen marks done. In the next video: investments under AS 13, question eleven, Mr Jagan's TELCO shares. If this helped, subscribe. Thank you, and all the best!",
+   "limit_s": 13.53,
+   "quiz_pause_after": null,
+   "kn": "15 ಮಾರ್ಕ್ಸ್ ಆಯ್ತು. ಮುಂದಿನ ವಿಡಿಯೋ: ಎ ಎಸ್ 13 ಇನ್ವೆಸ್ಟ್‌ಮೆಂಟ್ಸ್, ಕ್ವೆಶ್ಚನ್ 11, ಮಿಸ್ಟರ್ ಜಗನ್‌ನ ಟೆಲ್ಕೋ ಶೇರ್ಸ್. ಹೆಲ್ಪ್ ಆಯ್ತು ಅಂದ್ರೆ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ. ಥ್ಯಾಂಕ್ ಯೂ, ಆಲ್ ದ ಬೆಸ್ಟ್!"
+  }
+ ]
+}
