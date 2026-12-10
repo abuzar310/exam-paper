@@ -1,0 +1,802 @@
+{
+ "base": "accounting-standards-1-inventory-revaluation-impairment",
+ "module": "as_pyq_1",
+ "duration": 628.28,
+ "main_end": 625.08,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 6.37,
+   "slot": 5.87
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 6.37,
+   "slide_start": 0.0,
+   "en": "Today we solve three problems from your previous year question paper, Q P five four three two three. Question five: the value of inventory per kg, under AS 2. Question six: revaluation of machinery, under AS 10. And question seven: impairment of a plant, under AS 28.",
+   "caption": "Today: Q5 inventory (AS 2), Q6 revaluation (AS 10), Q7 impairment (AS 28).",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 27.09,
+   "slot": 20.72
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 27.09,
+   "slide_start": 0.0,
+   "en": "Each one is five marks. We will write every line on the answer sheet, and I will tell you where each number comes from. Let's start with question five.",
+   "caption": "Each 5 marks. Every number explained.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 37.6,
+   "slot": 10.51
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 38.1,
+   "slide_start": 37.6,
+   "en": "Before the problem, one rule from AS 2. The cost of inventory has two parts. First, the cost of purchase: here, the material cost.",
+   "caption": "Cost of inventory: 1. cost of purchase (material).",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 47.93,
+   "slot": 9.83
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 47.93,
+   "slide_start": 37.6,
+   "en": "Second, the cost of conversion: the cost of turning material into finished goods. That is direct labour, variable overhead, and fixed overhead.",
+   "caption": "2. cost of conversion: labour + variable + fixed overhead.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 58.97,
+   "slot": 11.04
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 58.97,
+   "slide_start": 37.6,
+   "en": "And one special rule: fixed overhead is shared out on the normal capacity of the factory, not on the actual production.",
+   "caption": "Fixed overhead: on normal capacity.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 67.57,
+   "slot": 8.6
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 67.57,
+   "slide_start": 37.6,
+   "en": "So, cost of inventory equals cost of purchase plus cost of conversion. Now the problem.",
+   "caption": "Cost = purchase + conversion.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 74.76,
+   "slot": 7.19
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 75.26,
+   "slide_start": 74.76,
+   "en": "Here is question five. Material cost is two hundred rupees per kg. Direct labour, forty rupees. Direct variable overhead, twenty rupees. Then fixed production charges of twenty lakh rupees for the year, on a normal capacity of two lakh kg. And four thousand kg of finished goods are in stock. We must find the value of this stock.",
+   "caption": "Q5: material 200, labour 40, variable overhead 20 per kg; fixed Rs. 20 lakhs on 2 lakh kg.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 96.61,
+   "slot": 21.35
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 96.61,
+   "slide_start": 74.76,
+   "en": "Three costs are already per kg. Only the fixed charges are given for the whole year, so first we turn them into a per kg figure. Write a working note. Fixed overhead per kg equals fixed production charges, divided by normal capacity.",
+   "caption": "Working note: fixed charges ÷ normal capacity.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 113.01,
+   "slot": 16.4
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 113.01,
+   "slide_start": 74.76,
+   "en": "Twenty lakh rupees divided by two lakh kg. The lakhs cancel out: twenty by two is ten. So fixed overhead is ten rupees per kg. Why normal capacity and not actual production? Because AS 2 says so. If production falls, the cost of one kg must not go up just because the factory was idle.",
+   "caption": "Rs. 20,00,000 ÷ 2,00,000 kg = Rs. 10 per kg.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 134.45,
+   "slot": 21.44
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 134.45,
+   "slide_start": 74.76,
+   "en": "Now the statement. Give it a heading: statement of cost of finished goods, per kg.",
+   "caption": "Heading: statement of cost per kg.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 140.53,
+   "slot": 6.08
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 140.53,
+   "slide_start": 74.76,
+   "en": "Column one, the particulars, one below the other: material cost, direct labour, direct variable overhead, fixed production overhead from our working note, and the total line, cost of finished goods per kg.",
+   "caption": "Column 1: the particulars.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 154.37,
+   "slot": 13.84
+  },
+  {
+   "slide": 2,
+   "line": 5,
+   "start": 154.37,
+   "slide_start": 74.76,
+   "en": "Column two, the rupees per kg. The first three come straight from the question: two hundred, forty, twenty.",
+   "caption": "Column 2: 200 · 40 · 20 from the question.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 161.73,
+   "slot": 7.36
+  },
+  {
+   "slide": 2,
+   "line": 6,
+   "start": 161.73,
+   "slide_start": 74.76,
+   "en": "Fixed overhead: ten, from the working note.",
+   "caption": "Fixed overhead: 10 (W.N.).",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 165.09,
+   "slot": 3.36
+  },
+  {
+   "slide": 2,
+   "line": 7,
+   "start": 165.09,
+   "slide_start": 74.76,
+   "en": "Add them: two hundred plus forty plus twenty plus ten. Two hundred seventy rupees per kg.",
+   "caption": "Total: 270 per kg.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 171.73,
+   "slot": 6.64
+  },
+  {
+   "slide": 2,
+   "line": 8,
+   "start": 171.73,
+   "slide_start": 74.76,
+   "en": "Last step. The stock is four thousand kg, and each kg costs two hundred seventy rupees. Four thousand into two seventy is ten lakh eighty thousand. Closing inventory: ten lakh eighty thousand rupees. Box it, and the five marks are yours.",
+   "caption": "4,000 × 270 = Rs. 10,80,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 190.76,
+   "slot": 19.03
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 191.26,
+   "slide_start": 190.76,
+   "en": "Pause and try this. If the fixed charges were thirty lakhs on the same normal capacity, what is the fixed overhead per kg?",
+   "caption": "Pause: fixed overhead per kg?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 207.09,
+   "slot": 15.83
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 207.09,
+   "slide_start": 190.76,
+   "en": "Thirty lakh by two lakh: fifteen rupees per kg. Well done!",
+   "caption": "Rs. 15 per kg.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 212.6,
+   "slot": 5.51
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 213.1,
+   "slide_start": 212.6,
+   "en": "Question six, Janatha Limited. Machinery bought for three thousand lakh rupees. Depreciation is ten percent a year on the straight-line method, for a useful life of ten years. At the end of year four, the machinery is revalued to two thousand seven hundred lakhs. We need the carrying amount at the end of year five and year six.",
+   "caption": "Q6 Janatha Ltd: cost 3,000 lakhs, 10% SLM, revalued to 2,700 at the end of year 4.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 235.49,
+   "slot": 22.39
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 235.49,
+   "slide_start": 212.6,
+   "en": "First, the yearly depreciation. Straight-line means the same amount every year. Ten percent of three thousand is three hundred lakhs a year. And three thousand over ten years also gives three hundred. Both agree.",
+   "caption": "Depreciation = 10% × 3,000 = 300 lakhs a year.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 247.81,
+   "slot": 12.32
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 247.81,
+   "slide_start": 212.6,
+   "en": "Now, what is the machine's book value just before the revaluation? That book value is called the carrying amount: cost minus all the depreciation so far.",
+   "caption": "Carrying amount = cost − depreciation so far.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 259.37,
+   "slot": 11.56
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 259.37,
+   "slide_start": 212.6,
+   "en": "Column one: cost, less depreciation for four years, and the carrying amount at the end of year four.",
+   "caption": "Column 1: the particulars.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 266.17,
+   "slot": 6.8
+  },
+  {
+   "slide": 4,
+   "line": 4,
+   "start": 266.17,
+   "slide_start": 212.6,
+   "en": "Column two. Cost, three thousand. Depreciation for four years: three hundred into four, twelve hundred. Three thousand minus twelve hundred: carrying amount, eighteen hundred lakhs.",
+   "caption": "3,000 − 1,200 = 1,800 lakhs.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 277.45,
+   "slot": 11.28
+  },
+  {
+   "slide": 4,
+   "line": 5,
+   "start": 277.45,
+   "slide_start": 212.6,
+   "en": "The machine is revalued to twenty-seven hundred. That is nine hundred more than its book value. Under AS 10, this increase is not profit. It is credited to owners' interests, under the heading revaluation surplus.",
+   "caption": "2,700 − 1,800 = 900 → revaluation surplus (AS 10).",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 292.37,
+   "slot": 14.92
+  },
+  {
+   "slide": 4,
+   "line": 6,
+   "start": 292.37,
+   "slide_start": 212.6,
+   "en": "Now listen carefully. From year five, we depreciate the new value, twenty-seven hundred, not the old cost. The useful life does not change, so ten minus four leaves six years. Twenty-seven hundred by six: four hundred fifty lakhs a year.",
+   "caption": "Remaining life 6 years; 2,700 ÷ 6 = 450 a year.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 309.25,
+   "slot": 16.88
+  },
+  {
+   "slide": 4,
+   "line": 7,
+   "start": 309.25,
+   "slide_start": 212.6,
+   "en": "Now the second table: the carrying amount after revaluation.",
+   "caption": "Second table.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 313.29,
+   "slot": 4.04
+  },
+  {
+   "slide": 4,
+   "line": 8,
+   "start": 313.29,
+   "slide_start": 212.6,
+   "en": "Column one: at the end of year five, and year six.",
+   "caption": "Column 1: year 5, year 6.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 318.01,
+   "slot": 4.72
+  },
+  {
+   "slide": 4,
+   "line": 9,
+   "start": 318.01,
+   "slide_start": 212.6,
+   "en": "Column two. Year five: twenty-seven hundred minus four fifty, twenty-two fifty. Year six: twenty-two fifty minus four fifty, eighteen hundred.",
+   "caption": "Year 5: 2,250 · Year 6: 1,800.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 328.21,
+   "slot": 10.2
+  },
+  {
+   "slide": 4,
+   "line": 10,
+   "start": 328.21,
+   "slide_start": 212.6,
+   "en": "Write both answers in one line and box it. Year five, twenty-two fifty lakhs. Year six, eighteen hundred lakhs.",
+   "caption": "Year 5 Rs. 2,250 lakhs; Year 6 Rs. 1,800 lakhs.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 337.0,
+   "slot": 8.79
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 337.5,
+   "slide_start": 337.0,
+   "en": "Your turn. A machine of one thousand, ten percent straight-line, ten years. At the end of year two it is revalued to twelve hundred. Pause: what is the new yearly depreciation?",
+   "caption": "Pause: new depreciation?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 356.89,
+   "slot": 19.39
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 356.89,
+   "slide_start": 337.0,
+   "en": "Eight years are left. Twelve hundred by eight: one hundred fifty a year. Revalued amount over the remaining life!",
+   "caption": "Rs. 150 a year.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 366.4,
+   "slot": 9.51
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 366.9,
+   "slide_start": 366.4,
+   "en": "Question seven, S S Limited. A plant has a carrying amount of one hundred lakhs. Remaining life, five years. Residual value, five lakhs. The question gives five years of cash flows with discount factors at ten percent. Find the value in use, and the recoverable amount if the net selling price is sixty lakhs.",
+   "caption": "Q7 S.S. Ltd: carrying amount 100 lakhs; 5 years of cash flows; NSP 60 lakhs.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 387.33,
+   "slot": 20.43
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 387.33,
+   "slide_start": 366.4,
+   "en": "Value in use means: how much is this plant worth to us if we keep using it? It is the present value of all the cash it will bring in, including the residual value at the end.",
+   "caption": "Value in use = PV of future cash flows + residual value.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 400.65,
+   "slot": 13.32
+  },
+  {
+   "slide": 6,
+   "line": 2,
+   "start": 400.65,
+   "slide_start": 366.4,
+   "en": "Four columns. Column one: the years, thirty-first March twenty twelve to twenty sixteen, then the residual value, and the total line.",
+   "caption": "Column 1: the years.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 411.21,
+   "slot": 10.56
+  },
+  {
+   "slide": 6,
+   "line": 3,
+   "start": 411.21,
+   "slide_start": 366.4,
+   "en": "Column two, the cash flows, copied from the question: fifty, thirty, thirty, twenty, twenty. And the residual value, five.",
+   "caption": "Column 2: 50 · 30 · 30 · 20 · 20 · 5.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 420.61,
+   "slot": 9.4
+  },
+  {
+   "slide": 6,
+   "line": 4,
+   "start": 420.61,
+   "slide_start": 366.4,
+   "en": "Column three, the discount factors. What does zero point nine zero nine mean? One rupee received after one year is worth only about ninety-one paise today, at ten percent. Later years are worth even less. The residual value comes at the end of year five, so it takes the year-five factor, zero point six two.",
+   "caption": "Column 3: factors; residual value uses the year-5 factor 0.620.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 442.89,
+   "slot": 22.28
+  },
+  {
+   "slide": 6,
+   "line": 5,
+   "start": 442.89,
+   "slide_start": 366.4,
+   "en": "Column four, present value: cash flow into factor. Fifty into zero point nine zero nine, forty-five point four five. Thirty into zero point eight two six, twenty-four point seven eight. Then twenty-two point five three, thirteen point six six, and twelve point four.",
+   "caption": "Column 4: PV = cash flow × factor.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 460.13,
+   "slot": 17.24
+  },
+  {
+   "slide": 6,
+   "line": 6,
+   "start": 460.13,
+   "slide_start": 366.4,
+   "en": "The residual value: five into zero point six two, three point one. Add the whole column: value in use is one hundred twenty-one point nine two lakhs.",
+   "caption": "Value in use = 121.92 lakhs.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 469.37,
+   "slot": 9.24
+  },
+  {
+   "slide": 6,
+   "line": 7,
+   "start": 469.37,
+   "slide_start": 366.4,
+   "en": "Recoverable amount is the higher of two: the net selling price, sixty, and the value in use, one twenty-one point nine two. The higher one is one twenty-one point nine two lakhs. The carrying amount, one hundred, is lower than that.",
+   "caption": "Recoverable = higher of 60 and 121.92 = 121.92.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 483.65,
+   "slot": 14.28
+  },
+  {
+   "slide": 6,
+   "line": 8,
+   "start": 483.65,
+   "slide_start": 366.4,
+   "en": "An asset is impaired only when its carrying amount is more than its recoverable amount. Here it is less, so there is no impairment loss. Box all three: value in use, recoverable amount, and no impairment loss.",
+   "caption": "Carrying 100 < recoverable 121.92 → no impairment loss.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 498.32,
+   "slot": 14.67
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 498.82,
+   "slide_start": 498.32,
+   "en": "One more. A cash flow of one hundred lakhs at the end of year one, and the factor is zero point nine zero nine. Pause: what is its present value?",
+   "caption": "Pause: present value?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 514.65,
+   "slot": 15.83
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 514.65,
+   "slide_start": 498.32,
+   "en": "One hundred into zero point nine zero nine: ninety point nine lakhs.",
+   "caption": "Rs. 90.90 lakhs.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 520.44,
+   "slot": 5.79
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 520.94,
+   "slide_start": 520.44,
+   "en": "Quick check. Carrying amount one hundred, net selling price sixty, value in use ninety. Pause: is there an impairment loss?",
+   "caption": "Quick check: impairment loss?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 537.01,
+   "slot": 16.07
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 537.01,
+   "slide_start": 520.44,
+   "en": "Recoverable amount is the higher one, ninety. Carrying amount one hundred is more, so yes: an impairment loss of ten.",
+   "caption": "Loss = 100 − 90 = 10.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 546.8,
+   "slot": 9.79
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 547.3,
+   "slide_start": 546.8,
+   "en": "The mistakes that lose marks. One: fixed overhead on actual production. Use normal capacity.",
+   "caption": "Normal capacity.",
+   "hold": null,
+   "do": [],
+   "next": 554.77,
+   "slot": 7.47
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 554.77,
+   "slide_start": 546.8,
+   "en": "Two: always show the working note for the fixed overhead per kg.",
+   "caption": "Show the working note.",
+   "hold": null,
+   "do": [],
+   "next": 559.97,
+   "slot": 5.2
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 559.97,
+   "slide_start": 546.8,
+   "en": "Three: a revaluation increase is not profit. It goes to revaluation surplus.",
+   "caption": "Increase → revaluation surplus.",
+   "hold": null,
+   "do": [],
+   "next": 566.01,
+   "slot": 6.04
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 566.01,
+   "slide_start": 546.8,
+   "en": "Four: after revaluation, depreciate the revalued amount over the remaining life.",
+   "caption": "Revalued amount ÷ remaining life.",
+   "hold": null,
+   "do": [],
+   "next": 572.81,
+   "slot": 6.8
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 572.81,
+   "slide_start": 546.8,
+   "en": "Five: don't forget the residual value in value in use.",
+   "caption": "Include the residual value.",
+   "hold": null,
+   "do": [],
+   "next": 578.33,
+   "slot": 5.52
+  },
+  {
+   "slide": 9,
+   "line": 5,
+   "start": 578.33,
+   "slide_start": 546.8,
+   "en": "Six: recoverable amount is the higher of net selling price and value in use, never the lower.",
+   "caption": "Recoverable = the higher.",
+   "hold": null,
+   "do": [],
+   "next": 586.2,
+   "slot": 7.87
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 586.7,
+   "slide_start": 586.2,
+   "en": "Let's revise. Question five: cost per kg with fixed overhead on normal capacity, two seventy, into four thousand kg, ten lakh eighty thousand. Question six: carrying amount eighteen hundred, revalued to twenty-seven hundred, four fifty a year, so twenty-two fifty and eighteen hundred. Question seven: value in use one twenty-one point nine two, more than the carrying amount, so no impairment loss.",
+   "caption": "Q5 10,80,000 · Q6 2,250 / 1,800 · Q7 no impairment loss.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 613.81,
+   "slot": 27.11
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 613.81,
+   "slide_start": 586.2,
+   "en": "That's three questions, fifteen marks. In the next video: employee benefits, questions eight and thirteen. If this helped, subscribe. Thank you, and all the best!",
+   "caption": "Next: employee benefits (AS 15). All the best!",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 625.08,
+   "slot": 11.27
+  }
+ ]
+}

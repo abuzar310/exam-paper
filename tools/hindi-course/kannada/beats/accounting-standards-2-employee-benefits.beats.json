@@ -1,0 +1,844 @@
+{
+ "base": "accounting-standards-2-employee-benefits",
+ "module": "as_pyq_2",
+ "duration": 639.08,
+ "main_end": 635.88,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 6.37,
+   "slot": 5.87
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 6.37,
+   "slide_start": 0.0,
+   "en": "Today we solve two problems on employee benefits, under AS 15, from your previous year question paper, Q P five four three two three. Question eight: the actual return on plan assets, Shri Limited. And question thirteen: gratuity for Sharath, by the projected unit credit method.",
+   "caption": "Today: Q8 Shri Ltd and Q13 Sharath (AS 15).",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 24.69,
+   "slot": 18.32
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 24.69,
+   "slide_start": 0.0,
+   "en": "Question eight is five marks, and question thirteen is ten marks. I will explain every number before we use it. Let's start.",
+   "caption": "5 + 10 marks. Every number explained.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 35.48,
+   "slot": 10.79
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 35.98,
+   "slide_start": 35.48,
+   "en": "Before question eight, one idea from AS 15. Plan assets are a fund that the company keeps aside to pay benefits to its employees, like pensions.",
+   "caption": "Plan assets: a fund for employee benefits.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 46.53,
+   "slot": 10.55
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 46.53,
+   "slide_start": 35.48,
+   "en": "The fund grows in two ways: the company puts money in, called contributions, and the fund earns a return.",
+   "caption": "It grows by contributions + return.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 53.89,
+   "slot": 7.36
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 53.89,
+   "slide_start": 35.48,
+   "en": "And it falls when it pays benefits to retired employees.",
+   "caption": "It falls by benefits paid.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 58.21,
+   "slot": 4.32
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 58.21,
+   "slide_start": 35.48,
+   "en": "So the return is whatever growth is left after we take out the contributions and put back the benefits paid.",
+   "caption": "Return = growth − contributions + benefits paid.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 67.2,
+   "slot": 8.99
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 67.7,
+   "slide_start": 67.2,
+   "en": "Question eight, Shri Limited. It runs a defined-benefit pension plan. For the year ended thirty-first March twenty twenty-two we are given: benefits paid, two lakh. Employer contribution, two lakh eighty thousand. Fair value of plan assets at the end of the year, eleven lakh forty thousand, and at the start of the year, eight lakh. Find the actual return on plan assets.",
+   "caption": "Q8 Shri Ltd: actual return on plan assets.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 92.49,
+   "slot": 24.79
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 92.49,
+   "slide_start": 67.2,
+   "en": "Plan assets are the fund the company keeps aside to pay pensions. The actual return is what that fund earned by itself, from interest and investments. So start with how much the fund grew, and remove everything that was not earned.",
+   "caption": "Actual return = what the fund itself earned.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 108.29,
+   "slot": 15.8
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 108.29,
+   "slide_start": 67.2,
+   "en": "Two columns. Column one, the particulars: closing fair value, less opening fair value, the increase, less contributions, add benefits paid, and the actual return.",
+   "caption": "Column 1: the particulars.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "cam"
+   ],
+   "next": 119.29,
+   "slot": 11.0
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 119.29,
+   "slide_start": 67.2,
+   "en": "Column two. Closing fair value, eleven lakh forty thousand. Less opening fair value, eight lakh. The fund grew by three lakh forty thousand.",
+   "caption": "11,40,000 − 8,00,000 = 3,40,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 128.73,
+   "slot": 9.44
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 128.73,
+   "slide_start": 67.2,
+   "en": "But part of that growth is not earned. The company itself put two lakh eighty thousand into the fund. That is a contribution, not a return, so we subtract it.",
+   "caption": "Less contribution 2,80,000: not earned.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 138.89,
+   "slot": 10.16
+  },
+  {
+   "slide": 2,
+   "line": 5,
+   "start": 138.89,
+   "slide_start": 67.2,
+   "en": "And the fund paid two lakh to retired employees. That payment made the fund smaller, but it is not a loss of return. So we add it back.",
+   "caption": "Add benefits paid 2,00,000: paid out, not lost.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 149.29,
+   "slot": 10.4
+  },
+  {
+   "slide": 2,
+   "line": 6,
+   "start": 149.29,
+   "slide_start": 67.2,
+   "en": "Three lakh forty thousand, minus two lakh eighty thousand, plus two lakh. Actual return on plan assets: two lakh sixty thousand.",
+   "caption": "Actual return = 2,60,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 159.93,
+   "slot": 10.64
+  },
+  {
+   "slide": 2,
+   "line": 7,
+   "start": 159.93,
+   "slide_start": 67.2,
+   "en": "Box it. Two lakh sixty thousand rupees. Five marks.",
+   "caption": "Rs. 2,60,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 164.84,
+   "slot": 4.91
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 165.34,
+   "slide_start": 164.84,
+   "en": "Your turn. Opening fair value five lakh, closing six lakh, contributions fifty thousand, benefits paid twenty thousand. Pause and find the actual return.",
+   "caption": "Pause: actual return?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 182.93,
+   "slot": 17.59
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 182.93,
+   "slide_start": 164.84,
+   "en": "One lakh growth, minus fifty thousand, plus twenty thousand: seventy thousand. Well done!",
+   "caption": "70,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 190.32,
+   "slot": 7.39
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 190.82,
+   "slide_start": 190.32,
+   "en": "Question thirteen uses the projected unit credit method. The idea: every year the employee works, he earns one equal unit of the final benefit.",
+   "caption": "Each year earns an equal unit.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 202.33,
+   "slot": 11.51
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 202.33,
+   "slide_start": 190.32,
+   "en": "The current service cost is the present value of the unit earned this year, because it is paid only later.",
+   "caption": "Service cost = PV of this year's unit.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 209.89,
+   "slot": 7.56
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 209.89,
+   "slide_start": 190.32,
+   "en": "The interest cost is the discount rate on the obligation at the start of the year, because a year has passed and it has come closer to payment.",
+   "caption": "Interest cost = rate × opening obligation.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 219.45,
+   "slot": 9.56
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 219.45,
+   "slide_start": 190.32,
+   "en": "And the charge to profit and loss each year is service cost plus interest cost.",
+   "caption": "Charge to P&L = service cost + interest cost.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 225.24,
+   "slot": 5.79
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 225.74,
+   "slide_start": 225.24,
+   "en": "Why does each year use a different factor? All the six lakh units are paid together at the end of year five. The unit earned in year one waits four more years, so it uses the four-year factor, zero point seven three five. Year two's unit waits three years: zero point seven nine four.",
+   "caption": "Year 1 waits 4 years → 0.735; year 2 waits 3 → 0.794.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 246.45,
+   "slot": 20.71
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 246.45,
+   "slide_start": 225.24,
+   "en": "Year three waits two years, year four waits one year, and year five's unit is paid immediately, so its factor is one.",
+   "caption": "Year 3 → 0.857 · year 4 → 0.926 · year 5 → 1.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in"
+   ],
+   "next": 257.17,
+   "slot": 10.72
+  },
+  {
+   "slide": 5,
+   "line": 2,
+   "start": 257.17,
+   "slide_start": 225.24,
+   "en": "The later money is paid, the smaller its value today. That is why the service cost grows every year, from four lakh forty-one thousand to six lakh.",
+   "caption": "Later payment → smaller value today.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 268.0,
+   "slot": 10.83
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 268.5,
+   "slide_start": 268.0,
+   "en": "Question thirteen, ten marks. Sharath joins XYZ Limited. His salary is fourteen lakh ninety thousand two hundred ten. The company pays a lump sum of twenty-five percent of his last salary for each completed year, if he works at least five years. Salary grows ten percent a year, and he will get five increments. We must find the service cost, the interest cost and the charge to profit and loss each year, at eight percent.",
+   "caption": "Q13 Sharath: gratuity, 25% of last salary per year; 5 increments of 10%; discount 8%.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 297.21,
+   "slot": 28.71
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 297.21,
+   "slide_start": 268.0,
+   "en": "Step one: his last salary. Five increments of ten percent means multiply by one point one, five times. One point one to the power five is one point six one zero five one. Fourteen lakh ninety thousand two hundred ten into that is twenty-four lakh. The question was set to give this round figure.",
+   "caption": "Last salary = 14,90,210 × 1.61051 = 24,00,000.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 317.45,
+   "slot": 20.24
+  },
+  {
+   "slide": 6,
+   "line": 2,
+   "start": 317.45,
+   "slide_start": 268.0,
+   "en": "Step two: the benefit. Twenty-five percent of twenty-four lakh is six lakh for each year of service. After five years, five into six lakh: thirty lakh, paid as a lump sum at the end.",
+   "caption": "6,00,000 per year · 30,00,000 in all.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 330.69,
+   "slot": 13.24
+  },
+  {
+   "slide": 6,
+   "line": 3,
+   "start": 330.69,
+   "slide_start": 268.0,
+   "en": "Now the projected unit credit method. Each year of service earns one equal unit of benefit: six lakh. But that six lakh is paid only at the end of year five. So the cost of each year is the present value of six lakh, today.",
+   "caption": "Service cost = PV of the 6,00,000 unit.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 348.97,
+   "slot": 18.28
+  },
+  {
+   "slide": 6,
+   "line": 4,
+   "start": 348.97,
+   "slide_start": 268.0,
+   "en": "Year one's unit is paid four years later, so we use the four-year factor, zero point seven three five: four lakh forty-one thousand. Year two: three years later, zero point seven nine four, four lakh seventy-six thousand four hundred. Year three: five lakh fourteen thousand two hundred. Year four: five lakh fifty-five thousand six hundred. Year five is paid right away: the full six lakh.",
+   "caption": "Service costs: 4,41,000 · 4,76,400 · 5,14,200 · 5,55,600 · 6,00,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 374.73,
+   "slot": 25.76
+  },
+  {
+   "slide": 6,
+   "line": 5,
+   "start": 374.73,
+   "slide_start": 268.0,
+   "en": "And the interest cost. The obligation we owe grows with time, at eight percent of the opening obligation each year.",
+   "caption": "Interest cost = 8% × opening obligation.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 381.77,
+   "slot": 7.04
+  },
+  {
+   "slide": 6,
+   "line": 6,
+   "start": 381.77,
+   "slide_start": 268.0,
+   "en": "Now the statement. Write the heading and the six column titles: year, opening obligation, interest, service cost, closing obligation, and the charge to profit and loss.",
+   "caption": "The statement: six columns.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 394.69,
+   "slot": 12.92
+  },
+  {
+   "slide": 6,
+   "line": 7,
+   "start": 394.69,
+   "slide_start": 268.0,
+   "en": "Column one: years one to five.",
+   "caption": "Column 1: years 1-5.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 397.61,
+   "slot": 2.92
+  },
+  {
+   "slide": 6,
+   "line": 8,
+   "start": 397.61,
+   "slide_start": 268.0,
+   "en": "The service cost column we already know. Write it down: four lakh forty-one thousand, up to six lakh.",
+   "caption": "Service cost column, from the working.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 403.93,
+   "slot": 6.32
+  },
+  {
+   "slide": 6,
+   "line": 9,
+   "start": 403.93,
+   "slide_start": 268.0,
+   "en": "The other columns depend on each other: each year's opening is the previous year's closing. So here we fill year by year. Year one: there is no opening obligation yet, so no interest.",
+   "caption": "Year 1: no opening, no interest.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 418.05,
+   "slot": 14.12
+  },
+  {
+   "slide": 6,
+   "line": 10,
+   "start": 418.05,
+   "slide_start": 268.0,
+   "en": "Closing obligation: just the service cost, four lakh forty-one thousand. Charge to profit and loss, the same: four lakh forty-one thousand.",
+   "caption": "Year 1: closing 4,41,000; charge 4,41,000.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 426.89,
+   "slot": 8.84
+  },
+  {
+   "slide": 6,
+   "line": 11,
+   "start": 426.89,
+   "slide_start": 268.0,
+   "en": "Year two. Opening, last year's closing: four lakh forty-one thousand. Interest, eight percent of that: thirty-five thousand two hundred eighty.",
+   "caption": "Year 2: opening 4,41,000; interest 35,280.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 436.77,
+   "slot": 9.88
+  },
+  {
+   "slide": 6,
+   "line": 12,
+   "start": 436.77,
+   "slide_start": 268.0,
+   "en": "Closing: opening plus interest plus service cost, nine lakh fifty-two thousand six hundred eighty. Charge to profit and loss: interest plus service cost, five lakh eleven thousand six hundred eighty.",
+   "caption": "Closing 9,52,680; charge 5,11,680.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 449.73,
+   "slot": 12.96
+  },
+  {
+   "slide": 6,
+   "line": 13,
+   "start": 449.73,
+   "slide_start": 268.0,
+   "en": "Year three. Opening nine lakh fifty-two thousand six hundred eighty. Interest, seventy-six thousand two hundred fourteen.",
+   "caption": "Year 3: opening 9,52,680; interest 76,214.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 457.41,
+   "slot": 7.68
+  },
+  {
+   "slide": 6,
+   "line": 14,
+   "start": 457.41,
+   "slide_start": 268.0,
+   "en": "Closing, fifteen lakh forty-three thousand ninety-four. Charge, five lakh ninety thousand four hundred fourteen.",
+   "caption": "Closing 15,43,094; charge 5,90,414.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 464.81,
+   "slot": 7.4
+  },
+  {
+   "slide": 6,
+   "line": 15,
+   "start": 464.81,
+   "slide_start": 268.0,
+   "en": "Year four. Opening fifteen lakh forty-three thousand ninety-four. Interest, one lakh twenty-three thousand four hundred forty-eight.",
+   "caption": "Year 4: interest 1,23,448.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 472.25,
+   "slot": 7.44
+  },
+  {
+   "slide": 6,
+   "line": 16,
+   "start": 472.25,
+   "slide_start": 268.0,
+   "en": "Closing, twenty-two lakh twenty-two thousand one hundred forty-two. Charge, six lakh seventy-nine thousand forty-eight.",
+   "caption": "Closing 22,22,142; charge 6,79,048.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 479.17,
+   "slot": 6.92
+  },
+  {
+   "slide": 6,
+   "line": 17,
+   "start": 479.17,
+   "slide_start": 268.0,
+   "en": "Year five. Opening twenty-two lakh twenty-two thousand one hundred forty-two. Interest, one lakh seventy-seven thousand seven hundred seventy-one.",
+   "caption": "Year 5: interest 1,77,771.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 488.93,
+   "slot": 9.76
+  },
+  {
+   "slide": 6,
+   "line": 18,
+   "start": 488.93,
+   "slide_start": 268.0,
+   "en": "Closing, twenty-nine lakh ninety-nine thousand nine hundred thirteen. Charge, seven lakh seventy-seven thousand seven hundred seventy-one.",
+   "caption": "Closing 29,99,913; charge 7,77,771.",
+   "hold": null,
+   "do": [
+    "cells",
+    "cam"
+   ],
+   "next": 497.81,
+   "slot": 8.88
+  },
+  {
+   "slide": 6,
+   "line": 19,
+   "start": 497.81,
+   "slide_start": 268.0,
+   "en": "Check: the closing obligation in year five is about thirty lakh, the full lump sum. It is not exact only because the factors are rounded to three places. Write the five charges in one answer line and box it. Ten marks.",
+   "caption": "Closing ≈ 30,00,000 ✓ · box the five charges.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 512.48,
+   "slot": 14.67
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 512.98,
+   "slide_start": 512.48,
+   "en": "Pause and try. A unit of six lakh, paid two years later, with the factor zero point eight five seven. What is the current service cost?",
+   "caption": "Pause: service cost?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 529.89,
+   "slot": 16.91
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 529.89,
+   "slide_start": 512.48,
+   "en": "Six lakh into zero point eight five seven: five lakh fourteen thousand two hundred. That's year three in our table!",
+   "caption": "Rs. 5,14,200.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 539.12,
+   "slot": 9.23
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 539.62,
+   "slide_start": 539.12,
+   "en": "Quick check. The opening obligation is one lakh and the discount rate is eight percent. Pause: what is the interest cost?",
+   "caption": "Quick check: interest cost?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 553.85,
+   "slot": 14.23
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 553.85,
+   "slide_start": 539.12,
+   "en": "Eight percent of one lakh: eight thousand rupees.",
+   "caption": "Rs. 8,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 558.48,
+   "slot": 4.63
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 558.98,
+   "slide_start": 558.48,
+   "en": "The mistakes that lose marks. One: the actual return is not just closing minus opening. Take out contributions and add back benefits paid.",
+   "caption": "Less contributions, add benefits.",
+   "hold": null,
+   "do": [],
+   "next": 569.09,
+   "slot": 10.11
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 569.09,
+   "slide_start": 558.48,
+   "en": "Two: contributions are subtracted, because the fund did not earn them.",
+   "caption": "Contributions: subtract.",
+   "hold": null,
+   "do": [],
+   "next": 574.85,
+   "slot": 5.76
+  },
+  {
+   "slide": 9,
+   "line": 2,
+   "start": 574.85,
+   "slide_start": 558.48,
+   "en": "Three: gratuity is on the last salary, after all the increments, not the present one.",
+   "caption": "Last salary, not present salary.",
+   "hold": null,
+   "do": [],
+   "next": 581.49,
+   "slot": 6.64
+  },
+  {
+   "slide": 9,
+   "line": 3,
+   "start": 581.49,
+   "slide_start": 558.48,
+   "en": "Four: the service cost always uses the present value factor.",
+   "caption": "Use the PV factor.",
+   "hold": null,
+   "do": [],
+   "next": 586.81,
+   "slot": 5.32
+  },
+  {
+   "slide": 9,
+   "line": 4,
+   "start": 586.81,
+   "slide_start": 558.48,
+   "en": "Five: interest is on the opening obligation.",
+   "caption": "Interest on the opening obligation.",
+   "hold": null,
+   "do": [],
+   "next": 590.69,
+   "slot": 3.88
+  },
+  {
+   "slide": 9,
+   "line": 5,
+   "start": 590.69,
+   "slide_start": 558.48,
+   "en": "Six: the charge to profit and loss is service cost plus interest cost.",
+   "caption": "Charge = service + interest.",
+   "hold": null,
+   "do": [],
+   "next": 596.76,
+   "slot": 6.07
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 597.26,
+   "slide_start": 596.76,
+   "en": "Let's revise. Question eight: growth three lakh forty thousand, less contributions, plus benefits paid: two lakh sixty thousand. Question thirteen: a unit of six lakh a year, service cost by the present value factors, interest at eight percent on the opening obligation, and the charges from four lakh forty-one thousand to seven lakh seventy-seven thousand seven hundred seventy-one.",
+   "caption": "Q8 2,60,000 · Q13 charges 4,41,000 to 7,77,771.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 621.97,
+   "slot": 24.71
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 621.97,
+   "slide_start": 596.76,
+   "en": "That's fifteen marks. In the next video: revenue under AS 9, and construction contracts under AS 7, questions nine and fourteen. If this helped, subscribe. Thank you, and all the best!",
+   "caption": "Next: Q9 and Q14. All the best!",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 635.88,
+   "slot": 13.91
+  }
+ ]
+}

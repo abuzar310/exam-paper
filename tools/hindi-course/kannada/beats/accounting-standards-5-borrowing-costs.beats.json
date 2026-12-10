@@ -1,0 +1,840 @@
+{
+ "base": "accounting-standards-5-borrowing-costs",
+ "module": "as_pyq_5",
+ "duration": 605.16,
+ "main_end": 601.96,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 5.65,
+   "slot": 5.15
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 5.65,
+   "slide_start": 0.0,
+   "en": "Today we solve one big problem from your previous year question paper, Q P five four three two three. Question twelve, ten marks: First Limited's factory building, and how much interest to add to its cost, under AS 16, borrowing costs.",
+   "caption": "Today: Q12 First Ltd (AS 16).",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 23.21,
+   "slot": 17.56
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 23.21,
+   "slide_start": 0.0,
+   "en": "We make three working notes and then the journal entry. Every number will be explained. Let's start.",
+   "caption": "Three working notes, then the journal.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 29.88,
+   "slot": 6.67
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 30.38,
+   "slide_start": 29.88,
+   "en": "Four ideas from AS 16. One: a qualifying asset is one that takes a long time to get ready, like this factory building.",
+   "caption": "Qualifying asset: takes long to get ready.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 40.21,
+   "slot": 9.83
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 40.21,
+   "slide_start": 29.88,
+   "en": "Two: the interest on a loan taken specially for the asset is capitalised.",
+   "caption": "Specific loan: capitalise its interest.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 45.69,
+   "slot": 5.48
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 45.69,
+   "slide_start": 29.88,
+   "en": "Three: if general loans also paid for it, use their weighted average rate on the spending they financed.",
+   "caption": "General loans: weighted average rate.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 53.69,
+   "slot": 8.0
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 53.69,
+   "slide_start": 29.88,
+   "en": "Four: capitalised means added to the cost of the asset, not shown as an expense in profit and loss.",
+   "caption": "Capitalise = add to the asset's cost.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 59.89,
+   "slot": 6.2
+  },
+  {
+   "slide": 1,
+   "line": 4,
+   "start": 59.89,
+   "slide_start": 29.88,
+   "en": "Interest is capitalised only until the asset is ready. Here that is thirty-first March twenty eighteen.",
+   "caption": "Only until the asset is ready.",
+   "hold": null,
+   "do": [],
+   "next": 67.16,
+   "slot": 7.27
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 67.66,
+   "slide_start": 67.16,
+   "en": "Why do we add interest to the building at all? Because without these loans there would be no money to build the factory.",
+   "caption": "No loans → no factory.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 75.13,
+   "slot": 7.47
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 75.13,
+   "slide_start": 67.16,
+   "en": "So the interest paid while the building was being made is part of the cost of getting it ready, just like the bricks and the labour.",
+   "caption": "Interest = part of the cost of getting it ready.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 83.73,
+   "slot": 8.6
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 83.73,
+   "slide_start": 67.16,
+   "en": "That's why AS 16 adds it to the building's cost, but only until the building is ready. After that, interest is a normal expense again.",
+   "caption": "Capitalise only until ready.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 94.28,
+   "slot": 10.55
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 94.78,
+   "slide_start": 94.28,
+   "en": "One trap before we start. Can we just average the three rates? Nine plus twelve plus ten, by three, is ten point three three percent. That is wrong.",
+   "caption": "Simple average 10.33%: wrong.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 105.81,
+   "slot": 11.03
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 105.81,
+   "slide_start": 94.28,
+   "en": "The biggest loan, five lakh, has the highest rate, twelve percent, so it must count more. The weighted average, total interest by total loans, gives ten point five percent. Always use this one.",
+   "caption": "Weighted average 10.5%: right.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse"
+   ],
+   "next": 120.28,
+   "slot": 14.47
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 120.78,
+   "slide_start": 120.28,
+   "en": "Let's count the months on a picture. Twelve months, April to March. The first payment, on first April, is used all year: twelve months.",
+   "caption": "1.4.2017 → 12 months.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 130.77,
+   "slot": 9.99
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 130.77,
+   "slide_start": 120.28,
+   "en": "The second payment is on thirty-first May, the last day of May. So it is used from June: June to March is ten months.",
+   "caption": "31.5.2017 → June to March = 10 months.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 141.01,
+   "slot": 10.24
+  },
+  {
+   "slide": 4,
+   "line": 2,
+   "start": 141.01,
+   "slide_start": 120.28,
+   "en": "The third, on first August: August to March, eight months.",
+   "caption": "1.8.2017 → 8 months.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 146.49,
+   "slot": 5.48
+  },
+  {
+   "slide": 4,
+   "line": 3,
+   "start": 146.49,
+   "slide_start": 120.28,
+   "en": "And the last, on thirty-first December: January to March, three months.",
+   "caption": "31.12.2017 → 3 months.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 151.61,
+   "slot": 5.12
+  },
+  {
+   "slide": 4,
+   "line": 4,
+   "start": 151.61,
+   "slide_start": 120.28,
+   "en": "The trick: a payment on the last day of a month starts counting from the next month. A payment on the first day counts that month too.",
+   "caption": "End of month → count from the next month.",
+   "hold": null,
+   "do": [
+    "in",
+    "pulse"
+   ],
+   "next": 161.44,
+   "slot": 9.83
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 161.94,
+   "slide_start": 161.44,
+   "en": "Here is question twelve, ten marks. First Limited starts building a factory on first April twenty seventeen. It takes a special loan of two lakh at eight percent for it. The rest is paid from three general loans: four lakh at nine percent, five lakh at twelve percent, and three lakh at ten percent. It spends money on four dates, and the building is finished on thirty-first March twenty eighteen. Find the interest to capitalise, and pass the journal entry.",
+   "caption": "Q12 First Ltd: special loan 2,00,000 at 8%; general loans; four payments.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 192.25,
+   "slot": 30.31
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 192.25,
+   "slide_start": 161.44,
+   "en": "Working note one. The general loans have different rates, so we need one average rate for them: the weighted average rate.",
+   "caption": "W.N. 1: one average rate for the general loans.",
+   "hold": null,
+   "do": [
+    "write",
+    "cam"
+   ],
+   "next": 199.33,
+   "slot": 7.08
+  },
+  {
+   "slide": 5,
+   "line": 2,
+   "start": 199.33,
+   "slide_start": 161.44,
+   "en": "Three columns. Column one, the loans: four lakh, five lakh, three lakh. Total, twelve lakh.",
+   "caption": "Column 1: the loans, total 12,00,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 206.89,
+   "slot": 7.56
+  },
+  {
+   "slide": 5,
+   "line": 3,
+   "start": 206.89,
+   "slide_start": 161.44,
+   "en": "Column two, their rates: nine, twelve and ten percent.",
+   "caption": "Column 2: the rates.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 211.25,
+   "slot": 4.36
+  },
+  {
+   "slide": 5,
+   "line": 4,
+   "start": 211.25,
+   "slide_start": 161.44,
+   "en": "Column three, the yearly interest. Nine percent of four lakh, thirty-six thousand. Twelve percent of five lakh, sixty thousand. Ten percent of three lakh, thirty thousand. Total interest, one lakh twenty-six thousand.",
+   "caption": "Column 3: interest; total 1,26,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 225.29,
+   "slot": 14.04
+  },
+  {
+   "slide": 5,
+   "line": 5,
+   "start": 225.29,
+   "slide_start": 161.44,
+   "en": "The weighted average rate is total interest by total loans, into hundred. One lakh twenty-six thousand by twelve lakh, into hundred: ten point five percent.",
+   "caption": "Rate = 1,26,000 ÷ 12,00,000 × 100 = 10.5%.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 236.25,
+   "slot": 10.96
+  },
+  {
+   "slide": 5,
+   "line": 6,
+   "start": 236.25,
+   "slide_start": 161.44,
+   "en": "Working note two. The money was not all spent on day one. Interest runs only from the day each payment was made. So we weight each payment by the months it was used before the building was ready.",
+   "caption": "W.N. 2: weight each payment by its months.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 249.21,
+   "slot": 12.96
+  },
+  {
+   "slide": 5,
+   "line": 7,
+   "start": 249.21,
+   "slide_start": 161.44,
+   "en": "Four columns. Column one, the dates of payment.",
+   "caption": "Column 1: the dates.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 253.01,
+   "slot": 3.8
+  },
+  {
+   "slide": 5,
+   "line": 8,
+   "start": 253.01,
+   "slide_start": 161.44,
+   "en": "Column two, the amounts: three lakh, two lakh forty thousand, four lakh, three lakh sixty thousand. Total, thirteen lakh.",
+   "caption": "Column 2: amounts; total 13,00,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 262.33,
+   "slot": 9.32
+  },
+  {
+   "slide": 5,
+   "line": 9,
+   "start": 262.33,
+   "slide_start": 161.44,
+   "en": "Column three, the months, counted up to thirty-first March twenty eighteen. First April to March: twelve months. Thirty-first May: June to March, ten months. First August: August to March, eight months. Thirty-first December: January to March, three months.",
+   "caption": "Column 3: months to 31.3.2018: 12 · 10 · 8 · 3.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 278.09,
+   "slot": 15.76
+  },
+  {
+   "slide": 5,
+   "line": 10,
+   "start": 278.09,
+   "slide_start": 161.44,
+   "en": "Column four, amount into months by twelve. Three lakh into twelve by twelve, three lakh. Two lakh forty thousand into ten by twelve, two lakh. Four lakh into eight by twelve, two lakh sixty-six thousand six hundred sixty-six point six seven. Three lakh sixty thousand into three by twelve, ninety thousand. Total: eight lakh fifty-six thousand six hundred sixty-six point six seven.",
+   "caption": "Column 4: weighted; total 8,56,666.67.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 305.61,
+   "slot": 27.52
+  },
+  {
+   "slide": 5,
+   "line": 11,
+   "start": 305.61,
+   "slide_start": 161.44,
+   "en": "Working note three, the interest to capitalise. First the special loan, because it was taken only for this building. Two lakh at eight percent for the full year: sixteen thousand.",
+   "caption": "Specific loan: 2,00,000 × 8% = 16,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 316.17,
+   "slot": 10.56
+  },
+  {
+   "slide": 5,
+   "line": 12,
+   "start": 316.17,
+   "slide_start": 161.44,
+   "en": "The special loan covered two lakh of the spending, for the whole year. The rest, eight lakh fifty-six thousand six hundred sixty-six point six seven minus two lakh, six lakh fifty-six thousand six hundred sixty-six point six seven, came from the general loans. At ten point five percent: sixty-eight thousand nine hundred fifty.",
+   "caption": "General: 6,56,666.67 × 10.5% = 68,950.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 336.61,
+   "slot": 20.44
+  },
+  {
+   "slide": 5,
+   "line": 13,
+   "start": 336.61,
+   "slide_start": 161.44,
+   "en": "Interest to capitalise: sixteen thousand plus sixty-eight thousand nine hundred fifty, eighty-four thousand nine hundred fifty. Box it.",
+   "caption": "Interest to capitalise = 84,950.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 345.25,
+   "slot": 8.64
+  },
+  {
+   "slide": 5,
+   "line": 14,
+   "start": 345.25,
+   "slide_start": 161.44,
+   "en": "Last, the journal entry. Capitalising means adding the interest to the cost of the building, instead of showing it as an expense.",
+   "caption": "Journal: interest added to the building's cost.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "cam"
+   ],
+   "next": 353.85,
+   "slot": 8.6
+  },
+  {
+   "slide": 5,
+   "line": 15,
+   "start": 353.85,
+   "slide_start": 161.44,
+   "en": "Column one, particulars. Factory building account, debit. To bank account. To interest, borrowing cost, account.",
+   "caption": "Column 1: the accounts.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 362.01,
+   "slot": 8.16
+  },
+  {
+   "slide": 5,
+   "line": 16,
+   "start": 362.01,
+   "slide_start": 161.44,
+   "en": "Debit column. The building: thirteen lakh spent, plus eighty-four thousand nine hundred fifty interest. Thirteen lakh eighty-four thousand nine hundred fifty.",
+   "caption": "Dr: building 13,84,950.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 373.61,
+   "slot": 11.6
+  },
+  {
+   "slide": 5,
+   "line": 17,
+   "start": 373.61,
+   "slide_start": 161.44,
+   "en": "Credit column. Bank, thirteen lakh, the money spent. Interest account, eighty-four thousand nine hundred fifty. Both sides: thirteen lakh eighty-four thousand nine hundred fifty.",
+   "caption": "Cr: bank 13,00,000 + interest 84,950.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 385.25,
+   "slot": 11.64
+  },
+  {
+   "slide": 5,
+   "line": 18,
+   "start": 385.25,
+   "slide_start": 161.44,
+   "en": "Write the narration below the entry, and box the answers: interest capitalised eighty-four thousand nine hundred fifty, and the building at thirteen lakh eighty-four thousand nine hundred fifty. Ten marks.",
+   "caption": "Building Rs. 13,84,950.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 398.76,
+   "slot": 13.51
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 399.26,
+   "slide_start": 398.76,
+   "en": "Pause and try. Money spent on thirty-first October, and the building is ready on thirty-first March. How many months do we count?",
+   "caption": "Pause: how many months?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 414.09,
+   "slot": 14.83
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 414.09,
+   "slide_start": 398.76,
+   "en": "The last day of October, so we start from November. November to March: five months.",
+   "caption": "5 months.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 420.76,
+   "slot": 6.67
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 421.26,
+   "slide_start": 420.76,
+   "en": "One more. Weighted spending five lakh, a specific loan of one lakh, and a general rate of ten percent. Pause: the interest on the general loans?",
+   "caption": "Pause: general interest?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 438.53,
+   "slot": 17.27
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 438.53,
+   "slide_start": 420.76,
+   "en": "Take out the specific loan: four lakh. Ten percent of four lakh: forty thousand.",
+   "caption": "Rs. 40,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 444.72,
+   "slot": 6.19
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 445.22,
+   "slide_start": 444.72,
+   "en": "Pause and try. General loans of one lakh in all, with total interest of ten thousand a year. What is the weighted average rate?",
+   "caption": "Pause: weighted average rate?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 460.57,
+   "slot": 15.35
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 460.57,
+   "slide_start": 444.72,
+   "en": "Ten thousand by one lakh, into hundred: ten percent.",
+   "caption": "10%.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 465.48,
+   "slot": 4.91
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 465.98,
+   "slide_start": 465.48,
+   "en": "Pause and try. Three lakh spent on first January, and the building is ready on thirty-first March. What is the weighted amount?",
+   "caption": "Pause: weighted amount?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 480.65,
+   "slot": 14.67
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 480.65,
+   "slide_start": 465.48,
+   "en": "First January counts January too: January to March, three months. Three lakh into three by twelve: seventy-five thousand.",
+   "caption": "Rs. 75,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 489.64,
+   "slot": 8.99
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 490.14,
+   "slide_start": 489.64,
+   "en": "And the journal. When interest is capitalised on a building, which account is debited?",
+   "caption": "Pause: which account is debited?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 502.61,
+   "slot": 12.47
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 502.61,
+   "slide_start": 489.64,
+   "en": "The building account. The interest becomes part of the asset, so the asset is debited, not an expense.",
+   "caption": "Building A/c Dr.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 511.56,
+   "slot": 8.95
+  },
+  {
+   "slide": 11,
+   "line": 0,
+   "start": 512.06,
+   "slide_start": 511.56,
+   "en": "Quick check. One lakh twenty thousand spent on first October, and the asset is ready on thirty-first March. Pause: what is the weighted amount?",
+   "caption": "Quick check: weighted amount?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 527.53,
+   "slot": 15.47
+  },
+  {
+   "slide": 11,
+   "line": 1,
+   "start": 527.53,
+   "slide_start": 511.56,
+   "en": "October to March is six months. One lakh twenty thousand into six by twelve: sixty thousand.",
+   "caption": "Rs. 60,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 534.6,
+   "slot": 7.07
+  },
+  {
+   "slide": 12,
+   "line": 0,
+   "start": 535.1,
+   "slide_start": 534.6,
+   "en": "The mistakes that lose marks. One: a simple average of the rates. Use total interest divided by total loans.",
+   "caption": "Weighted rate, not a simple average.",
+   "hold": null,
+   "do": [],
+   "next": 544.45,
+   "slot": 9.35
+  },
+  {
+   "slide": 12,
+   "line": 1,
+   "start": 544.45,
+   "slide_start": 534.6,
+   "en": "Two: count the months up to the day the asset is ready.",
+   "caption": "Count months to the ready date.",
+   "hold": null,
+   "do": [],
+   "next": 548.85,
+   "slot": 4.4
+  },
+  {
+   "slide": 12,
+   "line": 2,
+   "start": 548.85,
+   "slide_start": 534.6,
+   "en": "Three: take out the specific loan before applying the general rate.",
+   "caption": "Take out the specific loan first.",
+   "hold": null,
+   "do": [],
+   "next": 553.21,
+   "slot": 4.36
+  },
+  {
+   "slide": 12,
+   "line": 3,
+   "start": 553.21,
+   "slide_start": 534.6,
+   "en": "Four: the interest is capitalised, not shown as an expense.",
+   "caption": "Capitalise, don't expense.",
+   "hold": null,
+   "do": [],
+   "next": 557.97,
+   "slot": 4.76
+  },
+  {
+   "slide": 12,
+   "line": 4,
+   "start": 557.97,
+   "slide_start": 534.6,
+   "en": "Five: the building is debited with its cost plus the interest.",
+   "caption": "Building = cost + interest.",
+   "hold": null,
+   "do": [],
+   "next": 563.37,
+   "slot": 5.4
+  },
+  {
+   "slide": 12,
+   "line": 5,
+   "start": 563.37,
+   "slide_start": 534.6,
+   "en": "And write the narration below the journal entry.",
+   "caption": "Write the narration.",
+   "hold": null,
+   "do": [],
+   "next": 566.92,
+   "slot": 3.55
+  },
+  {
+   "slide": 13,
+   "line": 0,
+   "start": 567.42,
+   "slide_start": 566.92,
+   "en": "Let's revise. Weighted average rate of the general loans, ten point five percent. Weighted spending, eight lakh fifty-six thousand six hundred sixty-six point six seven. Specific loan interest sixteen thousand, general sixty-eight thousand nine hundred fifty. Capitalise eighty-four thousand nine hundred fifty, and the building costs thirteen lakh eighty-four thousand nine hundred fifty.",
+   "caption": "84,950 capitalised · building 13,84,950.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 590.69,
+   "slot": 23.27
+  },
+  {
+   "slide": 13,
+   "line": 1,
+   "start": 590.69,
+   "slide_start": 566.92,
+   "en": "That completes all nine problems from your previous year question paper. Revise them once before the exam. If this helped, subscribe. Thank you, and all the best!",
+   "caption": "All 9 problems done. All the best!",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 601.96,
+   "slot": 11.27
+  }
+ ]
+}

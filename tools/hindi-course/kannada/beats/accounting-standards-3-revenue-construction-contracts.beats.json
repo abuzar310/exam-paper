@@ -1,0 +1,800 @@
+{
+ "base": "accounting-standards-3-revenue-construction-contracts",
+ "module": "as_pyq_3",
+ "duration": 613.4,
+ "main_end": 610.2,
+ "lines": [
+  {
+   "slide": 0,
+   "line": 0,
+   "start": 0.5,
+   "slide_start": 0.0,
+   "en": "Hello friends, welcome! This is Accounting Standards, for B.Com third semester.",
+   "caption": "Welcome! Accounting Standards, B.Com 3rd semester.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 5.73,
+   "slot": 5.23
+  },
+  {
+   "slide": 0,
+   "line": 1,
+   "start": 5.73,
+   "slide_start": 0.0,
+   "en": "Today we solve two problems from your previous year question paper, Q P five four three two three. Question nine: how much revenue to recognise, under AS 9, for Meghana Limited. And question fourteen: a construction contract that makes a loss, under AS 7, for Yodha Limited.",
+   "caption": "Today: Q9 revenue (AS 9) and Q14 contract (AS 7).",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 25.77,
+   "slot": 20.04
+  },
+  {
+   "slide": 0,
+   "line": 2,
+   "start": 25.77,
+   "slide_start": 0.0,
+   "en": "Question nine is five marks, and question fourteen is ten marks. I will give the reason for every figure. Let's start.",
+   "caption": "5 + 10 marks. A reason for every figure.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 34.68,
+   "slot": 8.91
+  },
+  {
+   "slide": 1,
+   "line": 0,
+   "start": 35.18,
+   "slide_start": 34.68,
+   "en": "Before question nine, three rules from AS 9. A sale of goods is revenue when the risks and rewards of ownership have passed to the buyer, even if the delivery comes later.",
+   "caption": "Sale: when risks and rewards pass.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 47.01,
+   "slot": 11.83
+  },
+  {
+   "slide": 1,
+   "line": 1,
+   "start": 47.01,
+   "slide_start": 34.68,
+   "en": "Goods sent on consignment are not sold. They are revenue only when the consignee sells them.",
+   "caption": "Consignment: when the consignee sells.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 54.41,
+   "slot": 7.4
+  },
+  {
+   "slide": 1,
+   "line": 2,
+   "start": 54.41,
+   "slide_start": 34.68,
+   "en": "Goods sent on approval are revenue when the buyer approves, or when the time to reject them is over.",
+   "caption": "On approval: approved, or the time is over.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 61.61,
+   "slot": 7.2
+  },
+  {
+   "slide": 1,
+   "line": 3,
+   "start": 61.61,
+   "slide_start": 34.68,
+   "en": "And revenue is always shown after trade discount.",
+   "caption": "Revenue is net of trade discount.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 65.16,
+   "slot": 3.55
+  },
+  {
+   "slide": 2,
+   "line": 0,
+   "start": 65.66,
+   "slide_start": 65.16,
+   "en": "Question nine, Meghana Limited. Four transactions, and the accountant asks: how much revenue should be recognised this year under AS 9? We must advise him, with reasons. The year ends on thirty-first March twenty twenty-two.",
+   "caption": "Q9 Meghana Ltd: four items; year ends 31.3.2022.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 79.41,
+   "slot": 13.75
+  },
+  {
+   "slide": 2,
+   "line": 1,
+   "start": 79.41,
+   "slide_start": 65.16,
+   "en": "Item one. Goods sold on twentieth March, but delivered on tenth April, because the buyer asked for late delivery. The sale is complete: the buyer has accepted the goods and the bill. Only the delivery waits, by his own choice. So sixty thousand is revenue this year.",
+   "caption": "(i) Sale complete; delay by buyer → 60,000.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 97.61,
+   "slot": 18.2
+  },
+  {
+   "slide": 2,
+   "line": 2,
+   "start": 97.61,
+   "slide_start": 65.16,
+   "en": "Item two. Goods of one lakh fifty thousand sent on consignment. Sending goods to a consignee is not a sale: they still belong to us. Revenue arises only when the consignee sells them. Twenty percent is still unsold, so eighty percent was sold. Eighty percent of one lakh fifty thousand: one lakh twenty thousand.",
+   "caption": "(ii) Only goods sold by the consignee: 80% → 1,20,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 119.57,
+   "slot": 21.96
+  },
+  {
+   "slide": 2,
+   "line": 3,
+   "start": 119.57,
+   "slide_start": 65.16,
+   "en": "Item three. Goods sent on approval on first December, with three months to decide. Seventy-five percent was approved: ninety thousand. For the rest, no answer came. Three months from first December ends on first March, before our year end. Silence after the period means the goods are treated as sold. So the whole one lakh twenty thousand is revenue.",
+   "caption": "(iii) Period ended 1.3.2022 with no rejection → 1,20,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 141.61,
+   "slot": 22.04
+  },
+  {
+   "slide": 2,
+   "line": 4,
+   "start": 141.61,
+   "slide_start": 65.16,
+   "en": "Item four. Cash sales of seven lakh eighty thousand, gross, with a trade discount of five percent. A trade discount is never revenue. Five percent of seven lakh eighty thousand is thirty-nine thousand. Revenue is seven lakh forty-one thousand.",
+   "caption": "(iv) Net of trade discount: 7,80,000 − 39,000 = 7,41,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 156.53,
+   "slot": 14.92
+  },
+  {
+   "slide": 2,
+   "line": 5,
+   "start": 156.53,
+   "slide_start": 65.16,
+   "en": "Notice the pattern in all four items. We don't ask, has the cash come in? We ask, has the sale really happened? Item one, yes. Item two, only for the part the consignee sold. Item three, yes, because the time to reject is over. Item four, yes, but only the amount after trade discount.",
+   "caption": "The question each time: has the sale really happened?",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam"
+   ],
+   "next": 179.73,
+   "slot": 23.2
+  },
+  {
+   "slide": 2,
+   "line": 6,
+   "start": 179.73,
+   "slide_start": 65.16,
+   "en": "Now put it together in a small table.",
+   "caption": "The summary table.",
+   "hold": null,
+   "do": [
+    "write",
+    "cam"
+   ],
+   "next": 182.33,
+   "slot": 2.6
+  },
+  {
+   "slide": 2,
+   "line": 7,
+   "start": 182.33,
+   "slide_start": 65.16,
+   "en": "Column one, the items: one, two, three, four, and the total.",
+   "caption": "Column 1: the items.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 186.69,
+   "slot": 4.36
+  },
+  {
+   "slide": 2,
+   "line": 8,
+   "start": 186.69,
+   "slide_start": 65.16,
+   "en": "Column two, the revenue: sixty thousand, one lakh twenty thousand, one lakh twenty thousand, seven lakh forty-one thousand. Total: ten lakh forty-one thousand.",
+   "caption": "Total revenue = 10,41,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 197.33,
+   "slot": 10.64
+  },
+  {
+   "slide": 2,
+   "line": 9,
+   "start": 197.33,
+   "slide_start": 65.16,
+   "en": "Box it. Revenue to recognise: ten lakh forty-one thousand rupees. Five marks.",
+   "caption": "Rs. 10,41,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 203.64,
+   "slot": 6.31
+  },
+  {
+   "slide": 3,
+   "line": 0,
+   "start": 204.14,
+   "slide_start": 203.64,
+   "en": "Your turn. Goods of two lakh sent on consignment, thirty percent still unsold. Pause: how much is revenue?",
+   "caption": "Pause: revenue?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 218.53,
+   "slot": 14.39
+  },
+  {
+   "slide": 3,
+   "line": 1,
+   "start": 218.53,
+   "slide_start": 203.64,
+   "en": "Seventy percent of two lakh: one lakh forty thousand. Only what the consignee sold.",
+   "caption": "Rs. 1,40,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 224.48,
+   "slot": 5.95
+  },
+  {
+   "slide": 4,
+   "line": 0,
+   "start": 224.98,
+   "slide_start": 224.48,
+   "en": "One more on revenue. Cash sales of two lakh, gross, with a trade discount of ten percent. Pause: how much is revenue?",
+   "caption": "Pause: revenue?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 240.25,
+   "slot": 15.27
+  },
+  {
+   "slide": 4,
+   "line": 1,
+   "start": 240.25,
+   "slide_start": 224.48,
+   "en": "Ten percent of two lakh is twenty thousand. Revenue: one lakh eighty thousand, after the trade discount.",
+   "caption": "Rs. 1,80,000.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 247.56,
+   "slot": 7.31
+  },
+  {
+   "slide": 5,
+   "line": 0,
+   "start": 248.06,
+   "slide_start": 247.56,
+   "en": "Question fourteen uses AS 7. A contract runs over years, so we recognise revenue as the work progresses. The stage of completion is cost to date divided by the total estimated cost.",
+   "caption": "Stage = cost to date ÷ total cost.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 261.97,
+   "slot": 13.91
+  },
+  {
+   "slide": 5,
+   "line": 1,
+   "start": 261.97,
+   "slide_start": 247.56,
+   "en": "Revenue for the year is that stage, multiplied by the contract price.",
+   "caption": "Revenue = stage × price.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 268.17,
+   "slot": 6.2
+  },
+  {
+   "slide": 5,
+   "line": 2,
+   "start": 268.17,
+   "slide_start": 247.56,
+   "en": "And the most important rule: if the total cost will be more than the price, the whole expected loss is recognised immediately.",
+   "caption": "Expected loss: recognised at once.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 277.05,
+   "slot": 8.88
+  },
+  {
+   "slide": 5,
+   "line": 3,
+   "start": 277.05,
+   "slide_start": 247.56,
+   "en": "Profit can wait, but a loss is never postponed. That's the prudence idea.",
+   "caption": "Prudence: never postpone a loss.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 283.28,
+   "slot": 6.23
+  },
+  {
+   "slide": 6,
+   "line": 0,
+   "start": 283.78,
+   "slide_start": 283.28,
+   "en": "Every contract question starts with one comparison: the contract price against the total estimated cost. If the price is more, it is a profit contract, and profit is taken bit by bit, by the stage of completion.",
+   "caption": "Price > cost → profit by stages.",
+   "hold": null,
+   "do": [
+    "in"
+   ],
+   "next": 297.45,
+   "slot": 13.67
+  },
+  {
+   "slide": 6,
+   "line": 1,
+   "start": 297.45,
+   "slide_start": 283.28,
+   "en": "If the total cost is more than the price, it is a loss contract. Then the whole loss goes to profit and loss at once. Yodha's contract is the second kind. Let's see.",
+   "caption": "Cost > price → the whole loss at once.",
+   "hold": null,
+   "do": [
+    "in",
+    "shake"
+   ],
+   "next": 309.2,
+   "slot": 11.75
+  },
+  {
+   "slide": 7,
+   "line": 0,
+   "start": 309.7,
+   "slide_start": 309.2,
+   "en": "Question fourteen, ten marks. Yodha Limited signed a construction contract for one crore fifty lakh rupees. For the year, we are given the materials, labour paid, labour still outstanding, hire charges and other costs. And a further thirty-three lakh fifty thousand will be needed to finish the work. Find the profit or loss for the year, and any provision for a foreseeable loss.",
+   "caption": "Q14 Yodha Ltd: contract price 1,50,00,000.",
+   "hold": null,
+   "do": [
+    "in",
+    "in",
+    "in",
+    "cam"
+   ],
+   "next": 333.33,
+   "slot": 23.63
+  },
+  {
+   "slide": 7,
+   "line": 1,
+   "start": 333.33,
+   "slide_start": 309.2,
+   "en": "The plan: first find the total cost of the whole contract, and compare it with the price.",
+   "caption": "Step 1: total estimated cost vs price.",
+   "hold": null,
+   "do": [
+    "write",
+    "cam"
+   ],
+   "next": 340.01,
+   "slot": 6.68
+  },
+  {
+   "slide": 7,
+   "line": 2,
+   "start": 340.01,
+   "slide_start": 309.2,
+   "en": "A quick word on the big numbers. One crore is one hundred lakh. So one crore fifty lakh is one hundred fifty lakh, and one crore thirty-four lakh is one hundred thirty-four lakh. Thinking in lakhs makes every step easy.",
+   "caption": "1 crore = 100 lakh: 1,50,00,000 = 150 lakh.",
+   "hold": null,
+   "do": [
+    "cam"
+   ],
+   "next": 356.41,
+   "slot": 16.4
+  },
+  {
+   "slide": 7,
+   "line": 3,
+   "start": 356.41,
+   "slide_start": 309.2,
+   "en": "Column one, the particulars, top to bottom: the five costs, cost to date, the further cost, the total estimated cost, the contract price, and the expected loss.",
+   "caption": "Column 1: the particulars.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 367.57,
+   "slot": 11.16
+  },
+  {
+   "slide": 7,
+   "line": 4,
+   "start": 367.57,
+   "slide_start": 309.2,
+   "en": "Column two. Materials used, seventy-one lakh. Labour paid, thirty-six lakh.",
+   "caption": "71,00,000 · 36,00,000.",
+   "hold": null,
+   "do": [
+    "col",
+    "cam"
+   ],
+   "next": 373.61,
+   "slot": 6.04
+  },
+  {
+   "slide": 7,
+   "line": 5,
+   "start": 373.61,
+   "slide_start": 309.2,
+   "en": "Labour outstanding, two lakh. Why add it? The work was done this year, even though the wages are unpaid. A cost belongs to the year in which the work is done.",
+   "caption": "Outstanding labour is a cost of this year.",
+   "hold": null,
+   "do": [
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 383.97,
+   "slot": 10.36
+  },
+  {
+   "slide": 7,
+   "line": 6,
+   "start": 383.97,
+   "slide_start": 309.2,
+   "en": "Hire charges, ten lakh. Other costs, fifteen lakh. Cost incurred to date: one crore thirty-four lakh.",
+   "caption": "Cost to date = 1,34,00,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 391.33,
+   "slot": 7.36
+  },
+  {
+   "slide": 7,
+   "line": 7,
+   "start": 391.33,
+   "slide_start": 309.2,
+   "en": "Add the further cost to finish, thirty-three lakh fifty thousand. Total estimated cost: one crore sixty-seven lakh fifty thousand.",
+   "caption": "Total estimated cost = 1,67,50,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 400.13,
+   "slot": 8.8
+  },
+  {
+   "slide": 7,
+   "line": 8,
+   "start": 400.13,
+   "slide_start": 309.2,
+   "en": "But the contract price is only one crore fifty lakh. The cost is more than the price! Expected loss: seventeen lakh fifty thousand.",
+   "caption": "Expected loss = 17,50,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "col",
+    "mark",
+    "cam"
+   ],
+   "next": 409.09,
+   "slot": 8.96
+  },
+  {
+   "slide": 7,
+   "line": 9,
+   "start": 409.09,
+   "slide_start": 309.2,
+   "en": "Now, how much of the work is done? AS 7 measures it by cost: cost to date by total estimated cost. One crore thirty-four lakh by one crore sixty-seven lakh fifty thousand is exactly eighty percent.",
+   "caption": "Stage of completion = 80%.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 423.93,
+   "slot": 14.84
+  },
+  {
+   "slide": 7,
+   "line": 10,
+   "start": 423.93,
+   "slide_start": 309.2,
+   "en": "Check it in lakhs: eighty percent of one hundred sixty-seven and a half lakh is one hundred thirty-four lakh. That's exactly our cost to date, so the stage is right.",
+   "caption": "Check: 80% × 167.5 lakh = 134 lakh ✓.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "cam"
+   ],
+   "next": 435.45,
+   "slot": 11.52
+  },
+  {
+   "slide": 7,
+   "line": 11,
+   "start": 435.45,
+   "slide_start": 309.2,
+   "en": "So revenue for the year is eighty percent of the price: one crore twenty lakh. The cost of the year is one crore thirty-four lakh. That is a loss of fourteen lakh on the work already done.",
+   "caption": "Revenue 1,20,00,000 − cost 1,34,00,000 = loss 14,00,000.",
+   "hold": null,
+   "do": [
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 448.77,
+   "slot": 13.32
+  },
+  {
+   "slide": 7,
+   "line": 12,
+   "start": 448.77,
+   "slide_start": 309.2,
+   "en": "Now listen carefully: this is the key rule of AS 7. When the whole contract is expected to make a loss, the entire loss is recognised at once, not little by little. The whole loss is seventeen lakh fifty thousand. Fourteen lakh is already in the accounts. So we make a provision for the remaining three lakh fifty thousand.",
+   "caption": "Provision = 17,50,000 − 14,00,000 = 3,50,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam"
+   ],
+   "next": 472.33,
+   "slot": 23.56
+  },
+  {
+   "slide": 7,
+   "line": 13,
+   "start": 472.33,
+   "slide_start": 309.2,
+   "en": "Answer: the loss charged to profit and loss this year is seventeen lakh fifty thousand, made of fourteen lakh on the work done and a provision of three lakh fifty thousand. Box it. Ten marks.",
+   "caption": "Loss to P&L = 17,50,000.",
+   "hold": null,
+   "do": [
+    "unmark",
+    "write",
+    "mark",
+    "cam",
+    "ding"
+   ],
+   "next": 485.04,
+   "slot": 12.71
+  },
+  {
+   "slide": 8,
+   "line": 0,
+   "start": 485.54,
+   "slide_start": 485.04,
+   "en": "Pause and try. The whole contract is expected to lose five lakhs, and the loss on the work done so far is three lakhs. What is the provision for the foreseeable loss?",
+   "caption": "Pause: provision?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 504.49,
+   "slot": 18.95
+  },
+  {
+   "slide": 8,
+   "line": 1,
+   "start": 504.49,
+   "slide_start": 485.04,
+   "en": "Five minus three: two lakhs. The provision covers the part of the loss not yet in the accounts.",
+   "caption": "Rs. 2 lakhs.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 513.0,
+   "slot": 8.51
+  },
+  {
+   "slide": 9,
+   "line": 0,
+   "start": 513.5,
+   "slide_start": 513.0,
+   "en": "Quick check. Cost to date six lakh, total estimated cost twelve lakh. Pause: what is the stage of completion?",
+   "caption": "Quick check: stage of completion?",
+   "hold": null,
+   "do": [
+    "quiz"
+   ],
+   "next": 528.77,
+   "slot": 15.27
+  },
+  {
+   "slide": 9,
+   "line": 1,
+   "start": 528.77,
+   "slide_start": 513.0,
+   "en": "Six by twelve: fifty percent. Easy!",
+   "caption": "50%.",
+   "hold": null,
+   "do": [
+    "reveal",
+    "ding"
+   ],
+   "next": 533.08,
+   "slot": 4.31
+  },
+  {
+   "slide": 10,
+   "line": 0,
+   "start": 533.58,
+   "slide_start": 533.08,
+   "en": "The mistakes that lose marks. One: goods sent on consignment are not sales. Only what the consignee sold.",
+   "caption": "Consignment: only what is sold.",
+   "hold": null,
+   "do": [],
+   "next": 541.65,
+   "slot": 8.07
+  },
+  {
+   "slide": 10,
+   "line": 1,
+   "start": 541.65,
+   "slide_start": 533.08,
+   "en": "Two: once the approval period is over with no rejection, treat the goods as sold.",
+   "caption": "Period over → sold.",
+   "hold": null,
+   "do": [],
+   "next": 548.29,
+   "slot": 6.64
+  },
+  {
+   "slide": 10,
+   "line": 2,
+   "start": 548.29,
+   "slide_start": 533.08,
+   "en": "Three: revenue is always net of trade discount.",
+   "caption": "Net of trade discount.",
+   "hold": null,
+   "do": [],
+   "next": 552.45,
+   "slot": 4.16
+  },
+  {
+   "slide": 10,
+   "line": 3,
+   "start": 552.45,
+   "slide_start": 533.08,
+   "en": "Four: outstanding labour is part of the cost to date.",
+   "caption": "Include outstanding labour.",
+   "hold": null,
+   "do": [],
+   "next": 556.25,
+   "slot": 3.8
+  },
+  {
+   "slide": 10,
+   "line": 4,
+   "start": 556.25,
+   "slide_start": 533.08,
+   "en": "Five: under AS 7, recognise the whole expected loss at once, with a provision for the rest.",
+   "caption": "Whole loss now, with a provision.",
+   "hold": null,
+   "do": [],
+   "next": 564.77,
+   "slot": 8.52
+  },
+  {
+   "slide": 10,
+   "line": 5,
+   "start": 564.77,
+   "slide_start": 533.08,
+   "en": "And always write the reason for each item. The question says, advise with reasons.",
+   "caption": "Give a reason for every item.",
+   "hold": null,
+   "do": [],
+   "next": 571.88,
+   "slot": 7.11
+  },
+  {
+   "slide": 11,
+   "line": 0,
+   "start": 572.38,
+   "slide_start": 571.88,
+   "en": "Let's revise. Question nine: sixty thousand, one lakh twenty thousand, one lakh twenty thousand and seven lakh forty-one thousand, total ten lakh forty-one thousand. Question fourteen: eighty percent done, revenue one crore twenty lakh, loss of fourteen lakh plus a provision of three lakh fifty thousand: seventeen lakh fifty thousand.",
+   "caption": "Q9 10,41,000 · Q14 loss 17,50,000.",
+   "hold": null,
+   "do": [
+    "in",
+    "in"
+   ],
+   "next": 596.37,
+   "slot": 23.99
+  },
+  {
+   "slide": 11,
+   "line": 1,
+   "start": 596.37,
+   "slide_start": 571.88,
+   "en": "Fifteen marks done. In the next video: investments under AS 13, question eleven, Mr Jagan's TELCO shares. If this helped, subscribe. Thank you, and all the best!",
+   "caption": "Next: Q11 investments. All the best!",
+   "hold": null,
+   "do": [
+    "in",
+    "ding"
+   ],
+   "next": 610.2,
+   "slot": 13.83
+  }
+ ]
+}
