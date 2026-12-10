@@ -1,0 +1,34 @@
+{
+ "id": "accounting-standards-problems",
+ "name": "Accounting Standards: Previous Year Problems Solved, Animated",
+ "kind": "Video course",
+ "subject": "accounting-standards",
+ "about": "Every problem of the previous year paper (Q.P. 54323) solved step by step on an answer sheet, the way you write it in the exam, with the reason for each step in simple English: inventory (AS 2), revaluation (AS 10), impairment (AS 28), employee benefits (AS 15), revenue (AS 9), construction contracts (AS 7), investments (AS 13) and borrowing costs (AS 16). Pause-and-try moments, a quick check and the mistakes that lose marks in every video.",
+ "lessons": [
+  {
+   "title": "Inventory, revaluation and impairment: Q5, Q6, Q7",
+   "file": "accounting-standards-1-inventory-revaluation-impairment.mp4",
+   "minutes": 10.5
+  },
+  {
+   "title": "Employee benefits: plan assets and gratuity (Q8, Q13)",
+   "file": "accounting-standards-2-employee-benefits.mp4",
+   "minutes": 10.7
+  },
+  {
+   "title": "Revenue and construction contracts (Q9, Q14)",
+   "file": "accounting-standards-3-revenue-construction-contracts.mp4",
+   "minutes": 10.2
+  },
+  {
+   "title": "Investments: bonus shares and the investment account (Q11)",
+   "file": "accounting-standards-4-investments.mp4",
+   "minutes": 10.5
+  },
+  {
+   "title": "Borrowing costs: interest to capitalise (Q12)",
+   "file": "accounting-standards-5-borrowing-costs.mp4",
+   "minutes": 10.1
+  }
+ ]
+}

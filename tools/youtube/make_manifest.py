@@ -29,6 +29,7 @@ TAIL = {  # title endings, best first; the first that keeps the title within 100
     "Business Statistics": [" | B.Com 3rd Sem | Davangere University", " | B.Com 3rd Sem SEP", " | B.Com 3rd Sem"],
     "Corporate Accounting": [" | B.Com 3rd Sem Corporate Accounting | Davangere University",
                              " | B.Com 3rd Sem Corporate Accounting", " | B.Com 3rd Sem SEP", " | B.Com 3rd Sem"],
+    "Accounting Standards": [" | B.Com 3rd Sem | Davangere University", " | B.Com 3rd Sem SEP", " | B.Com 3rd Sem"],
 }
 COMMON = ["Davangere University", "Davangere University B.Com 3rd Sem", "B.Com 3rd Sem SEP syllabus",
           "Davanagere University", "BBA 3rd sem"]
@@ -433,6 +434,71 @@ COURSES = {
                         "Final Statement of Account (Q102, 10 marks)."],
                  tags=["Liquidation problems", "liquidator's remuneration", "liquidator's final statement of account",
                        "liquidation of companies", "order of payment in liquidation"]),
+        ]),
+    "papers/accounting-standards-problems-animated": dict(
+        subject="Accounting Standards", lang="en", page="accounting-standards-problems",
+        who="For B.Com 3rd semester students of Davangere University colleges (Davanagere, Chitradurga).",
+        old_titles=[],
+        playlist="B.Com 3rd Sem Accounting Standards: Previous Year Problems Solved | Davangere University",
+        playlist_lines=[
+            "Every problem of the Accounting Standards previous year question paper (Q.P. 54323) for B.Com 3rd semester "
+            "(SEP, Davangere University), solved step by step on an answer sheet in simple English: inventory (AS 2), "
+            "revaluation (AS 10), impairment (AS 28), employee benefits (AS 15), revenue (AS 9), construction contracts "
+            "(AS 7), investments (AS 13) and borrowing costs (AS 16).",
+            "Each video: the rule you need first, then the working and the table column by column, pause-and-try "
+            "questions, a quick check and the mistakes that lose marks. Chapters in every video."],
+        hashtags="#BCom3rdSem #DavangereUniversity #AccountingStandards",
+        tags=["B.Com 3rd Sem Accounting Standards", "Accounting Standards problems", "Accounting Standards B.Com",
+              "BCom 3rd semester accounting standards", "Accounting Standards SEP",
+              "Accounting Standards previous year question paper"],
+        lessons=[
+            dict(head="Accounting Standards: AS 2 Inventory, AS 10 Revaluation, AS 28 Impairment Problems",
+                 lines=["Accounting Standards problems from the previous year question paper (Q.P. 54323) solved step by "
+                        "step for B.Com 3rd Sem, SEP, Davangere University: AS 2 inventory, AS 10 revaluation and AS 28 "
+                        "impairment.",
+                        "Inside: what goes into the cost of inventory (fixed overhead on normal capacity), Q5 value of "
+                        "closing inventory (Rs. 10,80,000), Q6 Janatha Ltd revaluation and depreciation after revaluation "
+                        "(Rs. 2,250 and 1,800 lakhs), Q7 S.S. Ltd value in use (Rs. 121.92 lakhs, no impairment loss), "
+                        "with pause-and-try moments and the mistakes that lose marks."],
+                 tags=["AS 2 inventory valuation problems", "AS 10 revaluation", "AS 28 impairment of assets problems",
+                       "value in use", "fixed production overhead normal capacity", "revaluation surplus"]),
+            dict(head="Accounting Standards: AS 15 Employee Benefits, Plan Assets & Gratuity Problems",
+                 lines=["Accounting Standards problems on AS 15 employee benefits from the previous year question paper "
+                        "(Q.P. 54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
+                        "Inside: plan assets and Q8 Shri Ltd, actual return on plan assets (Rs. 2,60,000, 5 marks); the "
+                        "projected unit credit method and why each year has its own PV factor; then Q13 Sharath, gratuity "
+                        "year by year (charges Rs. 4,41,000 to 7,77,771, 10 marks), with pause-and-try moments and the "
+                        "mistakes that lose marks."],
+                 tags=["AS 15 employee benefits", "projected unit credit method", "actual return on plan assets",
+                       "gratuity problem", "current service cost interest cost", "defined benefit obligation"]),
+            dict(head="Accounting Standards: AS 9 Revenue & AS 7 Construction Contracts Problems",
+                 lines=["Accounting Standards problems on AS 9 revenue recognition and AS 7 construction contracts from the "
+                        "previous year question paper (Q.P. 54323), solved step by step for B.Com 3rd Sem, SEP, Davangere "
+                        "University.",
+                        "Inside: when a sale is revenue (delayed delivery, consignment, sale on approval, trade discount) "
+                        "and Q9 Meghana Ltd (Rs. 10,41,000, 5 marks); stage of completion and loss contracts, then Q14 "
+                        "Yodha Ltd (loss Rs. 17,50,000 = 14,00,000 + provision 3,50,000, 10 marks), with pause-and-try "
+                        "moments and the mistakes that lose marks."],
+                 tags=["AS 9 revenue recognition", "AS 7 construction contracts", "construction contract problems",
+                       "provision for foreseeable loss", "stage of completion", "sale on approval consignment"]),
+            dict(head="Accounting Standards: AS 13 Investments, Bonus Shares & Investment Account",
+                 lines=["Accounting Standards problem on AS 13 investments from the previous year question paper (Q.P. "
+                        "54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
+                        "Inside: the cost of an investment (brokerage and stamps), bonus shares at nil cost and the average "
+                        "cost, cum-bonus and ex-bonus prices, why the account has nominal and cost columns, then Q11 Mr "
+                        "Jagan's investment account (profit on sale Rs. 3,100, balance Rs. 82,000, 10 marks), with five "
+                        "pause-and-try questions and the mistakes that lose marks."],
+                 tags=["AS 13 investments", "investment account problems", "bonus shares accounting",
+                       "cum bonus ex bonus", "nominal and cost columns", "investment account B.Com"]),
+            dict(head="Accounting Standards: AS 16 Borrowing Costs, Interest to Capitalise Solved",
+                 lines=["Accounting Standards problem on AS 16 borrowing costs from the previous year question paper (Q.P. "
+                        "54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
+                        "Inside: qualifying assets, specific and general loans, the weighted average rate (10.5%), counting "
+                        "the months to 31 March, then Q12 First Ltd: weighted expenditure Rs. 8,56,666.67, interest to "
+                        "capitalise Rs. 84,950 and the journal entry (building Rs. 13,84,950, 10 marks), with five "
+                        "pause-and-try questions and the mistakes that lose marks."],
+                 tags=["AS 16 borrowing costs", "borrowing cost capitalisation", "weighted average rate of borrowing",
+                       "qualifying asset", "capitalisation of interest", "borrowing costs problems"]),
         ]),
 }
 
