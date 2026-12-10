@@ -1,5 +1,5 @@
 """Kannada audio track for one Business Statistics video.
-python3 build_kn.py <N> [--voice-only]   (N = 1..6 Business Statistics, as-1..as-5 Accounting Standards)
+python3 build_kn.py <N> [--voice-only] [--no-preview]   (N = 1..6 Business Statistics, as-1..as-5 Accounting Standards)
 Each Kannada line (text/<N>.json) starts where its English line starts (<base>.beats.json, read off the video's caption
 strip) and must end before the next line; a "Pause and think" line must end where the English voice ended, because the
 countdown ticks start there. The sound effects are the engine's (animate.py), at the same moments.
@@ -111,7 +111,8 @@ out = f"{S}/out/{base}-kannada"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"loudnorm=I=-16:TP=-1.5,aresample=48000,apad=whole_dur={dur:.3f},atrim=0:{dur:.3f}",
                 "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", out + ".wav"], check=True)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", out + ".wav", "-c:a", "aac", "-b:a", "160k", out + ".m4a"], check=True)
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", VIDEO, "-i", out + ".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+if "--no-preview" not in sys.argv:  # audio only: skip the preview video
+  subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", VIDEO, "-i", out + ".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                 "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out + "-preview.mp4"], check=True)
 sp = [r[4] for r in report]
 print(f"{base}: {len(report)} lines, sped up {sum(s > 1 for s in sp)}, max x{max(sp):.3f}, over x{MAX_SPEED}: {len(fails)}")
