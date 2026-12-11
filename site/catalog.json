@@ -1,5 +1,5 @@
 {
- "built": "10 December 2026, 08:10 PM IST",
+ "built": "11 December 2026, 10:39 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -1718,6 +1718,57 @@
         {
          "full": "papers/accounting-standards-theory-bank/output/accounting-standards-theory-bank-single-page-24.png?v=e36ba304",
          "thumb": "site/thumbs/accounting-standards-theory-bank-single/24.webp?v=8d4eb57d"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Theory only: Q.P. 54323 and the college model paper",
+     "answered": "",
+     "updated": "11 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers.pdf?v=75865183",
+       "pdf_pages": 3,
+       "pdf_size": "52 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-page-1.png?v=f25bdf3a",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers/1.webp?v=044b0f1e"
+        },
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-page-2.png?v=79364e32",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers/2.webp?v=e5e5d38d"
+        },
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-page-3.png?v=6e5c25c1",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers/3.webp?v=75e0df05"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-single.pdf?v=cb864c89",
+       "pdf_pages": 4,
+       "pdf_size": "53 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-single-page-1.png?v=23886366",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers-single/1.webp?v=d111be47"
+        },
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-single-page-2.png?v=75aba859",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers-single/2.webp?v=21dae124"
+        },
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-single-page-3.png?v=5a3073c7",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers-single/3.webp?v=0a1cafc7"
+        },
+        {
+         "full": "papers/accounting-standards-theory-two-papers/output/accounting-standards-theory-two-papers-single-page-4.png?v=e214da8c",
+         "thumb": "site/thumbs/accounting-standards-theory-two-papers-single/4.webp?v=55bc86b3"
         }
        ]
       }
