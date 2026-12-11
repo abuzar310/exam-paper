@@ -87,6 +87,9 @@ export async function POST(request) {
   try { v = JSON.parse((await request.text()).slice(0, 4000)); } catch { return new Response(null, { status: 400 }); }
   const id = clean(v.visitor, 12) || "unknown";
   const now = Date.now();
+  // Blocked visitors (his call, 11 Dec 2026): turned away before anything is counted or posted. See blockedVisitor.
+  const blocked = await blockedVisitor(v, id);
+  if (blocked) return blockedAnswer(blocked, v, id, now, hook);
   if (v.kind === "hit") return countHits(v, id, now);
   const hello = v.kind === "hello";
   const who = student(v);
@@ -217,6 +220,43 @@ async function countHits(v, id, now) {
     try { await pipe(c); } catch { /* not counted */ }
   }
   return new Response(null, { status: 204 });
+}
+
+// ---- Blocked visitors (his call, 11 Dec 2026). A visitor is blocked when the name they typed in the card, now or
+// before (Redis "members"), contains a name from the BLOCKED_NAMES environment variable (comma-separated, whole words,
+// any case; kept on Vercel, out of this public repo), or when their visitor id is already in the Redis set "blocked".
+// The answer adds the id to that set and sets the xp_block cookie, which middleware.js turns away at the edge on every
+// page and file. A blocked visit (not a paper hit) is reported to Discord once per 10 minutes.
+const blockedNames = () => String(process.env.BLOCKED_NAMES || "").split(",").map((t) => t.trim()).filter(Boolean)
+  .map((t) => new RegExp(`(^|[^\\p{L}])${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}($|[^\\p{L}])`, "iu"));
+const okId = (id) => /^[\w-]{1,12}$/.test(id) && id !== "unknown";
+
+async function blockedVisitor(v, id) {
+  const names = blockedNames();
+  const typed = String(v.name ?? "").trim();
+  if (typed && names.some((r) => r.test(typed))) return typed;
+  if (!okId(id)) return null;
+  try {
+    const [inSet, member] = await pipe([["SISMEMBER", "blocked", id], ["HGET", "members", id]]);
+    if (Number(inSet) === 1) return "blocked visitor";
+    const name = member ? String(JSON.parse(member).name || "") : "";
+    if (name && names.some((r) => r.test(name))) return name;
+  } catch { /* Redis down: not blocked by id this time; the cookie still works */ }
+  return null;
+}
+
+async function blockedAnswer(who, v, id, now, hook) {
+  if (okId(id)) { try { await pipe([["SADD", "blocked", id]]); } catch { /* the cookie still works */ } }
+  if (hook && v.kind !== "hit" && now - (recent.get(`blocked:${id}`) || 0) > 10 * 60e3) {
+    recent.set(`blocked:${id}`, now);
+    try {
+      await fetch(hook, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({
+        username: "Exam Paper visits", content: `⛔ Blocked visitor turned away: ${clean(who, 40)} (🆔 ${clean(id, 12)})` }) });
+    } catch { /* Discord down */ }
+  }
+  return new Response(JSON.stringify({ blocked: true }), { status: 403, headers: {
+    "content-type": "application/json", "cache-control": "no-store", "x-visitor-blocked": "1",
+    "set-cookie": "xp_block=1; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax" } });
 }
 
 export function GET() {

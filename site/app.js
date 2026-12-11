@@ -1493,7 +1493,17 @@
       net: navigator.connection?.effectiveType || "", app: standalone,
     };
   }
-  const report = (body) => fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true });
+  const report = (body) => fetch("api/visit", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), keepalive: true })
+    .then((r) => { if (r.headers.get("x-visitor-blocked")) shutOut(); return r; });
+  // A blocked visitor (api/visit.mjs, his call 11 Dec 2026): the page empties at once and the offline copies go.
+  // From then on middleware.js turns this phone away on every page and file.
+  function shutOut() {
+    try { navigator.serviceWorker?.getRegistrations().then((rs) => rs.forEach((r) => r.unregister())).catch(() => {}); } catch { /* no workers */ }
+    try { caches.keys().then((ks) => ks.forEach((k) => caches.delete(k))).catch(() => {}); } catch { /* no caches */ }
+    document.title = "Not available";
+    document.body.innerHTML = '<main style="max-width:26rem;margin:20vh auto;padding:2rem;text-align:center;font:17px/1.5 system-ui,sans-serif">' +
+      "<h1 style=\"font-size:1.4rem\">You don't have access to this site.</h1></main>";
+  }
 
   // Popular content for the dashboard: each paper, PDF, video and page counted once per browser session, sent in
   // small batches. Only a label goes (e.g. "HRM · Q.P. 54323 · Answers"), with the same random visitor id.
