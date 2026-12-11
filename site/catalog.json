@@ -1,5 +1,5 @@
 {
- "built": "11 December 2026, 10:39 AM IST",
+ "built": "11 December 2026, 10:57 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -1323,6 +1323,65 @@
         {
          "full": "papers/accounting-standards-54323/output/accounting-standards-54323-single-page-3.png?v=af1eca74",
          "thumb": "site/thumbs/accounting-standards-54323-single/3.webp?v=c68e8114"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Q.P. 54323: every question solved, with the questions",
+     "answered": "",
+     "updated": "11 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete.pdf?v=483b062b",
+       "pdf_pages": 4,
+       "pdf_size": "76 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-page-1.png?v=867206e2",
+         "thumb": "site/thumbs/accounting-standards-54323-complete/1.webp?v=e0ce372f"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-page-2.png?v=87679896",
+         "thumb": "site/thumbs/accounting-standards-54323-complete/2.webp?v=03de075a"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-page-3.png?v=e81504c8",
+         "thumb": "site/thumbs/accounting-standards-54323-complete/3.webp?v=58dec0f9"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-page-4.png?v=1852fec6",
+         "thumb": "site/thumbs/accounting-standards-54323-complete/4.webp?v=5c5c3084"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single.pdf?v=8d63739d",
+       "pdf_pages": 5,
+       "pdf_size": "76 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single-page-1.png?v=1945bedf",
+         "thumb": "site/thumbs/accounting-standards-54323-complete-single/1.webp?v=0b090540"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single-page-2.png?v=b70fcaa1",
+         "thumb": "site/thumbs/accounting-standards-54323-complete-single/2.webp?v=f3b0399b"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single-page-3.png?v=b3cb262a",
+         "thumb": "site/thumbs/accounting-standards-54323-complete-single/3.webp?v=40aa1182"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single-page-4.png?v=795dd05e",
+         "thumb": "site/thumbs/accounting-standards-54323-complete-single/4.webp?v=83f70a0d"
+        },
+        {
+         "full": "papers/accounting-standards-54323-complete/output/accounting-standards-54323-complete-single-page-5.png?v=9d49b09c",
+         "thumb": "site/thumbs/accounting-standards-54323-complete-single/5.webp?v=db71e0f7"
         }
        ]
       }
