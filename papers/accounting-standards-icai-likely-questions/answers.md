@@ -1,5 +1,5 @@
 <!--
-  Accounting Standards I: ICAI likely questions (ranked list, 5 December 2026), solved.
+  Site title: "Accounting Standards: ICAI Likely Questions (ranked)". Accounting Standards I: ICAI likely questions (ranked list, 5 December 2026), solved.
   Source of every question: ICAI Study Material, Intermediate Paper 1 Advanced Accounting (July 2026 edition).
   Shape: a short paragraph, then points where the standard lists items. Problems are workings.
 -->
