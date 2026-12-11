@@ -1,5 +1,5 @@
 {
- "built": "11 December 2026, 01:14 PM IST",
+ "built": "11 December 2026, 04:01 PM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -1595,73 +1595,77 @@
      "versions": [
       {
        "label": "Two columns, for printing",
-       "pdf": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions.pdf?v=3f39f71b",
-       "pdf_pages": 6,
-       "pdf_size": "70 kB",
+       "pdf": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions.pdf?v=d79de6b7",
+       "pdf_pages": 7,
+       "pdf_size": "73 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-1.png?v=794023df",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/1.webp?v=5ca1f84e"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-1.png?v=f68dd795",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/1.webp?v=40f22919"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-2.png?v=7599a547",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/2.webp?v=9f8ce738"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-2.png?v=b12d66f2",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/2.webp?v=041ca09e"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-3.png?v=ad0d5d41",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/3.webp?v=4788ab5f"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-3.png?v=7bcc3695",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/3.webp?v=3e0f3ffc"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-4.png?v=1bb68355",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/4.webp?v=fb55e74d"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-4.png?v=85622ba9",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/4.webp?v=15f29ab8"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-5.png?v=aadaaccc",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/5.webp?v=4945d644"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-5.png?v=1c0c30af",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/5.webp?v=4491c6ca"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-6.png?v=3f72d37f",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions/6.webp?v=3041d216"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-6.png?v=001a23ec",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/6.webp?v=6764231e"
+        },
+        {
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-page-7.png?v=90d99afe",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions/7.webp?v=ac3e991b"
         }
        ]
       },
       {
        "label": "Single column, for reading",
-       "pdf": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single.pdf?v=18a539d8",
+       "pdf": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single.pdf?v=bfad63c3",
        "pdf_pages": 9,
-       "pdf_size": "73 kB",
+       "pdf_size": "74 kB",
        "images": [
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-1.png?v=2ed46d04",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/1.webp?v=ee5cb77b"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-1.png?v=0c45f4a2",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/1.webp?v=24d5903a"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-2.png?v=16a0e56b",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/2.webp?v=ee486de0"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-2.png?v=8e8b0a82",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/2.webp?v=3ca1bf09"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-3.png?v=0749c9f7",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/3.webp?v=c88f3329"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-3.png?v=ab0f73b3",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/3.webp?v=21026f40"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-4.png?v=3c39a83b",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/4.webp?v=3a7f4ff2"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-4.png?v=c5255bc6",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/4.webp?v=27d8742d"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-5.png?v=6c2f33a2",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/5.webp?v=5e2d35f9"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-5.png?v=948321f0",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/5.webp?v=c9995d1d"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-6.png?v=47c570e2",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/6.webp?v=e39272d3"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-6.png?v=86696588",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/6.webp?v=9ffa1d86"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-7.png?v=759396f6",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/7.webp?v=be4c3162"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-7.png?v=be79abed",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/7.webp?v=aecf171d"
         },
         {
-         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-8.png?v=697db578",
-         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/8.webp?v=11266935"
+         "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-8.png?v=14925e70",
+         "thumb": "site/thumbs/accounting-standards-predicted-questions-single/8.webp?v=36a1ebc6"
         },
         {
          "full": "papers/accounting-standards-predicted-questions/output/accounting-standards-predicted-questions-single-page-9.png?v=b6c921d0",
@@ -1866,7 +1870,7 @@
      "title": "Accounting Standards Predicted Questions",
      "pdf": "papers/accounting-standards-predicted-questions/question-paper.pdf",
      "pdf_pages": 3,
-     "pdf_size": "68 kB"
+     "pdf_size": "69 kB"
     },
     {
      "title": "Accounting Standards: ICAI Likely Questions (ranked)",
