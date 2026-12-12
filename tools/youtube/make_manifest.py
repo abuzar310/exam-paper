@@ -452,7 +452,7 @@ COURSES = {
               "BCom 3rd semester accounting standards", "Accounting Standards SEP",
               "Accounting Standards previous year question paper"],
         lessons=[
-            dict(head="Accounting Standards: AS 2 Inventory, AS 10 Revaluation, AS 28 Impairment Problems",
+            dict(head="Accounting Standards (English + Kannada): AS 2 Inventory, AS 10, AS 28 Impairment",
                  lines=["Accounting Standards problems from the previous year question paper (Q.P. 54323) solved step by "
                         "step for B.Com 3rd Sem, SEP, Davangere University: AS 2 inventory, AS 10 revaluation and AS 28 "
                         "impairment.",
@@ -462,7 +462,7 @@ COURSES = {
                         "with pause-and-try moments and the mistakes that lose marks."],
                  tags=["AS 2 inventory valuation problems", "AS 10 revaluation", "AS 28 impairment of assets problems",
                        "value in use", "fixed production overhead normal capacity", "revaluation surplus"]),
-            dict(head="Accounting Standards: AS 15 Employee Benefits, Plan Assets & Gratuity Problems",
+            dict(head="Accounting Standards (English + Kannada): AS 15 Employee Benefits & Gratuity",
                  lines=["Accounting Standards problems on AS 15 employee benefits from the previous year question paper "
                         "(Q.P. 54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
                         "Inside: plan assets and Q8 Shri Ltd, actual return on plan assets (Rs. 2,60,000, 5 marks); the "
@@ -471,7 +471,7 @@ COURSES = {
                         "mistakes that lose marks."],
                  tags=["AS 15 employee benefits", "projected unit credit method", "actual return on plan assets",
                        "gratuity problem", "current service cost interest cost", "defined benefit obligation"]),
-            dict(head="Accounting Standards: AS 9 Revenue & AS 7 Construction Contracts Problems",
+            dict(head="Accounting Standards (English + Kannada): AS 9 Revenue & AS 7 Construction Contracts",
                  lines=["Accounting Standards problems on AS 9 revenue recognition and AS 7 construction contracts from the "
                         "previous year question paper (Q.P. 54323), solved step by step for B.Com 3rd Sem, SEP, Davangere "
                         "University.",
@@ -481,7 +481,7 @@ COURSES = {
                         "moments and the mistakes that lose marks."],
                  tags=["AS 9 revenue recognition", "AS 7 construction contracts", "construction contract problems",
                        "provision for foreseeable loss", "stage of completion", "sale on approval consignment"]),
-            dict(head="Accounting Standards: AS 13 Investments, Bonus Shares & Investment Account",
+            dict(head="Accounting Standards (English + Kannada): AS 13 Investments & Investment Account",
                  lines=["Accounting Standards problem on AS 13 investments from the previous year question paper (Q.P. "
                         "54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
                         "Inside: the cost of an investment (brokerage and stamps), bonus shares at nil cost and the average "
@@ -490,7 +490,7 @@ COURSES = {
                         "pause-and-try questions and the mistakes that lose marks."],
                  tags=["AS 13 investments", "investment account problems", "bonus shares accounting",
                        "cum bonus ex bonus", "nominal and cost columns", "investment account B.Com"]),
-            dict(head="Accounting Standards: AS 16 Borrowing Costs, Interest to Capitalise Solved",
+            dict(head="Accounting Standards (English + Kannada): AS 16 Borrowing Costs Problems Solved",
                  lines=["Accounting Standards problem on AS 16 borrowing costs from the previous year question paper (Q.P. "
                         "54323), solved step by step for B.Com 3rd Sem, SEP, Davangere University.",
                         "Inside: qualifying assets, specific and general loans, the weighted average rate (10.5%), counting "

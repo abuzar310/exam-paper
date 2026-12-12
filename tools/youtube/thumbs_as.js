@@ -1,6 +1,7 @@
 // Accounting Standards thumbnails: the subject's own look (his call, 10 Dec 2026: "I don't want similar" to the
 // Business Statistics / Corporate Accounting grid-paper style). Deep green ledger, gold seals with the AS numbers,
-// a serif title and a white answer card. 1280x720 JPG, named after each video file.
+// a serif title and a white answer card. Green Kannada badge at the top right (his word, 12 Dec 2026: the videos
+// have a Kannada audio track, as the Business Statistics ones do). 1280x720 JPG, named after each video file.
 //   node tools/youtube/thumbs_as.js [outDir]      (default tools/youtube/thumbs)
 const { chromium } = require('playwright');
 const path = require('path');
@@ -27,8 +28,8 @@ const V = [
 // where the seals sit (left, top, size) for one, two or three standards
 const LAYOUT = {
   1: [[850, 140, 360]],
-  2: [[800, 105, 290], [985, 300, 290]],
-  3: [[790, 92, 250], [1005, 150, 250], [880, 345, 250]],
+  2: [[800, 135, 290], [985, 320, 290]],
+  3: [[790, 128, 250], [1005, 182, 250], [880, 385, 250]],
 };
 
 function seal(n, size, id) {
@@ -82,6 +83,10 @@ function html(v) {
   .foot{position:absolute;left:0;right:0;bottom:0;height:68px;background:rgba(3,22,17,.55);display:flex;align-items:center;gap:22px;padding:0 34px 0 62px}
   .part{font-weight:900;font-size:24px;color:#08372b;background:linear-gradient(180deg,#f7e29a,#e0b04a);padding:6px 16px;border-radius:9px}
   .info{font-weight:700;font-size:21px;color:#e9e4cf}
+  .kn{position:absolute;right:26px;top:16px;background:#fffdf6;color:#0b4434;border-radius:12px;padding:6px 20px 8px;
+    box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 0 4px #e0b04a;text-align:center;transform:rotate(2deg);z-index:5}
+  .kn b{display:block;font:800 40px/1.25 'Noto Sans Kannada','Nirmala UI',sans-serif}
+  .kn span{display:block;font:900 19px Inter;letter-spacing:2px;color:#b9862a}
   .solved{margin-left:auto;font-weight:900;font-size:24px;letter-spacing:2px;color:#9ff0cf}
 </style></head><body>
   <div class="margin"></div>
@@ -90,6 +95,7 @@ function html(v) {
   <div class="title" id="t">${v.title}</div>
   <div class="sub" id="s">${v.sub}</div>
   ${seals}
+  <div class="kn"><b>ಕನ್ನಡ ವಿವರಣೆಯೂ ಇದೆ</b><span>KANNADA AUDIO TOO</span></div>
   <div class="card"><div class="lab">ANSWERS</div>${rows}</div>
   <div class="foot"><span class="part">Part ${v.part} of 5</span><span class="info">Previous year paper Q.P. 54323 · Davangere University · B.Com 3rd Sem</span><span class="solved">✓ SOLVED</span></div>
 </body></html>`;
