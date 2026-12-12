@@ -1,5 +1,5 @@
 {
- "built": "11 December 2026, 04:01 PM IST",
+ "built": "12 December 2026, 08:01 AM IST",
  "subjects": [
   {
    "id": "hindi",
@@ -1282,6 +1282,53 @@
    "name": "Accounting Standards",
    "solved": [
     {
+     "title": "2 marks (22 questions) and the questions from your notes",
+     "answered": "",
+     "updated": "12 Dec 2026",
+     "versions": [
+      {
+       "label": "Two columns, for printing",
+       "pdf": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes.pdf?v=234677fe",
+       "pdf_pages": 3,
+       "pdf_size": "51 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-page-1.png?v=8cbf3a60",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes/1.webp?v=e0a2d3b7"
+        },
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-page-2.png?v=cbebbafb",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes/2.webp?v=6697edd1"
+        },
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-page-3.png?v=49bf32b1",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes/3.webp?v=53b22de1"
+        }
+       ]
+      },
+      {
+       "label": "Single column, for reading",
+       "pdf": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-single.pdf?v=82210483",
+       "pdf_pages": 3,
+       "pdf_size": "51 kB",
+       "images": [
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-single-page-1.png?v=0c8abe4d",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes-single/1.webp?v=8d8393c4"
+        },
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-single-page-2.png?v=9f02f050",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes-single/2.webp?v=3c0c31ca"
+        },
+        {
+         "full": "papers/accounting-standards-2-marks-and-notes/output/accounting-standards-2-marks-and-notes-single-page-3.png?v=b3b94ebf",
+         "thumb": "site/thumbs/accounting-standards-2-marks-and-notes-single/3.webp?v=b084642f"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Q.P. 54323, December 2025 / January 2026",
      "answered": "Answered: Section A 1(a)-(j), Section B Q2-Q7, Section C Q10-Q12.",
      "updated": "8 Dec 2026",
@@ -1591,7 +1638,7 @@
     {
      "title": "Accounting Standards Predicted Questions",
      "answered": "",
-     "updated": "8 Dec 2026",
+     "updated": "11 Dec 2026",
      "versions": [
       {
        "label": "Two columns, for printing",
